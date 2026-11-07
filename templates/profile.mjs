@@ -32,10 +32,10 @@ function valuationBlock(c) {
   const why = [
     CONFIDENCE_MEANING[level],
     isDealPrice(c)
-      ? 'It is the price of an announced acquisition, not the price of a funding round, so it is not comparable with the round valuations beside it. On the map, bubble size grows with it on a log scale.'
+      ? 'It is the price of an announced acquisition, not the price of a funding round, so it is not comparable with the round valuations beside it. On the map, bubble size grows with it.'
       : level === 'rumored'
-      ? 'It is the price reported for a round still being negotiated, so it may change or never close. On the map, bubble size grows with it on a log scale.'
-      : 'Post-money valuation is the price implied by the last priced round, not a current market value. On the map, bubble size grows with it on a log scale.',
+      ? 'It is the price reported for a round still being negotiated, so it may change or never close. On the map, bubble size grows with it.'
+      : 'Post-money valuation is the price implied by the last priced round, not a current market value. On the map, bubble size grows with it.',
     c.cls === 'acquired' && !isDealPrice(c) ? 'For an acquired company this is the last private-round valuation, not the acquisition price.' : null,
   ].filter(Boolean);
   return `<div class="valuation-box ${level}"><span>${isDealPrice(c) ? 'Valuation · announced acquisition price' : 'Post-money valuation'}</span>`
@@ -43,8 +43,19 @@ function valuationBlock(c) {
     + `<div class="source-line">${sourceLine}</div>`
     + (c.valNote ? `<p class="value-note">${esc(c.valNote)}</p>` : '')
     + `<details class="why-figure"><summary>Why this figure?</summary>${why.map(line => `<p>${esc(line)}</p>`).join('')}</details></div>`
-    + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) : ''}<small>${date(c.lastDate)}</small>${source ? `<small>${esc(CONFIDENCE[c.conf] || c.conf)} · ${source}</small>` : ''}</dd></div>`
+    + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) : ''}<small>${date(c.lastDate)}</small>${roundSourceLine(c, source)}</dd></div>`
     + `<div><dt>Total funding</dt><dd>${money(c.raised)}${raisedLine(c)}</dd></div></dl>`;
+}
+
+// A round entered manually is never credited to the public page that dates
+// it: that page may report a different amount. The page stays, labelled as
+// the public announcement rather than the source of the figure.
+function roundSourceLine(c, source) {
+  if (c.conf === 'manual') {
+    return `<small><span class="confidence manual">${esc(CONFIDENCE.manual)}</span> · source not public</small>`
+      + (source ? `<small>Public announcement · ${source}</small>` : '');
+  }
+  return source ? `<small>${esc(CONFIDENCE[c.conf] || c.conf)} · ${source}</small>` : '';
 }
 
 // Total funding is its own claim with its own provenance, labelled the same

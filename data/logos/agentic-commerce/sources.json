@@ -5,11 +5,29 @@
     "file": "adyen-agentic.svg",
     "fetched": "2026-11-06"
   },
+  "agentcore-payments": {
+    "page": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+    "light": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
+    "file": "agentcore-payments.png",
+    "fetched": "2026-11-07"
+  },
   "alipay-ai-pay": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/9f/48/af9f485f-b1bd-fbe3-b8d9-b565bf037838/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
     "file": "alipay-ai-pay.jpg",
     "fetched": "2026-11-06"
+  },
+  "amex-ace": {
+    "page": "https://www.americanexpress.com",
+    "light": "https://www.americanexpress.com/apple-touch-icon.png",
+    "file": "amex-ace.webp",
+    "fetched": "2026-11-07"
+  },
+  "antom-agentic": {
+    "page": "https://www.antom.com",
+    "light": "https://www.antom.com/favicon.ico",
+    "file": "antom-agentic.png",
+    "fetched": "2026-11-07"
   },
   "catena-labs": {
     "page": "https://catena.com",
@@ -22,6 +40,12 @@
     "light": "https://trychannel3.com/logos/channel3/channel3-logo-small-dark.svg",
     "file": "channel3.svg",
     "fetched": "2026-11-05"
+  },
+  "cloudflare-pay-per-use": {
+    "page": "https://blog.cloudflare.com/pay-per-use/",
+    "light": "https://blog.cloudflare.com/favicon.svg",
+    "file": "cloudflare-pay-per-use.svg",
+    "fetched": "2026-11-07"
   },
   "coinbase-x402": {
     "page": "https://is1-ssl.mzstatic.com",
@@ -70,6 +94,12 @@
     "light": "https://monid.ai/android-icon-192x192.png",
     "file": "monid.png",
     "fetched": "2026-11-05"
+  },
+  "moonpay-agents": {
+    "page": "https://www.moonpay.com/newsroom/moonpay-agents",
+    "light": "https://www.moonpay.com/icon-512.png",
+    "file": "moonpay-agents.png",
+    "fetched": "2026-11-07"
   },
   "natural": {
     "page": "https://www.natural.com",
@@ -145,6 +175,12 @@
     "light": "https://images.stripeassets.com/fzn2n1nzq965/4vVgZi0ZMoEzOhkcv7EVwK/8cce6fdcf2733b2ec8e99548908847ed/favicon.png?w=180&h=180",
     "file": "stripe.png",
     "fetched": "2026-11-05"
+  },
+  "t54-labs": {
+    "page": "https://www.t54.ai",
+    "light": "https://www.t54.ai/favicon.ico",
+    "file": "t54-labs.ico",
+    "fetched": "2026-11-07"
   },
   "visa": {
     "page": "https://usa.visa.com",

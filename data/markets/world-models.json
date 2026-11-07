@@ -86,14 +86,14 @@
         "label": "Interactivity",
         "low": "Renders ahead of time",
         "high": "Responds live to actions",
-        "rubric": "0 = predicts or renders the result of actions ahead of time, such as video of what a robot’s move will do or a scripted camera path; 25 = a persistent world you can move through and edit, but it does not react to you; 50 = reacts to actions frame by frame, but slowly or only inside a simulator; 75 = reacts in real time (about 20 frames a second or more) for sessions of a minute or two; 100 = reacts to any action in real time and stays consistent for many minutes"
+        "rubric": "0 = predicts or renders the result of actions ahead of time, such as video of what a robot’s move will do or a scripted camera path; 25 = a persistent world you can move through and edit that does not react to you, or a planner in a robot’s loop too slow to keep up with it; 50 = reacts to actions step by step, but below real time or only inside a simulator; 75 = reacts in real time (about 20 frames or control steps a second) for a minute or two, whether the actions come from a player or a robot controller; 100 = reacts to any action in real time and stays consistent for many minutes"
       },
       "y": {
         "key": "generality",
         "label": "Generality",
         "low": "One game or scene",
         "high": "Any world from a prompt",
-        "rubric": "0 = one game, scene or environment; 25 = a few games or scenes of one kind, or one robot’s tasks; 50 = one domain, such as driving, tabletop robotics or a game genre; 75 = open-ended worlds across many domains from a prompt, with some limits on style or physics; 100 = any world, real or imagined, from text, an image or video"
+        "rubric": "0 = one game, scene or environment; 25 = a few games or scenes of one kind, or one robot’s tasks; 50 = one domain, such as driving, tabletop robotics or a game genre; 75 = open-ended worlds across many domains from a prompt, but static or with limited motion and physics; 100 = any world, real or imagined, from text, an image or video, whose objects, characters and physics move and react"
       },
       "yAlt": {
         "key": "access",
@@ -117,7 +117,7 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -375,6 +375,130 @@
             "why": "One game per model is the 0 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "moonlake",
+            "axis": "interactivity",
+            "from": 45,
+            "to": 50,
+            "why": "Objects respond only inside a simulator: the 50 anchor."
+          },
+          {
+            "id": "matrix-game",
+            "axis": "interactivity",
+            "from": 85,
+            "to": 80,
+            "why": "Minute-long sessions are the 75 anchor; Genie 4's few-minute sessions are what earn 85."
+          },
+          {
+            "id": "matrix-game",
+            "axis": "access",
+            "from": 95,
+            "to": 100,
+            "why": "Matrix-Game's weights are Apache 2.0 open: the 100 anchor."
+          },
+          {
+            "id": "gigaai",
+            "axis": "generality",
+            "from": 50,
+            "to": 60,
+            "why": "Driving, factory and home robotics span several domains, like Cosmos at 65."
+          },
+          {
+            "id": "happy-oyster",
+            "axis": "access",
+            "from": 60,
+            "to": 75,
+            "why": "Happy Oyster has a pay-per-use API through fal, which is self-serve: the 75 anchor."
+          },
+          {
+            "id": "runway",
+            "axis": "access",
+            "from": 50,
+            "to": 60,
+            "why": "Runway's Avatars model is in its public API, which lifts the row above a paid app."
+          },
+          {
+            "id": "world-labs",
+            "axis": "generality",
+            "from": 85,
+            "to": 80,
+            "why": "Under the revised rubric, open-ended but static worlds are the 75 anchor; Atlas reconstruction lifts it a step."
+          },
+          {
+            "id": "spaitial",
+            "axis": "generality",
+            "from": 70,
+            "to": 75,
+            "why": "Under the revised rubric, open-ended worlds that are static are the 75 anchor."
+          },
+          {
+            "id": "odyssey",
+            "axis": "generality",
+            "from": 70,
+            "to": 75,
+            "why": "Under the revised rubric, open-ended worlds with limited motion and physics are the 75 anchor."
+          },
+          {
+            "id": "happy-oyster",
+            "axis": "generality",
+            "from": 75,
+            "to": 80,
+            "why": "Under the revised rubric, characters that move and react lift it above the 75 anchor."
+          },
+          {
+            "id": "runway",
+            "axis": "generality",
+            "from": 80,
+            "to": 85,
+            "why": "Under the revised rubric, characters and events that react lift it well above the 75 anchor."
+          },
+          {
+            "id": "world-labs",
+            "axis": "interactivity",
+            "from": 40,
+            "to": 55,
+            "why": "Under the revised rubric, generating each frame live but below real time is the 50 anchor."
+          },
+          {
+            "id": "v-jepa",
+            "axis": "interactivity",
+            "from": 5,
+            "to": 25,
+            "why": "Under the revised rubric, a planner in a robot's loop that is too slow to keep up is the 25 anchor."
+          },
+          {
+            "id": "cosmos",
+            "axis": "interactivity",
+            "from": 20,
+            "to": 70,
+            "why": "Under the revised rubric robot control counts: Cosmos 3 Edge reacts in a robot's control loop at 15 Hz, just under real time."
+          },
+          {
+            "id": "black-forest-labs",
+            "axis": "interactivity",
+            "from": 20,
+            "to": 50,
+            "why": "Under the revised rubric robot control counts: it reacts step by step inside a robot's loop, below real time as far as published."
+          }
+        ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Tencent’s Hy-Nomas release, checked November 7, 2026.",
+        "changes": [
+          {
+            "id": "hy-world",
+            "axis": "access",
+            "from": 90,
+            "to": 100,
+            "why": "Tencent released Hy-Nomas in October 2026 with code and weights under Apache 2.0: open weights anyone can run and build on, the 100 anchor."
+          }
+        ]
       }
     ]
   },
@@ -420,12 +544,12 @@
       "traction": "AMD agreed to buy World Labs in an all-stock deal valued at about $8.2B, expected to close by the end of 2026; Fei-Fei Li is to become AMD's executive vice president and chief scientist. Atlas is in early access with select partners and will power future versions of Marble. Frameboy, a research preview of real-time exploration with Atlas, and the Viewfinder web app opened on November 5, 2026.",
       "axes": {
         "interactivity": {
-          "score": 40,
-          "rationale": "Frameboy (November 2026) streams new Atlas frames to your browser at up to 15 fps as you steer the camera through a generated or real scene, so the view is generated live as you move; only the camera responds, the world itself does not react, and 15 fps is below real time."
+          "score": 55,
+          "rationale": "Frameboy (November 2026) generates new Atlas frames live in your browser at up to 15 fps as you steer the camera through a generated or real scene: step by step but below real time, the 50 anchor, lifted by live generation. Only the camera responds; the world itself does not react."
         },
         "generality": {
-          "score": 85,
-          "rationale": "Any scene, real or imagined, from text, images, video or a rough 3D layout; Atlas extends this to reconstruction of real places and robot simulation."
+          "score": 80,
+          "rationale": "Any scene, real or imagined, from text, images, video or a rough 3D layout, and Atlas reconstructs real places for robot simulation: open-ended worlds (75), lifted by real-place reconstruction. Marble’s worlds are static, so under the revised rubric it is short of 100."
         },
         "access": {
           "score": 75,
@@ -568,8 +692,8 @@
           "rationale": "Odyssey-3 (October 8, 2026) builds worlds from a prompt and predicts how they change as you act or introduce events; its distilled Flash variant runs in real time, and Pro generates at 1280×720. Agora-2 adds real-time interaction between several agents. Session limits are not published, so it sits below Genie 3."
         },
         "generality": {
-          "score": 70,
-          "rationale": "General-purpose by design, trained on real-world video, with uses from game creation to robotics."
+          "score": 75,
+          "rationale": "Odyssey-3 builds general-purpose worlds from a prompt, trained on real-world video, that change as you act, for uses from games and film to robotics: the 75 anchor. How far its physics and characters hold up is not published, so nothing lifts it further."
         },
         "access": {
           "score": 50,
@@ -665,7 +789,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://decart.ai",
-      "description": "Real-time world-model lab based in San Francisco and Tel Aviv. Lucy turns live video into a world you can edit as it streams, responding to input in under 30 milliseconds, and Oasis generates 3D environments; developers use the models through Decart's API. It also licenses DOS, software that helps AI chips run models faster.",
+      "description": "Real-time world-model lab based in San Francisco and Tel Aviv. Lucy turns live video into a world you can edit as it streams, responding to input in under 30 milliseconds. Oasis 3 (June 2026) is an interactive world model for physical AI: it generates what several cameras would see as a robot or self-driving car acts, starting with autonomous vehicles, and is sold through Decart’s API from launch. It also licenses DOS, software that helps AI chips run models faster.",
       "founded": 2023,
       "founders": [
         {
@@ -684,15 +808,15 @@
       "axes": {
         "interactivity": {
           "score": 80,
-          "rationale": "Built for live interaction: Lucy edits a video stream as it plays and responds to input in under 30 ms, and Oasis renders a playable world frame by frame."
+          "rationale": "Built for live interaction: Lucy edits a video stream as it plays and responds to input in under 30 ms, real time well beyond the 75 anchor’s pace, and Oasis 3 (June 2026) generates what several cameras see in response to a vehicle’s or robot’s actions. Long-session consistency is not published, so it is short of 100."
         },
         "generality": {
           "score": 55,
-          "rationale": "Lucy restyles and edits any video you feed it, but it transforms an existing stream rather than inventing a world from nothing; Oasis worlds are game-like."
+          "rationale": "Lucy restyles and edits any video you feed it, transforming an existing stream rather than inventing a world; Oasis 3 simulates driving, starting with self-driving cars. One domain (50), lifted by Lucy working on any footage."
         },
         "access": {
           "score": 80,
-          "rationale": "Models are sold through Decart's API, alongside enterprise deployments."
+          "rationale": "Lucy and Oasis 3 are sold through Decart’s self-serve API, Oasis 3 from launch, alongside enterprise deployments: a self-serve API (75), lifted by the range of models in it."
         }
       },
       "lastRound": {
@@ -788,10 +912,16 @@
           "url": "https://decart.ai",
           "publisher": "Decart",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Decart: Oasis 3, an action-conditioned world model for physical AI, June 10, 2026",
+          "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
+          "publisher": "Decart",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "general-intuition",
@@ -946,12 +1076,12 @@
           "rationale": "GWM Worlds 2 generates 720p video at 24 fps with audio in real time, steered by camera moves and typed actions for characters and the scene, with no fixed session length and several players at once; still a research preview, and long-session consistency is not published."
         },
         "generality": {
-          "score": 80,
-          "rationale": "Worlds from any text or image prompt with generated audio and characters, plus robot control (GWM Robotics, Praxis-1), conversational avatars and generated software interfaces (Solaris)."
+          "score": 85,
+          "rationale": "GWM Worlds 2 makes worlds from any text or image prompt with generated audio and characters that take typed actions, and GWM Robotics and Praxis-1 extend it to robot control: open-ended worlds (75), lifted by characters and events that react. Consistency over long sessions is not published, so it is short of 100."
         },
         "access": {
-          "score": 50,
-          "rationale": "Avatars ship in the API and web app; Worlds, Worlds 2, Robotics and Solaris are research previews or early access by request. Praxis-1 is promised with open weights but not yet released."
+          "score": 60,
+          "rationale": "Avatars ship in Runway’s self-serve API and web app; Worlds, Worlds 2, Robotics and Solaris are research previews or early access by request, and Praxis-1’s promised open weights are not yet released. A paid app (50), lifted because one of its models is in the API."
         }
       },
       "lastRound": {
@@ -1082,8 +1212,8 @@
       "traction": "Named to CB Insights' 2026 AI 100. Recent work covers robot policy evaluation in its world-model simulator and simulation-ready 3D assets for robotics.",
       "axes": {
         "interactivity": {
-          "score": 45,
-          "rationale": "Produces simulations a robot can act in, where objects respond under physics, but the world is built ahead of time rather than generated live as actions arrive."
+          "score": 50,
+          "rationale": "Produces simulations a robot can act in, where objects respond under physics step by step, but only inside a simulator and in a scene built ahead of time: the 50 anchor."
         },
         "generality": {
           "score": 55,
@@ -1197,11 +1327,11 @@
         },
         "generality": {
           "score": 40,
-          "rationale": "Trained on video-game footage, so its worlds look and behave like games; Waypoint 2 takes text and image prompts."
+          "rationale": "Waypoint-1.5 is trained on video-game footage, so its worlds look and behave like games: more than one game (25), short of a whole genre (50). Waypoint 2, in an invite-based beta, takes text and image prompts."
         },
         "access": {
           "score": 95,
-          "rationale": "Waypoint-1.5 weights are on Hugging Face under Apache 2.0; Waypoint 2 is in an invite-based beta."
+          "rationale": "Waypoint-1.5 weights are on Hugging Face under Apache 2.0, the 100 anchor; Waypoint 2 is in an invite-based beta, which holds the row just below."
         }
       },
       "lastRound": {
@@ -1274,12 +1404,14 @@
     },
     {
       "id": "genie",
-      "name": "Genie 3 (Google DeepMind)",
-      "shortName": "Genie 3",
+      "name": "Genie (Google DeepMind)",
+      "shortName": "Genie",
       "company": "Alphabet",
       "aliases": [
         "Project Genie",
-        "Google DeepMind"
+        "Google DeepMind",
+        "Genie 3",
+        "Genie 4"
       ],
       "class": "platform",
       "category": "interactive",
@@ -1303,7 +1435,7 @@
         },
         "access": {
           "score": 40,
-          "rationale": "Genie 3 is an experimental prototype for Google AI Ultra subscribers only; Genie 4 is limited to trusted testers so far, with no developer API yet."
+          "rationale": "Genie 3, through the Project Genie web app, is an experimental prototype for Google AI Ultra subscribers only (a paid app, 50); Genie 4 is limited to trusted testers (25), with no developer API. The row scores the pair between those two."
         }
       },
       "lastRound": {
@@ -1383,8 +1515,8 @@
       "traction": "Cosmos 3 Super, Nano and Edge are open on Hugging Face and GitHub; Edge runs on RTX, DGX and Jetson hardware. Cosmos Coalition members include Runway, Skild AI and Black Forest Labs.",
       "axes": {
         "interactivity": {
-          "score": 20,
-          "rationale": "Mostly predicts future world states for training and evaluation, ahead of time. Cosmos 3 Edge runs inside a robot's control loop at 15 Hz on Jetson Thor, but it drives a robot rather than rendering a world you explore."
+          "score": 70,
+          "rationale": "Cosmos 3 Edge (July 2026) runs inside a robot’s control loop at 15 Hz on Jetson Thor, reacting to each control step: real-time robot control is the 75 anchor, held just below it because 15 steps a second is under the 20 the anchor sets. Cosmos 3 itself predicts world states ahead of time for training and evaluation."
         },
         "generality": {
           "score": 65,
@@ -1540,8 +1672,8 @@
       "traction": "Code and weights on GitHub and Hugging Face since June 2025. Yann LeCun, who led the JEPA research, has since left Meta and founded AMI Labs.",
       "axes": {
         "interactivity": {
-          "score": 5,
-          "rationale": "Action-conditioned: it predicts what a robot's move will do and plans toward a goal image, but it neither renders a world nor responds live."
+          "score": 25,
+          "rationale": "The action-conditioned V-JEPA 2-AC plans a robot arm’s moves toward a goal image inside the robot’s loop, but planning each move takes seconds, too slow to keep up with the robot: the 25 anchor."
         },
         "generality": {
           "score": 55,
@@ -1641,8 +1773,8 @@
           "rationale": "Echo-2 builds a persistent 3D scene you can explore in real time and edit object by object, but the world does not yet move or react; SpAItial plans change over time and physics for later versions."
         },
         "generality": {
-          "score": 70,
-          "rationale": "Any scene from a single image or a text prompt, from real rooms and buildings to imagined settings."
+          "score": 75,
+          "rationale": "Any scene from a single image or a text prompt, from real rooms (Echo-3 rebuilds them from an iPhone capture) to imagined settings; Echo-2’s worlds are static: the 75 anchor under the revised rubric."
         },
         "access": {
           "score": 70,
@@ -1739,8 +1871,8 @@
           "rationale": "GigaWorld generates video and 3D scenes under control of camera, action and appearance, to make training data for robots; it renders ahead of time rather than reacting live."
         },
         "generality": {
-          "score": 50,
-          "rationale": "The physical world across several domains: driving, factory and household robotics."
+          "score": 60,
+          "rationale": "The physical world across several domains: driving, factory and household robotics. More than one domain lifts it above 50; it does not make open-ended worlds from a prompt, so it is short of 75."
         },
         "access": {
           "score": 55,
@@ -1847,8 +1979,8 @@
       "traction": "FLUX image models power image generation for partners including Mistral's Le Chat, Adobe and Meta. FLUX 3 Action tops NVIDIA's RoboLab-120 simulation benchmark, per the company.",
       "axes": {
         "interactivity": {
-          "score": 20,
-          "rationale": "Predicts video of what each chunk of motor commands will do, inside a robot's control loop; it is not a world you explore, and it does not yet run game worlds in real time."
+          "score": 50,
+          "rationale": "FLUX 3 Action (September 2026) predicts each next chunk of motor commands, with video of what they will do, inside a robot’s control loop on a Franka arm and the SO-101: step by step, and not published as real time, so the 50 anchor."
         },
         "generality": {
           "score": 30,
@@ -1946,7 +2078,8 @@
       "aliases": [
         "HunyuanWorld",
         "WorldPlay",
-        "Hunyuan"
+        "Hunyuan",
+        "Hy-Nomas"
       ],
       "class": "platform",
       "category": "interactive",
@@ -1954,11 +2087,11 @@
       "region": "China",
       "hq": "Shenzhen, China",
       "website": "https://huggingface.co/tencent/HY-World-2.0",
-      "description": "Tencent's open world models. HY-World 1.5 (December 2025) generates worlds you walk through in real time at 24 fps with keyboard and mouse, keeping their geometry consistent; HY-World 2.0 (April 2026) turns text, images or video into editable 3D scenes, as meshes and Gaussian splats, for game engines.",
+      "description": "Tencent's open world models. HY-World 1.5 (December 2025) generates worlds you walk through in real time at 24 fps with keyboard and mouse, keeping their geometry consistent; HY-World 2.0 (April 2026) turns text, images or video into editable 3D scenes, as meshes and Gaussian splats, for game engines; Hy-Nomas (October 2026) generates video worlds over many turns of text instructions and camera moves.",
       "founded": 1998,
       "founders": [],
       "parent": "Tencent — public (HKEX: 0700). HY-World comes from Tencent's Hunyuan team; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Code and weights on GitHub and Hugging Face under Tencent community licenses. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark.",
+      "traction": "Code and weights on GitHub and Hugging Face: HY-World under Tencent community licenses, Hy-Nomas under Apache 2.0. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark; Hy-Nomas, an 8B model, makes 100-second 1280×704 clips at 24 fps on one RTX 4090.",
       "axes": {
         "interactivity": {
           "score": 80,
@@ -1969,8 +2102,8 @@
           "rationale": "Any scene from text, images or video, as interactive video or as 3D assets."
         },
         "access": {
-          "score": 90,
-          "rationale": "Code and weights on GitHub and Hugging Face under Tencent's community licenses."
+          "score": 100,
+          "rationale": "Hy-Nomas code and weights are on Hugging Face under Apache 2.0, open weights anyone can run and build on: the 100 anchor. The HY-World models use Tencent's more restrictive community licenses."
         }
       },
       "lastRound": {
@@ -1998,6 +2131,12 @@
           "url": "https://amp.kr-asia.com/tencents-hy-world-2-0-moves-ai-beyond-video-into-editable-3d-worlds",
           "publisher": "KrASIA",
           "date": "2026-04-16"
+        },
+        {
+          "title": "Tencent releases Hy-Nomas, an open multi-turn video world model",
+          "url": "https://comfyui-wiki.com/en/news/2026-10-21-hy-nomas",
+          "publisher": "ComfyUI Wiki",
+          "date": "2026-10-21"
         }
       ],
       "checks": [
@@ -2012,10 +2151,16 @@
           "url": "https://huggingface.co/tencent/HY-World-2.0",
           "publisher": "Tencent",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Hy-Nomas model card: Apache 2.0, text and camera control",
+          "url": "https://huggingface.co/tencent/Hy-Nomas",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "matrix-game",
@@ -2040,16 +2185,16 @@
       "traction": "Apache 2.0 code and weights on GitHub and Hugging Face; trained on Unreal Engine scenes, game recordings and real-world video.",
       "axes": {
         "interactivity": {
-          "score": 85,
-          "rationale": "Responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sessions."
+          "score": 80,
+          "rationale": "Matrix-Game 3.0 responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sessions: the 75 anchor, lifted by its frame rate. Matrix-Game 4.0 hands gameplay to a conventional engine and is not what this row scores."
         },
         "generality": {
           "score": 50,
           "rationale": "Game-like and real-world scenes from an image and a text prompt, trained largely on game and engine footage."
         },
         "access": {
-          "score": 95,
-          "rationale": "Apache 2.0 code and weights on GitHub and Hugging Face."
+          "score": 100,
+          "rationale": "Matrix-Game 3.0 code and weights are on GitHub and Hugging Face under Apache 2.0: open weights anyone can run and build on, the 100 anchor."
         }
       },
       "lastRound": {
@@ -2122,12 +2267,12 @@
           "rationale": "Generates while you steer, adding elements, redirecting characters or moving the camera mid-scene, for sessions of up to three minutes."
         },
         "generality": {
-          "score": 75,
-          "rationale": "Open-ended worlds for games, film and drama from text and image prompts."
+          "score": 80,
+          "rationale": "Open-ended worlds for games, film and drama from text and image prompts (75), lifted by characters you can redirect mid-scene and generated sound; physics beyond the scene is not described, so it is short of 100."
         },
         "access": {
-          "score": 60,
-          "rationale": "A pay-per-second API through fal; the consumer product is invitation-only."
+          "score": 75,
+          "rationale": "A pay-per-second API through fal that any developer can use: a self-serve API, the 75 anchor. The consumer product is invitation-only."
         }
       },
       "lastRound": {
@@ -2173,6 +2318,263 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-06"
+    },
+    {
+      "id": "pixverse",
+      "name": "PixVerse",
+      "company": "AISphere",
+      "aliases": [
+        "PixVerse R2",
+        "AISphere",
+        "爱诗科技"
+      ],
+      "class": "independent",
+      "category": "interactive",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://pixverse.ai",
+      "description": "PixVerse R2, a real-time world model: instead of a fixed clip it generates a world that keeps running while you are in it, which you move through with WASD keys and change with prompts as it generates. Worlds are open at world.pixverse.video, and PixVerse’s game engine runs on R2. The company is best known for its PixVerse video generator.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "R2 (September 22, 2026) follows R1, released in January 2026. The Series C made PixVerse a unicorn.",
+      "axes": {
+        "interactivity": {
+          "score": 75,
+          "rationale": "Real-time worlds you move through with WASD keys and change with prompts while they generate: the 75 anchor. Consistency over many minutes is not yet shown, so not above it."
+        },
+        "generality": {
+          "score": 75,
+          "rationale": "Open-ended worlds from a prompt, built on a general video model: the 75 anchor. Physics and characters that react are not described, so it is short of 100."
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Anyone can enter worlds at world.pixverse.video, inside PixVerse’s consumer product: the 50 anchor. No R2 API or weights are offered."
+        }
+      },
+      "lastRound": {
+        "series": "Series C (with extension)",
+        "amountUsd": 439000000,
+        "postMoneyUsd": null,
+        "date": "2026-07-14",
+        "leads": [],
+        "otherInvestors": [
+          "Alibaba",
+          "Lollapalooza Capital",
+          "Ivy Capital",
+          "Grand Mount Capital",
+          "Eastern Bell Capital",
+          "Mirae Asset",
+          "BlueFocus",
+          "CloudAlpha"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "The July 14, 2026 extension brought the Series C to $439M in total; CDH Investments led the March 2026 Series C, which made PixVerse a unicorn. Valuation not disclosed. Total funding counts this and the $60M Series B led by Alibaba in September 2025; earlier rounds were not itemised, so the true total is higher.",
+        "source": {
+          "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+          "publisher": "PixVerse",
+          "date": "2026-07-14"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 499000000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+          "publisher": "PixVerse",
+          "date": "2026-07-14"
+        }
+      },
+      "news": [
+        {
+          "title": "PixVerse Introduces R2, Advancing Its Real-Time World Model Toward Persistent, Playable Worlds",
+          "url": "https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model",
+          "publisher": "PixVerse",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "PixVerse closes Series C extension and announces expansion into interactive entertainment",
+          "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+          "publisher": "PixVerse",
+          "date": "2026-07-14"
+        }
+      ],
+      "checks": [
+        {
+          "title": "R2 announcement: real-time worlds, WASD controls, world.pixverse.video",
+          "url": "https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model",
+          "publisher": "PixVerse",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Series C: CDH Investments lead, unicorn status",
+          "url": "https://pixverse.ai/en/blog/pixverse-joins-global-ai-unicorns-asia-largest-funding-ai-video",
+          "publisher": "PixVerse",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "lingbot-world",
+      "name": "LingBot-World (Ant Group)",
+      "shortName": "LingBot-World",
+      "company": "Ant Group",
+      "aliases": [
+        "LingBot-World",
+        "Robbyant",
+        "LingBot-World v2"
+      ],
+      "class": "platform",
+      "category": "interactive",
+      "brand": "Ant Group",
+      "region": "China",
+      "hq": "Hangzhou, China",
+      "website": "https://technology.robbyant.com/lingbot-worldModel",
+      "description": "An open-source world model from Robbyant, Ant Group’s embodied-intelligence unit: from a single image it generates interactive video in real time, with keyboard and mouse steering characters and the camera. Built on Wan 2.2 and released with code and weights under Apache 2.0; a second version followed.",
+      "founded": null,
+      "founders": [],
+      "parent": "Ant Group — private. LingBot-World comes from Robbyant, its embodied-intelligence unit; the parent’s valuation is not a standalone product valuation.",
+      "traction": "Released January 29, 2026, with a low-latency Fast variant; LingBot-World v2 followed on GitHub.",
+      "axes": {
+        "interactivity": {
+          "score": 70,
+          "rationale": "About 16 frames a second with under a second of latency over a minute-long horizon: real time for a minute or so, a little below the about-20 frames of the 75 anchor."
+        },
+        "generality": {
+          "score": 75,
+          "rationale": "Open-ended worlds from any single image: the 75 anchor. Physics beyond character and camera motion is not described, so it is short of 100."
+        },
+        "access": {
+          "score": 100,
+          "rationale": "Code and weights on GitHub and Hugging Face under Apache 2.0: open weights anyone can run and build on, the 100 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-01-29",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://github.com/Robbyant/lingbot-world",
+          "publisher": "Robbyant / GitHub",
+          "date": "2026-01-29"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "LingBot-World: open-source real-time interactive world model",
+          "url": "https://github.com/Robbyant/lingbot-world",
+          "publisher": "Robbyant / GitHub",
+          "date": "2026-01-29"
+        }
+      ],
+      "checks": [
+        {
+          "title": "LingBot-World project page: real time at 16 fps, minute-level horizon",
+          "url": "https://technology.robbyant.com/lingbot-worldModel",
+          "publisher": "Robbyant",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "LingBot-World v2 repository",
+          "url": "https://github.com/Robbyant/lingbot-world-v2",
+          "publisher": "Robbyant / GitHub",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "abot-world",
+      "name": "ABot-World (Alibaba Amap)",
+      "shortName": "ABot-World",
+      "company": "Alibaba Group",
+      "aliases": [
+        "ABot-World-0",
+        "ABot-3DWorld-0",
+        "ABot-World Studio",
+        "Amap"
+      ],
+      "class": "platform",
+      "category": "interactive",
+      "brand": "Amap",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://abot-world.amap.com",
+      "description": "World models from Amap, Alibaba’s maps and location unit: ABot-World-0 generates interactive video that you steer as it plays, and ABot-3DWorld-0 builds 3D scenes. Released with code under Apache 2.0 and checkpoints on Hugging Face and ModelScope, plus ABot-World Studio for trying them in a browser.",
+      "founded": null,
+      "founders": [],
+      "parent": "Alibaba Group — public (NYSE: BABA; HKEX: 9988). ABot-World comes from Amap, its maps and location unit; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Released July 16, 2026. Amap says ABot-World-0 has kept one session going for 24 hours on a single consumer GPU; it also released 30,969 action-conditioned training episodes (2.74 TB).",
+      "axes": {
+        "interactivity": {
+          "score": 75,
+          "rationale": "Responds to actions as it plays at up to 16 frames a second on one desktop GPU, a little under the 75 anchor’s pace, with sessions Amap says have run for 24 hours: the 75 anchor overall. The long-run figure is Amap’s own measurement, so not above it."
+        },
+        "generality": {
+          "score": 75,
+          "rationale": "Interactive video and 3D scenes for embodied-AI simulation, film previsualization and tourism: open-ended worlds across several domains, the 75 anchor."
+        },
+        "access": {
+          "score": 100,
+          "rationale": "Code under Apache 2.0 on GitHub, with checkpoints on Hugging Face and ModelScope: open weights anyone can run, the 100 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-07-16",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://en.prnasia.com/releases/global/alibaba-s-amap-unveils-abot-world-ai-models-that-generate-interactive-video-and-3d-scenes-for-hours-on-a-single-gpu-540897.shtml",
+          "publisher": "Amap / PR Newswire Asia",
+          "date": "2026-07-16"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Alibaba’s Amap unveils ABot-World AI models that generate interactive video and 3D scenes for hours on a single GPU",
+          "url": "https://en.prnasia.com/releases/global/alibaba-s-amap-unveils-abot-world-ai-models-that-generate-interactive-video-and-3d-scenes-for-hours-on-a-single-gpu-540897.shtml",
+          "publisher": "Amap / PR Newswire Asia",
+          "date": "2026-07-16"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Alibaba’s Amap runs a world model for 24 hours on one GPU",
+          "url": "https://www.unite.ai/alibabas-amap-runs-a-world-model-for-24-hours-on-one-gpu/",
+          "publisher": "Unite.AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "ABot-World Studio",
+          "url": "https://abot-world.amap.com",
+          "publisher": "Amap",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

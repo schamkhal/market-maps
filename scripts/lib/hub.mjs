@@ -3,12 +3,12 @@
  * first, each with a small static preview of the map drawn from its data.
  * Pure: takes market documents and a linker, returns the page's inner HTML.
  */
-import { esc, LOG_FLOOR, LOG_BEND } from '../../templates/map-model.mjs';
+import { esc, sizeStep, separateTies } from '../../templates/map-model.mjs';
 
 const axisName = def => def.short || def.label;
 
 // A thumbnail of the map in its default view: the horizontal axis against the
-// first vertical one, marks sized by valuation on the map's log scale. It is
+// first vertical one, marks sized by valuation on the map's own scale. It is
 // decorative; the card's text carries the meaning.
 export function mapPreview({ market, companies }, { width = 360, height = 210 } = {}) {
   const xKey = market.axes.x.key, yKey = market.axes.y.key;
@@ -17,16 +17,19 @@ export function mapPreview({ market, companies }, { width = 360, height = 210 } 
   const y = s => height - m.b - s / 100 * (height - m.t - m.b);
   const colors = Object.fromEntries((market.categories ?? []).map(c => [c.id, c.color]));
   // Marks follow the map's own default sizing: valuation, or funding on early-stage maps.
-  const value = c => c.class === 'platform' || market.defaultSize === 'equal' ? 0
+  const value = c => c.class === 'platform' ? 0
     : (market.defaultSize === 'raised' ? c.metrics?.totalRaisedUsd : c.lastRound.postMoneyUsd) || 0;
   const max = Math.max(0, ...companies.map(value));
-  const decades = Math.log10(max / LOG_FLOOR);
-  const step = c => decades > 0 ? Math.min(1, Math.max(0, Math.log10(value(c) / LOG_FLOOR) / decades)) : 1;
-  const radius = c => c.class === 'platform' ? 4.6 : value(c) > 0 ? 3.2 + 4.8 * step(c) ** LOG_BEND : 2.8;
+  const radius = c => c.class === 'platform' ? 4.6 : value(c) > 0 ? 3.2 + 6.3 * sizeStep(value(c), max) : 2.8;
   const n = v => +v.toFixed(1);
-  // Largest first, so the small marks stay visible on top.
-  const marks = [...companies].sort((a, b) => radius(b) - radius(a)).map(c => {
-    const cx = n(x(c.axes[xKey]?.score ?? 0)), cy = n(y(c.axes[yKey]?.score ?? 0)), r = n(radius(c));
+  // Tied scores are spread apart as on the map itself, so no mark hides
+  // another. Largest first, so the small marks stay visible on top.
+  const nodes = separateTies(companies.map(c => ({
+    id: c.id, c, x: x(c.axes[xKey]?.score ?? 0), y: y(c.axes[yKey]?.score ?? 0),
+    r: radius(c) + (c.class === 'acquired' ? 2 : 0),
+  })));
+  const marks = nodes.sort((a, b) => radius(b.c) - radius(a.c)).map(({ c, x: px, y: py }) => {
+    const cx = n(px), cy = n(py), r = n(radius(c));
     const hue = `style="--c:${esc(colors[c.category] ?? '#30634b')}"`;
     if (c.class === 'platform') return `<rect class="preview-mark square" x="${n(cx - r)}" y="${n(cy - r)}" width="${n(2 * r)}" height="${n(2 * r)}" rx="1" ${hue}/>`;
     return `<circle class="preview-mark${value(c) > 0 ? '' : ' hollow'}" cx="${cx}" cy="${cy}" r="${r}" ${hue}/>`

@@ -49,6 +49,8 @@ export const INLINE_GAP = 6;
 // Desktop, last pass only: a label still showing just its name may take its
 // figure at the end of a short leader, up to this far from its mark.
 const SHORT_LEADER = 48;
+// Small shifts a crowded label may try around each usual spot.
+const SLIDES = [[0, 0], [0, -2], [0, 2], [0, -5], [0, 5], [-4, 0], [4, 0], [-10, 0], [10, 0]];
 
 // Chart frame for a given pixel width: the map is drawn at the frame's real
 // width, so it re-lays out rather than scrolling sideways.
@@ -207,9 +209,12 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // The first pass keeps labels close and, below 1,000px, strict. The far
   // pass, for labels the first could not place, reaches further and relaxes
   // crossings and nearness (on phones, nearness only).
-  const best = (node, w, h, far = false) => {
+  // `shortLeader`: only spots within SHORT_LEADER of the mark, in all sixteen
+  // directions, so a boxed-in label can reach a gap between its neighbours.
+  const best = (node, w, h, far = false, shortLeader = false) => {
     const steps = far ? [...reach, ...farReach] : reach;
-    const scored = [...candidatesFor(node, w, h, steps), ...(far ? bearingsFor(node, w, h, steps) : [])]
+    const scored = [...candidatesFor(node, w, h, steps), ...(far || shortLeader ? bearingsFor(node, w, h, steps) : [])]
+      .filter(box => !shortLeader || gapTo(node, box) <= SHORT_LEADER)
       .map(box => ({ box, score: box.preference + cost(box, node, node.id) })).sort((a, b) => a.score - b.score);
     const passes = far ? [STRICT, compact ? PHONE_LAST_RESORT : RELAXED] : (W >= 1000 ? [STRICT, RELAXED] : [STRICT]);
     for (const rules of passes) {
@@ -233,15 +238,17 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
     if (!compact && !nameOnly.has(node.id) && value) {
       const valueWidth = measure(value, 'value-label');
       // The value sits under the name or, where two lines do not fit, beside it.
-      const stacked = { ...best(node, Math.max(nameWidth, valueWidth) + 6, 36, far), full: true };
-      const inline = { ...best(node, nameWidth + INLINE_GAP + valueWidth + 6, 20, far), full: true, valueDx: 3 + nameWidth + INLINE_GAP };
+      const stacked = { ...best(node, Math.max(nameWidth, valueWidth) + 6, 36, far, shortLeader), full: true };
+      const inline = { ...best(node, nameWidth + INLINE_GAP + valueWidth + 6, 20, far, shortLeader), full: true, valueDx: 3 + nameWidth + INLINE_GAP };
       // A value is worth showing only where it still sits beside its mark: a
       // name-only label next to the mark beats a full one at the end of a
       // leader line. The value stays in the tooltip and the profile.
       const needsLeader = form => leaderShown(node, form.box, compact);
       const farOut = form => !shortLeader || gapTo(node, form.box) > SHORT_LEADER;
+      // In the last pass any valid spot within the short leader will do, even
+      // one that sits close to a neighbour's bubble: the leader says whose it is.
       const worth = form => !form.collides && !(!compactForm.collides && needsLeader(form) && farOut(form) && !needsLeader(compactForm))
-        && (compactForm.collides || form.score <= compactForm.score + (needsLeader(compactForm) ? 80 : 40));
+        && (compactForm.collides || shortLeader || form.score <= compactForm.score + (needsLeader(compactForm) ? 80 : 40));
       const options = [stacked, inline].filter(worth);
       chosen = options.find(form => !needsLeader(form)) ?? options[0] ?? chosen;
     }
@@ -292,6 +299,77 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
       put(other.id, theirs);
     }
   }
+  // A label boxed in on both sides, with neighbours' labels above and below,
+  // may need two of them to move at once. Same rule: all three fit or nothing
+  // moves. This runs only for a label that would otherwise be left off.
+  for (const node of ordered) {
+    if (labels.get(node.id)) continue;
+    const near = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
+      .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, 8);
+    let done = false;
+    for (let i = 0; i < near.length && !done; i++) for (let j = i + 1; j < near.length && !done; j++) {
+      const a = near[i], b = near[j], theirsA = labels.get(a.id), theirsB = labels.get(b.id);
+      put(a.id, null); put(b.id, null);
+      const mine = choose(node, true);
+      if (mine) {
+        put(node.id, mine);
+        for (const [first, second] of [[a, b], [b, a]]) {
+          const one = choose(first, true);
+          if (!one) continue;
+          put(first.id, one);
+          const two = choose(second, true);
+          if (two) { put(second.id, two); done = true; break; }
+          put(first.id, null);
+        }
+        if (!done) put(node.id, null);
+      }
+      if (!done) { put(a.id, theirsA); put(b.id, theirsB); }
+    }
+  }
+  // The repairs above give each label its single best spot, which in a tight
+  // crowd can be the very spot a moved neighbour needed. A label still left
+  // off tries its next-best spots too, and so does the first neighbour it
+  // moves. Same rule: every label fits, by name at least, or nothing moves.
+  const spots = (node, limit, slides = [[0, 0]]) => {
+    const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
+    const scored = [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]
+      .flatMap(base => slides.map(([dx, dy]) => ({ ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 })))
+      .map(box => ({ box, score: box.preference + cost(box, node, node.id) })).sort((a, b) => a.score - b.score);
+    const found = [];
+    for (const rules of [STRICT, compact ? PHONE_LAST_RESORT : RELAXED]) for (const spot of scored) {
+      if (found.length < limit && !found.includes(spot) && valid(spot.box, node, rules, farLimit)) found.push(spot);
+    }
+    return found.map(({ box, score }) => ({ box, full: false, inline: false, score, name: node.name, value: node.value }));
+  };
+  for (const node of ordered) {
+    if (labels.get(node.id)) continue;
+    const near = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
+      .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, 6);
+    const groups = [...near.map(a => [a]), ...near.flatMap((a, i) => near.slice(i + 1).map(b => [a, b]))];
+    let done = false;
+    for (const group of groups) {
+      const theirs = group.map(other => labels.get(other.id));
+      group.forEach(other => put(other.id, null));
+      for (const mine of spots(node, 8)) {
+        put(node.id, mine);
+        for (const order of group.length === 2 ? [group, [group[1], group[0]]] : [group]) {
+          const [first, second] = order;
+          for (const one of [choose(first, true), ...spots(first, 6)]) {
+            if (!one) continue;
+            put(first.id, one);
+            const two = second ? choose(second, true) : true;
+            if (two) { if (second) put(second.id, two); done = true; break; }
+            put(first.id, null);
+          }
+          if (done) break;
+        }
+        if (done) break;
+        put(node.id, null);
+      }
+      if (done) break;
+      group.forEach((other, i) => put(other.id, theirs[i]));
+    }
+  }
   // Figures: a label showing only its name may borrow a neighbour's spot for
   // its value, as long as the neighbour finds another spot that costs it
   // neither its own value nor a leader it did not need. Either both labels
@@ -316,12 +394,85 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // Last, a label still showing only its name tries for its figure once more,
   // now allowed a short leader: boxed in by neighbours on every side, the
   // figure a few pixels out beats no figure at all.
+  // If even that finds no gap, it may borrow the spot of the neighbour in its
+  // way, as long as that neighbour keeps its own figure (at the end of a short
+  // leader at most). Either both labels show their figures or nothing moves.
   if (!compact) for (const node of ordered) {
     const mine = labels.get(node.id);
     if (!mine || mine.full || !node.value || nameOnly.has(node.id)) continue;
     put(node.id, null);
     const next = choose(node, false, true);
-    put(node.id, next?.full ? next : mine);
+    if (next?.full) { put(node.id, next); continue; }
+    let done = false;
+    const neighbours = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < 160)
+      .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y));
+    for (const other of neighbours) {
+      const theirs = labels.get(other.id);
+      put(other.id, null);
+      const borrowed = choose(node, false, true);
+      if (borrowed?.full) {
+        put(node.id, borrowed);
+        let moved = choose(other);
+        if (!(moved && (moved.full || !theirs.full))) moved = choose(other, false, true);
+        if (moved && (moved.full || !theirs.full)) { put(other.id, moved); done = true; break; }
+        put(node.id, null);
+      }
+      put(other.id, theirs);
+    }
+    if (!done) put(node.id, mine);
+  }
+  // A figure boxed in by two neighbours at once: both may move, and this
+  // label and the first neighbour may each take a next-best spot. Same rule:
+  // every label keeps what it had, plus this one's figure, or nothing moves.
+  // A moved neighbour keeps its figure and gains no leader beyond a short one.
+  const figureSpots = (node, limit) => {
+    const nameWidth = measure(node.name, 'map-label'), valueWidth = measure(node.value, 'value-label'), found = [];
+    for (const [w, h, valueDx] of [[Math.max(nameWidth, valueWidth) + 6, 36], [nameWidth + INLINE_GAP + valueWidth + 6, 20, 3 + nameWidth + INLINE_GAP]]) {
+      // Each spot may also slide a few pixels: in a crowd the gap can be a pixel off the usual spots.
+      for (const base of [...candidatesFor(node, w, h, reach), ...bearingsFor(node, w, h, reach)]) for (const [dx, dy] of SLIDES) {
+        const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 };
+        if (gapTo(node, box) <= SHORT_LEADER && valid(box, node, RELAXED)) found.push({ box, full: true, inline: valueDx != null, valueDx, score: box.preference + cost(box, node, node.id), name: node.name, value: node.value });
+      }
+    }
+    return found.sort((a, b) => a.score - b.score).slice(0, limit);
+  };
+  const keeps = (other, before, after) => !!after && (after.full || !before.full)
+    && (leaderShown(other, before.box, compact) || gapTo(other, after.box) <= SHORT_LEADER);
+  if (!compact) for (const node of ordered) {
+    const mine = labels.get(node.id);
+    if (!mine || mine.full || !node.value || nameOnly.has(node.id)) continue;
+    // The labels in the way are the ones nearest this mark, wherever their own marks are.
+    const reachOf = other => gapTo(node, labels.get(other.id).box);
+    const near = nodes.filter(other => other !== node && labels.get(other.id) && reachOf(other) < 120)
+      .sort((a, b) => reachOf(a) - reachOf(b)).slice(0, 6);
+    const groups = [...near.map(a => [a]), ...near.flatMap((a, i) => near.slice(i + 1).map(b => [a, b]))];
+    let done = false;
+    for (const group of groups) {
+      const theirs = group.map(other => labels.get(other.id));
+      put(node.id, null); group.forEach(other => put(other.id, null));
+      for (const next of figureSpots(node, 6)) {
+        put(node.id, next);
+        for (const order of group.length === 2 ? [group, [group[1], group[0]]] : [group]) {
+          const [first, second] = order, before = theirs[group.indexOf(first)];
+          const firstOptions = [choose(first), choose(first, false, true), ...(before.full ? figureSpots(first, 4) : spots(first, 4, SLIDES))];
+          for (const one of firstOptions) {
+            if (!keeps(first, before, one) || collision(one.box, first.id) > 12) continue;
+            put(first.id, one);
+            if (!second) { done = true; break; }
+            const was = theirs[group.indexOf(second)];
+            const two = [choose(second), choose(second, false, true), ...(was.full ? figureSpots(second, 4) : spots(second, 4))]
+              .find(option => keeps(second, was, option) && collision(option.box, second.id) <= 12);
+            if (two) { put(second.id, two); done = true; break; }
+            put(first.id, null);
+          }
+          if (done) break;
+        }
+        if (done) break;
+        put(node.id, null);
+      }
+      if (done) break;
+      put(node.id, mine); group.forEach((other, i) => put(other.id, theirs[i]));
+    }
   }
   const hidden = [...labels.values()].filter(label => !label).length;
 

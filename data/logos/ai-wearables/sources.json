@@ -5,6 +5,12 @@
     "file": "bee.png",
     "fetched": "2026-11-05"
   },
+  "brilliant-labs": {
+    "page": "https://brilliant.xyz",
+    "light": "https://brilliant.xyz/cdn/shop/files/Artboard_1.jpg?crop=center&height=32&v=1707403926&width=32",
+    "file": "brilliant-labs.webp",
+    "fetched": "2026-11-07"
+  },
   "even-realities": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/ab/44/4eab4453-991b-d3d8-fccd-bd264aeb5218/appicon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/512x512bb.jpg",
@@ -16,6 +22,12 @@
     "light": "https://friend.com/android-chrome-512x512.png",
     "file": "friend.png",
     "fetched": "2026-11-05"
+  },
+  "halliday": {
+    "page": "https://hallidayglobal.com",
+    "light": "https://www.hallidayglobal.com/apple-touch-icon.png",
+    "file": "halliday.png",
+    "fetched": "2026-11-07"
   },
   "meta-ai-glasses": {
     "page": "https://is1-ssl.mzstatic.com",
@@ -74,6 +86,12 @@
     "dark": "https://framerusercontent.com/images/Db8hHTxtKKkCG4Y0qr8ug0SI.png",
     "darkFile": "taya-dark.png",
     "fetched": "2026-11-06"
+  },
+  "xiaodu-ai-glasses": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/97/51/a39751ab-5d10-5599-b95a-6f8f215541cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "file": "xiaodu-ai-glasses.jpg",
+    "fetched": "2026-11-07"
   },
   "xiaomi-ai-glasses": {
     "page": "https://is1-ssl.mzstatic.com",

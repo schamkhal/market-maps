@@ -141,11 +141,6 @@
         "why": "No disclosed funding; small unfunded products are left off. Text assistant on iMessage, Telegram and WhatsApp."
       },
       {
-        "name": "Underdog",
-        "fails": "funding",
-        "why": "No disclosed funding; small unfunded products are left off. On-device assistant for Mac and Windows, invite-only beta since October 2026."
-      },
-      {
         "name": "Stanley",
         "fails": "scope",
         "why": "Content assistant for creators: ideas, scripts and scheduled posts, not personal life admin"
@@ -159,6 +154,11 @@
         "name": "Skye",
         "fails": "takes actions",
         "why": "Signull Labs' iPhone home screen surfaces cards and briefings rather than acting for you; $3.6M seed in 2025"
+      },
+      {
+        "name": "Ollie",
+        "fails": "still operating",
+        "why": "San Diego family assistant reached by text; its CEO announced on October 30, 2026 that it would shut down on November 6, weeks after a $7.5M seed led by Khosla Ventures"
       }
     ],
     "axes": {
@@ -170,19 +170,19 @@
         "rubric": "0 = takes an action only when asked, one request at a time; 25 = carries out multi-step tasks you start, but stops for approval before anything goes out; 50 = runs a delegated errand end to end on its own; 75 = also works in the background, with routines, watchers or long tasks that follow up and reach out first; 100 = runs around the clock on standing goals, acting for you with minimal oversight"
       },
       "y": {
-        "key": "breadth",
-        "label": "Context breadth",
-        "low": "Two surfaces",
-        "high": "Whole life",
-        "rubric": "0 = two surfaces, such as mail and calendar; 25 = several surfaces within one part of life; 50 = all of one part of life: work (mail, calendar, documents, chat) or home (family calendar, school, chores, groceries); 75 = work and personal life together, including bookings and purchases; 100 = whole life, including payments, health, home and travel"
-      },
-      "yAlt": {
         "key": "distribution",
         "label": "Distribution surface",
         "short": "Distribution",
         "low": "Own app only",
         "high": "Where you already are",
         "rubric": "0 = its own app on one platform, which you have to seek out; 25 = its own apps on the web, desktop and phone, but you still go to it; 50 = also reachable through channels you already use, such as email, phone calls or Slack; 75 = lives inside the messaging apps or work tools you already use, with no new app to install; 100 = built into the operating system or the everyday apps billions already use, such as WhatsApp, Gmail or the phone’s assistant"
+      },
+      "yAlt": {
+        "key": "breadth",
+        "label": "Context breadth",
+        "low": "Two surfaces",
+        "high": "Whole life",
+        "rubric": "0 = two surfaces, such as mail and calendar; 25 = several surfaces within one part of life; 50 = all of one part of life: work (mail, calendar, documents, chat) or home (family calendar, school, chores, groceries); 75 = work and personal life together, including bookings and purchases; 100 = whole life, including payments, health, home and travel"
       }
     },
     "categories": [
@@ -199,7 +199,7 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -688,6 +688,222 @@
             "why": "Runs an errand end to end, the 50 anchor; how far it acts unprompted is not yet shown."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "hark",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 50,
+            "why": "Its own reason says unprompted work is not yet shown; Persona, with the same evidence, is at 50."
+          },
+          {
+            "id": "chatgpt",
+            "axis": "autonomy",
+            "from": 85,
+            "to": 80,
+            "why": "Same evidence as Muse and Gemini Spark (background goal agents with approvals, in beta), which are both at 80."
+          },
+          {
+            "id": "chatgpt",
+            "axis": "breadth",
+            "from": 70,
+            "to": 80,
+            "why": "Re-checked: Health launched on July 23, 2026 and Instacart checks out inside ChatGPT, so it covers purchases and health, which its old reason said it lacked."
+          },
+          {
+            "id": "chatgpt",
+            "axis": "distribution",
+            "from": 90,
+            "to": 55,
+            "why": "Re-checked: the recorded channels are its own apps plus phone, texting and WhatsApp access, the 50 anchor, not the built-in reach the 100 anchor describes."
+          },
+          {
+            "id": "littlebird",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 35,
+            "why": "Its scheduled Routines run in the background, which goes beyond the 25 anchor."
+          },
+          {
+            "id": "littlebird",
+            "axis": "distribution",
+            "from": 25,
+            "to": 60,
+            "why": "Re-checked: littlebird.ai/features/mobile shows texting in iMessage and WhatsApp, in beta. That is reach through channels you already use (50), not a product that lives inside them (75)."
+          },
+          {
+            "id": "comet",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "Bookings and payments wait for approval, which is exactly the 25 anchor."
+          },
+          {
+            "id": "folk",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 65,
+            "why": "It texts first and runs watchers, at least what Martin does at 65."
+          },
+          {
+            "id": "folk",
+            "axis": "breadth",
+            "from": 45,
+            "to": 55,
+            "why": "Re-checked: folk's Money page adds money recovery from read-only bank data. It still never moves money, so purchases are not counted."
+          },
+          {
+            "id": "pally",
+            "axis": "breadth",
+            "from": 65,
+            "to": 75,
+            "why": "Its reason describes work and personal life together, with bookings and purchases: the 75 anchor."
+          },
+          {
+            "id": "tab",
+            "axis": "breadth",
+            "from": 70,
+            "to": 75,
+            "why": "Its reason describes work and personal life together, with bookings and purchases: the 75 anchor."
+          },
+          {
+            "id": "persona",
+            "axis": "breadth",
+            "from": 65,
+            "to": 75,
+            "why": "Its reason describes work and personal life together, with bookings and purchases: the 75 anchor."
+          },
+          {
+            "id": "microsoft-copilot",
+            "axis": "breadth",
+            "from": 70,
+            "to": 75,
+            "why": "Its reason describes work and personal life together, with bookings and purchases: the 75 anchor."
+          },
+          {
+            "id": "instinct",
+            "axis": "breadth",
+            "from": 80,
+            "to": 75,
+            "why": "No payments, health or home, so it is exactly the 75 anchor."
+          },
+          {
+            "id": "wajo",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Fo pays with its own cards, which is what gives Muse its 80."
+          },
+          {
+            "id": "superhuman-go",
+            "axis": "breadth",
+            "from": 30,
+            "to": 45,
+            "why": "Mail, calendar, documents, tickets and Slack is nearly all of work, the 50 anchor that Lindy holds."
+          },
+          {
+            "id": "siri",
+            "axis": "breadth",
+            "from": 60,
+            "to": 50,
+            "why": "The shipping beta reaches Messages, Mail, Photos and two apps, with no purchases: the 50 anchor, not above it."
+          },
+          {
+            "id": "siri",
+            "axis": "distribution",
+            "from": 90,
+            "to": 100,
+            "why": "Built into the operating system, WhatsApp or Gmail, which are the examples the 100 anchor names."
+          },
+          {
+            "id": "muse",
+            "axis": "distribution",
+            "from": 90,
+            "to": 100,
+            "why": "Built into the operating system, WhatsApp or Gmail, which are the examples the 100 anchor names."
+          },
+          {
+            "id": "spark",
+            "axis": "distribution",
+            "from": 90,
+            "to": 100,
+            "why": "Built into the operating system, WhatsApp or Gmail, which are the examples the 100 anchor names."
+          },
+          {
+            "id": "microsoft-copilot",
+            "axis": "distribution",
+            "from": 90,
+            "to": 100,
+            "why": "Built into the operating system, WhatsApp or Gmail, which are the examples the 100 anchor names."
+          },
+          {
+            "id": "pally",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "One convention, the one Poke's score-log entry set: 75 for living in one messaging channel, 80 for several."
+          },
+          {
+            "id": "tomo",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "One convention, the one Poke's score-log entry set: 75 for living in one messaging channel, 80 for several."
+          },
+          {
+            "id": "martin",
+            "axis": "distribution",
+            "from": 75,
+            "to": 80,
+            "why": "One convention, the one Poke's score-log entry set: 75 for living in one messaging channel, 80 for several."
+          },
+          {
+            "id": "wajo",
+            "axis": "distribution",
+            "from": 75,
+            "to": 80,
+            "why": "One convention, the one Poke's score-log entry set: 75 for living in one messaging channel, 80 for several."
+          },
+          {
+            "id": "cowork",
+            "axis": "distribution",
+            "from": 25,
+            "to": 60,
+            "why": "Re-checked: Claude in Chrome and Claude for Excel are generally available and Claude works inside Slack, channels people already use (50)."
+          },
+          {
+            "id": "grok-bot",
+            "axis": "distribution",
+            "from": 50,
+            "to": 60,
+            "why": "Re-checked: xAI's docs say bots can be reached from X Chat in the X app, rolling out gradually, beyond the email address recorded before."
+          },
+          {
+            "id": "ohai",
+            "axis": "distribution",
+            "from": 50,
+            "to": 75,
+            "why": "Re-checked: Ohai says O is a text message away and works by SMS for family members without the app, which is the 75 anchor."
+          },
+          {
+            "id": "alexa",
+            "axis": "autonomy",
+            "from": 10,
+            "to": 40,
+            "why": "Re-checked: Amazon's own pages describe Alexa+ chaining OpenTable, Uber and Thumbtack in one request, well beyond command and response."
+          },
+          {
+            "id": "tab",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 65,
+            "why": "Re-checked: tab.bot shows it watching prices and resales and asking before it buys, as folk does at 65. It is a private beta, which counts as shipped."
+          }
+        ]
       }
     ]
   },
@@ -715,8 +931,8 @@
       "traction": "Hark Pro launched October 6, 2026: free to try, with $20 and $100 monthly plans, and the paid plan free for the first 100,000 sign-ups. Devices are planned for 2027. Multi-year partnership with NVIDIA announced in August 2026.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Hark Pro carries out errands such as buying groceries and booking rides end to end, and is pitched as proactive. Scored on its launch materials (October 6, 2026); how much it does unprompted is not yet shown."
+          "score": 50,
+          "rationale": "Hark Pro (October 6, 2026) runs errands such as buying groceries and booking rides end to end: the 50 anchor. It is pitched as proactive, but background work that reaches out first is not yet shown, so it is not lifted toward 75."
         },
         "breadth": {
           "score": 75,
@@ -851,12 +1067,12 @@
           "rationale": "Works across connected apps and real-world errands, joins group chats to plan and buy, and follows up on its own: background work that reaches out first. Invite-only, and untested outside early access."
         },
         "breadth": {
-          "score": 80,
-          "rationale": "Email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets and carpools: work and personal life together, without health or home."
+          "score": 75,
+          "rationale": "Email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets and carpools: work and personal life together with bookings and purchases, the 75 anchor. It has no payments of its own, health or home, so nothing lifts it above."
         },
         "distribution": {
           "score": 80,
-          "rationale": "Reached by text and phone with no app, and since October 5, 2026 it joins group chats, even with friends who have no account, like the other text-native agents (Pally, Ollie)."
+          "rationale": "Reached by text and phone with no app, and since October 5, 2026 it joins group chats, even with friends who have no account: it lives in channels you already use (75), lifted by covering several of them, like Pally and Tab."
         }
       },
       "lastRound": {
@@ -1136,8 +1352,8 @@
           "rationale": "Proactive: it looks for chances to help without being prompted, and it can draft, sort, schedule and update across connected apps. But every action waits for your approval (Go suggests, you decide), so it does not act on its own."
         },
         "breadth": {
-          "score": 30,
-          "rationale": "A cluster of work tools: email, calendar, documents and tickets through connectors."
+          "score": 45,
+          "rationale": "Email, calendar, documents and tickets through connectors to Gmail, Google Calendar and Jira, and it works inside Slack: most of work life, just short of the 50 anchor because its actions reach a few named connectors rather than all of work."
         },
         "distribution": {
           "score": 80,
@@ -1393,7 +1609,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://littlebird.ai",
-      "description": "Context-aware assistant that reads active-window content and transcribes meetings, then drafts work and takes actions through connected apps. Scheduled Routines produce briefs and updates; mobile companions extend access beyond the desktop.",
+      "description": "Context-aware assistant that reads active-window content and transcribes meetings, then drafts work and takes actions through connected apps. Scheduled Routines produce briefs and updates; on mobile you can text it in iMessage or WhatsApp, in beta.",
       "founded": 2025,
       "founders": [
         {
@@ -1416,23 +1632,23 @@
       "traction": "Free download and mobile companions are advertised; users can pause capture, exclude sources and delete stored context.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start, and runs scheduled Routines; it does not act on its own judgement."
+          "score": 35,
+          "rationale": "Reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start (25); its scheduled Routines also run on their own to produce briefs and updates, which lifts it above 25. It does not run errands end to end on its own judgement, so it stays below 50."
         },
         "breadth": {
           "score": 30,
           "rationale": "Everything on your work screen plus meetings and connected apps; little reach into personal errands."
         },
         "distribution": {
-          "score": 25,
-          "rationale": "A desktop app with mobile companions; you go to it."
+          "score": 60,
+          "rationale": "A Mac app (25) that you can also text in iMessage or WhatsApp, in beta after sign-up and a short code: the 50 anchor, lifted because those are messaging apps you already use. Its core still runs on the desktop, so it does not live inside them as the 75 anchor describes."
         }
       },
       "lastRound": {
         "series": "Seed",
         "amountUsd": 11000000,
         "postMoneyUsd": null,
-        "date": "2026-03-24",
+        "date": "2026-03-22",
         "leads": [
           "Lotus Studio"
         ],
@@ -1442,11 +1658,11 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": null,
-        "note": null,
+        "note": "Announced on Littlebird's blog on March 22, 2026; TechCrunch reported it on March 23 and the press release followed on March 24.",
         "source": {
-          "url": "https://www.prnewswire.com/news-releases/littlebird-raises-11-million-to-launch-the-only-ai-that-already-knows-what-youre-working-on-302721664.html",
-          "publisher": "PR Newswire",
-          "date": "2026-03-24"
+          "url": "https://littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai",
+          "publisher": "Littlebird",
+          "date": "2026-03-22"
         }
       },
       "metrics": {
@@ -1484,10 +1700,22 @@
           "url": "https://littlebird.ai",
           "publisher": "Littlebird",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Littlebird mobile: texting in iMessage and WhatsApp, in beta after sign-up",
+          "url": "https://littlebird.ai/features/mobile",
+          "publisher": "Littlebird",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Littlebird blog: $11M round announced March 22, 2026",
+          "url": "https://littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai",
+          "publisher": "Littlebird",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "ohai",
@@ -1520,8 +1748,8 @@
           "rationale": "Family logistics: shared calendars, school information, chores, meal planning, groceries and reminders, which is the whole of home life."
         },
         "distribution": {
-          "score": 50,
-          "rationale": "Reached by text, forwarded email and voice as well as its own app, so families can use it from the channels they already have, though it is not built into them."
+          "score": 75,
+          "rationale": "Families text it as they would a person, and family members without the app use it by SMS; forwarded emails and voice add other ways in, and the app is optional: it lives in the messaging app you already use, the 75 anchor."
         }
       },
       "lastRound": {
@@ -1589,13 +1817,19 @@
           "url": "https://www.ohai.ai",
           "publisher": "Ohai",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Ohai site: O is a text message away; SMS works for family members without the app",
+          "url": "https://www.ohai.ai/",
+          "publisher": "Ohai",
+          "date": "2026-11-07"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "pally",
@@ -1629,12 +1863,12 @@
           "rationale": "Runs briefs, reminders and automations on its own, and makes calls, bookings and purchases, but asks for approval before sending messages, paying or creating invitations."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Messaging, email, calendars, files, phone calls, bookings and purchases: work and personal tasks together, though home and health are not covered."
+          "score": 75,
+          "rationale": "Messaging, email, calendars, files, phone calls, bookings and purchases: work and personal life together, including bookings and purchases, the 75 anchor. Home and health are not covered, so nothing lifts it above."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Lives in your text messages; there is no app to install."
+          "score": 75,
+          "rationale": "Lives in your text messages with no app to install: the 75 anchor, through one messaging channel."
         }
       },
       "lastRound": {
@@ -1761,8 +1995,8 @@
           "rationale": "Inbox, calendar, to-do lists, calls and texts: the everyday admin cluster."
         },
         "distribution": {
-          "score": 75,
-          "rationale": "Reachable by text, phone, email and Slack, with an iOS app."
+          "score": 80,
+          "rationale": "Reachable by phone, SMS, WhatsApp, email and Slack, with an iOS app: it lives in channels you already use (75), lifted by covering several of them."
         }
       },
       "lastRound": {
@@ -1830,10 +2064,16 @@
           "url": "https://www.trymartin.com",
           "publisher": "Martin",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Martin docs: reachable by phone, SMS, WhatsApp, email and Slack",
+          "url": "https://docs.trymartin.com/introduction",
+          "publisher": "Martin",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "comet",
@@ -1854,8 +2094,8 @@
       "traction": "$200M raised for Comet in June 2026; total funding ~$1.7B",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Carries out multi-step errands across every site you are signed into, but writes such as booking and paying ask before they fire."
+          "score": 25,
+          "rationale": "Carries out multi-step errands across every site you are signed into, but writes such as booking and paying ask before they fire: the 25 anchor exactly."
         },
         "breadth": {
           "score": 75,
@@ -1938,8 +2178,8 @@
           "rationale": "Email, travel, forms, shopping and payments across connected apps; health and home are not described."
         },
         "distribution": {
-          "score": 90,
-          "rationale": "Inside WhatsApp, which billions already use, and in its own app; coming to Meta's AI glasses."
+          "score": 100,
+          "rationale": "Inside WhatsApp, which billions already use, and in its own app: the 100 anchor, which names WhatsApp. Meta says it is coming to its AI glasses; that is not scored yet."
         }
       },
       "lastRound": {
@@ -2072,8 +2312,8 @@
           "rationale": "Gmail, Docs and other Workspace tools plus the web through Chrome: work and personal life together; payments are handed back to you."
         },
         "distribution": {
-          "score": 90,
-          "rationale": "Inside Gmail, Chrome and the Gemini app that most people already have."
+          "score": 100,
+          "rationale": "Inside Gmail, Chrome and the Gemini app that most people already have: the 100 anchor, which names Gmail."
         }
       },
       "lastRound": {
@@ -2140,23 +2380,23 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://chatgpt.com",
-      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, connect to more than 4,000 apps and bring results back for review. ChatGPT Work still covers multi-step research, files and scheduled workflows.",
+      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, connect to more than 4,000 apps and bring results back for review. ChatGPT Work still covers multi-step research, files and scheduled workflows. Health connects US users’ medical records and Apple Health, and ChatGPT can also be reached by phone and text at 1-800-CHATGPT.",
       "founded": 2015,
       "founders": [],
       "parent": "OpenAI — private. ChatGPT is a product within the broader company, not a separately valued personal-agent business.",
       "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers in eligible markets, with the first dot included in the plan. Since late October 2026, US Pro users can text their dot over iMessage or RCS in beta, and the dot can text them first. Tools and access vary by plan, region and workspace settings.",
       "axes": {
         "autonomy": {
-          "score": 85,
-          "rationale": "Dots pursue user-set goals continuously in the background on their own cloud computer and browser; a read-only mode keeps them out of your browser or computer while you are away. A beta so far."
+          "score": 80,
+          "rationale": "Dots, in beta, pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 75 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "More than 4,000 app connections cover work tools and everyday tasks such as restaurant bookings; payments, health and home are not described."
+          "score": 80,
+          "rationale": "More than 4,000 app connections for work and everyday tasks, checkout inside ChatGPT through apps such as Instacart, and Health (July 23, 2026), which connects US users’ medical records and Apple Health: work and personal life with purchases (75), lifted by health. Home is not covered and OpenAI is moving most shopping to merchants’ own checkouts, so it is short of 100."
         },
         "distribution": {
-          "score": 90,
-          "rationale": "The ChatGPT app most people already use, on web, desktop and phone; US Pro users can also text their dot over iMessage or RCS, a beta for now."
+          "score": 55,
+          "rationale": "Its own apps on the web, desktop and phone (25), and also reachable through channels you already use: calls and texts to 1-800-CHATGPT from the US and Canada, WhatsApp in the European Economic Area since July 13, 2026, and iMessage or RCS for US Pro users’ dots, in beta. That is the 50 anchor, lifted by the number of channels; it is not built into them the way an operating-system assistant is."
         }
       },
       "lastRound": {
@@ -2210,10 +2450,34 @@
           "url": "https://learn.chatgpt.com/docs/whats-new",
           "publisher": "OpenAI",
           "date": "2026-11-06"
+        },
+        {
+          "title": "OpenAI help: 1-800-CHATGPT calls and texts from US and Canadian numbers",
+          "url": "https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone",
+          "publisher": "OpenAI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "ChatGPT release notes: ChatGPT back on WhatsApp in the EEA, July 13, 2026",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "publisher": "OpenAI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "OpenAI: Health in ChatGPT launched July 23, 2026, connecting US medical records and Apple Health",
+          "url": "https://openai.com/index/health-in-chatgpt/",
+          "publisher": "OpenAI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "OpenAI: Instacart checkout inside ChatGPT",
+          "url": "https://openai.com/index/instacart-partnership/",
+          "publisher": "OpenAI",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "cowork",
@@ -2247,8 +2511,8 @@
           "rationale": "Work and business life through 6,000+ connectors: email, Slack, calendar, documents and finance tools such as QuickBooks and Stripe. Personal Finance (November 2026) adds read-only access to your own bank and card accounts; still no personal errands, home or health."
         },
         "distribution": {
-          "score": 25,
-          "rationale": "The Claude apps and the standalone Claude Duet app on iOS, Android and the web; Duet messages you inside its own app, not in messaging apps or the operating system."
+          "score": 60,
+          "rationale": "The Claude apps on the web, desktop and phone (25), and Claude also works inside tools people already use: the Chrome extension and the Excel add-in are generally available on paid plans, and Claude in Slack is offered to Team and Enterprise workspaces. That is the 50 anchor, lifted by working inside those tools; Claude Duet still messages you only in its own app."
         }
       },
       "lastRound": {
@@ -2303,7 +2567,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-11-07",
       "checks": [
         {
           "title": "Anthropic announcement: Cowork merged into Claude",
@@ -2316,6 +2580,18 @@
           "url": "https://claude.com/product/cowork",
           "publisher": "Anthropic",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Claude in Chrome: generally available on paid plans",
+          "url": "https://claude.com/claude-in-chrome",
+          "publisher": "Anthropic",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Claude for Excel: add-in generally available to Pro, Max, Team and Enterprise",
+          "url": "https://support.claude.com/en/articles/12650343-use-claude-for-excel",
+          "publisher": "Anthropic",
+          "date": "2026-11-07"
         }
       ]
     },
@@ -2337,8 +2613,8 @@
       "traction": "US Prime members get full Alexa+ at no extra charge; non-Prime full access costs $19.99/month, with a limited free text-chat tier. Amazon says Alexa+ Update 12 is rolling out, first in English on its newest devices (November 2026).",
       "axes": {
         "autonomy": {
-          "score": 10,
-          "rationale": "Still largely command-and-response: it shops, books and runs the home when asked, one request at a time."
+          "score": 40,
+          "rationale": "Carries out multi-step tasks you start, chaining services in one request, such as an OpenTable booking, an Uber for a friend and a text with the plan (25). Amazon also describes it booking a repair through Thumbtack and reporting back without supervision, which approaches the 50 anchor; those are Amazon’s own descriptions, untested, and no background work that reaches out first is described."
         },
         "breadth": {
           "score": 65,
@@ -2383,13 +2659,19 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-11-07",
       "checks": [
         {
           "title": "Alexa+ page: Update 12 rolling out",
           "url": "https://www.amazon.com/alexaplus",
           "publisher": "Amazon",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Amazon: Alexa+ chains OpenTable, Uber and Thumbtack tasks in one request",
+          "url": "https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence",
+          "publisher": "Amazon",
+          "date": "2026-11-07"
         }
       ]
     },
@@ -2418,12 +2700,12 @@
           "rationale": "Based on the shipping beta: Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), chaining a lookup to an action, but only on request and with no background work."
         },
         "breadth": {
-          "score": 60,
-          "rationale": "Messages, Mail, Photos and supported apps on your devices."
+          "score": 50,
+          "rationale": "In the shipping beta: Messages, Mail and Photos plus two supported apps (WhatsApp and Audible), across your own devices. That is much of personal communication, the 50 anchor, with no bookings or purchases to lift it toward 75."
         },
         "distribution": {
-          "score": 90,
-          "rationale": "Built into iPhone, iPad and Mac."
+          "score": 100,
+          "rationale": "Built into iPhone, iPad and Mac as the phone’s own assistant: the 100 anchor."
         }
       },
       "lastRound": {
@@ -2506,12 +2788,12 @@
           "rationale": "Editorial estimate: Fo runs real-world errands end to end with its own email address, phone number and payment card, within permission boundaries, and hands off to a human assistant when it gets stuck; no background routines or watchers are described."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Email, phone calls, calendars, errands, bookings and purchases with its own payment cards."
+          "score": 80,
+          "rationale": "Email, phone calls, calendars, errands, bookings and purchases: work and personal life together (75), lifted because Fo pays with its own payment cards, as Muse does at 80; no health or home."
         },
         "distribution": {
-          "score": 75,
-          "rationale": "Reached by text, email and phone with its own number and address; it also joins group conversations."
+          "score": 80,
+          "rationale": "Reached by text, email and phone with its own number and address, and it joins group conversations: it lives in channels you already use (75), lifted by covering several of them."
         }
       },
       "lastRound": {
@@ -2580,117 +2862,6 @@
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-06"
-    },
-    {
-      "id": "ollie",
-      "name": "Ollie",
-      "company": "Ollie AI",
-      "aliases": [],
-      "class": "independent",
-      "category": "executive",
-      "region": "US",
-      "hq": "San Diego, CA",
-      "website": "https://ollie.ai",
-      "description": "Family-focused assistant accessed by text, connecting calendars and email with shared lists, reminders, meal planning and household coordination. It works across family group conversations rather than requiring a separate assistant app.",
-      "founded": null,
-      "founders": [
-        {
-          "name": "Bill Lennon",
-          "role": "Co-founder & CEO",
-          "linkedin": "https://www.linkedin.com/in/blennon/"
-        },
-        {
-          "name": "Christine Shannon",
-          "role": "Co-founder & CMO",
-          "linkedin": null
-        },
-        {
-          "name": "Rushabh Doshi",
-          "role": "Co-founder & CPTO",
-          "linkedin": null
-        }
-      ],
-      "parent": null,
-      "traction": "Free plan with 50 messages a month; Everyday $25/month with 150 messages for the whole family group chat; Always-On $100/month with 1,000 messages. Top-ups cost $0.30 or $0.25 a message (ollie.ai pricing, October 2026). The earlier meal-planning app also remains available.",
-      "axes": {
-        "autonomy": {
-          "score": 45,
-          "rationale": "Editorial estimate: keeps the family’s calendars, email, lists and meal plans in sync and reports by text; it coordinates more than it executes."
-        },
-        "breadth": {
-          "score": 55,
-          "rationale": "Family calendars and email, shared lists, meal planning, groceries, appointments and payments."
-        },
-        "distribution": {
-          "score": 80,
-          "rationale": "Works by text and in family group chats, with no app to install."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 7500000,
-        "postMoneyUsd": null,
-        "date": "2026-09-04",
-        "leads": [
-          "Khosla Ventures"
-        ],
-        "otherInvestors": [
-          "AI House"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "A $7.5M seed led by Khosla Ventures, with AI House participating; sources date the announcement between September 3 and 5, 2026. Valuation undisclosed.",
-        "source": {
-          "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
-          "publisher": "Dealroom",
-          "date": "2026-09-05"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 7500000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
-          "publisher": "Dealroom",
-          "date": "2026-09-05"
-        }
-      },
-      "news": [
-        {
-          "title": "Family AI assistant: features and availability",
-          "url": "https://ollie.ai/2026/03/10/family-assistant-faq/",
-          "publisher": "Ollie",
-          "date": "2026-03-10"
-        },
-        {
-          "title": "Ollie seed financing and San Diego company profile",
-          "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
-          "publisher": "Dealroom",
-          "date": "2026-09-05"
-        },
-        {
-          "title": "All the AI agents that can live in your text messages",
-          "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-03"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Ollie founding team",
-          "url": "https://ollie.ai/about/",
-          "publisher": "Ollie",
-          "date": "2026-09-26"
-        },
-        {
-          "title": "Ollie site; no round since September 2026 found",
-          "url": "https://ollie.ai",
-          "publisher": "Ollie",
-          "date": "2026-11-06"
-        }
-      ],
-      "locked": [],
       "lastVerified": "2026-11-06"
     },
     {
@@ -2834,8 +3005,8 @@
           "rationale": "Research, inbox and calendar, scheduled routines and completed purchases: since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase. Bots can also have their own email address."
         },
         "distribution": {
-          "score": 50,
-          "rationale": "Its own Grok surfaces, now included with X Premium and higher X Subscription tiers; bots can be reached at their own email address, but you still go to it rather than meeting it inside the apps you already use."
+          "score": 60,
+          "rationale": "Its own Grok surfaces, included with X Premium and higher (25), plus its own email address and X Chat inside the X app, which is rolling out gradually: the 50 anchor, lifted by X Chat. Until X Chat reaches everyone it does not live inside the app as the 75 anchor describes."
         }
       },
       "lastRound": {
@@ -2913,10 +3084,16 @@
           "url": "https://docs.x.ai/x-subscription/grok-bot",
           "publisher": "xAI",
           "date": "2026-11-06"
+        },
+        {
+          "title": "xAI docs: Grok Bot included from X Premium; reachable from X Chat, rolling out gradually",
+          "url": "https://docs.x.ai/x-subscription/grok-bot",
+          "publisher": "xAI",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "folk",
@@ -2930,7 +3107,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.folk.com",
-      "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp and texts you first. It books tables, watches flights and handles email when asked, runs background watchers, and works through multi-step tasks from its own cloud computer.",
+      "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp and texts you first. It books tables, watches flights and handles email when asked, runs background watchers, and works through multi-step tasks from its own cloud computer. With read-only bank access it also drafts emails to recover money lost to forgotten subscriptions, double charges and fees, sending them once you approve; it never moves money itself.",
       "founded": 2025,
       "founders": [
         {
@@ -2943,12 +3120,12 @@
       "traction": "Free plan with unlimited chatting and three background watchers; Pro $9.99 a month (folk.com, October 5, 2026).",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Editorial estimate: it texts first, runs background watchers on flights and prices, and books tables or handles email when asked; payments and phone calls are not advertised."
+          "score": 65,
+          "rationale": "Texts first and runs background watchers on flights and prices, the kind of work the 75 anchor describes, but its errands are bookings and email drafts that wait for your yes and it never moves money, so it sits between 50 and 75, level with Martin."
         },
         "breadth": {
-          "score": 45,
-          "rationale": "Messaging, email, restaurant bookings and flight and price watching; no payments or phone calls."
+          "score": 55,
+          "rationale": "Messaging, email, restaurant bookings, flight and price watching, and money recovery: with read-only bank access through Plaid it drafts emails to claw back forgotten subscriptions, double charges and fees, sending them once you approve. That covers personal admin (50), lifted by money; it never moves money and makes no calls, so it is short of 75."
         },
         "distribution": {
           "score": 80,
@@ -3013,10 +3190,16 @@
           "url": "https://www.folk.com",
           "publisher": "Nozomio",
           "date": "2026-11-06"
+        },
+        {
+          "title": "folk Money: drafts money-recovery emails after your yes, read-only bank access, never moves money",
+          "url": "https://www.folk.com/money",
+          "publisher": "folk",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "microsoft-copilot",
@@ -3046,12 +3229,12 @@
           "rationale": "Books and buys on your behalf through partner sites and acts across Edge tabs, but every booking or purchase waits for your confirmation, and the always-on Autopilot is still a private preview."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "Email, calendar, contacts and files through connectors, plus dining, travel, tickets and shopping; no home or health."
+          "score": 75,
+          "rationale": "Email, calendar, contacts and files through connectors, plus dining, travel, tickets and shopping through partner sites: work and personal life together with bookings and purchases, the 75 anchor; no home or health."
         },
         "distribution": {
-          "score": 90,
-          "rationale": "Built into Windows and Edge, with iOS and Android apps and the web."
+          "score": 100,
+          "rationale": "Built into Windows and Edge, with iOS and Android apps and the web: an assistant built into the operating system, the 100 anchor."
         }
       },
       "lastRound": {
@@ -3211,7 +3394,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://tab.bot",
-      "description": "Personal agent you text on iMessage or WhatsApp. Tab has its own phone number, computing environment and digital wallet, so it can book flights, order groceries, place calls, draft emails or turn a PDF into a spreadsheet; spending needs your approval.",
+      "description": "Personal agent you text on iMessage or WhatsApp. Tab has its own phone number, computing environment and digital wallet, so it can book flights, order groceries, place calls, draft emails or turn a PDF into a spreadsheet, and it watches prices and ticket resales, then asks before it buys; spending needs your approval.",
       "founded": 2026,
       "founders": [
         {
@@ -3234,12 +3417,12 @@
       "traction": "Came out of stealth on October 6, 2026. Private beta behind a waitlist, growing mostly by word of mouth; user numbers and revenue not disclosed.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Editorial estimate: runs errands end to end with its own phone number, computer and wallet, asking approval before it spends; no background routines or standing watchers described yet."
+          "score": 65,
+          "rationale": "Runs errands end to end with its own phone number, computer and wallet (50), and watches prices and ticket resales, then asks before it buys: background watchers, the kind of work the 75 anchor describes, held below it because every purchase waits for your approval."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "Flights, groceries, calls, email drafts and documents: work and personal tasks including bookings and purchases."
+          "score": 75,
+          "rationale": "Flights, groceries, calls, email drafts and documents, plus watching prices and resales: work and personal life together with bookings and purchases, the 75 anchor; no health or home."
         },
         "distribution": {
           "score": 80,
@@ -3301,10 +3484,16 @@
           "url": "https://tab.bot",
           "publisher": "Terrasoft",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Tab site: watches prices and resales and asks before buying; private beta",
+          "url": "https://tab.bot/",
+          "publisher": "Tab",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "persona",
@@ -3333,8 +3522,8 @@
           "rationale": "Editorial estimate: pitched as proactive and runs errands such as flight bookings end to end, asking approval before purchases; how far it acts unprompted is not yet shown."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Travel, scheduling, email and shopping across work and personal life."
+          "score": 75,
+          "rationale": "Travel, scheduling, email and shopping with purchases on approval: work and personal life together, the 75 anchor; no health or home."
         },
         "distribution": {
           "score": 75,
@@ -3445,8 +3634,8 @@
           "rationale": "Fitness and food tracking, budgeting, screen time, reminders, calendar, email, Notion and Drive: much of personal life plus some work tools."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Lives in iMessage and group chats with no app to install; the companion app is optional."
+          "score": 75,
+          "rationale": "Lives in iMessage and group chats with no app to install, the companion app being optional: the 75 anchor, through one messaging channel."
         }
       },
       "lastRound": {
@@ -3525,6 +3714,392 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-06"
+    },
+    {
+      "id": "simular",
+      "name": "Simular",
+      "company": "Simular",
+      "aliases": [
+        "Sai",
+        "Simular Sai"
+      ],
+      "class": "independent",
+      "category": "workflow",
+      "region": "US",
+      "hq": "Palo Alto, California",
+      "website": "https://www.sai.work",
+      "description": "Sai, a computer-use agent that works its own cloud computer, or your own Mac or PC, clicking and typing through browsers, desktop apps, files and terminals to clear one person’s screen work. It runs for hours, spawns helper agents, and gets cheaper on tasks it has done before; plans start free, with an API for developers.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Generally available since September 2026; Simular says Sai can run for hours and across 100 machines at once.",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Runs a delegated task end to end on its own computer (50), lifted by hours-long runs and helper agents working in parallel; routines or watchers that follow up and reach out first are not shown, so it is short of 75."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Its own apps on the web, Windows, macOS and Linux, plus an API: you go to Sai to hand it work, the 25 anchor."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "Whatever runs on one person’s computer for work: mail, documents, spreadsheets, desktop apps and the web, the 50 anchor. Bookings and purchases are not shown as features, so not 75."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 21500000,
+        "postMoneyUsd": null,
+        "date": "2025-12-02",
+        "leads": [
+          "Felicis"
+        ],
+        "otherInvestors": [
+          "NVentures",
+          "Basis Set Ventures",
+          "Flying Fish Ventures",
+          "South Park Commons"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Lenny Rachitsky also invested. Earlier funding is not itemised. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
+          "publisher": "Simular",
+          "date": "2025-12-02"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Simular raises $21.5M to build autonomous computer agents",
+          "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
+          "publisher": "Simular",
+          "date": "2025-12-02"
+        },
+        {
+          "title": "Simular Releases Sai, Ushers in New Era of Autonomous Computer Fleets",
+          "url": "https://www.financialcontent.com/article/marketersmedia-2026-9-23-simular-releases-sai-ushers-in-new-era-of-autonomous-computer-fleets",
+          "publisher": "Simular / MarketersMedia",
+          "date": "2026-09-23"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Sai product page: own cloud computer or your device, desktop apps and the web",
+          "url": "https://www.sai.work",
+          "publisher": "Simular",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Sai: your first robosecretary",
+          "url": "https://www.simular.ai/articles/sai-your-first-robosecretary",
+          "publisher": "Simular",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "yutori",
+      "name": "Yutori",
+      "company": "Yutori",
+      "aliases": [
+        "Yutori Delegate",
+        "Yutori Scouts",
+        "Navigator"
+      ],
+      "class": "independent",
+      "category": "workflow",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://yutori.com",
+      "description": "Web agents for one person, built on Yutori’s own Navigator model: Delegate browses, drafts and fills in forms, works in Gmail, Slack, Notion, Linear and GitHub, and runs recurring tasks; Scouts watch the web for whatever you ask about and report back.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Abhishek Das",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Devi Parikh",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Dhruv Batra",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Scouts watch the web on their own and report back, and Delegate runs recurring tasks: background watchers that reach out first, the 75 anchor."
+        },
+        "distribution": {
+          "score": 35,
+          "rationale": "Its own web app, with Scouts’ reports arriving by email: above the 25 anchor, but you still go to Yutori to hand it work, so not the 50 anchor."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "Gmail, Slack, Notion, Linear and GitHub plus the web: the work part of life, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 15000000,
+        "postMoneyUsd": null,
+        "date": "2025-03-27",
+        "leads": [
+          "Radical Ventures"
+        ],
+        "otherInvestors": [
+          "Felicis"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Angel investors include Fei-Fei Li and Jeff Dean. Valuation not disclosed.",
+        "source": {
+          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+          "publisher": "Yutori",
+          "date": "2025-03-27"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 15000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+          "publisher": "Yutori",
+          "date": "2025-03-27"
+        }
+      },
+      "news": [
+        {
+          "title": "Announcing Yutori’s mission and Seed funding round",
+          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+          "publisher": "Yutori",
+          "date": "2025-03-27"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Delegate: browsing, forms, connected apps and recurring tasks",
+          "url": "https://yutori.com/delegate",
+          "publisher": "Yutori",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Scouts: agents that watch the web and report back",
+          "url": "https://scouts.yutori.com",
+          "publisher": "Yutori",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "company": "Pine AI",
+      "aliases": [
+        "Pine AI",
+        "PineAI",
+        "Pine Computer"
+      ],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "Palo Alto, California",
+      "website": "https://pine.im",
+      "description": "A personal agent for the calls and customer-service chores people put off: it phones companies, waits on hold, negotiates bills for insurance, cable, phone and internet within limits you set, and books appointments, then reports the result. Pine Computer, a cloud computer for AI agents, is in private beta for developers.",
+      "founded": 2024,
+      "founders": [
+        {
+          "name": "Stanley Wei",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Vincent Sun",
+          "role": "Co-founder & CTO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Pine Computer entered private beta for developers in October 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Takes a task, such as lowering a bill, and carries it through by phone and on the web within the boundaries you set, returning the new rate or an escalation: a delegated errand end to end, the 50 anchor."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Its own app: you go to Pine to hand over each task, the 25 anchor."
+        },
+        "breadth": {
+          "score": 40,
+          "rationale": "Bills, insurance, service providers and appointments: several surfaces of home life (25), lifted by handling them by phone and on the web; it does not reach your mail, calendar or shopping, so it is short of all of home life (50)."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 25000000,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Pine states $30M raised in total, including a $25M Series A; the round’s date and investors are not public. Valuation not disclosed.",
+        "source": {
+          "url": "https://pine.im/about",
+          "publisher": "Pine AI",
+          "date": "2026-11-07"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 30000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://pine.im/about",
+          "publisher": "Pine AI",
+          "date": "2026-11-07"
+        }
+      },
+      "news": [
+        {
+          "title": "Pine AI Introduces Pine Computer, a Computer Built for AI",
+          "url": "https://www.prnewswire.com/news-releases/pine-ai-introduces-pine-computer-a-computer-built-for-ai-302903667.html",
+          "publisher": "Pine AI / PR Newswire",
+          "date": "2026-10-10"
+        },
+        {
+          "title": "Pine AI aims consumer AI agent at complex customer service interactions",
+          "url": "https://siliconangle.com/2026/05/06/pine-ai-aims-consumer-ai-agent-complex-customer-service-interactions/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-05-06"
+        }
+      ],
+      "checks": [
+        {
+          "title": "About Pine: $30M raised, including a $25M Series A",
+          "url": "https://pine.im/about",
+          "publisher": "Pine AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Pine phone agent: calls, negotiation within your boundaries",
+          "url": "https://pine.im/features/phone",
+          "publisher": "Pine AI",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "underdog",
+      "name": "Underdog",
+      "company": "Conway",
+      "aliases": [
+        "Conway",
+        "Conway Research",
+        "Underdog AI"
+      ],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "United States",
+      "website": "https://underdog.ai",
+      "description": "A private assistant that runs on your own computer rather than in the cloud: it handles email, calendar, meeting notes and dictation, and runs errands such as booking flights and tables or cancelling subscriptions, asking before it acts on sensitive tasks. Conway plans to earn a fee on purchases made through it.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Sigil Wen",
+          "role": "Founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; on November 6 it demonstrated a 32MB on-device speech model.",
+      "axes": {
+        "autonomy": {
+          "score": 25,
+          "rationale": "Carries out multi-step errands, but asks for your approval before booking, buying or other sensitive tasks: the 25 anchor."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Its own app on Apple devices and Windows, invite-only, with Linux and Android planned: own apps you go to, the 25 anchor."
+        },
+        "breadth": {
+          "score": 75,
+          "rationale": "Email, calendar and meeting notes for work, plus flights, restaurant tables and subscriptions in personal life, with purchases: work and personal life together, the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "First round",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-10-02",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "otherInvestors": [
+          "Khosla Ventures",
+          "Hummingbird Ventures"
+        ],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Amount and valuation not disclosed.",
+        "source": {
+          "url": "https://a16z.com/announcement/investing-in-conway-the-creator-of-underdog/",
+          "publisher": "Andreessen Horowitz",
+          "date": "2026-10-02"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Investing in Conway, the creator of Underdog",
+          "url": "https://a16z.com/announcement/investing-in-conway-the-creator-of-underdog/",
+          "publisher": "Andreessen Horowitz",
+          "date": "2026-10-02"
+        },
+        {
+          "title": "Underdog shows off a 32MB speech model in new demo",
+          "url": "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-06"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Underdog home page: invite-only beta, email, calendar, meeting notes and errands",
+          "url": "https://underdog.ai",
+          "publisher": "Conway",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Conway’s on-device model and fee on purchases",
+          "url": "https://runtimewire.com/article/conway-underdog-on-device-ai-payment-fees",
+          "publisher": "Runtime Wire",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

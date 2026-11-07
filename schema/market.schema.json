@@ -112,8 +112,8 @@
         },
         "defaultSize": {
           "type": "string",
-          "enum": ["valuation", "raised", "equal"],
-          "description": "What the bubbles show before a reader picks: post-money valuation (the default), total funding, or equal size. Early-stage maps with few public valuations use total funding."
+          "enum": ["valuation", "raised"],
+          "description": "What the bubbles show before a reader picks: post-money valuation (the default) or total funding. Early-stage maps with few public valuations use total funding."
         },
         "quadrants": {
           "type": "object",

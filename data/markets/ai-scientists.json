@@ -13,9 +13,12 @@
       "US",
       "UK",
       "Singapore",
-      "Japan"
+      "Japan",
+      "China",
+      "France",
+      "Switzerland"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Chemify (UK), Drylab (Singapore) and Sakana AI (Japan). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), Drylab (Singapore), Atinary (Switzerland), and Chemify and Orbital Industries (UK). Each profile gives the headquarters.",
     "inclusion": [
       "Runs research steps itself: proposes, runs and learns from experiments, computational or physical",
       "Aimed at discovery: new findings in science or AI research, not writing help or search",
@@ -57,6 +60,11 @@
         "name": "Tetsuwan Scientific",
         "fails": "runs research steps itself",
         "why": "San Francisco robotic-lab startup ($2.7M pre-seed, 2024) still building toward AI that plans experiments; too early to place"
+      },
+      {
+        "name": "Google AI co-scientist",
+        "fails": "runs research steps itself",
+        "why": "Google DeepMind’s multi-agent Gemini system generates, debates and ranks hypotheses for a scientist to test; it does not run experiments itself"
       }
     ],
     "axes": {
@@ -66,7 +74,7 @@
         "short": "Autonomy",
         "low": "Helps with one step",
         "high": "Runs research end to end",
-        "rubric": "0 = helps a person with one research step, such as searching the literature or analysing data; 25 = runs several steps, such as reviewing literature, proposing hypotheses and analysing results, that a scientist directs; 50 = runs a full computational research cycle, from hypothesis through in-silico experiments to a written report, for people to review; 75 = closes the loop with physical experiments in automated labs, choosing the next experiment from the last result while people set goals; 100 = runs open-ended research programs on its own, choosing problems, running lab experiments and reporting validated discoveries"
+        "rubric": "0 = helps a person with one research step, such as searching the literature or analysing data; 25 = runs several steps, such as reviewing literature, proposing hypotheses and analysing results, that a scientist directs; 50 = runs one full research cycle, from hypothesis through experiments to a written report, in software or in a lab, for people to review; 75 = runs many cycles in a row, choosing each next experiment from the last results, in software or in a lab, while people set the goals; 100 = runs open-ended research programs on its own, choosing problems, running experiments and reporting validated discoveries"
       },
       "y": {
         "key": "range",
@@ -100,7 +108,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -209,6 +217,131 @@
             "from": 55,
             "to": 50,
             "why": "The full loop in code, with people approving the result, is the 50 anchor exactly."
+          }
+        ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "chemify",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 75,
+            "why": "Its reason describes closing the loop with physical experiments while people set the goals: the 75 anchor."
+          },
+          {
+            "id": "medra",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 75,
+            "why": "Its reason describes closing the loop with physical experiments while people set the goals: the 75 anchor."
+          },
+          {
+            "id": "autoscience",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 50,
+            "why": "Same evidence as Sakana's AI Scientist (machine-learning papers end to end), which is at 50."
+          },
+          {
+            "id": "edison-scientific",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 65,
+            "why": "Under the revised rubric, which no longer requires a physical lab, steering an investigation mid-run goes beyond one research cycle."
+          },
+          {
+            "id": "intology",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 75,
+            "why": "Under the revised rubric, which counts experiments in software, Locus choosing each round from the last results is the 75 anchor."
+          },
+          {
+            "id": "autolab",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 55,
+            "why": "Under the revised rubric, pruning and rerunning experiments goes a little beyond one research cycle."
+          },
+          {
+            "id": "potato",
+            "axis": "autonomy",
+            "from": 45,
+            "to": 55,
+            "why": "Under the revised rubric its closed-loop mode, choosing each next round from the results, lifts it past one cycle."
+          },
+          {
+            "id": "periodic-labs",
+            "axis": "range",
+            "from": 45,
+            "to": 50,
+            "why": "Its reason names one whole science: the 50 anchor."
+          },
+          {
+            "id": "medra",
+            "axis": "range",
+            "from": 40,
+            "to": 50,
+            "why": "Its reason names one whole science: the 50 anchor."
+          },
+          {
+            "id": "chemify",
+            "axis": "range",
+            "from": 30,
+            "to": 50,
+            "why": "Its reason names one whole science: the 50 anchor."
+          },
+          {
+            "id": "autoscience",
+            "axis": "range",
+            "from": 20,
+            "to": 25,
+            "why": "Machine-learning research is the 25 anchor's own example of a subfield."
+          },
+          {
+            "id": "sakana-ai-scientist",
+            "axis": "range",
+            "from": 20,
+            "to": 25,
+            "why": "Machine-learning research is the 25 anchor's own example of a subfield."
+          },
+          {
+            "id": "drylab",
+            "axis": "range",
+            "from": 25,
+            "to": 50,
+            "why": "Its reason names one whole science: the 50 anchor. Biopharma is scored the same as Phylo at 50."
+          },
+          {
+            "id": "edison-scientific",
+            "axis": "access",
+            "from": 70,
+            "to": 75,
+            "why": "Kosmos is a paid product anyone can buy: the 75 anchor."
+          },
+          {
+            "id": "chemify",
+            "axis": "access",
+            "from": 35,
+            "to": 25,
+            "why": "\"By arrangement\" is the 25 anchor."
+          },
+          {
+            "id": "autoscience",
+            "axis": "access",
+            "from": 35,
+            "to": 25,
+            "why": "\"By arrangement\" is the 25 anchor."
+          },
+          {
+            "id": "drylab",
+            "axis": "access",
+            "from": 30,
+            "to": 75,
+            "why": "Re-checked: thedrylab.com/pricing lists self-serve paid plans and a free tier."
           }
         ]
       }
@@ -347,8 +480,8 @@
           "rationale": "Autonomous labs run and measure experiments whose results train its models."
         },
         "range": {
-          "score": 45,
-          "rationale": "Materials science, with chemistry and physics around it."
+          "score": 50,
+          "rationale": "Materials science, with the chemistry and physics it needs: one science, the 50 anchor."
         },
         "access": {
           "score": 15,
@@ -440,12 +573,12 @@
       "traction": "The Series A funds a fully autonomous lab in San Francisco opening in 2026.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Runs protocols autonomously and optimizes them in a closed loop; scientists still choose the questions."
+          "score": 75,
+          "rationale": "Runs a lab’s own protocols on its own instruments and optimizes them in a closed loop, recovering from errors with computer vision, while scientists choose the questions: the 75 anchor."
         },
         "range": {
-          "score": 40,
-          "rationale": "Biology and biotech lab work."
+          "score": 50,
+          "rationale": "Biology and biotech lab work, run on each lab’s own protocols: one science, the 50 anchor."
         },
         "access": {
           "score": 35,
@@ -522,7 +655,7 @@
       "region": "US",
       "hq": "New York, NY",
       "website": "https://www.radical-ai.com",
-      "description": "Autonomous materials discovery: scientists enter performance goals, AI generates experiments that go straight to its self-driving lab, and results feed back into the models until the material meets the goals.",
+      "description": "Autonomous materials discovery: scientists enter performance goals, AI generates experiments that go straight to its self-driving lab, and results feed back into the models until the material meets the goals. Its lab in New York currently mixes, melts and tests alloys, more than 25 a day.",
       "founded": 2024,
       "founders": [
         {
@@ -540,7 +673,7 @@
         },
         "range": {
           "score": 30,
-          "rationale": "Materials science."
+          "rationale": "Materials science in aim, but its lab today mixes, melts and tests alloys, more than 25 a day: a subfield, like the 25 anchor’s battery materials, lifted slightly because it says it is also pursuing batteries, semiconductors and heat-resistant alloys."
         },
         "access": {
           "score": 20,
@@ -551,7 +684,7 @@
         "series": "Seed+",
         "amountUsd": 55000000,
         "postMoneyUsd": null,
-        "date": "2025-07-21",
+        "date": "2025-07-18",
         "leads": [
           "RTX Ventures"
         ],
@@ -564,23 +697,29 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "A later Series A of about $60M has been reported but not confirmed. Valuation not disclosed.",
+        "note": "Radical says it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported but not confirmed. Valuation not disclosed.",
         "source": {
-          "url": "https://pulse2.com/radical-ai-55-million-series-seed-raised-for-advancing-materials-research",
-          "publisher": "Pulse 2.0",
-          "date": "2025-07-21"
+          "url": "https://www.radical-ai.com/news/series-seed",
+          "publisher": "Radical AI",
+          "date": "2025-07-18"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 55000000,
+        "totalRaisedUsd": 65000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://pulse2.com/radical-ai-55-million-series-seed-raised-for-advancing-materials-research",
-          "publisher": "Pulse 2.0",
-          "date": "2025-07-21"
+          "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
+          "publisher": "Bulletin of the Atomic Scientists",
+          "date": "2026-09-09"
         }
       },
       "news": [
+        {
+          "title": "Inside an AI-powered lab trying to replace scientists",
+          "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
+          "publisher": "Bulletin of the Atomic Scientists",
+          "date": "2026-09-09"
+        },
         {
           "title": "Sandia National Laboratories Partners With Radical AI To Research New Materials",
           "url": "https://www.radical-ai.com",
@@ -600,10 +739,22 @@
           "url": "https://www.radical-ai.com",
           "publisher": "Radical AI",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Radical AI: Seed+ announcement dated July 18, 2025",
+          "url": "https://www.radical-ai.com/news/series-seed",
+          "publisher": "Radical AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Bulletin of the Atomic Scientists: Radical has raised more than $65M; its lab tests alloys",
+          "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
+          "publisher": "Bulletin of the Atomic Scientists",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "chemify",
@@ -628,16 +779,16 @@
       "traction": "Secured £22M (about $30M) in Scottish Enterprise and UK government grants in September 2026 for a second-generation Chemifarm, tripling its Glasgow workforce to about 450.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Robotic synthesis driven by code and machine learning closes the loop on making molecules."
+          "score": 75,
+          "rationale": "Robotic synthesis driven by code and machine learning makes molecules and tests them in a closed loop, choosing what to make next from the results while people set the goals: the 75 anchor."
         },
         "range": {
-          "score": 30,
-          "rationale": "Chemistry: molecules and materials."
+          "score": 50,
+          "rationale": "Chemistry: discovering and making new molecules and materials, one science, the 50 anchor."
         },
         "access": {
-          "score": 35,
-          "rationale": "Partnerships with companies by arrangement."
+          "score": 25,
+          "rationale": "Partnerships with companies by arrangement: the 25 anchor."
         }
       },
       "lastRound": {
@@ -734,8 +885,8 @@
       "traction": "Free Open Access tier; Potato+ ($1,500 a month) and PotatoPro ($10,000 a month, closed-loop optimization with automation) are offered through early access, with enterprise robot and instrument integrations.",
       "axes": {
         "autonomy": {
-          "score": 45,
-          "rationale": "Designs experiments, prepares robot-ready runs and picks the next round by Bayesian optimization, but scientists approve each step and the experiments run on the customer’s own equipment."
+          "score": 55,
+          "rationale": "Designs experiments, prepares robot-ready runs and, in closed-loop mode, recommends each next round from the results by Bayesian optimization: past one cycle (50). Scientists approve each step and the experiments run on the customer’s own equipment, so it stays well below 75."
         },
         "range": {
           "score": 25,
@@ -842,16 +993,16 @@
       "traction": "Agreements with Pfizer (October 2026) and Incyte, and Springer Nature content inside Kosmos from September 2026; customers include biopharma companies and academic institutions. Kosmos can be tried on its platform.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Runs full computational investigations, from literature and data analysis to hypotheses and reports, for scientists to review."
+          "score": 65,
+          "rationale": "Kosmos runs full computational investigations, from literature and data analysis to hypotheses and reports (50), and branches hypotheses and steers the investigation mid-run across hundreds of parallel tasks, which goes beyond one cycle. Its runs end in a report for scientists to review rather than a continuing program of cycles, so it is short of 75."
         },
         "range": {
           "score": 60,
           "rationale": "Biology and medicine first, with work across other data-rich sciences."
         },
         "access": {
-          "score": 70,
-          "rationale": "Kosmos is a paid product researchers can use, plus enterprise deployments."
+          "score": 75,
+          "rationale": "Kosmos is a paid product researchers can buy, plus enterprise deployments: a generally available paid product, the 75 anchor."
         }
       },
       "lastRound": {
@@ -934,23 +1085,23 @@
       "traction": "Says Carl authored the first largely AI-written paper accepted through academic peer review, at an ICLR 2025 workshop.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Runs computational research cycles end to end, from ideas to experiments and papers."
+          "score": 50,
+          "rationale": "Its AI scientists, led by the agent Carl, take machine-learning research from idea through experiments to a written paper: one full research cycle, the 50 anchor, the same evidence as Sakana’s AI Scientist."
         },
         "range": {
-          "score": 20,
-          "rationale": "Machine-learning research."
+          "score": 25,
+          "rationale": "Machine-learning research: one subfield, the 25 anchor’s own example."
         },
         "access": {
-          "score": 35,
-          "rationale": "Managed services for selected large companies."
+          "score": 25,
+          "rationale": "Managed services for selected large companies, by arrangement: the 25 anchor."
         }
       },
       "lastRound": {
         "series": "Seed",
         "amountUsd": 14000000,
         "postMoneyUsd": null,
-        "date": "2026-03-19",
+        "date": "2026-03-18",
         "leads": [
           "General Catalyst"
         ],
@@ -964,21 +1115,27 @@
         "postMoneyConfidence": "undisclosed",
         "note": "Valuation not disclosed.",
         "source": {
-          "url": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/",
-          "publisher": "SiliconANGLE",
-          "date": "2026-03-19"
+          "url": "https://www.businesswire.com/news/home/20260318760407/en",
+          "publisher": "Autoscience / Business Wire",
+          "date": "2026-03-18"
         }
       },
       "metrics": {
         "totalRaisedUsd": 14000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/",
-          "publisher": "SiliconANGLE",
-          "date": "2026-03-19"
+          "url": "https://www.businesswire.com/news/home/20260318760407/en",
+          "publisher": "Autoscience / Business Wire",
+          "date": "2026-03-18"
         }
       },
       "news": [
+        {
+          "title": "Autoscience Raises $14M to Build the World's First Automated AI Research Lab",
+          "url": "https://www.businesswire.com/news/home/20260318760407/en",
+          "publisher": "Business Wire",
+          "date": "2026-03-18"
+        },
         {
           "title": "Autoscience builds automated research lab for machine learning models with $14M",
           "url": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/",
@@ -992,10 +1149,16 @@
           "url": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/",
           "publisher": "SiliconANGLE",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Autoscience release: $14M seed, March 18, 2026",
+          "url": "https://www.businesswire.com/news/home/20260318760407/en",
+          "publisher": "Business Wire",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "drylab",
@@ -1026,12 +1189,12 @@
           "rationale": "Runs computational research from start to finish for pharma teams to review."
         },
         "range": {
-          "score": 25,
-          "rationale": "Biopharma research."
+          "score": 50,
+          "rationale": "Computational biomedical research across biopharma: one science, the 50 anchor, as for Phylo."
         },
         "access": {
-          "score": 30,
-          "rationale": "Deployments with pharma customers."
+          "score": 75,
+          "rationale": "Public pricing with a free tier and paid Lab Basic ($499) and Lab Plus ($1,250) plans, a desktop app and a trial: a generally available paid product, the 75 anchor."
         }
       },
       "lastRound": {
@@ -1077,10 +1240,16 @@
           "url": "https://thedrylab.com",
           "publisher": "Drylab",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Drylab pricing: free tier, Lab Basic $499, Lab Plus $1,250, desktop app and trial",
+          "url": "https://thedrylab.com/pricing",
+          "publisher": "Drylab",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "phylo",
@@ -1218,8 +1387,8 @@
       "traction": "Locus beat human experts on METR’s RE-Bench in November 2025, set a NanoGPT speedrun record in January 2026, reported state-of-the-art automated post-training in August 2026 and molecular-discovery results in November 2026, including a proprietary commercial task.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Runs research end to end in code: Locus forms hypotheses, runs and stops experiments and builds on results for days, and Zochi took a paper through peer review. It does not run physical experiments."
+          "score": 75,
+          "rationale": "Locus runs thousands of experiments in parallel over days, forming hypotheses, stopping weak runs and building each round on the last results while people set the goal: many cycles chosen from results, the 75 anchor. Zochi took a paper through peer review. It runs no physical experiments, which the revised rubric no longer requires."
         },
         "range": {
           "score": 35,
@@ -1306,8 +1475,8 @@
       "traction": "Early access with a command-line installer and demos; publishes running benchmarks of frontier models on research tasks. Hiring its first engineers in San Francisco.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Runs the full experimental loop in code, from proposed change through training runs to a chosen winner, with people setting the goal and approving the result."
+          "score": 55,
+          "rationale": "Given a target metric, its agents propose code changes, run each as a training experiment on the customer’s GPUs, stop weak runs early and return the winning change: a little beyond one cycle (50). People approve the result and it does not set new directions from what it learns, so it is well short of 75."
         },
         "range": {
           "score": 15,
@@ -1366,78 +1535,6 @@
       "lastVerified": "2026-11-06"
     },
     {
-      "id": "google-co-scientist",
-      "name": "Google AI co-scientist",
-      "shortName": "Co-Scientist",
-      "company": "Alphabet",
-      "aliases": [
-        "Co-Scientist",
-        "Hypothesis Generation"
-      ],
-      "class": "platform",
-      "category": "computational",
-      "brand": "Google",
-      "region": "US",
-      "hq": "Mountain View, CA",
-      "website": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
-      "description": "Multi-agent Gemini system from Google DeepMind that generates, debates and evolves research hypotheses with a scientist, described in Nature; available as an experimental Hypothesis Generation tool and through Gemini for Science.",
-      "founded": null,
-      "founders": [],
-      "parent": "Alphabet — public (NASDAQ: GOOGL). Co-Scientist is a Google DeepMind research product; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Opened to individual researchers in May 2026; scientists at all 17 US Department of Energy national laboratories get accelerated access.",
-      "axes": {
-        "autonomy": {
-          "score": 30,
-          "rationale": "Generates and ranks hypotheses for a scientist to test; it does not run the experiments."
-        },
-        "range": {
-          "score": 75,
-          "rationale": "Biomedicine and other sciences."
-        },
-        "access": {
-          "score": 45,
-          "rationale": "Experimental tool for registered researchers and partners, with no public pricing."
-        }
-      },
-      "lastRound": {
-        "series": "Public company",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": "2026-05-19",
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": "undisclosed",
-        "note": null,
-        "source": {
-          "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
-          "publisher": "Google DeepMind",
-          "date": "2026-05-19"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [
-        {
-          "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
-          "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
-          "publisher": "Google DeepMind",
-          "date": "2026-05-19"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Google DeepMind: Co-Scientist post (May 2026)",
-          "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
-          "publisher": "Google DeepMind",
-          "date": "2026-11-06"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-06"
-    },
-    {
       "id": "sakana-ai-scientist",
       "name": "The AI Scientist (Sakana AI)",
       "shortName": "AI Scientist",
@@ -1462,8 +1559,8 @@
           "rationale": "Runs a full computational research cycle, from idea to paper."
         },
         "range": {
-          "score": 20,
-          "rationale": "Machine-learning research."
+          "score": 25,
+          "rationale": "Machine-learning research: one subfield, the 25 anchor’s own example."
         },
         "access": {
           "score": 100,
@@ -1513,6 +1610,737 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-06"
+    },
+    {
+      "id": "atinary",
+      "name": "Atinary",
+      "company": "Atinary Technologies",
+      "aliases": [
+        "Atinary Technologies",
+        "SDLabs"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "Switzerland",
+      "hq": "Lausanne, Switzerland",
+      "website": "https://atinary.com",
+      "description": "Self-driving labs: its SDLabs AI platform plans experiments and runs them on lab robots and instruments in a closed loop, choosing each next experiment from the results, for pharmaceuticals, chemicals, energy and materials. It sells the software to companies and opened its own self-driving lab in Boston in early 2026.",
+      "founded": 2019,
+      "founders": [
+        {
+          "name": "Hermann Tribukait",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Loïc Roch",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Bruker took a minority stake in August 2026, pairing Chemspeed robotics and Bruker NMR with SDLabs in a closed-loop lab near Basel.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "SDLabs runs closed-loop campaigns, choosing each next experiment from the last results on robotic hardware, while scientists set the goals: the 75 anchor."
+        },
+        "range": {
+          "score": 60,
+          "rationale": "Chemistry and materials work across pharmaceuticals, chemicals and energy: one science (50), lifted by materials; not several distinct sciences, so short of 75."
+        },
+        "access": {
+          "score": 60,
+          "rationale": "Sold to companies as software and through its Boston lab, by arrangement: past pilots (25) and previews (50), toward a generally available product (75)."
+        }
+      },
+      "lastRound": {
+        "series": "Strategic investment",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-08-11",
+        "leads": [
+          "Bruker"
+        ],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Bruker’s minority investment; terms not disclosed. Total funding shows the $5M seed led by AgFunder in September 2023 and leaves out Bruker’s undisclosed amount. Valuation not disclosed.",
+        "source": {
+          "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Announces-Strategic-Collaboration-with-Atinary-Technologies-to-Advance-Self-Driving-Laboratories/default.aspx",
+          "publisher": "Bruker",
+          "date": "2026-08-11"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 5000000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
+          "publisher": "AgFunderNews",
+          "date": "2023-09-26"
+        }
+      },
+      "news": [
+        {
+          "title": "Bruker announces strategic collaboration with Atinary Technologies to advance self-driving laboratories",
+          "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Announces-Strategic-Collaboration-with-Atinary-Technologies-to-Advance-Self-Driving-Laboratories/default.aspx",
+          "publisher": "Bruker",
+          "date": "2026-08-11"
+        },
+        {
+          "title": "AgFunder leads $5m seed round for ML-powered Atinary Technologies",
+          "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
+          "publisher": "AgFunderNews",
+          "date": "2023-09-26"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Bruker expands its collaboration with Atinary and makes a minority investment",
+          "url": "https://bioalps.org/bruker-expands-its-collaboration-with-atinary-and-makes-a-minority-investment/",
+          "publisher": "BioAlps",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "chemix",
+      "name": "Chemix",
+      "company": "Chemix",
+      "aliases": [
+        "Chemix AI"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "US",
+      "hq": "Sunnyvale, California",
+      "website": "https://chemix.ai",
+      "description": "A battery lab run by generative AI: its models propose battery chemistries and designs, automated systems build and test them, and the results train the next round, to develop batteries for electric vehicles and other uses.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Closes the loop between AI-proposed designs and automated battery builds and tests, choosing the next round from the results: the 75 anchor."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Battery materials and cells: one subfield, the 25 anchor."
+        },
+        "access": {
+          "score": 20,
+          "rationale": "Used mainly for its own battery designs, developed with partners: just below the 25 anchor of partnerships by arrangement."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 20000000,
+        "postMoneyUsd": null,
+        "date": "2024-04-24",
+        "leads": [
+          "Ibex Investors"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Earlier rounds are not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "source": {
+          "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+          "publisher": "CITRIS",
+          "date": "2024-04-24"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 20000000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+          "publisher": "CITRIS",
+          "date": "2024-04-24"
+        }
+      },
+      "news": [
+        {
+          "title": "Chemix raises $20M in Series A funding",
+          "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+          "publisher": "CITRIS",
+          "date": "2024-04-24"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Chemix Series A: generative-AI battery lab, Ibex lead",
+          "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+          "publisher": "CITRIS",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "orbital-industries",
+      "name": "Orbital Industries",
+      "company": "Orbital Industries",
+      "aliases": [
+        "Orbital Materials",
+        "CurieOS"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "UK",
+      "hq": "London, UK",
+      "website": "https://www.orbitalindustries.com",
+      "description": "CurieOS, an AI system for materials research that reviews literature, analyses data, runs simulations and proposes hypotheses, paired with Orbital’s own lab, which makes and tests the materials it designs; its first products are for data centers. BASF has licensed CurieOS. Formerly Orbital Materials, with offices in London and San Francisco.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Jonathan Godwin",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "About 50 people; BASF signed a deal to use CurieOS in its research.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Runs research steps from literature to simulation and hypotheses, with its own lab testing the results: one full research cycle, the 50 anchor. Repeated self-directed cycles are not described, so short of 75."
+        },
+        "range": {
+          "score": 50,
+          "rationale": "Materials science, from data-center materials to industrial chemicals: one science, the 50 anchor."
+        },
+        "access": {
+          "score": 25,
+          "rationale": "Licensed to companies by arrangement, BASF first: the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Series B",
+        "amountUsd": 50000000,
+        "postMoneyUsd": null,
+        "date": "2026-05-28",
+        "leads": [
+          "Plural"
+        ],
+        "otherInvestors": [
+          "NVentures",
+          "Radical Ventures",
+          "Compound",
+          "Fly Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Earlier rounds are not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "source": {
+          "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
+          "publisher": "Fortune",
+          "date": "2026-05-28"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 50000000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
+          "publisher": "Fortune",
+          "date": "2026-05-28"
+        }
+      },
+      "news": [
+        {
+          "title": "Exclusive: Orbital Industries, startup using AI to discover exotic new materials, raises $50 million Series B funding round",
+          "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
+          "publisher": "Fortune",
+          "date": "2026-05-28"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Orbital Industries signs BASF deal to speed research",
+          "url": "https://itbrief.co.uk/story/orbital-industries-signs-basf-deal-to-speed-research",
+          "publisher": "IT Brief UK",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "altrove",
+      "name": "Altrove",
+      "company": "Altrove",
+      "aliases": [
+        "Altrove AI"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "France",
+      "hq": "Paris, France",
+      "website": "https://www.altrove.ai",
+      "description": "AI-designed alternatives to critical materials, made real in its own automated labs: AI models predict candidate materials, automated synthesis and characterisation test them, and the ones that work are scaled from grams toward industrial volumes.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "AI proposes materials and its automated synthesis and characterisation labs test them: one full cycle from hypothesis to experiment, the 50 anchor. Repeated self-directed cycles are not described."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Inorganic materials that replace critical raw materials: one subfield, the 25 anchor."
+        },
+        "access": {
+          "score": 10,
+          "rationale": "Used for its own materials, which it plans to make and sell: near the 0 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 10000000,
+        "postMoneyUsd": null,
+        "date": "2025-10-31",
+        "leads": [
+          "Alven"
+        ],
+        "otherInvestors": [
+          "Bpifrance",
+          "Contrarian Ventures",
+          "Emblem"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Alven puts total funding at $14M, including a $4M pre-seed in July 2024. Valuation not disclosed.",
+        "source": {
+          "url": "https://tech.eu/2025/10/31/paris-based-altrove-raises-10-million-to-accelerate-ai-designed-alternatives-to-critical-materials/",
+          "publisher": "Tech.eu",
+          "date": "2025-10-31"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 14000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://alven.co/altrove-raises-10-million-to-turn-ai-predicted-materials-into-industrial-reality",
+          "publisher": "Alven",
+          "date": "2025-10-31"
+        }
+      },
+      "news": [
+        {
+          "title": "Paris-based Altrove raises $10M to accelerate AI-designed alternatives to critical materials",
+          "url": "https://tech.eu/2025/10/31/paris-based-altrove-raises-10-million-to-accelerate-ai-designed-alternatives-to-critical-materials/",
+          "publisher": "Tech.eu",
+          "date": "2025-10-31"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Altrove raises $10 million to turn AI-predicted materials into industrial reality",
+          "url": "https://alven.co/altrove-raises-10-million-to-turn-ai-predicted-materials-into-industrial-reality",
+          "publisher": "Alven",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "owkin",
+      "name": "Owkin",
+      "company": "Owkin",
+      "aliases": [
+        "K Pro",
+        "Owkin K",
+        "Owkin K Pro",
+        "K Navigator"
+      ],
+      "class": "independent",
+      "category": "computational",
+      "region": "France",
+      "hq": "Paris, France and New York",
+      "website": "https://www.owkin.com",
+      "description": "K Pro, an AI scientist for biopharma research: agents built on Owkin’s biological reasoning models and patient data analyse targets and biomarkers, run computational experiments and report findings for researchers to review, with Owkin’s own wet lab validating results. Licensed to pharmaceutical companies.",
+      "founded": 2016,
+      "founders": [
+        {
+          "name": "Thomas Clozel",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Gilles Wainrib",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "K Pro launched October 16, 2025 and is listed in AWS Marketplace; AstraZeneca and Sanofi have signed multi-year K Pro agreements.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Runs computational research cycles, from hypothesis through analysis to a report, for scientists to review: the 50 anchor."
+        },
+        "range": {
+          "score": 50,
+          "rationale": "Biology and drug discovery: one science, the 50 anchor."
+        },
+        "access": {
+          "score": 75,
+          "rationale": "A paid product licensed to pharma companies and listed in AWS Marketplace: the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Strategic investment",
+        "amountUsd": 180000000,
+        "postMoneyUsd": null,
+        "date": "2021-11-18",
+        "leads": [
+          "Sanofi"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Sanofi’s investment made Owkin a unicorn; the exact valuation was not disclosed. Trackers put total funding at about $300M to $325M, which no primary source confirms, so total funding is left blank.",
+        "source": {
+          "url": "https://tech.eu/2021/11/18/pharmaceutical-giant-sanofi-invests-180-million-in-french-medical-research-platform-owkin/",
+          "publisher": "Tech.eu",
+          "date": "2021-11-18"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Owkin launches K Pro, the first agentic AI co-pilot for biopharma powered by biological reasoning models",
+          "url": "https://www.owkin.com/newsfeed/owkin-launches-k-pro-the-first-agentic-ai-co-pilot-for-biopharma-powered-by-biological-reasoning-models",
+          "publisher": "Owkin",
+          "date": "2025-10-16"
+        },
+        {
+          "title": "Pharmaceutical giant Sanofi invests $180 million in French medical research platform Owkin",
+          "url": "https://tech.eu/2021/11/18/pharmaceutical-giant-sanofi-invests-180-million-in-french-medical-research-platform-owkin/",
+          "publisher": "Tech.eu",
+          "date": "2021-11-18"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Owkin to build AI agents under a multi-year K Pro license agreement with AstraZeneca",
+          "url": "https://owkin.com/newsfeed/owkin-to-build-ai-agents-as-part-of-a-multi-year-k-pro-license-agreement-with-astrazeneca",
+          "publisher": "Owkin",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "xtalpi-science",
+      "name": "XtalPi Science",
+      "company": "XtalPi",
+      "aliases": [
+        "晶泰科技",
+        "XtalPi"
+      ],
+      "class": "platform",
+      "category": "lab",
+      "brand": "XtalPi",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://en.xtalpi.com",
+      "description": "An AI agent platform for drug and materials research with more than 80 scientific skills and tools, tied to XtalPi’s robotic labs: it plans molecules and synthesis routes and sends work to robotic workstations that run and record wet-lab experiments around the clock.",
+      "founded": null,
+      "founders": [],
+      "parent": "XtalPi Holdings — public (HKEX: 2228). XtalPi Science is one of its products; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Released July 29, 2026; invitation-based testing with pharmaceutical and materials companies expanded on September 21, 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Plans molecules and routes and hands experiments to robotic labs that run and record them: one full cycle, the 50 anchor. Repeated self-directed cycles for customers are not yet shown."
+        },
+        "range": {
+          "score": 60,
+          "rationale": "Drug discovery and new materials (50), lifted by spanning both; mostly chemistry, so short of several sciences (75)."
+        },
+        "access": {
+          "score": 35,
+          "rationale": "Invitation-based testing with selected companies: past pilots by arrangement (25), but not yet open to apply (50)."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": null
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "XtalPi’s intelligent autonomous lab solution platform",
+          "url": "https://en.xtalpi.com/xtalpis-intelligent-autonomous-lab-solution-platform-drives-multi-industry-innovation",
+          "publisher": "XtalPi",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "computational-discovery",
+      "name": "Computational Discovery (Google)",
+      "shortName": "Computational Discovery",
+      "company": "Alphabet",
+      "aliases": [
+        "Google Computational Discovery",
+        "AlphaEvolve",
+        "Empirical Research Assistance",
+        "Gemini for Science"
+      ],
+      "class": "platform",
+      "category": "computational",
+      "brand": "Google",
+      "region": "US",
+      "hq": "Mountain View, California",
+      "website": "https://labs.google/science",
+      "description": "A Google Labs prototype for computational science, built on AlphaEvolve and Empirical Research Assistance (ERA): it writes, runs and scores thousands of variations of a scientist’s modelling code in parallel and keeps improving the best, for problems such as solar forecasting and epidemiology. Part of Gemini for Science.",
+      "founded": null,
+      "founders": [],
+      "parent": "Alphabet — public (Nasdaq: GOOGL). Computational Discovery is one Google Labs experiment; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Announced in May 2026 with Gemini for Science; open to trusted testers, with access widening in waves.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Generates, runs and scores thousands of code variants, choosing what to try next from the scores, while the scientist sets the problem: many cycles in a row, the 75 anchor."
+        },
+        "range": {
+          "score": 75,
+          "rationale": "Any problem framed as scorable code, from solar forecasting to epidemiology: several sciences, the 75 anchor."
+        },
+        "access": {
+          "score": 50,
+          "rationale": "A Google Labs trusted-tester program that researchers register for, opening in waves: the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-05-19",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://research.google/blog/empirical-research-assistance-era-is-published-in-nature-and-helped-build-computational-discovery/",
+          "publisher": "Google Research",
+          "date": "2026-05-19"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Google pushes forward with new AI for science tools",
+          "url": "https://www.hpcwire.com/aiwire/2026/05/26/google-pushes-forward-with-new-ai-for-science-tools/",
+          "publisher": "HPCwire",
+          "date": "2026-05-26"
+        },
+        {
+          "title": "Empirical Research Assistance (ERA): from Nature publication to catalyzing Computational Discovery",
+          "url": "https://research.google/blog/empirical-research-assistance-era-is-published-in-nature-and-helped-build-computational-discovery/",
+          "publisher": "Google Research",
+          "date": "2026-05-19"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Gemini for Science: AI experiments and tools for a new era of discovery",
+          "url": "https://blog.google/innovation-and-ai/technology/research/gemini-for-science-io-2026/",
+          "publisher": "Google",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "iktos",
+      "name": "Iktos",
+      "company": "Iktos",
+      "aliases": [
+        "Iktos Robotics",
+        "Makya",
+        "Spaya"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "France",
+      "hq": "Paris, France",
+      "website": "https://iktos.ai",
+      "description": "AI and robotics for drug discovery: Makya generates molecules, Spaya plans their synthesis, and Iktos Robotics automates making and testing them in the design-make-test loop, offered as software and as a service to pharma and biotech partners.",
+      "founded": 2016,
+      "founders": [
+        {
+          "name": "Yann Gaston-Mathé",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Its AI designs molecules, plans routes and drives robotic synthesis and testing in the design-make-test loop (50), lifted by running that loop as a service; people still direct each campaign, so short of 75."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Small-molecule drug discovery: one subfield, the 25 anchor."
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Makya and Spaya are commercial software (75), while the AI-run lab loop, Iktos Robotics, is a service by arrangement (25): between them."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 16400000,
+        "postMoneyUsd": null,
+        "date": "2023-03-09",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "The round was €15.5M, converted at the rate when announced. Earlier funding is not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "source": {
+          "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
+          "publisher": "Tech.eu",
+          "date": "2023-03-09"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 16400000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
+          "publisher": "Tech.eu",
+          "date": "2023-03-09"
+        }
+      },
+      "news": [
+        {
+          "title": "Iktos raises €15.5 million Series A round for AI drug discovery service",
+          "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
+          "publisher": "Tech.eu",
+          "date": "2023-03-09"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Iktos Series A: AI and robotics drug discovery service",
+          "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
+          "publisher": "Tech.eu",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "synfini",
+      "name": "Synfini",
+      "company": "Synfini",
+      "aliases": [
+        "SynFini"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "US",
+      "hq": "California",
+      "website": "https://www.synfini.com",
+      "description": "An external chemistry foundry for drug discovery: an AI dry lab designs molecules and plans their synthesis, and a robotic wet lab makes and tests them, so biotech and pharma customers can run design-make-test cycles without a chemistry lab of their own.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "AI designs and plans, and robots make and test the molecules, completing a design-make-test cycle for customers to review: the 50 anchor."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Small-molecule chemistry for drug discovery: one subfield, the 25 anchor."
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Sold to biotech and pharma customers as a chemistry service: beyond pilots by arrangement (25), but by contract rather than open sign-up, so short of 75."
+        }
+      },
+      "lastRound": {
+        "series": "Venture and grants",
+        "amountUsd": 8900000,
+        "postMoneyUsd": null,
+        "date": "2025-07-07",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "The $8.9M combines venture funding and grants, so not all of it is equity. Valuation not disclosed.",
+        "source": {
+          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
+          "publisher": "SiliconANGLE",
+          "date": "2025-07-07"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 8900000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
+          "publisher": "SiliconANGLE",
+          "date": "2025-07-07"
+        }
+      },
+      "news": [
+        {
+          "title": "Synfini gets $8.9M to accelerate drug discovery with AI",
+          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
+          "publisher": "SiliconANGLE",
+          "date": "2025-07-07"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Synfini funding: AI dry lab and robotic wet lab",
+          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

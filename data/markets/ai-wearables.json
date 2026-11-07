@@ -11,9 +11,10 @@
     "author": "Shamkhal Murtazaaliev",
     "regions": [
       "US",
-      "China"
+      "China",
+      "Singapore"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Even Realities, Rokid, Xiaomi and Alibaba (China). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Even Realities, Rokid, Halliday, Xiaomi, Alibaba and Baidu (China) and Brilliant Labs (Singapore). Each profile gives the headquarters.",
     "inclusion": [
       "Worn on the body: glasses, pendant, wristband, clip or ring",
       "The AI is the point: an assistant or memory, not a health tracker, display or camera with AI added",
@@ -70,6 +71,11 @@
         "name": "Legato",
         "fails": "the AI is the point",
         "why": "Boston ($12M from Neotribe Ventures, Listen and Village Global, August 2026); Legato Frames are over-the-counter hearing-aid glasses, on sale from $999, whose on-device AI separates speech from background noise, with no assistant, cameras or recording"
+      },
+      {
+        "name": "Nirva",
+        "fails": "on sale or open for preorder",
+        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer; its site offers only an email list for preorder news. It comes back when preorders open"
       }
     ],
     "axes": {
@@ -95,7 +101,7 @@
         "short": "Availability",
         "low": "Announced",
         "high": "Mainstream retail",
-        "rubric": "0 = announced with no way to order; 25 = open for preorder; 50 = shipping in limited quantities or one market; 75 = on sale broadly in at least one major market; 100 = in mainstream retail across many countries"
+        "rubric": "0 = announced with no way to order; 25 = open for preorder; 50 = shipping in limited quantities or one market; 75 = on sale broadly in at least one major market, online or in stores, so anyone there can buy it; 100 = in mainstream retail across many countries"
       }
     },
     "categories": [
@@ -113,7 +119,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -175,6 +181,61 @@
             "why": "Listening all day with filtering is the 75 anchor exactly; it has no camera (the 100 anchor)."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "rokid",
+            "axis": "capture",
+            "from": 30,
+            "to": 25,
+            "why": "Same evidence as the Xiaomi and Qwen glasses, which are at 25."
+          },
+          {
+            "id": "persona",
+            "axis": "capture",
+            "from": 10,
+            "to": 20,
+            "why": "A flick of the wrist is a gesture, which the 25 anchor covers."
+          },
+          {
+            "id": "meta-ai-glasses",
+            "axis": "agency",
+            "from": 60,
+            "to": 75,
+            "why": "Meta's glasses send messages and make calls in other apps: the 75 anchor."
+          },
+          {
+            "id": "omi",
+            "axis": "agency",
+            "from": 45,
+            "to": 50,
+            "why": "Omi's add-on apps push reminders: the 50 anchor."
+          },
+          {
+            "id": "qwen-glasses",
+            "axis": "agency",
+            "from": 75,
+            "to": 80,
+            "why": "It orders food, rides and hotels with approval, like Persona at 80."
+          },
+          {
+            "id": "omi",
+            "axis": "availability",
+            "from": 60,
+            "to": 75,
+            "why": "The revised availability rubric counts online-only sales: anyone in a major market can buy it."
+          },
+          {
+            "id": "friend",
+            "axis": "availability",
+            "from": 60,
+            "to": 75,
+            "why": "The revised availability rubric counts online-only sales: anyone in a major market can buy it."
+          }
+        ]
       }
     ]
   },
@@ -202,8 +263,8 @@
       "traction": "Free iMessage beta with \"a few thousand\" users; wristband preorders reported in the five figures of revenue, shipping in December 2026. Also on the Personal AI Agents map.",
       "axes": {
         "capture": {
-          "score": 10,
-          "rationale": "Activated by a button press or a flick of the wrist; it does not listen all the time."
+          "score": 20,
+          "rationale": "Summoned by a button press or a flick of the wrist; the flick is a gesture, which the 25 anchor covers, but the band does not listen otherwise and the button is the main way in."
         },
         "agency": {
           "score": 80,
@@ -275,104 +336,6 @@
       "lastVerified": "2026-11-06"
     },
     {
-      "id": "nirva",
-      "name": "Nirva",
-      "company": "Nirva Labs",
-      "aliases": [],
-      "class": "independent",
-      "category": "audio",
-      "region": "US",
-      "hq": "California",
-      "website": "https://www.nirva.life",
-      "description": "Eight-gram AI pendant, also worn as a bracelet, that passively listens all day but only to its wearer's voice, filtering out others, and turns it into a journal with mood and relationship patterns in a companion app.",
-      "founded": 2025,
-      "founders": [
-        {
-          "linkedin": null,
-          "name": "Wei Lyu",
-          "role": "Co-founder & CEO; former Meta Reality Labs product leader"
-        },
-        {
-          "linkedin": null,
-          "name": "Jason Chen",
-          "role": "Co-founder; former Meta Reality Labs"
-        },
-        {
-          "linkedin": null,
-          "name": "Hanying Hu",
-          "role": "Co-founder; founded a fashion and jewelry brand"
-        }
-      ],
-      "parent": null,
-      "traction": "Orders open in November 2026 at $249, with first shipments expected by year end; battery lasts up to three days.",
-      "axes": {
-        "capture": {
-          "score": 75,
-          "rationale": "Always on, listening to the wearer's own speech and filtering out other voices."
-        },
-        "agency": {
-          "score": 30,
-          "rationale": "Journals the day and surfaces mood and relationship insights; it does not act in other apps."
-        },
-        "availability": {
-          "score": 25,
-          "rationale": "Preorders open in November 2026."
-        }
-      },
-      "lastRound": {
-        "series": "Pre-Series A",
-        "amountUsd": 25000000,
-        "postMoneyUsd": null,
-        "date": "2026-10-22",
-        "leads": [],
-        "otherInvestors": [
-          "Lightspeed Venture Partners",
-          "South Park Commons"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Follows an $8M seed earlier in 2026 from investors including Lightspeed and South Park Commons; sources differ on the new round's lead. Valuation not disclosed.",
-        "source": {
-          "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-22"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 33000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-22"
-        }
-      },
-      "news": [
-        {
-          "title": "Nirva raises $33M for a pendant that only listens to you",
-          "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-22"
-        },
-        {
-          "title": "Nirva raises $8M seed for AI jewellery that tracks your mind",
-          "url": "https://dealroom.co/news/142480-nirva-raises-8m-seed-for-ai-jewellery-that-tracks-your-mind/",
-          "publisher": "Dealroom",
-          "date": "2026-07-31"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Nirva site: AI jewelry, orders open",
-          "url": "https://www.nirva.life",
-          "publisher": "Nirva",
-          "date": "2026-11-06"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-06"
-    },
-    {
       "id": "plaud",
       "name": "Plaud",
       "company": "Plaud Inc.",
@@ -385,7 +348,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.plaud.ai",
-      "description": "AI note-takers: the card-sized Plaud Note and the wearable NotePin record meetings, calls and conversations when switched on, then transcribe, summarize and pull out to-dos in its app, sold with transcription subscriptions.",
+      "description": "AI note-takers: the card-sized Plaud Note and the wearable NotePin record meetings, calls and conversations when switched on, then transcribe, summarize and pull out to-dos in its app, sold with transcription subscriptions. Plaud One, a pair of AI earbuds, is on limited preorder (2,000 units at $249.99), and Plaud describes agent features that act in connected apps as coming.",
       "founded": null,
       "founders": [
         {
@@ -403,7 +366,7 @@
         },
         "agency": {
           "score": 30,
-          "rationale": "Transcribes, summarizes and extracts to-dos; answers questions about recordings."
+          "rationale": "Scored on the NotePin and Note: it transcribes, summarizes and extracts to-dos and answers questions about recordings (25), lifted by pulling out action items. Plaud’s agent features that act in connected apps are announced as coming and are not scored."
         },
         "availability": {
           "score": 95,
@@ -451,10 +414,22 @@
           "url": "https://www.plaud.ai/blogs/news/nyse-spotlight-plaud-s-wearable-ai-notetaker-with-founder-ceo-nathan-xu",
           "publisher": "Plaud",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Plaud One: earbuds on limited preorder, 2,000 units at $249.99",
+          "url": "https://www.plaud.ai/products/plaud-one",
+          "publisher": "Plaud",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Plaud blog: Plaud Intelligence agent features described as coming",
+          "url": "https://www.plaud.ai/blogs/news/introducing-plaud-intelligence",
+          "publisher": "Plaud",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "sandbar",
@@ -667,12 +642,12 @@
           "rationale": "Listens all day by default."
         },
         "agency": {
-          "score": 45,
-          "rationale": "Summaries and memories plus third-party apps that send reminders or push to other tools."
+          "score": 50,
+          "rationale": "Summaries and memories, plus add-on apps that push reminders to you and send items on to other tools: proactive reminders, the 50 anchor."
         },
         "availability": {
-          "score": 60,
-          "rationale": "On sale online worldwide."
+          "score": 75,
+          "rationale": "On sale online to anyone, shipping worldwide from the US: on sale broadly in a major market, the 75 anchor, which counts online sales."
         }
       },
       "lastRound": {
@@ -718,10 +693,16 @@
           "url": "https://www.omi.me",
           "publisher": "Omi",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Omi FAQ: price, shipping and plans",
+          "url": "https://www.omi.me/pages/learn-omi-faq",
+          "publisher": "Omi",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "friend",
@@ -754,8 +735,8 @@
           "rationale": "Companion conversation by text; it does not organize information or take actions."
         },
         "availability": {
-          "score": 60,
-          "rationale": "On sale in the US."
+          "score": 75,
+          "rationale": "On sale online in the US and Canada, usually shipping within three days: on sale broadly in a major market, the 75 anchor, which counts online sales."
         }
       },
       "lastRound": {
@@ -806,10 +787,16 @@
           "url": "https://sfstandard.com/2026/08/02/avi-schiffmann-new-ai-friend-can-talk/",
           "publisher": "The San Francisco Standard",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Friend shop: orders usually ship within three days; free shipping in the US and Canada",
+          "url": "https://friend.com/?page=shop",
+          "publisher": "Friend",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "even-realities",
@@ -922,8 +909,8 @@
       "traction": "Sold in China and internationally after a Kickstarter that raised more than $4M; partnered with optician chain Krys in France in June 2026. Reported to be preparing a Hong Kong listing.",
       "axes": {
         "capture": {
-          "score": 30,
-          "rationale": "Camera and microphones on demand, through voice or touch."
+          "score": 25,
+          "rationale": "Wakes on voice or a touch for short exchanges, with the camera and microphones on demand: the 25 anchor, as for the Xiaomi and Qwen glasses."
         },
         "agency": {
           "score": 40,
@@ -1070,8 +1057,8 @@
           "rationale": "Wakes on \"Hey Meta\" with the camera on request; live sessions can watch continuously when started."
         },
         "agency": {
-          "score": 60,
-          "rationale": "Sends messages, makes calls and sets reminders through Meta's apps; the Muse agent is announced for the glasses but not yet live."
+          "score": 75,
+          "rationale": "Sends messages, makes calls and sets reminders in connected apps on request: actions in connected apps, the 75 anchor. Meta has announced its Muse agent for the glasses, which is not live and not scored."
         },
         "availability": {
           "score": 100,
@@ -1221,8 +1208,8 @@
           "rationale": "Wakes on “Hello Qwen” or a touch; the camera records on request. Proactive reminders draw on location, weather and calendar, not continuous capture."
         },
         "agency": {
-          "score": 75,
-          "rationale": "Voice-ordered food delivery, rides and hotel booking through Alibaba’s apps, rolled out in phases from late March 2026, and iris-verified payment on the N1 Pro; not yet independently tested."
+          "score": 80,
+          "rationale": "Voice-ordered food delivery, rides and hotel booking through Alibaba’s apps, with approval, rolled out in phases from late March 2026, and iris-verified payment on the N1 Pro: actions in connected apps (75), lifted by completing transactions, as for Persona at 80. Not yet independently tested."
         },
         "availability": {
           "score": 75,
@@ -1290,6 +1277,259 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-06"
+    },
+    {
+      "id": "brilliant-labs",
+      "name": "Brilliant Labs",
+      "company": "Brilliant Labs",
+      "aliases": [
+        "Halo",
+        "Brilliant Labs Halo",
+        "Noa",
+        "Frame"
+      ],
+      "class": "independent",
+      "category": "glasses",
+      "region": "Singapore",
+      "hq": "Singapore",
+      "website": "https://brilliant.xyz",
+      "description": "Halo, open-source AI glasses with a small colour display, camera, microphones and on-device processing, running Noa, an assistant with long-term memory: its Narrative system builds a personal knowledge base from what you see and hear, so it can recall people, places and conversations.",
+      "founded": 2019,
+      "founders": [
+        {
+          "name": "Bobak Tavangar",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Raj Nakarja",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Benjamin Heald",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Halo launched on October 27, 2026 at $399, after delays through 2026, and ships in batches. Brilliant Labs earlier sold the Monocle (2023) and Frame (2024).",
+      "axes": {
+        "capture": {
+          "score": 25,
+          "rationale": "Answers when you speak to Noa or tap; continuous recording is not described, so the 25 anchor."
+        },
+        "agency": {
+          "score": 40,
+          "rationale": "Answers questions and recalls people and conversations from its long-term memory (25), lifted by that memory; proactive reminders pushed to you are not described, so short of 50."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Shipping in batches from its own website since October 27, 2026: limited quantities, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 3000000,
+        "postMoneyUsd": null,
+        "date": "2023-06-01",
+        "leads": [
+          "Brendan Iribe",
+          "Adam Cheyer",
+          "Eric Migicovsky"
+        ],
+        "otherInvestors": [
+          "Plug and Play Ventures",
+          "Steve Sarowitz"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Later funding is not itemised; GamesBeat reports about $6M raised in total. Valuation not disclosed.",
+        "source": {
+          "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
+          "publisher": "Road to VR",
+          "date": "2023-06-01"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 6000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
+          "publisher": "GamesBeat",
+          "date": "2026-10-27"
+        }
+      },
+      "news": [
+        {
+          "title": "Brilliant Labs is betting on gamification to bring smart glasses to the masses",
+          "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
+          "publisher": "GamesBeat",
+          "date": "2026-10-27"
+        },
+        {
+          "title": "AR Startup Brilliant Labs Secures $3M Seed Funding from Oculus & Siri Co-founders",
+          "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
+          "publisher": "Road to VR",
+          "date": "2023-06-01"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Halo launch: on-device processing, display, about $6M raised",
+          "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
+          "publisher": "GamesBeat",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "halliday",
+      "name": "Halliday",
+      "company": "Gyges Labs",
+      "aliases": [
+        "Halliday G2",
+        "Gyges Labs",
+        "Meeting Flow"
+      ],
+      "class": "independent",
+      "category": "glasses",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://hallidayglobal.com",
+      "description": "Halliday G2, camera-free AI glasses that project a small display into your view: Meeting Flow follows live conversations with translation, captions, research lookups and decision tracking, and offers an answer when someone in the room asks a question; transcripts follow the meeting.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 preorders opened July 21, 2026 at $599, with full shipments planned from September 2026.",
+      "axes": {
+        "capture": {
+          "score": 50,
+          "rationale": "Follows whole meetings and conversations through a four-microphone array once you start Meeting Flow: the 50 anchor."
+        },
+        "agency": {
+          "score": 50,
+          "rationale": "Pushes translations, lookups and answers during live conversations without being asked: proactive insights, the 50 anchor."
+        },
+        "availability": {
+          "score": 35,
+          "rationale": "Preorders opened July 21, 2026, with shipments planned from September; broad retail is not shown: between preorder (25) and shipping in limited quantities (50)."
+        }
+      },
+      "lastRound": {
+        "series": "Not disclosed",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Tracker reports of about $15M in venture funding for Gyges Labs are not confirmed by a primary source. Kickstarter backers’ $3.3M paid for preorders and is not investment.",
+        "source": null
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "These camera-free smart glasses want to give you a secret advantage in meetings",
+          "url": "https://www.androidauthority.com/halliday-g2-smart-glasses-launch-3689649/",
+          "publisher": "Android Authority",
+          "date": "2026-07-21"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Halliday G2 launch: Meeting Flow, $599, shipping from September",
+          "url": "https://www.androidauthority.com/halliday-g2-smart-glasses-launch-3689649/",
+          "publisher": "Android Authority",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Halliday Kickstarter: most-funded smart glasses campaign",
+          "url": "https://www.kickstarter.com/projects/halliday-ai-glasses/halliday-proactive-ai-glasses-with-invisible-display",
+          "publisher": "Kickstarter",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "xiaodu-ai-glasses",
+      "name": "Xiaodu AI Glasses Pro (Baidu)",
+      "shortName": "Xiaodu Glasses",
+      "company": "Baidu",
+      "aliases": [
+        "Xiaodu AI Glasses Pro",
+        "小度AI眼镜",
+        "Xiaodu"
+      ],
+      "class": "platform",
+      "category": "glasses",
+      "brand": "Baidu",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://www.xiaodu.com",
+      "description": "AI-first camera glasses from Xiaodu, Baidu’s smart-device brand: a 39-gram frame that records first-person photos and video and answers questions through Baidu’s assistant, with prescription lenses available.",
+      "founded": null,
+      "founders": [],
+      "parent": "Baidu — public (Nasdaq: BIDU; HKEX: 9888). Xiaodu is its smart-device brand; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "On sale since November 10, 2025 at ¥2,299 on JD.com and Tmall.",
+      "axes": {
+        "capture": {
+          "score": 25,
+          "rationale": "Wakes on a word or a touch for short exchanges, and the camera records when asked: the 25 anchor, as for the Xiaomi glasses."
+        },
+        "agency": {
+          "score": 25,
+          "rationale": "Answers questions and describes what you see through Baidu’s assistant; actions in other apps are not described, so the 25 anchor."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "On sale since November 10, 2025 on JD.com and Tmall across mainland China: on sale broadly in one major market, the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2025-11-10",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://pandaily.com/baidu-s-xiaodu-ai-glasses-pro-now-available-priced-at-2-299-yuan",
+          "publisher": "Pandaily",
+          "date": "2025-11-10"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Baidu’s Xiaodu AI Glasses Pro Now Available, Priced at 2,299 Yuan",
+          "url": "https://pandaily.com/baidu-s-xiaodu-ai-glasses-pro-now-available-priced-at-2-299-yuan",
+          "publisher": "Pandaily",
+          "date": "2025-11-10"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Xiaodu AI Glasses Pro on sale: price, weight, prescription lenses",
+          "url": "https://pandaily.com/baidu-s-xiaodu-ai-glasses-pro-now-available-priced-at-2-299-yuan",
+          "publisher": "Pandaily",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

@@ -63,3 +63,29 @@ test('score fields follow the market axes', () => {
     assert.ok(paths.includes(`axes.${axis}.rationale`));
   }
 });
+test('a score change needs a reason and is logged, moving the map date up to the save', () => {
+  assert.throws(() => save('hark', { 'axes.autonomy.score': '60' }), /say why/);
+  const { doc, notes, errors } = save('hark', { 'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.' });
+  assert.deepEqual(errors, [], 'an ordinary logged score edit passes validation');
+  const entry = doc.market.scoreLog.at(-1);
+  assert.equal(entry.date, '2026-09-26');
+  assert.deepEqual(entry.changes, [{ id: 'hark', axis: 'autonomy', from: dataset.companies.find(c => c.id === 'hark').axes.autonomy.score, to: 60, why: 'Shows unprompted work now.' }]);
+  assert.equal(doc.market.scoreLog.length, dataset.market.scoreLog.length + 1, 'earlier history is kept');
+  assert.ok(doc.market.asOf >= '2026-09-26');
+  assert.match(notes.join('\n'), /logged in the score log/);
+  assert.equal(doc.companies.find(c => c.id === 'hark')._scoreReason, undefined, 'the reason is not stored on the company');
+});
+test('a score off the 5-point grid fails validation', () => {
+  const { errors } = save('hark', { 'axes.autonomy.score': '56', _scoreReason: 'Test.' });
+  assert.ok(errors.length > 0);
+});
+test('clearing a citation does not vouch for a new figure', () => {
+  // Clearing the valuation's own source must not count as a new source.
+  const { company, notes } = save('pally', {
+    'lastRound.postMoneyUsd': '35000000',
+    'lastRound.postMoneySource.url': '', 'lastRound.postMoneySource.publisher': '', 'lastRound.postMoneySource.date': '',
+  });
+  assert.equal(company.lastRound.postMoneyConfidence, 'manual');
+  assert.ok(company.locked.includes('lastRound.postMoneyUsd'));
+  assert.match(notes.join('\n'), /marked manual/);
+});

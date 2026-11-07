@@ -64,18 +64,23 @@ anchored to its market: 0 is the least a company must do to be on the map and
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100);
 the agents map's distribution and World Models' generality gained their middle
-steps on October 7, 2026. Map 01 has two
+steps on October 7, 2026. On November 7, 2026 the agents map's default view
+became autonomy against distribution, World Models' interactivity began counting
+robot control, and AI Scientists' autonomy stopped requiring a physical lab. Map 01 has two
 groups, personal assistants and work and productivity. Ownership is a separate
 filter. Search matches company names, short names, brands, aliases and capability
 descriptions; category counts reflect the active search and ownership selection.
 
-Choose either vertical axis the market defines (context breadth or distribution for
-map 01), and valuation, total funding, or equal size for the marks. Bubble **size**
-follows the selected figure on a **log scale**, gently bent so each tenfold step
-adds a little more than the one before ($100M → $1B is a bigger jump than
-$10M → $100M), while a $10B company still reads a step or two larger than a $1B
-one rather than dwarfing it, and big bubbles no longer push their neighbours'
-labels away (`LOG_BEND` in `templates/map-model.mjs`; 1 would mean equal steps). The
+Choose either vertical axis the market defines (distribution, the default, or
+context breadth for map 01), and valuation or total funding for the bubble size. Bubble **size**
+follows the selected figure on a **compressed power scale**: a bubble's width grows
+with the fourth root of the figure above a $10M floor, so its area grows roughly
+with the square root. Each tenfold step makes a bubble about 2.5–3 times larger in
+area (more at the top): a $10B company reads about three times the size of a $1B one,
+clearly larger, where a log scale made it barely bigger and a linear one ten times
+bigger (`SIZE_POWER` in `templates/map-model.mjs`; 1 would be linear width, and
+lower values compress further). The largest figure draws at a 22px radius on a
+desktop chart and the range shrinks on narrow screens. The
 scale is fixed for the whole dataset. Figures of $10M or less are drawn at the
 minimum size, never smaller than the hollow mark for an unknown figure, and the
 size legend shows one reference circle per tenfold step. Platform products use
@@ -120,7 +125,7 @@ with approximate text widths, that every figure shows beside its name from a
 1,280px window up. In the browser a figure can still give way in the tightest
 spots, where showing it would take a leader line. On the
 phones at most two names per view can give way (three on the very narrowest
-charts, about 333px wide); their marks keep the
+charts, about 333px wide, or one in eight on a map of thirty); their marks keep the
 tooltip, accessible name and profile, and the note under the chart says how many
 were hidden. On phones, leaders never cross, and a label without a leader always
 sits nearest its own mark. On phones labels are name-only and the chart options
@@ -313,7 +318,10 @@ deal date.
 **Scores.** Every score is set in steps of 5 against the rubric anchors shown on the
 map (0, 25, 50, 75, 100), with its reasoning shown under it. Scores are never moved
 to tidy the chart: companies with identical scores are drawn side by side around
-their shared point, and crowded labels are the label placer's problem. Every change
+their shared point, and crowded labels are the label placer's problem. A score
+between two anchors says which anchor the company meets and what lifts it above, or
+holds it below, the next. Only what has shipped is scored, including invite-only
+betas and research previews; announced features are mentioned but not scored. Every change
 to a published score is logged in `market.scoreLog` with its reason (rule 18), and
 the map shows the log under Methodology.
 
@@ -358,9 +366,11 @@ Out of scope: coding agents, enterprise and vertical copilots, companionship AI,
 
 ### Judged and excluded
 
-Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers and Microsoft Copilot Autopilot, the enterprise agent (scope), Fambot (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion (on behalf of an individual: it now sells AI employees to businesses), and Dia (takes actions).
+Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion and Szn (on behalf of an individual: Motion now sells AI employees to businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), and Ollie (still operating: it shut down on November 6, 2026).
 
 Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman (formerly Grammarly) that drafts, sorts, schedules and updates across work apps, each action on your approval; **Microsoft Copilot**, the consumer assistant that books and buys through partner sites with your confirmation; and **Genspark**, a general agent that makes calls, handles email and produces documents. **Comet (Perplexity)** was judged *in* and added earlier: it acts across every authenticated site. Cora and Motion were on the map and moved to the judged list. **Manus** qualified on the criteria but is Singapore-based, so it falls to the US-only scope rule. **Muse** was already on the map.
+
+Added in November 2026: **Simular**, whose agent Sai works a computer (its own in the cloud, or your Mac or PC) through browsers, apps, files and terminals; **Yutori**, web agents that browse, fill in forms and run recurring tasks, with Scouts that watch the web and report back; **Pine**, which phones companies, waits on hold and negotiates bills within limits you set; and **Underdog**, a private assistant that runs on your own computer and books, cancels and buys, asking first on sensitive tasks. Underdog had been on the judged list and moved onto the map. The map has 30 entries.
 
 ## Scope of map 02
 
@@ -371,24 +381,27 @@ model that generates an environment or predicts how one evolves), the model
 prompt), and *the model is the product*: offered to users, developers or customers
 rather than used only in-house.
 
-Axes: **interactivity** (renders on request → responds live to actions),
+Axes: **interactivity** (renders ahead of time → responds live to actions, whether
+from a player or a robot controller),
 **generality** (one game or scene → any world from a prompt) and, as the alternative
 vertical axis, **access** (lab demo → open weights). Focus groups: interactive worlds
 and physical AI.
 
-17 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
-Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI (China); and
-big-platform models from Google (Genie 3), NVIDIA (Cosmos), Microsoft (Muse), Meta
-(V-JEPA 2), Tencent (HY-World), Alibaba (Happy Oyster) and Kunlun Tech's Skywork AI
-(Matrix-Game).
+20 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
+Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI and PixVerse
+(China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
+(Muse), Meta (V-JEPA 2), Tencent (HY-World, now with the open Hy-Nomas release),
+Alibaba (Happy Oyster, and ABot-World from its Amap unit), Ant Group (LingBot-World)
+and Kunlun Tech's Skywork AI (Matrix-Game).
 
 Out of scope: video generators without camera or action control, robot and
 self-driving companies whose world models stay in-house, robot policy models, and 3D
 asset generators or game engines without a learned world model. Judged and excluded:
 Sora and Luma AI (responds to actions), Physical Intelligence (builds a world model),
-and Rhoda AI, Tesla, AMI Labs, Wayve and Veeda AI (the model is the product: AMI Labs
-and Veeda AI have not released a model yet; Rhoda AI's, Tesla's and Wayve's world
-models serve their own robots and driving software).
+Reactor (builds a world model), and Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI and
+Third Dimension (the model is the product: AMI Labs and Veeda AI have not released a
+model yet; Rhoda AI's, Tesla's and Wayve's world models serve their own robots and
+driving software).
 
 ## Scope of map 03: Agentic Commerce
 
@@ -402,11 +415,14 @@ with no person in the loop), **reach** (one merchant → any merchant on any pay
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-25 entries, 19 of them US-based. The edition also covers Shopify (Canada), Alipay
-(China), Razorpay (India), Adyen (Netherlands), SolvaPay (Sweden) and Nevermined
-(Switzerland). Judged and excluded: Basis Theory, Lithic, Marqeta, Highnote,
+30 entries, 23 of them US-based. The edition also covers Shopify (Canada), Alipay
+(China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden)
+and Nevermined (Switzerland). Added in November 2026: MoonPay Agents, Amazon's
+AgentCore Payments, American Express ACE, Cloudflare Pay Per Use, Antom Agentic
+Payments and t54 Labs. Judged and excluded: Basis Theory, Lithic, Marqeta, Highnote,
 Forter, Checkout.com and Paymove (built for agents), Payman (offered to others),
-ShopAgentic, Azoma and Klarna (lets agents pay or buy).
+ShopAgentic, Azoma, Klarna and Channel3 (lets agents pay or buy: Channel3's
+checkout is still coming soon).
 
 ## Scope of map 04: Robot Training Data
 
@@ -420,8 +436,11 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-13 entries, 9 US-based; the edition also covers Config (South Korea), microagi
-(Germany), Ropedia (Singapore) and Lightwheel (China). Judged and excluded: Sunday
+21 entries, 13 US-based; the edition also covers Config (South Korea), microagi
+(Germany), Ropedia (Singapore), Lightwheel, GenRobot AI and AgiBot World (China),
+Toloka (Netherlands) and Appen (Australia). Added in November 2026: GenRobot AI,
+Hub, Cortex AI, Maxinsights, and the physical-AI data lines of Toloka, Appen,
+iMerit and AgiBot. Judged and excluded: Sunday
 Robotics, Tacta Systems, Proception, Avatar Robotics and Genesis AI (the data is
 the product), and Encord (produces training data).
 
@@ -437,9 +456,10 @@ Axes: **always-on capture** (press to record → always-on audio and camera),
 (announced → mainstream retail in many countries). Focus groups: pendants, bands
 and rings, and AI glasses.
 
-13 entries, 9 US-based; the edition also covers Even Realities, Rokid, Xiaomi and
-Alibaba (China). Judged and excluded: the OpenAI and Hark devices, Limitless
-Pendant, Humane Ai Pin and Samsung's Android XR glasses (on sale or open for
+15 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
+Xiaomi, Alibaba and Baidu (China) and Brilliant Labs (Singapore). Added in November
+2026: Brilliant Labs, Halliday and Baidu's Xiaodu AI Glasses. Judged and excluded: the OpenAI and Hark devices, Limitless
+Pendant, Humane Ai Pin, Samsung's Android XR glasses and Nirva (on sale or open for
 preorder), Rabbit r1 (worn on the body), Mentra (for a person's own use), XREAL and
 Legato (the AI is the point).
 
@@ -451,19 +471,23 @@ computational or physical), is *aimed at discovery*, and is a company or product
 line rather than a one-off paper.
 
 Axes: **research autonomy** (helps with one step → runs open-ended research
-programmes on its own), **scientific range** (one assay → any science) and
+programmes on its own, in software or in a lab), **scientific range** (one assay → any science) and
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
-14 entries, 11 US-based; the edition also covers Chemify (UK), Drylab (Singapore)
-and Sakana AI (Japan). Judged and excluded: CuspAI, Harmonic and Tetsuwan
-Scientific (runs research steps itself), FutureHouse (a company: a non-profit lab
+22 entries, 13 US-based; the edition also covers Chemify and Orbital Industries
+(UK), Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
+and Owkin (France) and XtalPi (China). Added in November 2026: Atinary, Chemix,
+Orbital Industries, Altrove, Owkin, XtalPi, Google's Computational Discovery, Iktos
+and Synfini. Judged and excluded: CuspAI, Harmonic and Tetsuwan
+Scientific (runs research steps itself), Google's AI co-scientist (runs research
+steps itself: it proposes hypotheses but runs no experiments), FutureHouse (a company: a non-profit lab
 whose AI scientist work moved to Edison Scientific), Elicit and NeoCognition (aimed
 at discovery).
 
 ## Known gaps
 
-As of the November 6, 2026 refresh.
+As of the November 7, 2026 audit pass.
 
 - **Figures entered by hand.** Ten valuations across four maps have no public source
   (five on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -479,12 +503,21 @@ As of the November 6, 2026 refresh.
   seed may be a non-dilutive grant. Both are left as entered.
 - **Genspark** was last verified on October 6, 2026: its site refused connections
   during the November refresh.
-- **AI Scientists autonomy** still sits in two clusters, near 50 (computational
-  research cycles) and near 75 (physical lab loops). That reflects the rubric's
-  anchors and where the companies are, not a scoring artefact.
+- **Nekuda's wallet** could not be confirmed on November 7, 2026: its site now
+  leads with WebMCP tools for merchants and its agent-wallet page opens the
+  homepage. The wallet is what qualifies it for Agentic Commerce.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
-  Xiaomi's and Alibaba's glasses joined AI Wearables then. The other maps list what
-  earlier editions found, so they may miss non-US players.
+  Xiaomi's and Alibaba's glasses joined AI Wearables then. The November candidate
+  review added companies from China, Singapore, France, Switzerland, the UK, the
+  Netherlands and Australia to the other worldwide maps; they may still miss
+  non-US players.
+- **Totals that show one round.** For PixVerse, GenRobot AI, Atinary, Chemix,
+  Orbital Industries and Iktos, earlier rounds are not itemised, so total funding is
+  marked estimated and shows what is public. Owkin's total is left blank: trackers
+  put it at about $300M to $325M, which no primary source confirms.
+- **Details not public.** Pine's $25M Series A has no public date or investors;
+  Hub's total is the more than $20M the company states on its Y Combinator page;
+  Underdog's headquarters city is not stated.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.

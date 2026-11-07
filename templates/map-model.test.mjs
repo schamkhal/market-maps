@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, LOG_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies } from './map-model.mjs';
+import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
 const dataset = JSON.parse(fs.readFileSync(new URL('../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
@@ -27,13 +27,16 @@ test('money rounds to one decimal place and never pads with zeros', () => {
   assert.equal(money(1.23e9), '$1.2B');
   assert.equal(money(null), 'Unknown');
 });
-test('bubble size follows orders of magnitude, each tenfold step a little bigger than the last', () => {
+test('bubble area grows about 2.5–3× per tenfold step, so leaders read clearly larger', () => {
   const r = v => bubbleRadius({ valuation: v }, 'valuation', 1e10);
   assert.equal(r(1e10), MAX_RADIUS);
-  assert.equal(r(LOG_FLOOR), MIN_RADIUS);
-  const steps = [r(1e8) - r(1e7), r(1e9) - r(1e8), r(1e10) - r(1e9)];
-  assert.ok(steps[0] > 0 && steps[1] > steps[0] && steps[2] > steps[1], `steps grow: ${steps.map(s => s.toFixed(2))}`);
+  assert.equal(r(SIZE_FLOOR), MIN_RADIUS);
+  const ratios = [r(1e8) / r(1e7), r(1e9) / r(1e8), r(1e10) / r(1e9)].map(k => k * k);
+  for (const k of ratios) assert.ok(k > 2.3 && k < 3.2, `area ratio per tenfold: ${ratios.map(x => x.toFixed(2))}`);
+  assert.ok(ratios[0] < ratios[1] && ratios[1] < ratios[2], 'each tenfold step a little bigger than the last');
   assert.ok(r(5e9) > r(1e9) && r(5e9) < r(1e10));
+  // Far from linear: a $10B company is not drawn ten times the area of a $1B one.
+  assert.ok((r(1e10) / r(1e9)) ** 2 < 4);
 });
 test('a disclosed figure never draws smaller than an undisclosed mark', () => {
   const tiny = bubbleRadius({ cls: 'independent', valuation: 2e6 }, 'valuation', 6e9);
@@ -69,7 +72,7 @@ test('platform labels use the dataset brand in every bubble-size mode, never par
   const platforms = dataset.companies.filter(c => c.class === 'platform');
   assert.ok(platforms.length > 0);
   for (const c of platforms) {
-    for (const size of ['valuation', 'raised', 'equal']) {
+    for (const size of ['valuation', 'raised']) {
       assert.equal(valueLabel({ cls: 'platform', company: c.company, brand: c.brand, valuation: 1e12, raised: 1e9 }, size), c.brand);
     }
   }
@@ -87,7 +90,7 @@ test('valuation confidence overrides round confidence and retains estimates', ()
 });
 test('platform tooltips show the brand once and never repeat the generic ownership label', () => {
   for (const [brand, cat, category] of [['Google', 'workflow', 'Work & productivity'], ['Meta', 'executive', 'Personal assistants']]) {
-    for (const size of ['valuation', 'raised', 'equal']) {
+    for (const size of ['valuation', 'raised']) {
       assert.deepEqual(tooltipLines({ cls: 'platform', cat, brand }, size), [category, brand]);
     }
   }
@@ -113,7 +116,7 @@ test('hero stats sum latest rounds in the snapshot year, count recent ones, and 
   assert.deepEqual(heroStats(rows, '2026-09-26'), { tracked: 6, year: 2026, raisedThisYear: 15, roundsThisYear: 2, recentRounds: 1, platforms: 1 });
 });
 test('explicit views and all chart options survive a link opened on another device', () => {
-  const state = readState('?view=table&cat=workflow&owner=independent&q=calendar&axis=distribution&size=raised&sort=valuation&company=motion');
+  const state = readState('?view=table&cat=workflow&owner=independent&q=calendar&axis=breadth&size=raised&sort=valuation&company=motion');
   assert.deepEqual(readState('?' + stateQuery(state)), state);
   assert.equal(readState('?' + stateQuery(state)).view, 'table', 'a shared list link stays a list');
   // With no view in the link, every screen, phones included, opens the map.
@@ -121,9 +124,11 @@ test('explicit views and all chart options survive a link opened on another devi
 });
 test('invalid URL settings recover to visible defaults', () => {
   const state = readState('?view=bad&axis=constructor&size=bad&cat=bad&owner=bad&sort=bad');
-  assert.deepEqual([state.view, state.axis, state.size, state.category, state.ownership, state.sort], ['map', 'breadth', 'valuation', 'all', 'all', 'autonomy']);
+  assert.deepEqual([state.view, state.axis, state.size, state.category, state.ownership, state.sort], ['map', 'distribution', 'valuation', 'all', 'all', 'autonomy']);
   // A category retired from the dataset falls back to "all" rather than an empty view.
   assert.equal(readState('?cat=knowledge').category, 'all');
+  // So does the retired equal-size option: old links open on the map's default figure.
+  assert.equal(readState('?size=equal').size, 'valuation');
 });
 test('a market can size bubbles by funding by default, and links only record a change from it', () => {
   configureDefaults({ size: 'raised' });
@@ -170,7 +175,7 @@ test('the dataset keeps verification visits out of news', () => {
 });
 test('axes come from the dataset: labels, defaults and URL state follow market.axes', () => {
   assert.equal(AXES.x, 'autonomy');
-  assert.deepEqual(AXES.y, ['breadth', 'distribution']);
+  assert.deepEqual(AXES.y, ['distribution', 'breadth'], 'map 01 opens on distribution');
   assert.equal(AXIS_NAMES.distribution, 'Distribution', 'a short label wins over the long one');
   configureAxes({
     x: { key: 'speed', label: 'Speed' },
@@ -214,7 +219,7 @@ test('an acquisition price is plain on the chart and a deal in its tooltip', () 
   // A reported figure is plain on the map; a caveat still shows.
   assert.equal(tooltipLines({ ...company, valBasis: undefined, valConf: 'estimated' })[1], '$8.2B · Estimate');
   assert.equal(tooltipLines({ ...company, valBasis: undefined, valConf: 'rumored' })[1], '$8.2B · Rumored');
-  // Funding and equal-size labels are not about the deal.
+  // Funding labels are not about the deal.
   assert.equal(valueLabel({ ...company, raised: 1.25e9 }, 'raised'), '$1.3B');
   assert.equal(valueLabel({ ...company, valBasis: undefined }), '$8.2B');
 });
@@ -257,13 +262,33 @@ test('companies with identical scores are drawn side by side, never one hidden u
   const [b, a, c] = nodes;
   // The lone mark does not move.
   assert.deepEqual([c.x, c.y], [300, 120]);
-  // The tied pair sits level, either side of the shared point, far enough apart
-  // that the larger mark (plus a pixel) clears the other.
+  // The tied pair sits level, either side of the shared point, just far enough
+  // apart that each mark clears the other by a pixel on each side.
   assert.equal(a.y, 200); assert.equal(b.y, 200);
-  assert.equal(a.x, 90); assert.equal(b.x, 110);
-  assert.ok(Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r);
-  // Three tied marks spread round a circle; every pair clears.
+  assert.equal(a.x, 91.5); assert.equal(b.x, 108.5);
+  assert.equal(Math.hypot(a.x - b.x, a.y - b.y), a.r + b.r + 2);
+  // Three tied marks spread round a circle; every pair clears (positions are
+  // rounded to the hundredth of a pixel).
   const three = [0, 1, 2].map(i => ({ id: 'n' + i, x: 50, y: 50, r: 5 }));
   separateTies(three);
-  for (let i = 0; i < 3; i++) for (let j = i + 1; j < 3; j++) assert.ok(Math.hypot(three[i].x - three[j].x, three[i].y - three[j].y) >= 10);
+  for (let i = 0; i < 3; i++) for (let j = i + 1; j < 3; j++) assert.ok(Math.hypot(three[i].x - three[j].x, three[i].y - three[j].y) >= 12 - .02);
+  // Four marks of mixed sizes: every pair clears, the small ones sit close in.
+  const four = [9, 4, 4, 4].map((r, i) => ({ id: 'm' + i, x: 0, y: 0, r }));
+  separateTies(four);
+  for (let i = 0; i < 4; i++) for (let j = i + 1; j < 4; j++) assert.ok(Math.hypot(four[i].x - four[j].x, four[i].y - four[j].y) >= four[i].r + four[j].r + 2 - .02);
+  assert.ok(Math.hypot(four[0].x, four[0].y) < (9 + 1) / Math.sin(Math.PI / 4) - 1, 'closer than a ring sized for the biggest mark');
+});
+
+test('a tie beside another company\'s mark turns its circle away from it', () => {
+  // The usual circle would set the first tied mark on the neighbour to its left.
+  const nodes = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 90, y: 200, r: 5 }];
+  separateTies(nodes);
+  const [a, b, n] = nodes;
+  assert.deepEqual([n.x, n.y], [90, 200], 'the neighbour does not move');
+  for (const mark of [a, b]) assert.ok(Math.hypot(mark.x - n.x, mark.y - n.y) >= mark.r + n.r, `${mark.id} clears the neighbour`);
+  assert.ok(Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + 2 - .02);
+  // A tie with room around it keeps the usual level pair.
+  const open = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 160, y: 200, r: 5 }];
+  separateTies(open);
+  assert.deepEqual([open[0].y, open[1].y], [200, 200]);
 });

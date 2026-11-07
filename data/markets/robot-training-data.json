@@ -14,9 +14,11 @@
       "China",
       "South Korea",
       "Germany",
-      "Singapore"
+      "Singapore",
+      "Australia",
+      "Netherlands"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Config (South Korea), microagi (Germany), Ropedia (Singapore) and Lightwheel (China). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), Lightwheel, GenRobot and AgiBot (China), microagi (Germany), Toloka (Netherlands), Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
     "inclusion": [
       "Produces training data for robots: robot runs, recorded human work, or simulation",
       "The data is the product: sold, licensed or released to others, not only used to train its own robots",
@@ -75,7 +77,7 @@
         "short": "Breadth",
         "low": "One robot, one task",
         "high": "Any body, any setting",
-        "rubric": "0 = one robot, one task, one setting; 25 = one task family or robot type in one kind of setting, such as tabletop arms in a lab; 50 = many tasks in one kind of setting, such as factories or homes; 75 = many tasks across several kinds of settings, or several embodiments from hands to whole body; 100 = whole-body and manipulation data across homes, workplaces and outdoors, in many countries and for many embodiments"
+        "rubric": "0 = one robot, one task, one setting; 25 = one task family or robot type in one kind of setting, such as tabletop arms in a lab; 50 = many tasks in one kind of setting, such as factories or homes; 75 = many tasks across several (three or more) kinds of settings, such as homes, factories and shops, or several embodiments from hands to whole body; 100 = whole-body and manipulation data across homes, workplaces and outdoors, in many countries and for many embodiments"
       },
       "yAlt": {
         "key": "openness",
@@ -107,7 +109,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -232,6 +234,131 @@
             "why": "Many tasks in one kind of setting, homes, is the 50 anchor; 71 countries adds geography but not settings, so it should not sit above DoorDash."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "mecka",
+            "axis": "grounding",
+            "from": 70,
+            "to": 75,
+            "why": "Measured hand and body motion from sensors or gloves: the 75 anchor."
+          },
+          {
+            "id": "microagi",
+            "axis": "grounding",
+            "from": 70,
+            "to": 75,
+            "why": "Measured hand and body motion from sensors or gloves: the 75 anchor."
+          },
+          {
+            "id": "micro1-robotics",
+            "axis": "grounding",
+            "from": 45,
+            "to": 50,
+            "why": "Video without measured actions is the 50 anchor."
+          },
+          {
+            "id": "doordash-tasks",
+            "axis": "grounding",
+            "from": 45,
+            "to": 50,
+            "why": "Video without measured actions is the 50 anchor."
+          },
+          {
+            "id": "nvidia-gr00t-dreams",
+            "axis": "grounding",
+            "from": 20,
+            "to": 25,
+            "why": "Real robot data expanded synthetically is the 25 anchor word for word."
+          },
+          {
+            "id": "mecka",
+            "axis": "breadth",
+            "from": 70,
+            "to": 75,
+            "why": "Mecka covers hands to whole body: the 75 anchor."
+          },
+          {
+            "id": "scale-physical-ai",
+            "axis": "breadth",
+            "from": 70,
+            "to": 75,
+            "why": "Scale covers three kinds of settings: the 75 anchor."
+          },
+          {
+            "id": "build-ai",
+            "axis": "breadth",
+            "from": 40,
+            "to": 50,
+            "why": "Many factory tasks in one setting: the 50 anchor."
+          },
+          {
+            "id": "microagi",
+            "axis": "breadth",
+            "from": 45,
+            "to": 60,
+            "why": "Two kinds of settings sits between one (50) and three or more (75), the revised definition of \"several\"."
+          },
+          {
+            "id": "xdof",
+            "axis": "breadth",
+            "from": 50,
+            "to": 60,
+            "why": "Two kinds of settings sits between one (50) and three or more (75), the revised definition of \"several\"."
+          },
+          {
+            "id": "ropedia",
+            "axis": "breadth",
+            "from": 55,
+            "to": 60,
+            "why": "Two kinds of settings sits between one (50) and three or more (75), the revised definition of \"several\"."
+          },
+          {
+            "id": "human-archive",
+            "axis": "breadth",
+            "from": 55,
+            "to": 60,
+            "why": "Two kinds of settings sits between one (50) and three or more (75), the revised definition of \"several\"."
+          },
+          {
+            "id": "nvidia-gr00t-dreams",
+            "axis": "breadth",
+            "from": 70,
+            "to": 75,
+            "why": "Several embodiments across many tasks: the 75 anchor."
+          },
+          {
+            "id": "build-ai",
+            "axis": "openness",
+            "from": 95,
+            "to": 100,
+            "why": "Build AI's main dataset is under the Apache 2.0 open licence: the 100 anchor."
+          },
+          {
+            "id": "human-archive",
+            "axis": "openness",
+            "from": 40,
+            "to": 50,
+            "why": "Human Archive sells a ready-made catalog that buyers can license directly: the 50 anchor."
+          },
+          {
+            "id": "config",
+            "axis": "openness",
+            "from": 30,
+            "to": 75,
+            "why": "Re-checked: Config released HABIT under CC BY 4.0 in August 2026, which the November 6 refresh missed."
+          },
+          {
+            "id": "ropedia",
+            "axis": "openness",
+            "from": 30,
+            "to": 60,
+            "why": "Re-checked: Xperience-10M is public on Hugging Face but non-commercial and gated by manual approval."
+          }
+        ]
       }
     ]
   },
@@ -273,8 +400,8 @@
           "rationale": "Mostly teleoperation on real robots, including the customer's own deployed robot, with an egocentric tier underneath."
         },
         "breadth": {
-          "score": 50,
-          "rationale": "Bimanual manipulation across many tasks, concentrated in warehouse and household-style settings."
+          "score": 60,
+          "rationale": "Bimanual manipulation across many tasks in warehouse and household-style settings: two kinds of settings, between one (50) and three or more (75)."
         },
         "openness": {
           "score": 75,
@@ -347,7 +474,7 @@
       "region": "South Korea",
       "hq": "Seoul, South Korea",
       "website": "https://config.inc",
-      "description": "Data infrastructure for two-armed robots. Its Loop platform turns real-world demonstrations into deployable, task-specific robot policies, converting human motion data before training; it trains and tests policies with customers and ships its own bimanual model.",
+      "description": "Data infrastructure for two-armed robots. Its Loop platform turns real-world demonstrations into deployable, task-specific robot policies, converting human motion data before training; it trains and tests policies with customers and ships its own bimanual model. In August 2026 it released HABIT, 164 hours of bimanual demonstrations, as an open dataset.",
       "founded": 2025,
       "founders": [
         {
@@ -378,8 +505,8 @@
           "rationale": "Bimanual manipulation, mainly in Korean industrial settings."
         },
         "openness": {
-          "score": 30,
-          "rationale": "Custom data programs and a Robot-as-a-Service cloud, with a catalog offered to customers."
+          "score": 75,
+          "rationale": "HABIT (August 2026), 10,563 episodes and 164 hours across 60 tasks, is public on Hugging Face under CC BY 4.0, alongside custom data programs: a large public dataset with paid programs, the 75 anchor, as for XDOF."
         }
       },
       "lastRound": {
@@ -445,10 +572,22 @@
           "url": "https://config.inc",
           "publisher": "Config",
           "date": "2026-11-06"
+        },
+        {
+          "title": "HABIT paper: 10,563 episodes, 164 hours, 60 tasks",
+          "url": "https://arxiv.org/pdf/2606.31682",
+          "publisher": "arXiv",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "HABIT dataset on Hugging Face, CC BY 4.0",
+          "url": "https://huggingface.co/datasets/configint/HABIT",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "prismax",
@@ -561,12 +700,12 @@
       "traction": "Company-reported run rate above $100M in June 2026, targeting $300M by year end. 1X Technologies is its one publicly named customer. Offices in New York and Toronto; acquired Docula.",
       "axes": {
         "grounding": {
-          "score": 70,
-          "rationale": "Measured hand and full-body motion from wearable sensors, paired with phone video."
+          "score": 75,
+          "rationale": "Measured hand and full-body motion from body-worn sensors, paired with phone video: human demonstrations with measured motion, the 75 anchor."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "Hands, gait and whole-body motion across household and work settings."
+          "score": 75,
+          "rationale": "Hands, gait and whole-body motion across household and work settings: several embodiments from hands to whole body, the 75 anchor."
         },
         "openness": {
           "score": 15,
@@ -666,12 +805,12 @@
       "traction": "Company-reported annual run rate above $100M in October 2026, six months after launching Shift, its data-collection app; not independently verified. At the July seed, five companies were collecting data through the platform and one was preparing a line deployment.",
       "axes": {
         "grounding": {
-          "score": 70,
-          "rationale": "Video plus sensor-glove recordings of real workers, then fine-tuning on customers' robots."
+          "score": 75,
+          "rationale": "Video plus sensor-glove recordings of real workers’ hands, then fine-tuning on customers’ robots: measured hand motion, the 75 anchor."
         },
         "breadth": {
-          "score": 45,
-          "rationale": "Factory jobs across automotive, logistics and food, plus household tasks."
+          "score": 60,
+          "rationale": "Factory jobs across automotive, logistics and food, plus household tasks: two kinds of settings, between one (50) and three or more (75)."
         },
         "openness": {
           "score": 20,
@@ -751,7 +890,7 @@
       "region": "Singapore",
       "hq": "Singapore",
       "website": "https://ropedia.com",
-      "description": "Makes HOMIE, a crown-like head-mounted rig with four cameras that records first-person video, audio, depth, hand tracking, gaze, body motion and camera pose at once, and uses it to collect human interaction data for robot training across Southeast Asia and North America.",
+      "description": "Makes HOMIE, a crown-like head-mounted rig with four cameras that records first-person video, audio, depth, hand tracking, gaze, body motion and camera pose at once, and uses it to collect human interaction data for robot training across Southeast Asia and North America. Its Xperience-10M dataset, 10,000 hours of first-person data, is on Hugging Face for non-commercial research.",
       "founded": null,
       "founders": [],
       "parent": null,
@@ -762,12 +901,12 @@
           "rationale": "Multi-sensor first-person capture with hand tracking and body motion, though no gloves or robot actions."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Everyday tasks in homes and workplaces across Southeast Asia and North America."
+          "score": 60,
+          "rationale": "Everyday tasks in homes and workplaces across Southeast Asia and North America: two kinds of settings, between one (50) and three or more (75)."
         },
         "openness": {
-          "score": 30,
-          "rationale": "Custom collection for labs, with research kits for academics."
+          "score": 60,
+          "rationale": "Xperience-10M, 10,000 hours of first-person data, is on Hugging Face for non-commercial use only, with access approved by hand and possibly an agreement: more than a licensable catalog (50), but gated, so short of a public dataset (75)."
         }
       },
       "lastRound": {
@@ -815,10 +954,16 @@
           "url": "https://ropedia.com",
           "publisher": "Ropedia",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Xperience-10M on Hugging Face: 10,000 hours, non-commercial, access approved by hand",
+          "url": "https://huggingface.co/datasets/ropedia-ai/xperience-10m",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "build-ai",
@@ -847,12 +992,12 @@
           "rationale": "First-person video of real work, without measured hand or robot actions."
         },
         "breadth": {
-          "score": 40,
-          "rationale": "Factory-floor tasks, mostly in Southeast Asia."
+          "score": 50,
+          "rationale": "Many factory-floor tasks in one kind of setting, mostly in Southeast Asia: the 50 anchor."
         },
         "openness": {
-          "score": 95,
-          "rationale": "Its main corpus is openly licensed under Apache 2.0, with sign-up to download."
+          "score": 100,
+          "rationale": "Its main corpus is openly licensed under Apache 2.0, which allows commercial use, with sign-up to download: the 100 anchor."
         }
       },
       "lastRound": {
@@ -928,12 +1073,12 @@
           "rationale": "Headset video with depth and other sensors from real work; measured hand data is still being added."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Homes and workplaces across India, expanding to other regions."
+          "score": 60,
+          "rationale": "Homes and workplaces across India, expanding to other regions: two kinds of settings, between one (50) and three or more (75)."
         },
         "openness": {
-          "score": 40,
-          "rationale": "An off-the-shelf catalog alongside custom collection."
+          "score": 50,
+          "rationale": "An off-the-shelf catalog that buyers license directly, alongside custom collection: the 50 anchor."
         }
       },
       "lastRound": {
@@ -1102,8 +1247,8 @@
           "rationale": "Teleoperated and demonstrated runs on real robots, including production arms, with multimodal capture."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "Data factories, homes and commercial deployments, with experience from driving data."
+          "score": 75,
+          "rationale": "Data factories, homes and commercial deployments: many tasks across three kinds of settings, the 75 anchor."
         },
         "openness": {
           "score": 25,
@@ -1167,8 +1312,8 @@
       "traction": "About 4,000 remote videographers in 71 countries; its contributors submit more than 160,000 hours of video a month, the largest publicly reported collection volume.",
       "axes": {
         "grounding": {
-          "score": 45,
-          "rationale": "Video of people doing household tasks, without measured actions."
+          "score": 50,
+          "rationale": "Video of people doing household tasks, without measured actions: the 50 anchor."
         },
         "breadth": {
           "score": 60,
@@ -1236,8 +1381,8 @@
       "traction": "Launched March 19, 2026, drawing on DoorDash's US courier network; a Waymo pilot pays couriers to close robotaxi doors under the same Tasks umbrella.",
       "axes": {
         "grounding": {
-          "score": 45,
-          "rationale": "Hands-visible video of real chores, without measured actions."
+          "score": 50,
+          "rationale": "Hands-visible video of real chores, without measured actions: the 50 anchor."
         },
         "breadth": {
           "score": 60,
@@ -1309,12 +1454,12 @@
       "traction": "NVIDIA says GR00T-Dreams generated the training data for GR00T N1.5 in 36 hours, against about three months of manual collection; Foxlink and Lightwheel were early users.",
       "axes": {
         "grounding": {
-          "score": 20,
-          "rationale": "Synthetic trajectories generated by world models, seeded from real robot data."
+          "score": 25,
+          "rationale": "Synthetic trajectories generated by Cosmos world models from a small amount of real robot data: real recordings expanded synthetically, the 25 anchor word for word."
         },
         "breadth": {
-          "score": 70,
-          "rationale": "Humanoids and arms across many tasks and scenes."
+          "score": 75,
+          "rationale": "Humanoids and arms across many tasks and scenes: several embodiments, the 75 anchor."
         },
         "openness": {
           "score": 90,
@@ -1358,6 +1503,611 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-06"
+    },
+    {
+      "id": "genrobot",
+      "name": "GenRobot AI",
+      "company": "GenRobot AI",
+      "aliases": [
+        "GenRobot",
+        "Matrix"
+      ],
+      "class": "independent",
+      "category": "human",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://www.genrobot.ai",
+      "description": "A Beijing data company for embodied AI: it collects recordings of people doing real tasks and runs them through its Matrix platform, which turns raw capture into data for training and evaluating robot models, supplied to more than 30 AI companies.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Says it holds more than one million hours of data and works with more than 30 AI-company partners.",
+      "axes": {
+        "grounding": {
+          "score": 55,
+          "rationale": "Recordings of people at real work, processed for robot training (50); how much of it carries measured hand or body motion is not stated, so it sits just above the 50 anchor, short of 75."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "More than a million hours across many tasks for more than 30 partners; the kinds of settings are not broken out, so the 50 anchor."
+        },
+        "openness": {
+          "score": 25,
+          "rationale": "Supplies data to AI companies under agreements; no public catalog or dataset found: custom programs on contract, the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Series A+",
+        "amountUsd": 100000000,
+        "postMoneyUsd": null,
+        "date": "2026-11-02",
+        "leads": [],
+        "otherInvestors": [
+          "SAIC Motor",
+          "Baidu"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "TechNode reports the round closed in the third quarter; coverage differs on the other investors. A Series A led by Momenta was reported in August 2026 without an amount, so total funding shows this round only and the true total is higher. Valuation not disclosed.",
+        "source": {
+          "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
+          "publisher": "TechNode",
+          "date": "2026-11-02"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 100000000,
+        "totalRaisedConfidence": "estimated",
+        "totalRaisedSource": {
+          "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
+          "publisher": "TechNode",
+          "date": "2026-11-02"
+        }
+      },
+      "news": [
+        {
+          "title": "Robot training data startup GenRobot AI raises $100 million in Series A+ funding",
+          "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
+          "publisher": "TechNode",
+          "date": "2026-11-02"
+        }
+      ],
+      "checks": [
+        {
+          "title": "GenRobot AI Series A+: one million hours, 30+ partners, Matrix platform",
+          "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
+          "publisher": "TechNode",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "hub",
+      "name": "Hub",
+      "company": "Hub",
+      "aliases": [
+        "hub.xyz"
+      ],
+      "class": "independent",
+      "category": "human",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://hub.xyz",
+      "description": "A multimodal data lab for physical AI: a contributor network of hundreds of thousands of people in more than 150 countries records how people and robots move, as egocentric RGB-D video, teleoperation, hand-tracking and tactile data, for frontier AI labs and robotics companies.",
+      "founded": 2024,
+      "founders": [
+        {
+          "name": "Armin Kiani",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Tim Sprecher",
+          "role": "Co-founder & COO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Says it works with frontier AI labs, Fortune 500 companies and top robotics companies, on multiple seven- to eight-figure contracts; a team of about 60.",
+      "axes": {
+        "grounding": {
+          "score": 75,
+          "rationale": "Egocentric RGB-D video with hand tracking and tactile data: measured human motion, the 75 anchor. Teleoperation is part of the mix but not shown to be the bulk, so not higher."
+        },
+        "breadth": {
+          "score": 60,
+          "rationale": "Everyday tasks recorded by contributors in more than 150 countries (50), lifted by that spread; the kinds of settings are not broken out, so short of 75."
+        },
+        "openness": {
+          "score": 20,
+          "rationale": "Collected under contract for labs and robotics companies, with no public samples or catalog found: just below the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Y Combinator (P26)",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [
+          "Y Combinator"
+        ],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Rounds, dates and investors beyond Y Combinator are not public; the company states more than $20M raised in total. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.ycombinator.com/companies/hub/jobs",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 20000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.ycombinator.com/companies/hub/jobs",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
+        }
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Hub on Y Combinator: $20M+ raised, contributor network, founders",
+          "url": "https://www.ycombinator.com/companies/hub/jobs",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Launch YC: real-world training data for frontier AI labs and robotics",
+          "url": "https://www.ycombinator.com/launches/Qoe-hub-real-world-training-data-for-frontier-ai-labs-and-robotics",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "cortex-ai",
+      "name": "Cortex AI",
+      "company": "Cortex AI",
+      "aliases": [
+        "Cortex",
+        "cortexrobot.ai"
+      ],
+      "class": "independent",
+      "category": "robot",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://cortexrobot.ai",
+      "description": "Robot and human data from real workplaces: trajectories from manipulators and humanoids running in live industrial sites, plus egocentric video of people at work with hand and body pose, depth and subtask labels, sold to robotics labs and foundation-model teams. Its marketplace pays workplaces to host capture and teleoperation sessions.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Lucas Ngoo",
+          "role": "Founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": null,
+      "axes": {
+        "grounding": {
+          "score": 85,
+          "rationale": "Trajectories from manipulators and humanoids doing real work at industrial sites (100) alongside egocentric video with hand and body pose (75): between the two anchors."
+        },
+        "breadth": {
+          "score": 60,
+          "rationale": "Many tasks in industrial workplaces (50), lifted by data from people, manipulators and humanoids; one kind of setting keeps it below 75."
+        },
+        "openness": {
+          "score": 25,
+          "rationale": "Datasets made for labs and foundation-model teams on contract: the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [
+          "Y Combinator"
+        ],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Trackers report about $6M raised in late 2025 from Y Combinator, 500 Global and others; no primary source gives the amount. Valuation not disclosed.",
+        "source": {
+          "url": "https://tremendous.blog/2025/12/24/meet-my-latest-investment-cortex-ai",
+          "publisher": "Tremendous (investor blog)",
+          "date": "2025-12-24"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Meet my latest investment: Cortex AI",
+          "url": "https://tremendous.blog/2025/12/24/meet-my-latest-investment-cortex-ai",
+          "publisher": "Tremendous (investor blog)",
+          "date": "2025-12-24"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Cortex AI on Y Combinator: egocentric and robot datasets",
+          "url": "https://ycombinator.com/companies/cortex-ai",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "maxinsights",
+      "name": "Maxinsights",
+      "company": "Maxinsights",
+      "aliases": [
+        "MaxLoop",
+        "MaxGlove"
+      ],
+      "class": "independent",
+      "category": "human",
+      "region": "US",
+      "hq": "Santa Clara, California",
+      "website": "https://www.maxinsights.ai",
+      "description": "Training data for physical AI from people filmed at real work: it pays more than 5,000 people to record everyday jobs, captures touch and force with MaxGlove, a sensor glove, and checks and labels the data in MaxLoop, its AI annotation platform.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Genesis AI and Dyna Robotics are named customers.",
+      "axes": {
+        "grounding": {
+          "score": 60,
+          "rationale": "Video of people at real work (50), lifted by MaxGlove’s touch and force readings; how much of the corpus carries measured hand motion is not stated, so short of 75."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "Everyday jobs filmed by more than 5,000 people; the kinds of settings are not broken out: the 50 anchor."
+        },
+        "openness": {
+          "score": 20,
+          "rationale": "Programs for named customers such as Genesis AI and Dyna Robotics, with no public catalog or samples found: just below the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 30000000,
+        "postMoneyUsd": null,
+        "date": "2026-10-22",
+        "leads": [
+          "Peak XV"
+        ],
+        "otherInvestors": [
+          "Tola Capital",
+          "South Park Commons",
+          "INCE Capital",
+          "Alumni Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced alongside the launch of MaxLoop and MaxGlove. Valuation not disclosed.",
+        "source": {
+          "url": "https://roboticsandautomationnews.com/2026/10/28/maxinsights-raises-30-million-to-build-training-data-platform-for-physical-ai/106432/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-10-28"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 30000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://roboticsandautomationnews.com/2026/10/28/maxinsights-raises-30-million-to-build-training-data-platform-for-physical-ai/106432/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-10-28"
+        }
+      },
+      "news": [
+        {
+          "title": "Maxinsights raises $30 million to build training data platform for physical AI",
+          "url": "https://roboticsandautomationnews.com/2026/10/28/maxinsights-raises-30-million-to-build-training-data-platform-for-physical-ai/106432/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-10-28"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Maxinsights seed: Peak XV lead, MaxLoop and MaxGlove, named customers",
+          "url": "https://roboticsandautomationnews.com/2026/10/28/maxinsights-raises-30-million-to-build-training-data-platform-for-physical-ai/106432/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "toloka-physical-ai",
+      "name": "Toloka Physical AI",
+      "shortName": "Toloka",
+      "company": "Toloka",
+      "aliases": [
+        "Toloka Robotics",
+        "HomER"
+      ],
+      "class": "platform",
+      "category": "human",
+      "brand": "Toloka",
+      "region": "Netherlands",
+      "hq": "Amsterdam, Netherlands",
+      "website": "https://toloka.ai/robotics",
+      "description": "The robotics line of Toloka, a human-data company for AI: an egocentric household-activity video set of more than 25,000 hours, a VR teleoperation set of more than 500 hours on single-arm and two-arm robots, custom collection with a client’s own robots or operators, and HomER, an open egocentric dataset covering 17 household task categories.",
+      "founded": null,
+      "founders": [],
+      "parent": "Toloka — private, a human-data company for AI. Physical AI is one product line, so the company’s valuation is not a standalone figure for it.",
+      "traction": "Says catalog datasets can be delivered within 48 hours; contributes to the PhAIL robot leaderboard.",
+      "axes": {
+        "grounding": {
+          "score": 55,
+          "rationale": "Mostly egocentric video of people (50), lifted by more than 500 hours of VR teleoperation on real robots; its own technical notes still list teleoperation and handheld-gripper capture as in development."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "Household tasks in homes: many tasks in one kind of setting, the 50 anchor."
+        },
+        "openness": {
+          "score": 60,
+          "rationale": "Off-the-shelf datasets buyers license directly (50), lifted by the open HomER set; HomER is small next to the catalog, so it is not the 75 anchor’s large public dataset."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": null
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Toloka robotics: datasets, teleoperation, custom collection and HomER",
+          "url": "https://toloka.ai/robotics",
+          "publisher": "Toloka",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "appen-physical-ai",
+      "name": "Appen Physical AI",
+      "shortName": "Appen",
+      "company": "Appen",
+      "aliases": [
+        "Appen Robotics"
+      ],
+      "class": "platform",
+      "category": "human",
+      "brand": "Appen",
+      "region": "Australia",
+      "hq": "Sydney, Australia",
+      "website": "https://appen.com/physical-ai",
+      "description": "Appen’s physical-AI data service: first- and third-person capture of people doing tasks, with wrist pose and gripper state recorded, plus annotation, collected to each robotics customer’s specification; its case studies include data for a robotics lab.",
+      "founded": null,
+      "founders": [],
+      "parent": "Appen — public (ASX: APX). Physical AI is one of its service lines; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": null,
+      "axes": {
+        "grounding": {
+          "score": 60,
+          "rationale": "Egocentric and third-person video (50), lifted by recorded wrist pose and gripper state; measured motion is not shown across the whole corpus, so short of 75."
+        },
+        "breadth": {
+          "score": 40,
+          "rationale": "Collected to each customer’s specification; no standing corpus across settings is described, so between one task family (25) and many tasks in one setting (50)."
+        },
+        "openness": {
+          "score": 25,
+          "rationale": "Custom collection programs on contract: the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": null
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Appen physical AI: egocentric and allocentric capture, wrist pose and gripper state",
+          "url": "https://appen.com/physical-ai",
+          "publisher": "Appen",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "imerit-physical-ai",
+      "name": "iMerit Physical AI",
+      "shortName": "iMerit",
+      "company": "EXL",
+      "aliases": [
+        "iMerit",
+        "Ango Hub"
+      ],
+      "class": "platform",
+      "category": "human",
+      "brand": "iMerit",
+      "region": "US",
+      "hq": "San Jose, California",
+      "website": "https://imerit.net",
+      "description": "iMerit’s robotics data programs: managed workforces that collect egocentric video of people doing tasks, teleoperation datasets for dexterous manipulation and sensor data from mobile robots, annotated in its Ango Hub platform. One case study reports 200 hours of household-task footage across nine task categories.",
+      "founded": null,
+      "founders": [],
+      "parent": "EXL (ExlService Holdings) — public (Nasdaq: EXLS), which completed its acquisition of iMerit on August 3, 2026. Physical AI is one iMerit service line, so the parent’s market capitalization is not a standalone product valuation.",
+      "traction": null,
+      "axes": {
+        "grounding": {
+          "score": 65,
+          "rationale": "Egocentric video of people (50) and teleoperation datasets for dexterous manipulation (100); the programs shown are mostly video, so between them, below the 75 anchor."
+        },
+        "breadth": {
+          "score": 50,
+          "rationale": "Household tasks, dexterous manipulation and mobile robots, each program in one kind of setting: the 50 anchor."
+        },
+        "openness": {
+          "score": 25,
+          "rationale": "Custom collection programs on contract: the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company (EXL)",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-08-03",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.exlservice.com/about/newsroom/exl-completes-acquisition-of-imerit-accelerating-enterprise-ai-leadership",
+          "publisher": "EXL",
+          "date": "2026-08-03"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "EXL completes acquisition of iMerit, accelerating enterprise AI leadership",
+          "url": "https://www.exlservice.com/about/newsroom/exl-completes-acquisition-of-imerit-accelerating-enterprise-ai-leadership",
+          "publisher": "EXL",
+          "date": "2026-08-03"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Scaling egocentric video data collection for embodied AI",
+          "url": "https://imerit.net/resources/blog/scaling-egocentric-video-data-collection-for-the-future-of-embodied-ai/",
+          "publisher": "iMerit",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "EXL acquires physical AI model developer iMerit",
+          "url": "https://www.therobotreport.com/exl-acquires-physical-ai-model-developer-imerit/",
+          "publisher": "The Robot Report",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "agibot-world",
+      "name": "AgiBot World (AgiBot)",
+      "shortName": "AgiBot World",
+      "company": "AgiBot",
+      "aliases": [
+        "AGIBOT WORLD 2026",
+        "AgiBotWorld2026",
+        "智元"
+      ],
+      "class": "platform",
+      "category": "robot",
+      "brand": "AgiBot",
+      "region": "China",
+      "hq": "Shanghai, China",
+      "website": "https://agibot-world.com",
+      "description": "A public dataset from robot maker AgiBot, released in five themed phases: real-world robot data from commercial spaces, homes and industrial sites, including expert demonstrations, autonomous policy rollouts that succeeded and failed, and human corrections, with matching simulation data. Licensed CC BY-NC-SA 4.0: free for research, not for commercial use.",
+      "founded": null,
+      "founders": [],
+      "parent": "AgiBot — private robot maker. AgiBot World is the data it releases to others; the company’s valuation is not a standalone figure for it.",
+      "traction": "Theme 2 (rich interaction) was released on June 3, 2026, and Theme 3 (reinforcement learning, 11,430 trajectories across 14 industrial and household tasks) on September 1, 2026.",
+      "axes": {
+        "grounding": {
+          "score": 90,
+          "rationale": "Teleoperated and autonomous runs on real AgiBot robots, with failed rollouts and human corrections annotated (100); synchronized force data is not confirmed for every phase, so just below that anchor."
+        },
+        "breadth": {
+          "score": 75,
+          "rationale": "Commercial spaces, homes and industrial sites: many tasks across three kinds of settings, the 75 anchor."
+        },
+        "openness": {
+          "score": 75,
+          "rationale": "A large public dataset on Hugging Face, licensed only for non-commercial use: the 75 anchor, short of the 100 anchor’s commercial license."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-09-01",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://agibot.com/article/231/detail/95.html",
+          "publisher": "AgiBot",
+          "date": "2026-09-01"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "AGIBOT Releases AGIBOT WORLD 2026 Theme 3 for Real-World Robot Reinforcement Learning",
+          "url": "https://agibot.com/article/231/detail/95.html",
+          "publisher": "AgiBot",
+          "date": "2026-09-01"
+        }
+      ],
+      "checks": [
+        {
+          "title": "AGIBOT WORLD 2026 open-source release: settings and phases",
+          "url": "https://agibot.com/article/231/detail/54.html",
+          "publisher": "AgiBot",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "AgiBotWorld2026 dataset card: CC BY-NC-SA 4.0",
+          "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

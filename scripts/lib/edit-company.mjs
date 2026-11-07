@@ -9,6 +9,7 @@
  *  - A source whose fields are all empty is removed rather than written as a
  *    hollow object that would read as a citation.
  *  - A field the file never had is not added just because the form showed it.
+ *  - A score that moves needs a reason, and goes in the market's score log.
  */
 
 const CONFIDENCE = ['reported', 'estimated', 'rumored', 'manual', 'undisclosed'];
@@ -50,6 +51,10 @@ const METRICS = [
   { path: 'metrics.totalRaisedSource.date', label: 'Total raised source date', type: 'date' },
 ];
 
+// Not a company field: the reason logged in market.scoreLog when a score moves.
+export const SCORE_REASON = '_scoreReason';
+const EDITOR_NOTE = 'Edited in the admin editor.';
+
 // Score fields follow the market's own axes.
 export function editableFields(market) {
   const axes = [market.axes?.x, market.axes?.y, market.axes?.yAlt].filter(Boolean);
@@ -57,7 +62,8 @@ export function editableFields(market) {
     { path: `axes.${axis.key}.score`, label: axis.short || axis.label, type: 'range' },
     { path: `axes.${axis.key}.rationale`, label: `${axis.short || axis.label} — why`, type: 'textarea' },
   ]);
-  return [...IDENTITY, ...scores, ...ROUND, ...METRICS];
+  const reason = { path: SCORE_REASON, label: 'Why the score changed (logged; needed when a score moves)', type: 'textarea' };
+  return [...IDENTITY, ...scores, reason, ...ROUND, ...METRICS];
 }
 
 const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? undefined : a[k]), o);
@@ -88,7 +94,7 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
 
   for (const [p, raw] of Object.entries(values)) {
     const field = fields.find(f => f.path === p);
-    if (!field) continue;
+    if (!field || p === SCORE_REASON) continue;
     let v = raw;
     if (field.type === 'number' || field.type === 'range') v = raw === '' || raw == null ? null : Number(raw);
     else if (v === '' || v == null) v = null;
@@ -106,11 +112,14 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
 
   const changed = p => !same(get(before, p), get(c, p));
   const lockSet = new Set(locked ?? c.locked ?? []);
+  // Only a new, non-empty link counts as a new source: clearing a citation
+  // does not vouch for the figure that replaces it.
+  const newSource = p => changed(p) && !!get(c, p);
   // Typing a figure by hand means you vouch for it: it is manual unless this
   // save also attaches a new source or states its confidence.
   const vouch = (value, confidence, sourceUrls, lockPath, label) => {
     if (!changed(value) || get(c, value) == null) return;
-    if (!sourceUrls.some(changed) && !changed(confidence)) {
+    if (!sourceUrls.some(newSource) && !changed(confidence)) {
       set(c, confidence, 'manual');
       notes.push(`${label} marked manual: no new source came with the new figure`);
     }
@@ -123,6 +132,28 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
   vouch('metrics.totalRaisedUsd', 'metrics.totalRaisedConfidence', ['metrics.totalRaisedSource.url'], 'metrics.totalRaisedUsd', 'Total raised');
 
   c.locked = [...lockSet];
+
+  // Every score change goes in the market's score log with its reason (rule 18).
+  // The entry is dated today, so the map's snapshot date moves up to today too
+  // (rule 6 rejects log entries dated after it).
+  const moved = Object.keys(c.axes ?? {})
+    .filter(axis => before.axes?.[axis]?.score !== c.axes[axis]?.score)
+    .map(axis => ({ id: c.id, axis, from: before.axes?.[axis]?.score ?? null, to: c.axes[axis].score }));
+  if (moved.length) {
+    const why = String(values[SCORE_REASON] ?? '').trim();
+    if (!why) throw new Error('A score changed: say why in "Why the score changed" so the change can be logged');
+    const market = doc.market;
+    market.scoreLog ??= [];
+    const last = market.scoreLog.at(-1);
+    const entry = last?.date === today && last.note === EDITOR_NOTE ? last
+      : (market.scoreLog.push({ date: today, note: EDITOR_NOTE, changes: [] }), market.scoreLog.at(-1));
+    entry.changes.push(...moved.map(m => ({ ...m, why })));
+    notes.push(`${moved.length === 1 ? 'Score change' : `${moved.length} score changes`} logged in the score log`);
+    if (!market.asOf || market.asOf < today) {
+      market.asOf = today;
+      notes.push(`Map date moved to ${today} because the logged change is dated today`);
+    }
+  }
   // Saving is not verifying: the date follows the newest recorded check.
   c.lastVerified = (c.checks ?? []).map(k => k.date).filter(Boolean).sort().pop() ?? null;
   return { company: c, notes };

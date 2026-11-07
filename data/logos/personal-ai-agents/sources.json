@@ -122,11 +122,23 @@
     "file": "persona.png",
     "fetched": "2026-10-12"
   },
+  "pine": {
+    "page": "https://pine.im",
+    "light": "https://pine.im/favicon.svg?v=ac3dc5321e5e",
+    "file": "pine.svg",
+    "fetched": "2026-11-07"
+  },
   "poke": {
     "page": "https://poke.com",
     "light": "https://poke.com/icons/poke-512.png",
     "file": "poke.png",
     "fetched": "2026-10-07"
+  },
+  "simular": {
+    "page": "https://www.sai.work",
+    "light": "https://www.sai.work/apple-icon.png?apple-icon.0z~odmofv3gwi.png?dpl=dpl_6RNprHc2uLLtNUem3HwmveKvwLwb",
+    "file": "simular.png",
+    "fetched": "2026-11-07"
   },
   "siri": {
     "page": "https://www.apple.com",
@@ -164,10 +176,22 @@
     "file": "town.png",
     "fetched": "2026-10-07"
   },
+  "underdog": {
+    "page": "https://underdog.ai",
+    "light": "https://underdog.ai/apple-icon.png?4b0c4b3c207e3dad",
+    "file": "underdog.png",
+    "fetched": "2026-11-07"
+  },
   "wajo": {
     "page": "https://wajo.ai",
     "light": "https://wajo.ai/apple-touch-icon.png",
     "file": "wajo.png",
     "fetched": "2026-10-07"
+  },
+  "yutori": {
+    "page": "https://yutori.com",
+    "light": "https://yutori.com/icon-512.png",
+    "file": "yutori.png",
+    "fetched": "2026-11-07"
   }
 }

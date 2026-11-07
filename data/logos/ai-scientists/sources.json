@@ -1,4 +1,16 @@
 {
+  "altrove": {
+    "page": "https://www.altrove.ai",
+    "light": "https://framerusercontent.com/images/Pt8yaVcpkMy49VN4B9w0IcLDU0.png",
+    "file": "altrove.webp",
+    "fetched": "2026-11-07"
+  },
+  "atinary": {
+    "page": "https://atinary.com",
+    "light": "https://atinary.com/wp-content/uploads/2022/07/apple-icon.png",
+    "file": "atinary.png",
+    "fetched": "2026-11-07"
+  },
   "autolab": {
     "page": "https://www.autolab.ai",
     "light": "https://www.autolab.ai/apple-touch-icon.png",
@@ -16,6 +28,18 @@
     "light": "https://cdn.prod.website-files.com/68e42181973c7c8a774a8be9/6905222fee6fed8a244a8a7f_webclip.png",
     "file": "chemify.png",
     "fetched": "2026-11-05"
+  },
+  "chemix": {
+    "page": "https://d2y4rc9q318ytb.cloudfront.net",
+    "light": "https://d2y4rc9q318ytb.cloudfront.net/accounts/135546a1-a4a8-40da-abc0-cff1a036d6e1/192x192/1634768060613-20ef2872.png",
+    "file": "chemix.png",
+    "fetched": "2026-11-07"
+  },
+  "computational-discovery": {
+    "page": "https://labs.google/science",
+    "light": "https://labs.google/assets/icons/apple-touch-icon.png",
+    "file": "computational-discovery.png",
+    "fetched": "2026-11-07"
   },
   "drylab": {
     "page": "https://thedrylab.com",
@@ -35,6 +59,12 @@
     "file": "google-co-scientist.png",
     "fetched": "2026-11-05"
   },
+  "iktos": {
+    "page": "https://iktos.ai",
+    "light": "https://iktos.ai/favicon-512.png",
+    "file": "iktos.png",
+    "fetched": "2026-11-07"
+  },
   "intology": {
     "page": "https://intology.ai",
     "light": "https://intology.ai/apple-touch-icon.png",
@@ -52,6 +82,18 @@
     "light": "https://cdn.prod.website-files.com/68bf1d91684fd08a07b0d8e3/68bf1d91684fd08a07b0d94d_webclip.png",
     "file": "medra.png",
     "fetched": "2026-11-05"
+  },
+  "orbital-industries": {
+    "page": "https://www.orbitalindustries.com",
+    "light": "https://www.orbitalindustries.com/favicon-main.png",
+    "file": "orbital-industries.png",
+    "fetched": "2026-11-07"
+  },
+  "owkin": {
+    "page": "https://www.owkin.com",
+    "light": "https://cdn.prod.website-files.com/6391f9bc53c032303ab23fb0/6a69ff4d87c1ceb6ba010ead_Owkin_Symbol_Black.png",
+    "file": "owkin.png",
+    "fetched": "2026-11-07"
   },
   "periodic-labs": {
     "page": "https://periodic.com",
@@ -86,5 +128,17 @@
     "light": "https://sakana.ai/favicon.ico",
     "file": "sakana-ai-scientist.ico",
     "fetched": "2026-11-05"
+  },
+  "synfini": {
+    "page": "https://www.synfini.com",
+    "light": "https://synfini.com/wp-content/uploads/2025/07/2x-translucent-back.png",
+    "file": "synfini.png",
+    "fetched": "2026-11-07"
+  },
+  "xtalpi-science": {
+    "page": "https://en.xtalpi.com",
+    "light": "https://en.xtalpi.com/wp-content/uploads/2024/08/XtalPi-LogoMark-RGB-04.svg",
+    "file": "xtalpi-science.svg",
+    "fetched": "2026-11-07"
   }
 }

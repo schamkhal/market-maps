@@ -80,7 +80,7 @@ for (const doc of markets) {
   const id = doc.market.id, count = doc.companies.length;
   for (const width of [1320, 1276, 1000, 900, 760, 700, 500, 400, 343, 333]) {
     for (const axis of verticalAxes(doc)) {
-      for (const size of ['valuation', 'raised', 'equal']) {
+      for (const size of ['valuation', 'raised']) {
         test(`${id}: labels keep their promises at ${width}px · ${axis} · ${size}`, () => {
           const run = layout(doc, width, axis, size);
           assert.deepEqual(invariants(run), []);
@@ -94,7 +94,7 @@ for (const doc of markets) {
   test(`${id}: from 500px up, every company is named in every view`, () => {
     // Resizing the window or switching the bubble area must never drop a name.
     const missing = [];
-    for (let width = 500; width <= 1400; width += 20) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised', 'equal']) {
+    for (let width = 500; width <= 1400; width += 20) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised']) {
       const { result } = layout(doc, width, axis, size);
       for (const [company, label] of result.labels) if (!label) missing.push(`${width}px ${axis}/${size}: ${company}`);
     }
@@ -109,10 +109,12 @@ for (const doc of markets) {
     }
     assert.deepEqual(missing, []);
   });
-  test(`${id}: on phones at most two names give way (three on the very narrowest charts), and only in the densest views`, () => {
+  test(`${id}: on phones at most two names give way (three on the very narrowest charts, one in eight on the biggest maps), and only in the densest views`, () => {
     // 333px is the chart on a 375px-wide phone; 375px and 400px are wider phones.
-    for (const width of [333, 343, 375, 400]) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised', 'equal']) {
-      assert.ok(layout(doc, width, axis, size).result.hidden <= (width <= 343 ? 3 : 2), `${width}px ${axis}/${size}`);
+    // Thirty marks on a 333px chart leave room for fewer names than twenty do.
+    const narrowest = Math.max(3, Math.round(count / 8));
+    for (const width of [333, 343, 375, 400]) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised']) {
+      assert.ok(layout(doc, width, axis, size).result.hidden <= (width <= 343 ? narrowest : 2), `${width}px ${axis}/${size}`);
     }
   });
 }

@@ -7,7 +7,7 @@ configureDefaults({ size: SITE.defaultSize });
 const color = categoryColor;
 // Fixed dataset-wide maxima: a filter never rescales the bubbles.
 const maximums = { valuation: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.valuation || 0)), raised: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.raised || 0)) };
-const SIZE_NAMES = { valuation: 'Post-money valuation', raised: 'Total funding', equal: 'Equal size' };
+const SIZE_NAMES = { valuation: 'Post-money valuation', raised: 'Total funding' };
 let state = readState(location.search);
 let currentRows = [];
 let selectedTrigger = null;
@@ -371,7 +371,7 @@ function renderMap(rows) {
 
   let markup = '', labelNodes = '';
   for (const node of nodes) {
-    const c = node.company, label = labels.get(c.id), missing = state.size !== 'equal' && c[state.size] == null;
+    const c = node.company, label = labels.get(c.id), missing = c[state.size] == null;
     const hue = `style="--c:${esc(color(c))}"`;
     const point = c.cls === 'platform'
       ? `<rect class="point square" x="${node.x - node.dot}" y="${node.y - node.dot}" width="${2 * node.dot}" height="${2 * node.dot}" rx="2" ${hue}/>`
@@ -387,7 +387,7 @@ function renderMap(rows) {
   renderLegend(max, maxRadius, compact, hidden, nameOnly);
 }
 
-// Reference circles on the map's own log scale, one per tenfold step.
+// Reference circles on the map's own scale, one per tenfold step.
 function renderLegend(max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0) {
   const legend = $('#sizeLegend'), note = $('#chartNote');
   const labelNote = compact ? 'On small screens labels show names only' + (hiddenLabels ? ` and ${hiddenLabels} ${hiddenLabels === 1 ? 'is' : 'are'} hidden to avoid overlap` : '') + '; tap any mark for its figures. '
@@ -395,9 +395,7 @@ function renderLegend(max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0) {
     : nameOnly ? 'Where a figure would not fit beside its mark, the label shows the name only; hover or focus a mark for its figures. ' : '';
   note.innerHTML = labelNote + (state.size === 'valuation'
     ? (DATA.some(isDealPrice) ? 'Estimates, rumored figures and announced acquisition prices' : 'Estimates and rumored figures') + ' say so in their tooltips and profiles. Platform values are excluded. <a href="#methodology">Scoring &amp; data notes ↗</a>'
-    : state.size === 'raised' ? 'Total funding is cumulative capital recorded in the dataset, not a company valuation. Platform parent funding is excluded. <a href="#methodology">Data notes ↗</a>'
-    : 'Mark size is uniform. Position reflects editorial capability scores; it does not indicate financial scale.');
-  if (state.size === 'equal') { legend.textContent = 'Equal marks · compare positions'; return; }
+    : 'Total funding is cumulative capital recorded in the dataset, not a company valuation. Platform parent funding is excluded. <a href="#methodology">Data notes ↗</a>');
   const refs = legendReferences(max);
   const radii = refs.map(value => bubbleRadius({ [state.size]: value }, state.size, max, maxRadius));
   const R = Math.max(...radii);
@@ -408,7 +406,7 @@ function renderLegend(max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0) {
     x += w + 12;
   });
   const width = x - 11, height = 2 * R + 19;
-  legend.innerHTML = `<span class="legend-title">Bubble size · log scale<small>Each step is 10× · ${money(LOG_FLOOR)} or less drawn at minimum size</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size on a log scale: ${refs.map(money).join(', ')}">${items}</svg>`;
+  legend.innerHTML = `<span class="legend-title">Bubble size<small>Each step is 10× · ${money(SIZE_FLOOR)} or less drawn at minimum size</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size reference: ${refs.map(money).join(', ')}">${items}</svg>`;
 }
 
 /* ---------- list ----------------------------------------------------------- */

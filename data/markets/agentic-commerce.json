@@ -5,7 +5,7 @@
     "id": "agentic-commerce",
     "name": "Agentic Commerce (Global)",
     "tagline": "The payment and checkout rails that let AI agents spend money and buy things.",
-    "definition": "Infrastructure built for AI agents to pay and buy: agent wallets and payment credentials, spending controls, agent-to-service payments, and the product data and checkout that let an agent complete a purchase.",
+    "definition": "Infrastructure built for AI agents to pay and buy: agent wallets and payment credentials, spending controls, agent-to-service payments, and checkout that completes a purchase for an agent, with the product data that comes with it.",
     "allDescription": "Compare spending autonomy, reach and availability across the full landscape.",
     "edition": 3,
     "author": "Shamkhal Murtazaaliev",
@@ -16,9 +16,10 @@
       "India",
       "Netherlands",
       "Sweden",
-      "Switzerland"
+      "Switzerland",
+      "Singapore"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Shopify (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), SolvaPay (Sweden) and Nevermined (Switzerland). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Shopify (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden) and Nevermined (Switzerland). Each profile gives the headquarters.",
     "inclusion": [
       "Lets AI agents pay or buy: moves money, issues credentials, or completes checkout for an agent",
       "Built for agents: the product exists because software, not a person, is the buyer",
@@ -75,6 +76,11 @@
         "name": "Paymove",
         "fails": "built for agents",
         "why": "Polish QR-code payments for parking, transit and invoices (a €2.1M seed); agent payments are a later plan"
+      },
+      {
+        "name": "Channel3",
+        "fails": "lets AI agents pay or buy",
+        "why": "New York product graph for agents ($6M seed, December 2025) that searches more than 100 million products; checkout is still listed as coming soon, so it does not yet complete a purchase. It comes back when checkout ships"
       }
     ],
     "axes": {
@@ -92,7 +98,7 @@
         "short": "Reach",
         "low": "One merchant or service",
         "high": "Anything, anywhere",
-        "rubric": "0 = one merchant, marketplace or service; 25 = a set of partner merchants or services, or one category; 50 = any merchant or service on one platform, protocol or payment network that has opted in; 75 = most online merchants in a major region through the card networks, with no merchant integration; 100 = any merchant or service on any payment method (cards, bank transfers, stablecoins), worldwide, including other agents"
+        "rubric": "0 = one merchant, marketplace or service; 25 = a set of partner merchants or services, or one category; 50 = any merchant or service on one platform, protocol or payment network that has opted in, counted in the thousands; 75 = most online merchants in a major region through the card networks, with no merchant integration; 100 = any merchant or service on any payment method (cards, bank transfers, stablecoins), worldwide, including other agents"
       },
       "yAlt": {
         "key": "availability",
@@ -118,7 +124,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-06",
+    "asOf": "2026-11-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -250,6 +256,152 @@
             "why": "A person approves every purchase with a passkey: the 25 anchor exactly."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Audit review, November 7, 2026: scores moved onto the anchor their evidence matches, facts re-checked against first-party pages, and the revised rubric applied. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "firmly",
+            "axis": "autonomy",
+            "from": 20,
+            "to": 25,
+            "why": "Checkout is completed and the person approves each payment: the 25 anchor."
+          },
+          {
+            "id": "henry-labs",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "Checkout is completed and the person approves each payment: the 25 anchor."
+          },
+          {
+            "id": "shopify",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "Checkout is completed and the person approves each payment: the 25 anchor."
+          },
+          {
+            "id": "paypal",
+            "axis": "autonomy",
+            "from": 35,
+            "to": 25,
+            "why": "Checkout is completed and the person approves each payment: the 25 anchor."
+          },
+          {
+            "id": "monid",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 75,
+            "why": "Pays per call from a funded account: the 75 anchor word for word."
+          },
+          {
+            "id": "sapiom",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 55,
+            "why": "Spends on the owner's card within rules (50) and holds no balance of its own."
+          },
+          {
+            "id": "sapiom",
+            "axis": "reach",
+            "from": 55,
+            "to": 75,
+            "why": "Buys at online merchants by card with no merchant integration: the 75 anchor."
+          },
+          {
+            "id": "rye",
+            "axis": "reach",
+            "from": 70,
+            "to": 75,
+            "why": "Buys at online merchants by card with no merchant integration: the 75 anchor."
+          },
+          {
+            "id": "crossmint",
+            "axis": "reach",
+            "from": 70,
+            "to": 75,
+            "why": "Buys at online merchants by card with no merchant integration: the 75 anchor."
+          },
+          {
+            "id": "henry-labs",
+            "axis": "reach",
+            "from": 60,
+            "to": 70,
+            "why": "Buys across online merchants with no merchant integration, near the 75 anchor; its checkout coverage is not published."
+          },
+          {
+            "id": "alipay-ai-pay",
+            "axis": "reach",
+            "from": 70,
+            "to": 75,
+            "why": "Alipay reaches most merchants in China, a major region: the 75 anchor."
+          },
+          {
+            "id": "coinbase-x402",
+            "axis": "reach",
+            "from": 40,
+            "to": 50,
+            "why": "x402 reaches any service that accepts an open protocol, counted in the thousands: the 50 anchor."
+          },
+          {
+            "id": "paypal",
+            "axis": "reach",
+            "from": 75,
+            "to": 60,
+            "why": "PayPal is one network, not the card networks the 75 anchor means, but it reaches millions of merchants by default, like Shopify at 60."
+          },
+          {
+            "id": "visa",
+            "axis": "reach",
+            "from": 85,
+            "to": 55,
+            "why": "Re-checked: Visa's agent payments reach participating merchants, and the single merchant integration is in pilot, so it is the 50 anchor rather than all of Visa acceptance."
+          },
+          {
+            "id": "prava",
+            "axis": "reach",
+            "from": 60,
+            "to": 55,
+            "why": "It runs on Visa Intelligent Commerce, whose agent payments reach participating merchants: the same reach as Visa."
+          },
+          {
+            "id": "natural",
+            "axis": "availability",
+            "from": 70,
+            "to": 75,
+            "why": "Self-serve and generally available: the 75 anchor."
+          },
+          {
+            "id": "sapiom",
+            "axis": "availability",
+            "from": 70,
+            "to": 75,
+            "why": "Self-serve and generally available: the 75 anchor."
+          },
+          {
+            "id": "monid",
+            "axis": "availability",
+            "from": 70,
+            "to": 75,
+            "why": "Self-serve and generally available: the 75 anchor."
+          },
+          {
+            "id": "henry-labs",
+            "axis": "availability",
+            "from": 70,
+            "to": 75,
+            "why": "Self-serve and generally available: the 75 anchor."
+          },
+          {
+            "id": "kite",
+            "axis": "availability",
+            "from": 60,
+            "to": 75,
+            "why": "Self-serve and generally available: the 75 anchor."
+          }
+        ]
       }
     ]
   },
@@ -295,8 +447,8 @@
           "rationale": "Bank transfers and payments to people and businesses through its own rails and partner bank; agent cards for merchant checkout are still on the roadmap."
         },
         "availability": {
-          "score": 70,
-          "rationale": "Self-serve sign-up with six products generally available."
+          "score": 75,
+          "rationale": "Self-serve sign-up with six products generally available: the 75 anchor."
         }
       },
       "lastRound": {
@@ -471,16 +623,16 @@
       "traction": "Acquired Fewsats in June 2026. Company-reported: more than 270 million transactions processed and over 100,000 agent runs a day.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Agents pay on their own within owner rules; purchases above set limits are queued for a person to approve."
+          "score": 55,
+          "rationale": "Agents spend on the owner’s connected card within rules and approval thresholds, without approving each purchase: the 50 anchor, lifted by per-call payments for APIs and compute. It holds no balance of its own, so it is short of 75."
         },
         "reach": {
-          "score": 55,
-          "rationale": "Visa, Mastercard and American Express cards for online purchases, plus paid APIs, tools and compute through its own layer."
+          "score": 75,
+          "rationale": "Visa, Mastercard and American Express cards at online merchants with no merchant integration, plus paid APIs, tools and compute through its own layer: the 75 anchor."
         },
         "availability": {
-          "score": 70,
-          "rationale": "Self-serve platform for developers, processing traffic at scale by its own account."
+          "score": 75,
+          "rationale": "Self-serve and generally available for developers, processing traffic at scale by its own account: the 75 anchor."
         }
       },
       "lastRound": {
@@ -567,16 +719,16 @@
       "traction": "More than 1,400 tools listed (sources give 1,400 to 1,800) and over 4 million agent transactions, company-reported.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Agents pay per call from a funded account as they use tools, with no person approving each payment."
+          "score": 75,
+          "rationale": "Agents pay per call from a funded account as they use tools, with no person approving each payment: the 75 anchor word for word."
         },
         "reach": {
           "score": 25,
           "rationale": "Limited to the tools listed in its own marketplace."
         },
         "availability": {
-          "score": 70,
-          "rationale": "Live and self-serve for agent developers."
+          "score": 75,
+          "rationale": "Live and self-serve for agent developers: the 75 anchor."
         }
       },
       "lastRound": {
@@ -671,8 +823,8 @@
           "rationale": "More than 90 integrated service providers, with PayPal and Shopify still at the pilot stage."
         },
         "availability": {
-          "score": 60,
-          "rationale": "Mainnet and Passport are live and open to builders."
+          "score": 75,
+          "rationale": "Mainnet and Agent Passport have been live and open to builders since April 30, 2026: generally available and self-serve, the 75 anchor."
         }
       },
       "lastRound": {
@@ -693,7 +845,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Coinbase Ventures invested after the round, in October 2025. Valuation not disclosed.",
+        "note": "Coinbase Ventures invested after the round, in October 2025; Kite’s April 30, 2026 launch release puts total funding at $35M. Valuation not disclosed.",
         "source": {
           "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
           "publisher": "PayPal",
@@ -701,12 +853,12 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 33000000,
+        "totalRaisedUsd": 35000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
-          "publisher": "PayPal",
-          "date": "2025-09-02"
+          "url": "https://www.theblock.co/press-releases/399534/kite-launches-kite-chain-and-kite-agent-passport-enabling-autonomous-ai-agent-payments",
+          "publisher": "Kite / Chainwire via The Block",
+          "date": "2026-04-30"
         }
       },
       "news": [
@@ -735,10 +887,16 @@
           "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
           "publisher": "PayPal",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Kite launch release: Kite Chain and Agent Passport live; $35M raised",
+          "url": "https://www.theblock.co/press-releases/399534/kite-launches-kite-chain-and-kite-agent-passport-enabling-autonomous-ai-agent-payments",
+          "publisher": "The Block (Chainwire)",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "crossmint",
@@ -772,8 +930,8 @@
           "rationale": "Wallets can pay autonomously under programmable limits, while agent cards on a person's own card add per-purchase approvals."
         },
         "reach": {
-          "score": 70,
-          "rationale": "Cards at online merchants, stablecoin payments and a checkout API that buys across online stores."
+          "score": 75,
+          "rationale": "Agent cards on a person’s own card at online merchants with no merchant integration, a checkout API across online stores, and stablecoin payments: the 75 anchor."
         },
         "availability": {
           "score": 75,
@@ -782,7 +940,7 @@
       },
       "lastRound": {
         "series": "Series A",
-        "amountUsd": 23600000,
+        "amountUsd": null,
         "postMoneyUsd": null,
         "date": "2025-03-18",
         "leads": [
@@ -796,7 +954,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced as $23.6M in total funding; trackers list it as the latest round as of 2026. Valuation not disclosed.",
+        "note": "Fortune reports the $23.6M as the total across a seed, a Series A led by Ribbit Capital and a strategic round; the Series A amount alone was not disclosed. Valuation not disclosed.",
         "source": {
           "url": "https://www.prnewswire.com/news-releases/crossmint-secures-23-6m-to-bring-businesses--ai-agents-onchain-302404384.html",
           "publisher": "Crossmint / PR Newswire",
@@ -813,6 +971,12 @@
         }
       },
       "news": [
+        {
+          "title": "Exclusive: Crossmint nets $24 million to build crypto developer platform",
+          "url": "https://fortune.com/crypto/2025/03/18/crossmint-24-million-ribbit-capital-franklin-templeton-developer-platform-fundraise/",
+          "publisher": "Fortune",
+          "date": "2025-03-18"
+        },
         {
           "title": "Crossmint enables Visa card payments for AI agents and autonomous commerce",
           "url": "https://cointelegraph.com/news/crossmint-enables-visa-card-payments-for-ai-agents-and-autonomous-commerce",
@@ -838,10 +1002,16 @@
           "url": "https://www.crossmint.com/team",
           "publisher": "Crossmint",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Fortune: $23.6M across a seed, a Series A led by Ribbit and a strategic round",
+          "url": "https://fortune.com/crypto/2025/03/18/crossmint-24-million-ribbit-capital-franklin-templeton-developer-platform-fundraise/",
+          "publisher": "Fortune",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "skyfire",
@@ -872,7 +1042,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Verified agents pay with KYAPay tokens within preset limits, with no person approving each purchase."
+          "rationale": "Agents pay from wallets the owner funds by card, bank transfer or USDC, with per-agent spending limits, using KYAPay tokens and no person approving each purchase: the 50 anchor, lifted toward 75 by funded wallets. The balance is the owner’s, issued to agents as tokens."
         },
         "reach": {
           "score": 35,
@@ -924,10 +1094,16 @@
           "url": "https://skyfire.xyz",
           "publisher": "Skyfire",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Skyfire docs: agent wallets funded by card, ACH or USDC, with per-agent limits",
+          "url": "https://docs.skyfire.xyz/docs/wallet-funding",
+          "publisher": "Skyfire",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "prava",
@@ -961,8 +1137,8 @@
           "rationale": "A person approves every purchase with a passkey before a one-time credential is issued."
         },
         "reach": {
-          "score": 60,
-          "rationale": "Card purchases at online merchants through Visa in the US, Southeast Asia and Australia."
+          "score": 55,
+          "rationale": "Card purchases through Visa Intelligent Commerce at participating merchants in the US, Southeast Asia and Australia: the same opted-in reach as Visa, the 50 anchor, lifted by three regions."
         },
         "availability": {
           "score": 60,
@@ -1071,10 +1247,16 @@
           "url": "https://nekuda.ai/",
           "publisher": "Nekuda",
           "date": "2026-11-05"
+        },
+        {
+          "title": "Nekuda site leads with WebMCP tools; the agentic-wallet page now opens the homepage",
+          "url": "https://nekuda.ai",
+          "publisher": "Nekuda",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-05"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "rye",
@@ -1086,7 +1268,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://rye.com",
-      "description": "Universal Checkout API that lets any AI agent buy from an online merchant with only a product URL and a tokenized payment method, with no integration needed from the merchant; a Product Data API returns live product details from any merchant URL.",
+      "description": "Universal Checkout API that lets any AI agent buy from an online merchant with only a product URL and a tokenized payment method, with no integration needed from the merchant; a Product Data API returns live product details from any merchant URL. Jolly announced in September 2026 that it will acquire Rye.",
       "founded": 2021,
       "founders": [
         {
@@ -1108,8 +1290,8 @@
           "rationale": "Completes checkout for the agent; how much the agent may spend without asking is left to the app using it."
         },
         "reach": {
-          "score": 70,
-          "rationale": "Any online merchant by product URL, without merchant opt-in."
+          "score": 75,
+          "rationale": "Any online merchant by product URL, paid with a tokenized card, with no merchant opt-in: the 75 anchor."
         },
         "availability": {
           "score": 75,
@@ -1131,7 +1313,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "The company began as a commerce API and repositioned around AI agents. No later round has been confirmed. Valuation not disclosed.",
+        "note": "Jolly announced on September 14, 2026 that it will acquire Rye, with no closing date or price given; Rye is shown as independent until the deal closes. The company began as a commerce API and repositioned around AI agents. No later round has been confirmed. Valuation not disclosed.",
         "source": {
           "url": "https://www.coindesk.com/business/2022/10/11/a16z-leads-14m-funding-round-for-new-e-commerce-platform-from-twitch-co-founder",
           "publisher": "CoinDesk",
@@ -1149,6 +1331,12 @@
       },
       "news": [
         {
+          "title": "Jolly to acquire Rye",
+          "url": "https://www.jolly.com/newsroom/jolly-to-acquire-rye",
+          "publisher": "Jolly",
+          "date": "2026-09-14"
+        },
+        {
           "title": "The Agentic Commerce Landscape: Who's Building What in 2026",
           "url": "https://rye.com/blog/agentic-commerce-startups",
           "publisher": "Rye",
@@ -1161,10 +1349,16 @@
           "url": "https://rye.com",
           "publisher": "Rye",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Jolly newsroom: Jolly to acquire Rye, September 14, 2026",
+          "url": "https://www.jolly.com/newsroom/jolly-to-acquire-rye",
+          "publisher": "Jolly",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "firmly",
@@ -1199,8 +1393,8 @@
       "traction": "Founded by former Samsung executives; in stealth for five years before its Perplexity partnership.",
       "axes": {
         "autonomy": {
-          "score": 20,
-          "rationale": "The shopper confirms each purchase inside the AI app; firmly carries the order to the merchant."
+          "score": 25,
+          "rationale": "The agent completes checkout inside the AI app and the shopper confirms each purchase; firmly carries the order to the merchant: the 25 anchor."
         },
         "reach": {
           "score": 40,
@@ -1292,16 +1486,16 @@
       "traction": "Used by consumer apps such as Aesthetic and Price.com; a founding member of the Agentic Commerce Consortium.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "One-click checkout inside the app, with the shopper confirming each order."
+          "score": 25,
+          "rationale": "One-click checkout inside the app, with the shopper confirming each order: the 25 anchor."
         },
         "reach": {
-          "score": 60,
-          "rationale": "Products from any merchant URL, in one cart across merchants."
+          "score": 70,
+          "rationale": "Product data from any merchant URL and one cart across merchants, checked out inside the app without merchant integration: close to the 75 anchor, held just below it because how many merchants its checkout completes at is not published."
         },
         "availability": {
-          "score": 70,
-          "rationale": "SDK available to platforms, live in an hour by its own account."
+          "score": 75,
+          "rationale": "SDK generally available to platforms, live in an hour by its own account: the 75 anchor."
         }
       },
       "lastRound": {
@@ -1332,90 +1526,6 @@
           "title": "Henry Labs site: embedded agent checkout; no disclosed round amount found",
           "url": "https://www.henrylabs.ai",
           "publisher": "Henry Labs",
-          "date": "2026-11-06"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-06"
-    },
-    {
-      "id": "channel3",
-      "name": "Channel3",
-      "company": "Channel3",
-      "aliases": [],
-      "class": "independent",
-      "category": "checkout",
-      "region": "US",
-      "hq": "New York, NY",
-      "website": "https://trychannel3.com",
-      "description": "Product graph for AI agents: one API to search and recommend from more than 100 million products across thousands of brands, matched across merchants with variants and attributes, with affiliate earnings built in; checkout is listed as coming soon.",
-      "founded": null,
-      "founders": [
-        {
-          "linkedin": null,
-          "name": "Alexander Schiff",
-          "role": "Co-founder & CEO"
-        }
-      ],
-      "parent": null,
-      "traction": "Powers hundreds of developers building AI stylists and shopping tools; more than 5,000 brands joined, company-reported.",
-      "axes": {
-        "autonomy": {
-          "score": 10,
-          "rationale": "Agents find and recommend products and earn on sales through links; buying is still done by the shopper."
-        },
-        "reach": {
-          "score": 60,
-          "rationale": "More than 100 million products across thousands of brands."
-        },
-        "availability": {
-          "score": 75,
-          "rationale": "Self-serve API keys for developers."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 6000000,
-        "postMoneyUsd": null,
-        "date": "2025-12-10",
-        "leads": [
-          "Matrix"
-        ],
-        "otherInvestors": [
-          "Ludlow Ventures",
-          "Paul Graham"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Valuation not disclosed.",
-        "source": {
-          "url": "https://www.prnewswire.com/news-releases/channel3-secures-6m-seed-funding-to-build-the-infrastructure-behind-agentic-commerce-302637193.html",
-          "publisher": "Channel3 / PR Newswire",
-          "date": "2025-12-10"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 6000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.prnewswire.com/news-releases/channel3-secures-6m-seed-funding-to-build-the-infrastructure-behind-agentic-commerce-302637193.html",
-          "publisher": "Channel3 / PR Newswire",
-          "date": "2025-12-10"
-        }
-      },
-      "news": [
-        {
-          "title": "Channel3 Raises $6M to Make Every Product on the Internet Discoverable with AI",
-          "url": "https://www.alleywatch.com/2025/12/channel3-agentic-commerce-infrastructure-universal-product-database-shopping-api-alexander-schiff/",
-          "publisher": "AlleyWatch",
-          "date": "2025-12-11"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Channel3 site: product graph for agents; no round since December 2025 found",
-          "url": "https://trychannel3.com",
-          "publisher": "Channel3",
           "date": "2026-11-06"
         }
       ],
@@ -1644,12 +1754,12 @@
           "rationale": "Agents spend with tokenized credentials under limits the cardholder sets, authenticated with payment passkeys."
         },
         "reach": {
-          "score": 85,
-          "rationale": "Visa acceptance at merchants worldwide, live in the US and Europe."
+          "score": 55,
+          "rationale": "Agentic tokens work at merchants that take part through the Trusted Agent Protocol and Visa’s Agent Directory, and Intelligent Commerce Connect, the single merchant integration, is still in pilot: an opted-in network (50), lifted by Visa’s issuers and acquirers. Ordinary card acceptance does not yet carry agent payments everywhere, so it is not the 75 anchor."
         },
         "availability": {
           "score": 60,
-          "rationale": "Live transactions through partners and issuers; the single merchant integration rolls out later in 2026."
+          "rationale": "Live transactions through partners and issuers (50), lifted by live use across Europe and the US; Intelligent Commerce Connect, the single merchant integration, is still in pilot, so it is not yet generally available (75)."
         }
       },
       "lastRound": {
@@ -1703,10 +1813,28 @@
           "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html",
           "publisher": "Visa",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Visa: Intelligent Commerce opened to businesses worldwide; Intelligent Commerce Connect in pilot",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html",
+          "publisher": "Visa",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Visa Europe: agentic transactions with participating merchants and banks",
+          "url": "https://www.visa.co.uk/about-visa/newsroom/press-releases.3457328.html",
+          "publisher": "Visa",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Visa Developer: Visa Intelligent Commerce, Trusted Agent Protocol and Agent Directory",
+          "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
+          "publisher": "Visa",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "mastercard",
@@ -1732,7 +1860,7 @@
         },
         "reach": {
           "score": 85,
-          "rationale": "Mastercard acceptance worldwide, live for US cardholders and rolling out across Asia-Pacific."
+          "rationale": "Agents submit Agentic Tokens in a merchant’s existing checkout form, with no code for the merchant to add, so they work wherever Mastercard is accepted online: the 75 anchor, lifted by worldwide acceptance. Live for US cardholders and rolling out across Asia-Pacific."
         },
         "availability": {
           "score": 70,
@@ -1778,10 +1906,16 @@
           "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
           "publisher": "Mastercard",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Mastercard Agent Pay: agents submit Agentic Tokens in existing checkout forms, no merchant code",
+          "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html",
+          "publisher": "Mastercard",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "stripe",
@@ -1879,12 +2013,12 @@
       "traction": "Agent Ready arrived in early 2026; Store Sync is live for merchants on Microsoft Copilot and Perplexity. PayPal agreed to buy Cymbio, the catalog-syndication partner behind Store Sync, in January 2026, and adopted OpenAI’s Agentic Commerce Protocol.",
       "axes": {
         "autonomy": {
-          "score": 35,
-          "rationale": "Agents initiate purchases that the buyer pays through PayPal, with buyer protection; approval stays with the person."
+          "score": 25,
+          "rationale": "Agents complete purchases that the buyer pays for through PayPal, approving each one, with buyer protection: the 25 anchor."
         },
         "reach": {
-          "score": 75,
-          "rationale": "PayPal's existing merchants can accept agent payments without extra work."
+          "score": 60,
+          "rationale": "PayPal’s existing merchants, counted in the millions, can accept agent payments without extra work: one network (50), lifted by its size, as Shopify is at 60. It is not the card networks’ reach the 75 anchor describes."
         },
         "availability": {
           "score": 55,
@@ -1966,8 +2100,8 @@
           "rationale": "Agents pay per request from their own stablecoin wallets, with no person in the loop."
         },
         "reach": {
-          "score": 40,
-          "rationale": "Services that accept x402, concentrated on one blockchain."
+          "score": 50,
+          "rationale": "Any service that accepts the open x402 protocol, which AWS says puts thousands of x402 services within reach of agents on AgentCore: an opted-in protocol counted in the thousands, the 50 anchor. Payments are concentrated on one blockchain."
         },
         "availability": {
           "score": 85,
@@ -2013,10 +2147,16 @@
           "url": "https://cryptobriefing.com/atom-ai-agents-buy-domains-x402-coinbase/",
           "publisher": "Crypto Briefing",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Coinbase and AWS: agents reach thousands of x402 services through AgentCore",
+          "url": "https://www.coinbase.com/blog/coinbase-and-aws-let-publishers-accept-agents-as-customers-via-x402",
+          "publisher": "Coinbase",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "google-ucp",
@@ -2119,8 +2259,8 @@
       "traction": "Agentic Storefronts began rolling out on March 24, 2026, on by default for Shopify merchants; direct checkout with Shop Pay is live in Microsoft Copilot. Since September 28, 2026 browser-based agents can read, update and submit checkouts on eligible stores with the buyer’s authorization.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Buyers pay with Shop Pay inside AI chats, approving each order."
+          "score": 25,
+          "rationale": "Buyers pay with Shop Pay inside AI chats and approve each order: the 25 anchor."
         },
         "reach": {
           "score": 60,
@@ -2206,8 +2346,8 @@
           "rationale": "The agent completes the order, but every payment needs the user’s explicit authorization."
         },
         "reach": {
-          "score": 70,
-          "rationale": "Alipay merchants across China, reached through many agents and devices; little reach outside China."
+          "score": 75,
+          "rationale": "Alipay merchants across mainland China, a major region, reached through many agents and devices without merchant integration: the 75 anchor; little reach outside China."
         },
         "availability": {
           "score": 95,
@@ -2402,6 +2542,492 @@
           "date": "2026-11-06"
         }
       ]
+    },
+    {
+      "id": "moonpay-agents",
+      "name": "MoonPay Agents",
+      "company": "MoonPay",
+      "aliases": [
+        "MoonAgents",
+        "MoonPay CLI",
+        "Open Wallet Standard"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "MoonPay",
+      "region": "US",
+      "hq": "Miami, Florida",
+      "website": "https://www.moonpay.com/newsroom/moonpay-agents",
+      "description": "Crypto wallets and payments for AI agents, through a command-line tool and the MoonAgents desktop app: agents create and manage non-custodial wallets, fund them through MoonPay’s on-ramps, trade and send onchain transactions, and cash out to bank accounts. Keys stay on the user’s device, and a Ledger can be added to sign each transaction.",
+      "founded": null,
+      "founders": [],
+      "parent": "MoonPay — private. Agents is one of its products; the company’s valuation is not a standalone product valuation.",
+      "traction": "Launched February 24, 2026 with 54 tools across Solana, Ethereum, Base, Bitcoin and other chains; MoonPay has since published the open-source Open Wallet Standard, built on the same wallet infrastructure.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Agents hold their own non-custodial wallets and send transactions themselves, within the rules a user sets: the 75 anchor. Adding a Ledger brings back approval of each payment."
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "Any wallet or onchain service on the chains it supports, plus fiat on- and off-ramps: payees opt in by accepting crypto, the 50 anchor."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "The CLI and desktop app are open to anyone: generally available and self-serve, the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-02-24",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.moonpay.com/newsroom/moonpay-agents",
+          "publisher": "MoonPay",
+          "date": "2026-02-24"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "MoonPay Agents: wallets and payments for AI agents",
+          "url": "https://www.moonpay.com/newsroom/moonpay-agents",
+          "publisher": "MoonPay",
+          "date": "2026-02-24"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Open Wallet Standard announcement",
+          "url": "https://www.moonpay.com/newsroom/open-wallet-standard",
+          "publisher": "MoonPay",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "MoonPay CLI for AI agents: keys stored locally, supported chains",
+          "url": "https://support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents",
+          "publisher": "MoonPay",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "agentcore-payments",
+      "name": "AgentCore Payments (AWS)",
+      "shortName": "AgentCore",
+      "company": "Amazon",
+      "aliases": [
+        "Amazon Bedrock AgentCore Payments",
+        "AgentCore payments"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "AWS",
+      "region": "US",
+      "hq": "Seattle, Washington",
+      "website": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+      "description": "A payments capability in Amazon Bedrock AgentCore, built with Coinbase and Stripe: agents discover and pay for APIs, MCP servers and content from Coinbase or Stripe Privy wallets, over x402 or the Machine Payments Protocol, with spending limits enforced by the platform and every transaction logged.",
+      "founded": null,
+      "founders": [],
+      "parent": "Amazon — public (Nasdaq: AMZN). AgentCore Payments is one AWS capability; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "In preview from May 2026; generally available since August 18, 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Agents pay per call from their own wallets under limits the platform enforces, with no approval for each payment: the 75 anchor."
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "Any API, MCP server or content seller that accepts x402 or the Machine Payments Protocol: an opted-in protocol network, the 50 anchor."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "Generally available and self-serve for AWS developers since August 18, 2026: the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-08-18",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+          "publisher": "AWS",
+          "date": "2026-08-18"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Amazon Bedrock AgentCore Payments is now generally available, enabling agents to transact safely and autonomously at scale",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/",
+          "publisher": "AWS",
+          "date": "2026-08-18"
+        },
+        {
+          "title": "AgentCore payments is now generally available in Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+          "publisher": "AWS",
+          "date": "2026-08-18"
+        }
+      ],
+      "checks": [
+        {
+          "title": "AgentCore payments GA: wallets, x402, MPP and spending limits",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+          "publisher": "AWS",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "amex-ace",
+      "name": "American Express ACE",
+      "shortName": "Amex ACE",
+      "company": "American Express",
+      "aliases": [
+        "Agentic Commerce Experiences",
+        "Amex ACE",
+        "ACE Developer Kit"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "American Express",
+      "region": "US",
+      "hq": "New York, New York",
+      "website": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+      "description": "American Express’s developer kit for bringing Amex cards into AI agents: specifications for enabling a cardmember’s account, capturing purchase intent and issuing payment credentials to registered agents, with purchase protection when a registered agent buys. The agent-registration and cart-context specifications are still in development.",
+      "founded": null,
+      "founders": [],
+      "parent": "American Express — public (NYSE: AXP). ACE is one of its payment products; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Announced April 14, 2026. Access to the kit requires an application and a confidentiality agreement; merchants need no changes to accept it.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Registered agents get payment credentials tied to the purchase intent the cardmember set: spending within limits set in advance, the 50 anchor, as for the Visa row."
+        },
+        "reach": {
+          "score": 65,
+          "rationale": "Merchants need no changes, so registered agents can pay wherever Amex is accepted online, toward the 75 anchor; Amex is taken at fewer merchants than Visa or Mastercard, so it is below 75."
+        },
+        "availability": {
+          "score": 25,
+          "rationale": "A developer kit behind an application and a confidentiality agreement, with two specifications still in development: pilots with partners, the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-04-14",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html",
+          "publisher": "American Express",
+          "date": "2026-04-14"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "American Express debuts Agentic Commerce Experiences (ACE) developer kit",
+          "url": "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html",
+          "publisher": "American Express",
+          "date": "2026-04-14"
+        }
+      ],
+      "checks": [
+        {
+          "title": "ACE developer portal: specifications available and in development, access terms",
+          "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+          "publisher": "American Express",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "cloudflare-pay-per-use",
+      "name": "Cloudflare Pay Per Use",
+      "shortName": "Pay Per Use",
+      "company": "Cloudflare",
+      "aliases": [
+        "Pay per crawl",
+        "Cloudflare Pay per crawl",
+        "Monetization Gateway"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "Cloudflare",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://blog.cloudflare.com/pay-per-use/",
+      "description": "Lets AI crawlers and agents pay websites for their content: publishers on Cloudflare set a price, agents pay to get through instead of being blocked, and Cloudflare moves the money. Pay per crawl, the first version, charges per request; Pay Per Use, its successor, pays publishers when their content is actually used, and the Monetization Gateway adds x402 payments.",
+      "founded": null,
+      "founders": [],
+      "parent": "Cloudflare — public (NYSE: NET). Pay Per Use is one of its products; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Pay per crawl opened as a private beta in July 2025 and remains a closed beta; Pay Per Use entered beta on September 30, 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Crawlers and agents pay per request automatically, up to a maximum price their operator sets, and Cloudflare bills them: spending within limits set in advance, the 50 anchor."
+        },
+        "reach": {
+          "score": 40,
+          "rationale": "Sites on Cloudflare whose owners opt in, which can run into the thousands (50), but only for one thing, their content: the 25 anchor’s single category, so between the two."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Pay per crawl is a closed beta and Pay Per Use entered beta on September 30, 2026: a limited release, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-09-30",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://blog.cloudflare.com/pay-per-use/",
+          "publisher": "Cloudflare",
+          "date": "2026-09-30"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Pay Per Use",
+          "url": "https://blog.cloudflare.com/pay-per-use/",
+          "publisher": "Cloudflare",
+          "date": "2026-09-30"
+        }
+      ],
+      "checks": [
+        {
+          "title": "What is pay per crawl: closed beta",
+          "url": "https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/",
+          "publisher": "Cloudflare",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Monetization Gateway: x402 payments for content",
+          "url": "https://blog.cloudflare.com/monetization-gateway/",
+          "publisher": "Cloudflare",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "antom-agentic",
+      "name": "Antom Agentic Payments",
+      "shortName": "Antom",
+      "company": "Ant International",
+      "aliases": [
+        "Antom",
+        "AgentSafePay",
+        "Account for Agent",
+        "Alipay+ Agentic Mobile Protocol"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "Antom",
+      "region": "Singapore",
+      "hq": "Singapore",
+      "website": "https://www.antom.com",
+      "description": "Agent payments from Antom, Ant International’s merchant payments business: a payment layer agents reach through the Model Context Protocol, accounts that businesses set up for their agents, card payments for agents piloted with Visa and Mastercard, and AgentSafePay, a guarantee against losses from agent errors such as misread intent or prompt injection.",
+      "founded": null,
+      "founders": [],
+      "parent": "Ant International — private, Ant Group’s international business, headquartered in Singapore. Antom is its merchant payments brand; the company’s valuation is not a standalone product valuation.",
+      "traction": "Antom’s agentic payment solution launched September 4, 2025; Antom Agentic Payments, Account for Agent and AgentSafePay followed on September 18, 2026. Ten Alipay+ wallets and seven acquirers support its Agentic Mobile Protocol. It is separate from mainland China’s Alipay, whose AI Pay has its own row.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Account for Agent lets a business give its agents an account to pay from, within terms set in advance: the 50 anchor. Checkout in conversation still asks the shopper to confirm."
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "Antom merchants and the Alipay+ wallets and acquirers that support its Agentic Mobile Protocol: an opted-in network, the 50 anchor."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Live with merchants and wallets in phases, while the card payments are still pilots: a limited release, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-09-18",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.ant-intl.com/en/news/detail/?id=ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses&tag=VOYAGE&hideNext=1",
+          "publisher": "Ant International",
+          "date": "2026-09-18"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Ant International launches full-stack AI-native solutions for payment, account, FX, treasury and growth operations for global businesses",
+          "url": "https://www.ant-intl.com/en/news/detail/?id=ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses&tag=VOYAGE&hideNext=1",
+          "publisher": "Ant International",
+          "date": "2026-09-18"
+        },
+        {
+          "title": "Ant International’s Antom debuts agentic payment solution, pioneering APM checkout solution and trusted AI for secure transactions",
+          "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
+          "publisher": "Antom",
+          "date": "2025-09-04"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Antom agentic payment solution: MCP payments, Visa and Mastercard pilots",
+          "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
+          "publisher": "Antom",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "t54-labs",
+      "name": "t54 Labs",
+      "company": "t54 Labs",
+      "aliases": [
+        "t54",
+        "Claw Credit",
+        "Trustline"
+      ],
+      "class": "independent",
+      "category": "payments",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://www.t54.ai",
+      "description": "Credit and risk controls for AI agents that pay: Claw Credit gives agents credit lines, underwritten by t54’s Trustline risk engine, to pay x402 endpoints and compute in USDC on Base and Solana or RLUSD on the XRP Ledger. It also runs an x402 facilitator for the XRP Ledger and X402 Secure, an open-source risk layer for x402 payments.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Chandler Fang",
+          "role": "Founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "t54 lists Amazon Bedrock AgentCore as a Trustline customer and Mastercard Agent Pay for Machines as a partner.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "Agents pay x402 endpoints themselves from a credit line, under guardrails set by t54’s risk engine: paying per call under policy, the 75 anchor."
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "Any x402 endpoint on Base, Solana or the XRP Ledger: an opted-in protocol network, the 50 anchor."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Live in production, but access needs business verification and a launch review: a limited release, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 5000000,
+        "postMoneyUsd": null,
+        "date": "2026-02-25",
+        "leads": [
+          "Anagram",
+          "PL Capital",
+          "Franklin Templeton"
+        ],
+        "otherInvestors": [
+          "Ripple",
+          "Virtuals Ventures",
+          "Blockchain Coinvestors",
+          "ABCDE"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Its first external round. Reports differ on which investors led. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+          "publisher": "t54 Labs",
+          "date": "2026-02-25"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 5000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+          "publisher": "t54 Labs",
+          "date": "2026-02-25"
+        }
+      },
+      "news": [
+        {
+          "title": "Ripple, Franklin Templeton join $5 million seed round for AI agent trust startup t54 Labs",
+          "url": "https://www.theblock.co/post/391273/ripple-franklin-templeton-ai-agent-trust-startup-t54-labs",
+          "publisher": "The Block",
+          "date": "2026-02-25"
+        },
+        {
+          "title": "t54 Labs raises $5M seed round",
+          "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+          "publisher": "t54 Labs",
+          "date": "2026-02-25"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Claw Credit payments: x402 on Base, Solana and XRPL",
+          "url": "https://www.t54.ai/docs/products/claw-credit/payments",
+          "publisher": "t54 Labs",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
     }
   ]
 }

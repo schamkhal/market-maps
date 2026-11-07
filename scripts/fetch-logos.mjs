@@ -54,6 +54,12 @@ const PAGES = {
   'hy-world': 'https://hunyuan.tencent.com',
   'matrix-game': 'https://skywork.ai',
   'happy-oyster': 'https://www.alibabagroup.com',
+  'moonpay-agents': 'https://www.moonpay.com',
+  'agentcore-payments': 'https://aws.amazon.com',
+  'amex-ace': 'https://www.americanexpress.com',
+  'cloudflare-pay-per-use': 'https://www.cloudflare.com',
+  'xiaodu-ai-glasses': 'https://www.baidu.com',
+  'computational-discovery': 'https://labs.google',
 };
 
 const HEADERS = {

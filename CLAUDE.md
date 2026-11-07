@@ -39,12 +39,21 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
 - **Inclusion.** An independent company needs disclosed outside funding or material
   traction. Small products that have not raised money are left off. Platform
   products qualify on the map's criteria. Excluded candidates go in
-  `market.judgedExcluded` with the criterion they fail.
+  `market.judgedExcluded` with the criterion they fail. When a company's funding
+  cannot be found, say "not yet shown", not "unfunded". A company that shuts
+  down leaves the map and goes on that list.
 - **Dates.** A round is dated the day it was announced; the deal date, if different,
   goes in the note.
 - **Scores.** Whole numbers in steps of 5, set against the rubric anchors, each with
   a rationale. Never change a score to fix the layout; fix the label placer
   instead. Log every change in `market.scoreLog` with its reason (rule 18).
+  - When the evidence matches an anchor's description, the score is that anchor.
+    Companies with the same evidence get the same score.
+  - A score between anchors names, in its rationale, the anchor the company meets
+    and what lifts it above that anchor or holds it below the next.
+  - Each rationale names the product and version it scores (Genie 4, not "Genie").
+  - What counts: shipped features, including invite-only betas and research
+    previews. Announced features are mentioned but not scored.
 
 ## History
 

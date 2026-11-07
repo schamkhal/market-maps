@@ -89,7 +89,6 @@ export const platformLabel = company => company.brand?.trim() || company.company
 // neither is mistaken for a round valuation.
 export function valueLabel(company, size = 'valuation', { verbose = false } = {}) {
   if (company.cls === 'platform') return platformLabel(company);
-  if (size === 'equal') return OWNERSHIP[company.cls];
   // An undisclosed figure has no text anywhere on the map: the empty circle
   // says it, and the legend names it.
   if (company[size] == null) return '';
@@ -121,29 +120,35 @@ export function tooltipLines(company, size = 'valuation') {
   return [category + ' · ' + OWNERSHIP[company.cls], ...(figure ? [figure + (isCaveat(level) ? ' · ' + CONFIDENCE[level] : '')] : [])];
 }
 
-// Bubble geometry. Size follows the figure on a log scale, gently bent so each
-// tenfold step adds a little more than the one before ($100M → $1B reads as a
-// bigger jump than $10M → $100M). A field that runs from $5M seeds to $10B
-// leaders stays readable, and no giant crowds its neighbours' labels off the chart.
-// The scale is fixed for the whole dataset (a filter never rescales it).
-// Figures at or under LOG_FLOOR draw at MIN_RADIUS, never smaller than a
-// hollow "undisclosed" mark; the legend says so.
-export const MAX_RADIUS = 14;      // the dataset's largest figure, on a 1,160px chart
+// Bubble geometry. Width grows with the fourth root of the figure above a
+// floor, so area grows roughly with its square root: each tenfold step makes a
+// bubble about two and a half to three times larger in area (more at the top).
+// Leaders read clearly larger than mid-sized companies, unlike a log scale,
+// without the giants a linear scale would draw. The scale is fixed for the
+// whole dataset (a filter never rescales it). Figures at or under SIZE_FLOOR
+// draw at MIN_RADIUS, never smaller than a hollow "undisclosed" mark; the
+// legend says so.
+export const MAX_RADIUS = 22;      // the dataset's largest figure, on a 1,160px chart
 export const MIN_RADIUS = 5;
 export const UNDISCLOSED_RADIUS = 4;
-export const LOG_FLOOR = 1e7;      // $10M
-export const LOG_BEND = 1.5;       // 1 = equal steps per tenfold; above 1, larger steps for larger figures
+export const SIZE_FLOOR = 1e7;     // $10M
+export const SIZE_POWER = .25;     // 1 would be linear width; lower compresses the range
+// Where a figure sits between the floor (0) and the dataset's largest (1).
+export function sizeStep(value, maximum) {
+  const top = maximum ** SIZE_POWER, bottom = SIZE_FLOOR ** SIZE_POWER;
+  if (!(top > bottom)) return 1;
+  return Math.min(1, Math.max(0, (Math.max(value, SIZE_FLOOR) ** SIZE_POWER - bottom) / (top - bottom)));
+}
 export function bubbleRadius(company, size, maximum, maxRadius = MAX_RADIUS) {
   const scale = maxRadius / MAX_RADIUS;
   // Platform squares are a fixed size that grows with the chart: easy to spot
   // on a desktop map, and no bigger than today's on a phone, where room is short.
   if (company.cls === 'platform') return 8.5 * scale;
-  if (size === 'equal') return 8 * Math.max(scale, .8);
   if (company[size] == null || company[size] <= 0 || maximum <= 0) return UNDISCLOSED_RADIUS;
-  const decades = Math.log10(maximum / LOG_FLOOR);
-  const step = decades > 0 ? Math.min(1, Math.max(0, Math.log10(company[size] / LOG_FLOOR) / decades)) : 1;
-  // Narrow charts shrink the range (down to 60%), so phones keep room for labels.
-  return MIN_RADIUS + (MAX_RADIUS - MIN_RADIUS) * Math.max(scale, .6) * step ** LOG_BEND;
+  // Narrow charts shrink the range faster than the chart itself (to about a
+  // third on a phone, where the largest mark is about 11px), so phones keep
+  // room for labels; wide charts stop at MAX_RADIUS.
+  return MIN_RADIUS + (MAX_RADIUS - MIN_RADIUS) * Math.min(1, scale) ** 1.8 * sizeStep(company[size], maximum);
 }
 
 // An acquired company keeps its circle, sized by its figure, inside a thin
@@ -169,15 +174,31 @@ export function separateTies(nodes) {
     if (group.length < 2) continue;
     group.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
     const cx = group[0].x, cy = group[0].y;
-    // Neighbours on a circle of radius ρ sit 2ρ·sin(π/k) apart; that gap must
-    // clear the largest mark (ring included) on both sides.
-    const reach = Math.max(...group.map(n => n.r)) + 1;
-    const spread = reach / Math.sin(Math.PI / group.length);
-    group.forEach((node, i) => {
-      const angle = Math.PI + 2 * Math.PI * i / group.length;
-      node.x = +(cx + spread * Math.cos(angle)).toFixed(2);
-      node.y = +(cy + spread * Math.sin(angle)).toFixed(2);
-    });
+    // Two marks d places apart on a circle of radius ρ sit 2ρ·sin(πd/k) apart;
+    // that must clear both marks (rings included), so a small mark tied with
+    // a big one sits just beside it rather than a big bubble's width away.
+    let spread = 0;
+    group.forEach((a, i) => group.forEach((b, j) => {
+      if (j > i) spread = Math.max(spread, (a.r + b.r + 2) / (2 * Math.sin(Math.PI * (j - i) / group.length)));
+    }));
+    const at = (node, i, turn) => {
+      const angle = Math.PI + turn + 2 * Math.PI * i / group.length;
+      return { x: +(cx + spread * Math.cos(angle)).toFixed(2), y: +(cy + spread * Math.sin(angle)).toFixed(2) };
+    };
+    // A tie right next to another company's mark would set its marks on top
+    // of that one. Only then is the circle turned, to the turn that clears
+    // the neighbours most; every other tie keeps the usual turn.
+    const others = nodes.filter(node => !group.includes(node));
+    const clearance = turn => Math.min(Infinity, ...group.flatMap((node, i) => {
+      const p = at(node, i, turn);
+      return others.map(o => Math.hypot(o.x - p.x, o.y - p.y) - o.r - node.r);
+    }));
+    let best = 0, room = clearance(0);
+    for (let k = 1; k < 16 && clearance(0) < 3; k++) {
+      const turn = k * Math.PI / 8, gap = clearance(turn);
+      if (gap > room + 1) { best = turn; room = gap; }
+    }
+    group.forEach((node, i) => Object.assign(node, at(node, i, best)));
   }
   return nodes;
 }
@@ -185,7 +206,7 @@ export function separateTies(nodes) {
 export function legendReferences(maximum) {
   if (!(maximum > 0)) return [];
   const refs = [];
-  for (let value = LOG_FLOOR; value <= maximum * 1.0001; value *= 10) refs.push(value);
+  for (let value = SIZE_FLOOR; value <= maximum * 1.0001; value *= 10) refs.push(value);
   return refs.length ? refs : [maximum];
 }
 
@@ -209,7 +230,8 @@ export function heroStats(companies, asOf) {
   };
 }
 
-export const SIZES = ['valuation', 'raised', 'equal'];
+// Bubbles always show a figure; an old link asking for another size falls back to the default.
+export const SIZES = ['valuation', 'raised'];
 // What the bubbles show before a reader picks: valuation unless the market says
 // otherwise (early-stage maps, where few valuations are public, use funding).
 export const DEFAULTS = { size: 'valuation' };

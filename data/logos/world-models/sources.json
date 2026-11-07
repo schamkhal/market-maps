@@ -1,4 +1,10 @@
 {
+  "abot-world": {
+    "page": "https://abot-world.amap.com",
+    "light": "https://abot-world.amap.com/icon.png?icon.3iw2mihyuck9c.png",
+    "file": "abot-world.png",
+    "fetched": "2026-11-07"
+  },
   "black-forest-labs": {
     "page": "https://bfl.ai",
     "light": "https://bfl.ai/apple-icon.png?f3e2842f59013de0",
@@ -47,6 +53,12 @@
     "file": "hy-world.svg",
     "fetched": "2026-10-07"
   },
+  "lingbot-world": {
+    "page": "https://technology.robbyant.com/lingbot-worldModel",
+    "light": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/xEyrTpmj4LUAAAAAQEAAAAgADkxfAQFr/original",
+    "file": "lingbot-world.ico",
+    "fetched": "2026-11-07"
+  },
   "matrix-game": {
     "page": "https://apps.apple.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/5a/34/f55a3422-429d-7491-8745-d70fc0a4b356/AppIcon-Global-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
@@ -79,6 +91,12 @@
     "light": "https://over.world/favicon/apple-icon.png",
     "file": "overworld.png",
     "fetched": "2026-10-07"
+  },
+  "pixverse": {
+    "page": "https://pixverse.ai",
+    "light": "https://cdn.pixverse.ai/media/pixverse/favicon.png",
+    "file": "pixverse.png",
+    "fetched": "2026-11-07"
   },
   "runway": {
     "page": "https://runway.com",

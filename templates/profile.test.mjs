@@ -113,3 +113,8 @@ test('a company with a logo shows it, with its dark-page version when there is o
   const both = renderProfile({ ...base, logo: 'a.png', logoDark: 'a-dark.png' });
   assert.match(both, /class="avatar has-logo has-dark"[^>]*><img class="logo-light" src="a\.png"[^>]*><img class="logo-dark" src="a-dark\.png"/);
 });
+test('a manual round is never credited to the public page that dates it', () => {
+  const html = renderProfile({ ...base, conf: 'manual', lastAmount: 5e6, src: { p: 'Draper Associates', u: 'https://www.draper.vc/x', d: '2025-04-10' } });
+  assert.match(html, /<small><span class="confidence manual">Entered manually<\/span> · source not public<\/small><small>Public announcement · <a href="https:\/\/www\.draper\.vc\/x"/);
+  assert.doesNotMatch(html, /Entered manually · <a /);
+});

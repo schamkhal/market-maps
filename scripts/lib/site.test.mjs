@@ -242,3 +242,14 @@ test('each preview image records what it was made from', () => {
   assert.deepEqual(Object.keys(hashes).sort(), ['brand', 'index', ...onDisk].sort());
   assert.deepEqual(previewHashes(ROOT), hashes, 'the same inputs give the same hashes');
 });
+test('front-page previews spread tied scores apart, so no mark hides another', async () => {
+  const { mapPreview } = await import('./hub.mjs');
+  const fsm = await import('node:fs');
+  for (const f of fsm.readdirSync(new URL('../../data/markets/', import.meta.url)).filter(f => f.endsWith('.json'))) {
+    const doc = JSON.parse(fsm.readFileSync(new URL(`../../data/markets/${f}`, import.meta.url), 'utf8'));
+    const svg = mapPreview(doc);
+    const spots = [...svg.matchAll(/<(?:circle class="preview-mark[^"]*" cx="([\d.]+)" cy="([\d.]+)"|rect class="preview-mark square" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)")/g)]
+      .map(m => m[1] != null ? `${m[1]}|${m[2]}` : `${(+m[3] + +m[5] / 2).toFixed(1)}|${(+m[4] + +m[5] / 2).toFixed(1)}`);
+    assert.equal(new Set(spots).size, spots.length, `${f}: two preview marks share a centre`);
+  }
+});

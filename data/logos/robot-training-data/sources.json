@@ -1,4 +1,16 @@
 {
+  "agibot-world": {
+    "page": "https://agibot-world.com",
+    "light": "https://agibot-world.com/logo.png",
+    "file": "agibot-world.png",
+    "fetched": "2026-11-07"
+  },
+  "appen-physical-ai": {
+    "page": "https://appen.com/physical-ai",
+    "light": "https://cdn.prod.website-files.com/656a605609413dfd3feb9d34/6574c09afab7d13128f32371_Appen_FavIcon_256px.png",
+    "file": "appen-physical-ai.png",
+    "fetched": "2026-11-07"
+  },
   "build-ai": {
     "page": "https://www.build.ai",
     "light": "https://www.build.ai/favicon.ico?favicon.1n6vr4wiqs-ld.ico?dpl=dpl_AP8ukesmWFfESGEtA2ZV6oe3Luf1",
@@ -11,11 +23,29 @@
     "file": "config.ico",
     "fetched": "2026-11-05"
   },
+  "cortex-ai": {
+    "page": "https://cortexrobot.ai",
+    "light": "https://cortexrobot.ai/favicon.png",
+    "file": "cortex-ai.png",
+    "fetched": "2026-11-07"
+  },
   "doordash-tasks": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/54/97/955497a1-1378-e059-3fa7-379028fb3dd9/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
     "file": "doordash-tasks.jpg",
     "fetched": "2026-11-05"
+  },
+  "genrobot": {
+    "page": "https://www.genrobot.ai",
+    "light": "https://www.genrobot.ai/favicon.ico",
+    "file": "genrobot.ico",
+    "fetched": "2026-11-07"
+  },
+  "hub": {
+    "page": "https://hub.xyz",
+    "light": "https://hub.xyz/apple-touch-icon.png",
+    "file": "hub.png",
+    "fetched": "2026-11-07"
   },
   "human-archive": {
     "page": "https://is1-ssl.mzstatic.com",
@@ -23,11 +53,23 @@
     "file": "human-archive.jpg",
     "fetched": "2026-11-05"
   },
+  "imerit-physical-ai": {
+    "page": "https://imerit.net",
+    "light": "https://imerit.ai/wp-content/themes/imerit/images/favicon/android-chrome-384x384.png",
+    "file": "imerit-physical-ai.png",
+    "fetched": "2026-11-07"
+  },
   "lightwheel": {
     "page": "https://www.lightwheel.ai",
     "light": "https://www.lightwheel.ai/favicon.png",
     "file": "lightwheel.png",
     "fetched": "2026-11-05"
+  },
+  "maxinsights": {
+    "page": "https://www.maxinsights.ai",
+    "light": "https://www.maxinsights.ai/apple-touch-icon.png?v=20261102",
+    "file": "maxinsights.png",
+    "fetched": "2026-11-07"
   },
   "mecka": {
     "page": "https://www.mecka.ai",
@@ -70,6 +112,14 @@
     "light": "https://scale.com/static/global/favicon/v3/android-chrome-384x384.png",
     "file": "scale-physical-ai.png",
     "fetched": "2026-11-05"
+  },
+  "toloka-physical-ai": {
+    "page": "https://toloka.ai/robotics",
+    "light": "https://framerusercontent.com/images/2lNh6PMZDfBGICVDjVwrhPOg.svg",
+    "file": "toloka-physical-ai.svg",
+    "fetched": "2026-11-07",
+    "dark": "https://framerusercontent.com/images/896BWkWwU25XMsN8StTP1FJVXc.svg",
+    "darkFile": "toloka-physical-ai-dark.svg"
   },
   "xdof": {
     "page": "https://www.xdof.ai",

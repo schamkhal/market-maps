@@ -193,10 +193,12 @@ function field(f,c){
     const options=(f.options==='categories'?(cur.market.categories||[]).map(k=>[k.id,k.name]):f.options).map(o=>Array.isArray(o)?o:[o,o]);
     input=\`<select data-p="\${esc(f.path)}">\${options.map(([o,label])=>\`<option value="\${esc(o)}"\${o===val?' selected':''}>\${esc(label)}</option>\`).join('')}</select>\`;
   }
-  else if(f.type==='range') input=\`<div class="rangewrap"><input type="range" min="0" max="100" value="\${esc(val||0)}" data-p="\${esc(f.path)}"><output>\${esc(val||0)}</output></div>\`;
+  // Scores move in steps of 5, the only values the schema accepts.
+  else if(f.type==='range') input=\`<div class="rangewrap"><input type="range" min="0" max="100" step="5" value="\${esc(val||0)}" data-p="\${esc(f.path)}"><output>\${esc(val||0)}</output></div>\`;
   else input=\`<input type="\${esc(f.type)}" value="\${esc(val)}" data-p="\${esc(f.path)}">\`;
-  return \`<div class="f"><label>\${esc(f.label)}</label>\${input}
-    <button class="lockbtn" data-p="\${esc(f.path)}" aria-pressed="\${locked.has(f.path)}" title="Lock this field against refreshes">🔒</button></div>\`;
+  // The score-change reason is logged, not stored on the company, so it has no lock.
+  const lock=f.path.startsWith('_')?'':\`<button class="lockbtn" data-p="\${esc(f.path)}" aria-pressed="\${locked.has(f.path)}" title="Lock this field against refreshes">🔒</button>\`;
+  return \`<div class="f"><label>\${esc(f.label)}</label>\${input}\${lock}</div>\`;
 }
 async function saveCompany(){
   const btn=document.getElementById('save'), msg=document.getElementById('msg'), list=document.getElementById('problems');
@@ -218,6 +220,7 @@ async function saveCompany(){
     cur.c=m.doc.companies.find(x=>x.id===cur.id); cur.market=m.doc.market; cur.fields=m.fields;
     locked=new Set(cur.c.locked||[]);
     document.querySelectorAll('.lockbtn').forEach(b=>b.setAttribute('aria-pressed',locked.has(b.dataset.p)));
+    const reason=document.querySelector('[data-p="_scoreReason"]'); if(reason) reason.value='';
     renderList();
   } else { msg.className='msg err'; msg.textContent=r.error; }
   btn.disabled=false;
