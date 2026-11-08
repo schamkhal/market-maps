@@ -442,11 +442,11 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-22 entries, 13 US-based; the edition also covers Config (South Korea), microagi
+23 entries, 14 US-based; the edition also covers Config (South Korea), microagi
 (Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
 Open-World Dataset (China),
 Toloka (Netherlands) and Appen (Australia). Added in November 2026: GenRobot AI,
-Hub, Cortex AI, Maxinsights, and the physical-AI data lines of Toloka, Appen,
+Hub, Cortex AI, Maxinsights, 6thSense, and the physical-AI data lines of Toloka, Appen,
 iMerit and AgiBot, and Galaxea's Open-World Dataset. Judged and excluded: Sunday
 Robotics, Tacta Systems, Proception, Avatar Robotics and Genesis AI (the data is
 the product), and Encord (produces training data).
@@ -529,6 +529,8 @@ As of the November 7, 2026 audit pass.
   Underdog's headquarters city is not stated. Sponge's headquarters and Y Combinator
   batch come from startup directories and Locus's headquarters from trade press;
   neither company's funding amount is public, so both are drawn hollow.
+  6thSense, a Y Combinator company, has no public round size either and is drawn
+  hollow too.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.
