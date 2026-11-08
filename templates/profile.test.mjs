@@ -118,3 +118,7 @@ test('a manual round is never credited to the public page that dates it', () => 
   assert.match(html, /<small><span class="confidence manual">Entered manually<\/span> · source not public<\/small><small>Public announcement · <a href="https:\/\/www\.draper\.vc\/x"/);
   assert.doesNotMatch(html, /Entered manually · <a /);
 });
+test('a lower-bound total reads "at least" in the profile', () => {
+  const html = renderProfile({ ...base, raisedConf: 'minimum', raisedSrc: { p: 'Fortune', u: 'https://fortune.example/b', d: '2026-05-28' } });
+  assert.match(html, /Total funding<\/dt><dd>\$5\.2M\+<small>Cumulative figure · At least · <a href="https:\/\/fortune\.example\/b"/);
+});

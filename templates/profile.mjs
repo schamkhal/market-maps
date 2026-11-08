@@ -3,7 +3,7 @@
 //
 // The build strips these import lines when it inlines this file after
 // map-model.mjs in the page's single module script.
-import { CATEGORIES, OWNERSHIP, CONFIDENCE, CONFIDENCE_MEANING, AXES, AXIS_NAMES, esc, date, money, initials, valueConfidence, raisedConfidence, isDealPrice, safeUrl } from './map-model.mjs';
+import { CATEGORIES, OWNERSHIP, CONFIDENCE, CONFIDENCE_MEANING, AXES, AXIS_NAMES, esc, date, money, figure, initials, valueConfidence, raisedConfidence, isDealPrice, safeUrl } from './map-model.mjs';
 
 export const categoryColor = company => CATEGORIES[company.cat]?.color || CATEGORIES.all.color;
 // The company's logo where the dataset has one (a dark-page version too, when
@@ -39,12 +39,12 @@ function valuationBlock(c) {
     c.cls === 'acquired' && !isDealPrice(c) ? 'For an acquired company this is the last private-round valuation, not the acquisition price.' : null,
   ].filter(Boolean);
   return `<div class="valuation-box ${level}"><span>${isDealPrice(c) ? 'Valuation · announced acquisition price' : 'Post-money valuation'}</span>`
-    + `<div class="big-value">${money(c.valuation)}${c.valuation != null ? confidenceChip(c) : ''}</div>`
+    + `<div class="big-value">${figure(c, 'valuation')}${c.valuation != null ? confidenceChip(c) : ''}</div>`
     + `<div class="source-line">${sourceLine}</div>`
     + (c.valNote ? `<p class="value-note">${esc(c.valNote)}</p>` : '')
     + `<details class="why-figure"><summary>Why this figure?</summary>${why.map(line => `<p>${esc(line)}</p>`).join('')}</details></div>`
     + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) : ''}<small>${date(c.lastDate)}</small>${roundSourceLine(c, source)}</dd></div>`
-    + `<div><dt>Total funding</dt><dd>${money(c.raised)}${raisedLine(c)}</dd></div></dl>`;
+    + `<div><dt>Total funding</dt><dd>${figure(c, 'raised')}${raisedLine(c)}</dd></div></dl>`;
 }
 
 // A round entered manually is never credited to the public page that dates

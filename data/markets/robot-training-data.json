@@ -18,7 +18,7 @@
       "Australia",
       "Netherlands"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), Lightwheel, GenRobot and AgiBot (China), microagi (Germany), Toloka (Netherlands), Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), AgiBot, Galaxea, GenRobot and Lightwheel (China), microagi (Germany), Toloka (Netherlands), Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
     "inclusion": [
       "Produces training data for robots: robot runs, recorded human work, or simulation",
       "The data is the product: sold, licensed or released to others, not only used to train its own robots",
@@ -357,6 +357,82 @@
             "from": 30,
             "to": 60,
             "why": "Re-checked: Xperience-10M is public on Hugging Face but non-commercial and gated by manual approval."
+          }
+        ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Second audit review, November 7, 2026: scores moved onto the anchor their evidence matches and each row pinned to one product release. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "genrobot",
+            "axis": "grounding",
+            "from": 55,
+            "to": 75,
+            "why": "Its DAS gripper and finger capture devices record hand motion; the 75 anchor names handheld grippers."
+          },
+          {
+            "id": "genrobot",
+            "axis": "breadth",
+            "from": 50,
+            "to": 75,
+            "why": "Its public dataset covers four kinds of settings: the 75 anchor."
+          },
+          {
+            "id": "genrobot",
+            "axis": "openness",
+            "from": 25,
+            "to": 75,
+            "why": "A large public dataset alongside paid programs is the 75 anchor."
+          },
+          {
+            "id": "human-archive",
+            "axis": "grounding",
+            "from": 55,
+            "to": 75,
+            "why": "HA-Multi has tactile gloves and body sensors: measured hand and body motion, the 75 anchor."
+          },
+          {
+            "id": "human-archive",
+            "axis": "breadth",
+            "from": 60,
+            "to": 75,
+            "why": "Its Y Combinator launch lists eight kinds of settings: the 75 anchor."
+          },
+          {
+            "id": "mecka",
+            "axis": "openness",
+            "from": 15,
+            "to": 75,
+            "why": "Mecka’s FAQ calls EgoVerse its dataset and Mecka hosts it: about 4,000 public hours alongside paid programs, the 75 anchor."
+          },
+          {
+            "id": "micro1-robotics",
+            "axis": "openness",
+            "from": 20,
+            "to": 25,
+            "why": "Collection programs sold to any lab on contract are the 25 anchor."
+          },
+          {
+            "id": "hub",
+            "axis": "openness",
+            "from": 20,
+            "to": 25,
+            "why": "Collection programs sold to labs on contract are the 25 anchor."
+          },
+          {
+            "id": "maxinsights",
+            "axis": "openness",
+            "from": 20,
+            "to": 25,
+            "why": "Collection programs sold to labs on contract are the 25 anchor."
+          },
+          {
+            "id": "microagi",
+            "axis": "openness",
+            "from": 20,
+            "to": 25,
+            "why": "Collection programs sold to labs on contract are the 25 anchor, as for micro1, Hub and Maxinsights."
           }
         ]
       }
@@ -708,8 +784,8 @@
           "rationale": "Hands, gait and whole-body motion across household and work settings: several embodiments from hands to whole body, the 75 anchor."
         },
         "openness": {
-          "score": 15,
-          "rationale": "Data sold under contract; no public dataset."
+          "score": 75,
+          "rationale": "Mecka hosts EgoVerse, which its FAQ calls Mecka’s large-scale human interaction dataset: about 4,000 hours of human demonstrations, built with a research consortium and open to browse, alongside paid collection programs: a large public dataset alongside paid programs, the 75 anchor. No commercial data licence is stated, so not 100."
         }
       },
       "lastRound": {
@@ -772,10 +848,28 @@
           "url": "https://www.mecka.ai",
           "publisher": "Mecka",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Mecka site and FAQ: EgoVerse is Mecka’s large-scale human interaction dataset",
+          "url": "https://www.mecka.ai/",
+          "publisher": "Mecka",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "EgoVerse: 4,003 hours of human demos, consortium including Mecka AI",
+          "url": "https://egoverse.ai/",
+          "publisher": "EgoVerse",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "EgoVerse repository: dataset hosted at partners.mecka.ai; MIT licence covers the code only",
+          "url": "https://github.com/GaTech-RL2/EgoVerse",
+          "publisher": "GitHub",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "microagi",
@@ -813,8 +907,8 @@
           "rationale": "Factory jobs across automotive, logistics and food, plus household tasks: two kinds of settings, between one (50) and three or more (75)."
         },
         "openness": {
-          "score": 20,
-          "rationale": "Customer programs and data supplied to labs under agreement."
+          "score": 25,
+          "rationale": "microagi runs customer programs and supplies data to labs under agreement: custom collection programs on contract, the 25 anchor."
         }
       },
       "lastRound": {
@@ -1056,7 +1150,7 @@
       "region": "US",
       "hq": "United States",
       "website": "https://www.humanarchive.ai",
-      "description": "Puts multimodal headsets on gig workers, mainly in India, to record video and sensor data of people working, and sells off-the-shelf and custom datasets plus robot deployments to AI labs; gloves, motion-capture suits and wrist cameras are in development.",
+      "description": "Puts multimodal headsets on gig workers, mainly in India, to record people at work, and sells datasets and robot deployments to AI labs: HA-Multi aligns video and stereo depth with tactile gloves, body motion sensors and wrist cameras, and HA-Ego is egocentric and wrist video. It also runs custom collection.",
       "founded": null,
       "founders": [
         {
@@ -1069,12 +1163,12 @@
       "traction": "More than 1,000 active headsets in India, company-reported, expanding to Southeast Asia and the US. Indian regulators are examining consent practices; Urban Company and Pronto declined to partner over privacy.",
       "axes": {
         "grounding": {
-          "score": 55,
-          "rationale": "Headset video with depth and other sensors from real work; measured hand data is still being added."
+          "score": 75,
+          "rationale": "HA-Multi aligns vision and stereo depth with tactile gloves, body IMUs and wrist cameras: measured hand and body motion, the 75 anchor. HA-Ego is video only."
         },
         "breadth": {
-          "score": 60,
-          "rationale": "Homes and workplaces across India, expanding to other regions: two kinds of settings, between one (50) and three or more (75)."
+          "score": 75,
+          "rationale": "HA-Multi and HA-Ego are recorded in homes, restaurants, hotels, shops, transport, construction, horticulture and industrial sites: many tasks across three or more kinds of settings, the 75 anchor."
         },
         "openness": {
           "score": 50,
@@ -1125,10 +1219,16 @@
           "url": "https://www.humanarchive.ai",
           "publisher": "Human Archive",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Y Combinator launch: HA-Multi and HA-Ego datasets, sensors and settings",
+          "url": "https://www.ycombinator.com/launches/PeP-human-archive-the-world-s-largest-multimodal-robotics-dataset",
+          "publisher": "Y Combinator",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "lightwheel",
@@ -1320,8 +1420,8 @@
           "rationale": "Household tasks in homes across 71 countries: one kind of setting, with unusually wide geography."
         },
         "openness": {
-          "score": 20,
-          "rationale": "Collected for customers under contract."
+          "score": 25,
+          "rationale": "micro1’s robotics data line collects household-task video for robotics labs under contract: custom collection programs on contract, the 25 anchor."
         }
       },
       "lastRound": {
@@ -1517,23 +1617,23 @@
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://www.genrobot.ai",
-      "description": "A Beijing data company for embodied AI: it collects recordings of people doing real tasks and runs them through its Matrix platform, which turns raw capture into data for training and evaluating robot models, supplied to more than 30 AI companies.",
+      "description": "A Beijing data company for embodied AI: it records people doing real tasks with its DAS capture devices, head cameras, handheld grippers and finger sensors among them, and runs the recordings through its Matrix platform, which turns them into data for training and evaluating robot models, supplied to more than 30 AI companies. It also publishes open datasets, including Gen-HumanEgo.",
       "founded": null,
       "founders": [],
       "parent": null,
-      "traction": "Says it holds more than one million hours of data and works with more than 30 AI-company partners.",
+      "traction": "Says it holds more than one million hours of data and works with more than 30 AI-company partners. Gen-HumanEgo, 1,848 hours across 44,632 episodes, is open on Hugging Face under CC BY-SA 4.0.",
       "axes": {
         "grounding": {
-          "score": 55,
-          "rationale": "Recordings of people at real work, processed for robot training (50); how much of it carries measured hand or body motion is not stated, so it sits just above the 50 anchor, short of 75."
+          "score": 75,
+          "rationale": "GenRobot’s DAS Gripper, DAS Fingers and DAS Dex record hand motion, and Gen-HumanEgo adds 3D hand keypoints and MANO hand parameters from a six-camera DAS-Ego rig: measured hand motion with handheld grippers, the 75 anchor."
         },
         "breadth": {
-          "score": 50,
-          "rationale": "More than a million hours across many tasks for more than 30 partners; the kinds of settings are not broken out, so the 50 anchor."
+          "score": 75,
+          "rationale": "Gen-HumanEgo spans home, business, industry and agriculture, in more than 40 real environments: many tasks across three or more kinds of settings, the 75 anchor."
         },
         "openness": {
-          "score": 25,
-          "rationale": "Supplies data to AI companies under agreements; no public catalog or dataset found: custom programs on contract, the 25 anchor."
+          "score": 75,
+          "rationale": "Gen-HumanEgo, 1,848 hours under CC BY-SA 4.0 behind an automatically approved form, and a 10,000-hour RealOmni open set sit alongside data sold to more than 30 partners: a large public dataset alongside paid programs, the 75 anchor. The million-hour main corpus is not open, so not 100."
         }
       },
       "lastRound": {
@@ -1557,7 +1657,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 100000000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
           "publisher": "TechNode",
@@ -1577,6 +1677,24 @@
           "title": "GenRobot AI Series A+: one million hours, 30+ partners, Matrix platform",
           "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
           "publisher": "TechNode",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Gen-HumanEgo dataset card: 1,847.7 hours, four domains, CC BY-SA 4.0, auto-approved access",
+          "url": "https://huggingface.co/datasets/genrobot2025/Gen-HumanEgo",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "GenRobot open datasets: Gen-HumanEgo and 10Kh RealOmni",
+          "url": "https://www.genrobot.ai/data/open-dataset/",
+          "publisher": "GenRobot AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "GenRobot site: DAS Ego, Dex, Fingers, Gripper and Controller capture devices",
+          "url": "https://www.genrobot.ai/",
+          "publisher": "GenRobot AI",
           "date": "2026-11-07"
         }
       ],
@@ -1621,8 +1739,8 @@
           "rationale": "Everyday tasks recorded by contributors in more than 150 countries (50), lifted by that spread; the kinds of settings are not broken out, so short of 75."
         },
         "openness": {
-          "score": 20,
-          "rationale": "Collected under contract for labs and robotics companies, with no public samples or catalog found: just below the 25 anchor."
+          "score": 25,
+          "rationale": "Hub collects data under contract for labs and robotics companies: custom collection programs on contract, the 25 anchor. No public samples or catalog were found."
         }
       },
       "lastRound": {
@@ -1645,7 +1763,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 20000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://www.ycombinator.com/companies/hub/jobs",
           "publisher": "Y Combinator",
@@ -1776,8 +1894,8 @@
           "rationale": "Everyday jobs filmed by more than 5,000 people; the kinds of settings are not broken out: the 50 anchor."
         },
         "openness": {
-          "score": 20,
-          "rationale": "Programs for named customers such as Genesis AI and Dyna Robotics, with no public catalog or samples found: just below the 25 anchor."
+          "score": 25,
+          "rationale": "Maxinsights runs collection programs for customers such as Genesis AI and Dyna Robotics: custom collection programs on contract, the 25 anchor. No public catalog or samples were found."
         }
       },
       "lastRound": {
@@ -2103,6 +2221,84 @@
           "title": "AgiBotWorld2026 dataset card: CC BY-NC-SA 4.0",
           "url": "https://huggingface.co/datasets/agibot-world/AgiBotWorld2026",
           "publisher": "Hugging Face",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "galaxea-open-world",
+      "name": "Galaxea Open-World Dataset (Galaxea AI)",
+      "shortName": "Galaxea Open-World",
+      "company": "Galaxea AI",
+      "aliases": [
+        "OpenGalaxea",
+        "Galaxea",
+        "星海图"
+      ],
+      "class": "platform",
+      "category": "robot",
+      "brand": "Galaxea",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+      "description": "A public dataset from robot maker Galaxea AI: more than 500 hours of real-world mobile manipulation on one robot, the R1 Lite dual-arm mobile manipulator, recorded at 11 sites across homes, kitchens, catering, shops and offices, with joint states, actions, four camera streams and bilingual subtask labels. Licensed CC BY-NC-SA 4.0: free for research, not for commercial use.",
+      "founded": null,
+      "founders": [],
+      "parent": "Galaxea AI — private robot maker, founded in September 2023. The Open-World Dataset is the data it releases to others; the company’s valuation is not a standalone figure for it.",
+      "traction": "Released with Galaxea’s G0 vision-language-action model paper (August 30, 2025): 2.87 TB in 227 task archives, in LeRobot format, behind a Hugging Face sign-in form.",
+      "axes": {
+        "grounding": {
+          "score": 85,
+          "rationale": "The Galaxea Open-World Dataset records real R1 Lite robots at 11 real sites, with synchronized joint actions, proprioception and four camera streams (100); force and touch data are not included, so it is below that anchor and below AgiBot World, which has force data for some phases."
+        },
+        "breadth": {
+          "score": 75,
+          "rationale": "The Galaxea Open-World Dataset covers homes, kitchens, catering, shops and offices: many tasks across three or more kinds of settings, the 75 anchor, on a single robot."
+        },
+        "openness": {
+          "score": 75,
+          "rationale": "The Galaxea Open-World Dataset, more than 500 hours on Hugging Face, is licensed only for non-commercial use: a large public dataset, the 75 anchor, as for AgiBot World; short of the 100 anchor’s commercial licence."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2025-08-30",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://arxiv.org/abs/2509.00576",
+          "publisher": "arXiv",
+          "date": "2025-08-30"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Galaxea Open-World Dataset card: 500+ hours, R1 Lite, four kinds of settings, CC BY-NC-SA 4.0",
+          "url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "GalaxeaVLA page: dataset collected at 11 sites across residential, catering, retail and office spaces",
+          "url": "https://opengalaxea.github.io/GalaxeaVLA/",
+          "publisher": "Galaxea AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Galaxea company page: founded September 2023; GALAXEA (Beijing) legal entity",
+          "url": "https://galaxea-ai.com/en/company.html",
+          "publisher": "Galaxea AI",
           "date": "2026-11-07"
         }
       ],

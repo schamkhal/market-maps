@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies } from './map-model.mjs';
+import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
 const dataset = JSON.parse(fs.readFileSync(new URL('../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
@@ -291,4 +291,39 @@ test('a tie beside another company\'s mark turns its circle away from it', () =>
   const open = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 160, y: 200, r: 5 }];
   separateTies(open);
   assert.deepEqual([open[0].y, open[1].y], [200, 200]);
+});
+
+test('two ties one score step apart never leave a mark on top of another', () => {
+  // Four marks tied at one point and two tied just below it, with an untied
+  // big bubble underneath: the AI Scientists access view in November 2026.
+  const crowd = () => [
+    ...['chemify', 'labgenius', 'medra', 'radical'].map((id, i) => ({ id, x: 962, y: 374, r: [13.5, 11.4, 10.8, 10.9][i] })),
+    { id: 'chemix', x: 962, y: 397, r: 6.9 }, { id: 'intology', x: 962, y: 397, r: 5 },
+    { id: 'periodic', x: 962, y: 419, r: 18.2 },
+  ];
+  const clears = (nodes, gap) => nodes.every((a, i) => nodes.every((b, j) => j <= i
+    || Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + gap - .1));
+  const wide = crowd();
+  separateTies(wide);
+  assert.ok(clears(wide, 2), 'every mark clears every other');
+  assert.deepEqual([wide[6].x, wide[6].y], [962, 419], 'the untied mark does not move');
+  // On a phone the tied marks keep a wider gap, room for a leader line, and
+  // the two ties share one circle with each mark on its own side of it.
+  const phone = crowd().map(node => ({ ...node, r: Math.min(node.r, 5) }));
+  separateTies(phone, { shareCircles: true });
+  assert.ok(clears(phone.filter(node => node.id !== 'periodic'), 8), 'tied marks keep the phone gap');
+  assert.ok(clears(phone, 2));
+  const centre = phone.slice(0, 6).reduce((sum, node) => sum + node.y, 0) / 6;
+  for (const node of phone.slice(4, 6)) assert.ok(node.y > centre, `${node.id} stays below the shared centre`);
+});
+
+test('a lower-bound figure reads as one everywhere: "$50M+"', () => {
+  const orbital = { cls: 'independent', cat: 'executive', raised: 50e6, raisedConf: 'minimum', valuation: null };
+  assert.equal(figure(orbital, 'raised'), '$50M+');
+  assert.equal(valueLabel(orbital, 'raised'), '$50M+');
+  assert.equal(valueLabel(orbital, 'raised', { verbose: true }), '$50M+ raised');
+  assert.deepEqual(tooltipLines(orbital, 'raised').slice(1), ['$50M+ raised'], 'the plus says it; no extra caveat word');
+  assert.equal(isCaveat('minimum'), false);
+  assert.equal(figure({ ...orbital, raisedConf: 'reported' }, 'raised'), '$50M');
+  assert.equal(figure({ cls: 'independent', valuation: 2e9, valConf: 'minimum' }, 'valuation'), '$2B+');
 });

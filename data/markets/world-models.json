@@ -499,6 +499,61 @@
             "why": "Tencent released Hy-Nomas in October 2026 with code and weights under Apache 2.0: open weights anyone can run and build on, the 100 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Second audit review, November 7, 2026: scores moved onto the anchor their evidence matches and each row pinned to one product release. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "overworld",
+            "axis": "access",
+            "from": 95,
+            "to": 100,
+            "why": "Scores Waypoint-1.5, the release the other two axes score, whose weights are Apache 2.0: the 100 anchor. Waypoint 2’s beta is a different release."
+          },
+          {
+            "id": "genie",
+            "axis": "access",
+            "from": 40,
+            "to": 25,
+            "why": "Scores Genie 4, as CLAUDE.md’s own example asks: trusted testers only, the 25 anchor."
+          },
+          {
+            "id": "hy-world",
+            "axis": "access",
+            "from": 100,
+            "to": 90,
+            "why": "Scores HY-World 1.5, the release the other two axes score: open weights under a licence that excludes the EU, UK and South Korea, just below 100. Raising it for Hy-Nomas, a different release, was a mistake."
+          },
+          {
+            "id": "runway",
+            "axis": "access",
+            "from": 60,
+            "to": 25,
+            "why": "Scores GWM Worlds 2, the release interactivity scores, which is available by request only: the 25 anchor."
+          },
+          {
+            "id": "decart",
+            "axis": "access",
+            "from": 80,
+            "to": 75,
+            "why": "Scores Lucy, Decart’s lead product, on all three axes: a self-serve API is the 75 anchor, and having several models is not a step up in access."
+          },
+          {
+            "id": "general-intuition",
+            "axis": "generality",
+            "from": 20,
+            "to": 0,
+            "why": "MIRA models one game: the 0 anchor."
+          },
+          {
+            "id": "microsoft-muse",
+            "axis": "generality",
+            "from": 5,
+            "to": 0,
+            "why": "One game per model is the 0 anchor."
+          }
+        ]
       }
     ]
   },
@@ -808,15 +863,15 @@
       "axes": {
         "interactivity": {
           "score": 80,
-          "rationale": "Built for live interaction: Lucy edits a video stream as it plays and responds to input in under 30 ms, real time well beyond the 75 anchor’s pace, and Oasis 3 (June 2026) generates what several cameras see in response to a vehicle’s or robot’s actions. Long-session consistency is not published, so it is short of 100."
+          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream, and Lucy responds to input in under 30 ms: real time (75), lifted by that latency. Long-session consistency is not published, so short of 100."
         },
         "generality": {
           "score": 55,
-          "rationale": "Lucy restyles and edits any video you feed it, transforming an existing stream rather than inventing a world; Oasis 3 simulates driving, starting with self-driving cars. One domain (50), lifted by Lucy working on any footage."
+          "rationale": "Lucy 2.6 restyles and edits any live video you feed it, from live commerce to games, transforming an existing stream rather than inventing a world: one domain (50), lifted because it works on any footage."
         },
         "access": {
-          "score": 80,
-          "rationale": "Lucy and Oasis 3 are sold through Decart’s self-serve API, Oasis 3 from launch, alongside enterprise deployments: a self-serve API (75), lifted by the range of models in it."
+          "score": 75,
+          "rationale": "Lucy 2.6 is sold through Decart’s self-serve, pay-as-you-go API at $0.02 a second for 720p real time, with free credits for new accounts: a self-serve API, the 75 anchor."
         }
       },
       "lastRound": {
@@ -918,6 +973,18 @@
           "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
           "publisher": "Decart",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Lucy 2.6: live video editing, now the default model, November 5, 2026",
+          "url": "https://decart.ai/publications/introducing-lucy-2-6",
+          "publisher": "Decart",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Decart pricing: pay as you go; Lucy 2.6 realtime 720p $0.02 a second",
+          "url": "https://docs.platform.decart.ai/getting-started/pricing",
+          "publisher": "Decart",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
@@ -958,8 +1025,8 @@
           "rationale": "MIRA generates game footage at 20 fps in response to players' actions, on a single B200 GPU, and the company says it runs indefinitely without diverging."
         },
         "generality": {
-          "score": 20,
-          "rationale": "MIRA covers a single game, Rocket League; the action models trained on the same data span many games and have steered a quadruped robot."
+          "score": 0,
+          "rationale": "MIRA covers a single game, Rocket League: one game, the 0 anchor. The action models trained on the same data span many games, but they are not this world model."
         },
         "access": {
           "score": 50,
@@ -1077,11 +1144,11 @@
         },
         "generality": {
           "score": 85,
-          "rationale": "GWM Worlds 2 makes worlds from any text or image prompt with generated audio and characters that take typed actions, and GWM Robotics and Praxis-1 extend it to robot control: open-ended worlds (75), lifted by characters and events that react. Consistency over long sessions is not published, so it is short of 100."
+          "rationale": "GWM Worlds 2 makes worlds from a text prompt and a first frame, with the environment, subjects, style, physical rules and ambience set by you, generated audio, and characters and scenes that take typed actions: open-ended worlds (75), lifted by characters and events that react. Consistency over long sessions is not published, so short of 100."
         },
         "access": {
-          "score": 60,
-          "rationale": "Avatars ship in Runway’s self-serve API and web app; Worlds, Worlds 2, Robotics and Solaris are research previews or early access by request, and Praxis-1’s promised open weights are not yet released. A paid app (50), lifted because one of its models is in the API."
+          "score": 25,
+          "rationale": "GWM Worlds 2 is a research preview, reached through a contact form: an invite-only preview, the 25 anchor."
         }
       },
       "lastRound": {
@@ -1176,10 +1243,22 @@
           "url": "https://runway.com",
           "publisher": "Runway",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Introducing GWM Worlds 2: research preview, contact form, 720p at 24 fps with audio",
+          "url": "https://runway.com/research/introducing-gwm-worlds-2",
+          "publisher": "Runway",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Introducing GWM-1: early-access form for Worlds; Characters in the API",
+          "url": "https://runway.com/research/introducing-runway-gwm-1",
+          "publisher": "Runway",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "moonlake",
@@ -1327,11 +1406,11 @@
         },
         "generality": {
           "score": 40,
-          "rationale": "Waypoint-1.5 is trained on video-game footage, so its worlds look and behave like games: more than one game (25), short of a whole genre (50). Waypoint 2, in an invite-based beta, takes text and image prompts."
+          "rationale": "Waypoint-1.5 is trained on video-game footage, so its worlds look and behave like games: more than one game (25), short of a whole genre (50)."
         },
         "access": {
-          "score": 95,
-          "rationale": "Waypoint-1.5 weights are on Hugging Face under Apache 2.0, the 100 anchor; Waypoint 2 is in an invite-based beta, which holds the row just below."
+          "score": 100,
+          "rationale": "Waypoint-1.5 weights are on Hugging Face under Apache 2.0: open weights anyone can run and build on, the 100 anchor."
         }
       },
       "lastRound": {
@@ -1427,15 +1506,15 @@
       "axes": {
         "interactivity": {
           "score": 85,
-          "rationale": "Generates the world ahead in real time as you move, and Genie 4 responds to typed events, new characters and weather changes mid-session, for a few minutes of continuous interaction rather than Genie 3's 60 seconds; details can drift over longer sessions."
+          "rationale": "Genie 4 generates the world ahead in real time as you move and responds mid-session to typed events, new characters and weather changes, for a few minutes of continuous interaction rather than Genie 3’s 60 seconds: real time (75), lifted by those live changes; details can drift over longer sessions, so short of 100."
         },
         "generality": {
           "score": 90,
-          "rationale": "Any world from text or an image, real or imagined, with Street View grounding for real places; Genie 4 adds native sound, talking characters and simulations used for robot planning."
+          "rationale": "Genie 4 builds worlds whose characters, events and weather you change live in plain language, with native sound and talking characters, grounded in real-world appearance and behaviour by Gemini Omni: characters and events that react, near the 100 anchor. How well its physics hold over long sessions is not shown, so just below."
         },
         "access": {
-          "score": 40,
-          "rationale": "Genie 3, through the Project Genie web app, is an experimental prototype for Google AI Ultra subscribers only (a paid app, 50); Genie 4 is limited to trusted testers (25), with no developer API. The row scores the pair between those two."
+          "score": 25,
+          "rationale": "Genie 4 is rolling out to a limited group of trusted testers, with AI Ultra subscribers and early-access Gemini API partners promised next: an invite-only preview, the 25 anchor. Project Genie, the paid web app for AI Ultra subscribers, runs Genie 3."
         }
       },
       "lastRound": {
@@ -1489,10 +1568,22 @@
           "url": "https://deepmind.google/models/genie/",
           "publisher": "Google DeepMind",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Introducing Genie 4: limited trusted testers; native audio; live changes in plain language",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+          "publisher": "Google",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Project Genie: a prototype web app powered by Genie 3, for Google AI Ultra subscribers",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+          "publisher": "Google",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "cosmos",
@@ -1598,8 +1689,8 @@
           "rationale": "Responds to controller input frame by frame, but slowly: the original model ran at about one frame per second, and WHAMM's Quake II demo at a little over 10 fps."
         },
         "generality": {
-          "score": 5,
-          "rationale": "Each model learns one game: Bleeding Edge for Muse, a single Quake II level for WHAMM."
+          "score": 0,
+          "rationale": "Each model learns one game: Muse learned Bleeding Edge and WHAMM a single Quake II level, the 0 anchor."
         },
         "access": {
           "score": 65,
@@ -2087,23 +2178,23 @@
       "region": "China",
       "hq": "Shenzhen, China",
       "website": "https://huggingface.co/tencent/HY-World-2.0",
-      "description": "Tencent's open world models. HY-World 1.5 (December 2025) generates worlds you walk through in real time at 24 fps with keyboard and mouse, keeping their geometry consistent; HY-World 2.0 (April 2026) turns text, images or video into editable 3D scenes, as meshes and Gaussian splats, for game engines; Hy-Nomas (October 2026) generates video worlds over many turns of text instructions and camera moves.",
+      "description": "Tencent’s open world models. HY-World 1.5 (December 2025), the release this row scores, generates worlds from a text prompt or an image that you walk through in real time at 24 fps with keyboard and mouse, keeping their geometry consistent. HY-World 2.0 (April 2026) turns text, images or video into editable 3D scenes for game engines, and Hy-Nomas (October 2026), under Apache 2.0, generates video worlds over many turns of text instructions and camera moves.",
       "founded": 1998,
       "founders": [],
       "parent": "Tencent — public (HKEX: 0700). HY-World comes from Tencent's Hunyuan team; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Code and weights on GitHub and Hugging Face: HY-World under Tencent community licenses, Hy-Nomas under Apache 2.0. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark; Hy-Nomas, an 8B model, makes 100-second 1280×704 clips at 24 fps on one RTX 4090.",
+      "traction": "Code and weights on GitHub and Hugging Face: HY-World 1.5 under a Tencent community licence that excludes the EU, UK and South Korea, HY-World 2.0 under a Tencent community licence, Hy-Nomas under Apache 2.0. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark; Hy-Nomas, an 8B model, makes 100-second 1280×704 clips at 24 fps on one RTX 4090.",
       "axes": {
         "interactivity": {
           "score": 80,
-          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps with long-range geometric consistency; 2.0's 3D scenes are explored rather than simulated."
+          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps and keeps its geometry consistent over long sessions: real time (75), lifted by that long-range consistency; how many minutes it holds is not published, so short of 100."
         },
         "generality": {
           "score": 80,
-          "rationale": "Any scene from text, images or video, as interactive video or as 3D assets."
+          "rationale": "HY-World 1.5 builds a world from a text prompt or a single image, across many domains (75), lifted by its consistent 3D geometry; objects and characters that react are not described, so short of 100."
         },
         "access": {
-          "score": 100,
-          "rationale": "Hy-Nomas code and weights are on Hugging Face under Apache 2.0, open weights anyone can run and build on: the 100 anchor. The HY-World models use Tencent's more restrictive community licenses."
+          "score": 90,
+          "rationale": "HY-World 1.5 code and weights are on GitHub and Hugging Face under Tencent’s community licence: open weights (100), held just below because the licence does not apply in the EU, UK or South Korea and needs a separate Tencent licence above one million monthly users."
         }
       },
       "lastRound": {
@@ -2155,6 +2246,24 @@
         {
           "title": "Hy-Nomas model card: Apache 2.0, text and camera control",
           "url": "https://huggingface.co/tencent/Hy-Nomas",
+          "publisher": "Hugging Face",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "HY-WorldPlay licence: excludes the EU, UK and South Korea; separate licence above 1M MAU",
+          "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay/blob/main/License.txt",
+          "publisher": "GitHub",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "HY-World 1.5 (HY-WorldPlay) repository: December 17, 2025 release, text or image input, 24 fps",
+          "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
+          "publisher": "GitHub",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "HY-WorldPlay model card: community licence",
+          "url": "https://huggingface.co/tencent/HY-WorldPlay",
           "publisher": "Hugging Face",
           "date": "2026-11-07"
         }
@@ -2370,7 +2479,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "The July 14, 2026 extension brought the Series C to $439M in total; CDH Investments led the March 2026 Series C, which made PixVerse a unicorn. Valuation not disclosed. Total funding counts this and the $60M Series B led by Alibaba in September 2025; earlier rounds were not itemised, so the true total is higher.",
+        "note": "The July 14, 2026 extension brought the Series C to $439M in total; CDH Investments led the March 2026 Series C, which made PixVerse a unicorn. Valuation not disclosed. Total funding counts this and the $60M Series B led by Alibaba in September 2025; earlier rounds were not itemised, so the total is a lower bound.",
         "source": {
           "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
           "publisher": "PixVerse",
@@ -2379,7 +2488,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 499000000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
           "publisher": "PixVerse",

@@ -33,7 +33,7 @@ function layout(doc, width, axis, size) {
     y: H - m.b - c.scores[axis] / 100 * (H - m.t - m.b),
     r: markRadius(c, size, max, maxRadius),
   }));
-  separateTies(nodes);   // as the page does: tied marks are drawn side by side
+  separateTies(nodes, { shareCircles: compact });   // as the page does: tied marks are drawn side by side
   const fixed = quadrantLabels({ names: doc.market.quadrants?.[axis], W, H, m, compact, measure }).map(q => q.box);
   return { frame, nodes, fixed, result: placeLabels({ nodes, W, H, m, compact, measure, fixed }) };
 }

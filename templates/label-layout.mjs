@@ -330,7 +330,9 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // crowd can be the very spot a moved neighbour needed. A label still left
   // off tries its next-best spots too, and so does the first neighbour it
   // moves. Same rule: every label fits, by name at least, or nothing moves.
-  const spots = (node, limit, slides = [[0, 0]]) => {
+  // On phones, where marks sit closest, it looks among more neighbours and
+  // more spots, each also slid a few pixels, since the gap can be a pixel off.
+  const spots =(node, limit, slides = [[0, 0]]) => {
     const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
     const scored = [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]
       .flatMap(base => slides.map(([dx, dy]) => ({ ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 })))
@@ -344,17 +346,17 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   for (const node of ordered) {
     if (labels.get(node.id)) continue;
     const near = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
-      .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, 6);
+      .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, compact ? 8 : 6);
     const groups = [...near.map(a => [a]), ...near.flatMap((a, i) => near.slice(i + 1).map(b => [a, b]))];
     let done = false;
     for (const group of groups) {
       const theirs = group.map(other => labels.get(other.id));
       group.forEach(other => put(other.id, null));
-      for (const mine of spots(node, 8)) {
+      for (const mine of spots(node, compact ? 12 : 8, compact ? SLIDES : undefined)) {
         put(node.id, mine);
         for (const order of group.length === 2 ? [group, [group[1], group[0]]] : [group]) {
           const [first, second] = order;
-          for (const one of [choose(first, true), ...spots(first, 6)]) {
+          for (const one of [choose(first, true), ...spots(first, 6, compact ? SLIDES : undefined)]) {
             if (!one) continue;
             put(first.id, one);
             const two = second ? choose(second, true) : true;

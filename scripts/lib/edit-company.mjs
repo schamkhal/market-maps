@@ -2,17 +2,19 @@
  * What the admin editor does to a company when you press Save, as a pure
  * function over the parsed market document so it can be tested.
  *
- * Three rules keep hand edits honest:
- *  - A figure typed by hand is marked `manual` and locked, unless the same
- *    save attaches a new source or sets its confidence explicitly — so the
- *    site never cites an article for a number the article does not contain.
+ * These rules keep hand edits honest:
+ *  - A figure typed by hand (round size, valuation or total raised) is marked
+ *    `manual` and locked, unless the same save attaches a new source or sets
+ *    its confidence explicitly — so the site never cites an article for a
+ *    number the article does not contain. A manual figure stays manual until
+ *    a new source comes with it.
  *  - A source whose fields are all empty is removed rather than written as a
  *    hollow object that would read as a citation.
  *  - A field the file never had is not added just because the form showed it.
  *  - A score that moves needs a reason, and goes in the market's score log.
  */
 
-const CONFIDENCE = ['reported', 'estimated', 'rumored', 'manual', 'undisclosed'];
+const CONFIDENCE = ['reported', 'minimum', 'estimated', 'rumored', 'manual', 'undisclosed'];
 const IDENTITY = [
   { path: 'name', label: 'Name', type: 'text' },
   { path: 'shortName', label: 'Short map label', type: 'text' },
@@ -118,6 +120,14 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
   // Typing a figure by hand means you vouch for it: it is manual unless this
   // save also attaches a new source or states its confidence.
   const vouch = (value, confidence, sourceUrls, lockPath, label) => {
+    // A manual figure stays manual until a new source comes with it. A form
+    // left open after an earlier save still shows the old confidence, and
+    // posting that back must not turn the owner's estimate into a citation.
+    if (get(before, confidence) === 'manual' && get(c, confidence) !== 'manual'
+      && get(c, value) != null && !sourceUrls.some(newSource)) {
+      set(c, confidence, 'manual');
+      notes.push(`${label} kept as manual: a figure leaves manual only with a new source`);
+    }
     if (!changed(value) || get(c, value) == null) return;
     if (!sourceUrls.some(newSource) && !changed(confidence)) {
       set(c, confidence, 'manual');
@@ -128,6 +138,15 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
       notes.push(`${label} locked so a refresh cannot overwrite it`);
     }
   };
+  const inherited = get(c, 'lastRound.postMoneyConfidence') == null ? get(before, 'lastRound.confidence') : null;
+  vouch('lastRound.amountUsd', 'lastRound.confidence', ['lastRound.source.url'], 'lastRound.amountUsd', 'Round size');
+  // A valuation that took the round's confidence keeps what it had: a round
+  // size typed by hand does not make a cited valuation manual.
+  if (inherited && inherited !== 'manual' && get(c, 'lastRound.confidence') === 'manual'
+    && get(c, 'lastRound.postMoneyUsd') != null && !changed('lastRound.postMoneyUsd')) {
+    set(c, 'lastRound.postMoneyConfidence', inherited);
+    notes.push(`Valuation keeps its own confidence (${inherited}) now that the round is manual`);
+  }
   vouch('lastRound.postMoneyUsd', 'lastRound.postMoneyConfidence', ['lastRound.source.url', 'lastRound.postMoneySource.url'], 'lastRound.postMoneyUsd', 'Valuation');
   vouch('metrics.totalRaisedUsd', 'metrics.totalRaisedConfidence', ['metrics.totalRaisedSource.url'], 'metrics.totalRaisedUsd', 'Total raised');
 

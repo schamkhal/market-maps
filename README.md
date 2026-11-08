@@ -74,12 +74,15 @@ descriptions; category counts reflect the active search and ownership selection.
 Choose either vertical axis the market defines (distribution, the default, or
 context breadth for map 01), and valuation or total funding for the bubble size. Bubble **size**
 follows the selected figure on a **compressed power scale**: a bubble's width grows
-with the fourth root of the figure above a $10M floor, so its area grows roughly
-with the square root. Each tenfold step makes a bubble about 2.5–3 times larger in
-area (more at the top): a $10B company reads about three times the size of a $1B one,
-clearly larger, where a log scale made it barely bigger and a linear one ten times
-bigger (`SIZE_POWER` in `templates/map-model.mjs`; 1 would be linear width, and
-lower values compress further). The largest figure draws at a 22px radius on a
+with the fourth root of the figure, rising evenly in that root from the minimum size
+at $10M to the largest size at the dataset's biggest figure (`SIZE_POWER` in
+`templates/map-model.mjs`; 1 would be linear width, and lower values compress
+further). How much bigger a tenfold step looks depends on that biggest figure. Where
+it is near $10B, as for valuations on most maps, each step is about 2.5–3 times the
+area: a $10B company reads about three times the size of a $1B one, clearly larger,
+where a log scale made it barely bigger and a linear one ten times bigger. Where it
+is a few hundred million, as for total funding on the robot-data and wearables maps,
+the steps are bigger: $100M draws about 9–13 times the area of $10M. The largest figure draws at a 22px radius on a
 desktop chart and the range shrinks on narrow screens. The
 scale is fixed for the whole dataset. Figures of $10M or less are drawn at the
 minimum size, never smaller than the hollow mark for an unknown figure, and the
@@ -223,7 +226,7 @@ Two details carry the design:
 
 **`locked`** is your manual override. Add a dot-path — `"locked": ["lastRound.postMoneyUsd"]` — and a refresh must leave that field alone; any change to it goes to you first. The admin editor's padlock buttons write this array, and rule 5 checks that every path resolves.
 
-`confidence` is one of `reported | estimated | rumored | manual | undisclosed`. In the admin editor, a valuation or funding total you type without attaching a new source is marked `manual` and locked automatically, so the UI never implies a citation that doesn't exist. The editor runs the same rules as `npm run validate` and refuses to save a change that breaks one (a manual valuation still needs its note, for example).
+`confidence` is one of `reported | minimum | estimated | rumored | manual | undisclosed`. `minimum` is a lower bound: the source shows at least this much and the full figure is higher or not itemised, such as a total that counts only the one round made public. It is drawn with a plus ("$50M+") on the map, in the list and on the profile, and the profile labels it "At least". In the admin editor, a round size, valuation or funding total you type without attaching a new source is marked `manual` and locked automatically, so the UI never implies a citation that doesn't exist; a manual figure stays manual until a new source comes with it. The editor runs the same rules as `npm run validate` and refuses to save a change that breaks one (a manual valuation still needs its note, for example).
 
 `postMoneyBasis` says what the valuation prices: a funding round (the default) or
 an announced acquisition. The map label shows just the figure; everywhere else
@@ -318,7 +321,10 @@ deal date.
 **Scores.** Every score is set in steps of 5 against the rubric anchors shown on the
 map (0, 25, 50, 75, 100), with its reasoning shown under it. Scores are never moved
 to tidy the chart: companies with identical scores are drawn side by side around
-their shared point, and crowded labels are the label placer's problem. A score
+their shared point, and crowded labels are the label placer's problem. Where a tie
+still lands on another company's mark, the tied marks step a little further apart;
+on phone-width charts they keep a wider gap, and two ties one score step apart
+share one circle, so every mark keeps a way out for its label's leader line. A score
 between two anchors says which anchor the company meets and what lifts it above, or
 holds it below, the next. Only what has shipped is scored, including invite-only
 betas and research previews; announced features are mentioned but not scored. Every change
@@ -390,7 +396,7 @@ and physical AI.
 20 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
 Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI and PixVerse
 (China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
-(Muse), Meta (V-JEPA 2), Tencent (HY-World, now with the open Hy-Nomas release),
+(Muse), Meta (V-JEPA 2), Tencent (HY-World; the row scores HY-World 1.5, and the profile also covers HY-World 2.0 and Hy-Nomas),
 Alibaba (Happy Oyster, and ABot-World from its Amap unit), Ant Group (LingBot-World)
 and Kunlun Tech's Skywork AI (Matrix-Game).
 
@@ -415,11 +421,11 @@ with no person in the loop), **reach** (one merchant → any merchant on any pay
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-30 entries, 23 of them US-based. The edition also covers Shopify (Canada), Alipay
+33 entries, 26 of them US-based. The edition also covers Shopify (Canada), Alipay
 (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden)
 and Nevermined (Switzerland). Added in November 2026: MoonPay Agents, Amazon's
 AgentCore Payments, American Express ACE, Cloudflare Pay Per Use, Antom Agentic
-Payments and t54 Labs. Judged and excluded: Basis Theory, Lithic, Marqeta, Highnote,
+Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Judged and excluded: Basis Theory, Lithic, Marqeta, Highnote,
 Forter, Checkout.com and Paymove (built for agents), Payman (offered to others),
 ShopAgentic, Azoma, Klarna and Channel3 (lets agents pay or buy: Channel3's
 checkout is still coming soon).
@@ -436,11 +442,12 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-21 entries, 13 US-based; the edition also covers Config (South Korea), microagi
-(Germany), Ropedia (Singapore), Lightwheel, GenRobot AI and AgiBot World (China),
+22 entries, 13 US-based; the edition also covers Config (South Korea), microagi
+(Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
+Open-World Dataset (China),
 Toloka (Netherlands) and Appen (Australia). Added in November 2026: GenRobot AI,
 Hub, Cortex AI, Maxinsights, and the physical-AI data lines of Toloka, Appen,
-iMerit and AgiBot. Judged and excluded: Sunday
+iMerit and AgiBot, and Galaxea's Open-World Dataset. Judged and excluded: Sunday
 Robotics, Tacta Systems, Proception, Avatar Robotics and Genesis AI (the data is
 the product), and Encord (produces training data).
 
@@ -475,11 +482,11 @@ programmes on its own, in software or in a lab), **scientific range** (one assay
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
-22 entries, 13 US-based; the edition also covers Chemify and Orbital Industries
-(UK), Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
+24 entries, 13 US-based; the edition also covers Chemify, LabGenius and Orbital
+Industries (UK), ChemLex and Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
 and Owkin (France) and XtalPi (China). Added in November 2026: Atinary, Chemix,
-Orbital Industries, Altrove, Owkin, XtalPi, Google's Computational Discovery, Iktos
-and Synfini. Judged and excluded: CuspAI, Harmonic and Tetsuwan
+Orbital Industries, Altrove, Owkin, XtalPi, Google's Computational Discovery, Iktos,
+Synfini, LabGenius and ChemLex. Judged and excluded: CuspAI, Harmonic and Tetsuwan
 Scientific (runs research steps itself), Google's AI co-scientist (runs research
 steps itself: it proposes hypotheses but runs no experiments), FutureHouse (a company: a non-profit lab
 whose AI scientist work moved to Edison Scientific), Elicit and NeoCognition (aimed
@@ -511,13 +518,17 @@ As of the November 7, 2026 audit pass.
   review added companies from China, Singapore, France, Switzerland, the UK, the
   Netherlands and Australia to the other worldwide maps; they may still miss
   non-US players.
-- **Totals that show one round.** For PixVerse, GenRobot AI, Atinary, Chemix,
-  Orbital Industries and Iktos, earlier rounds are not itemised, so total funding is
-  marked estimated and shows what is public. Owkin's total is left blank: trackers
-  put it at about $300M to $325M, which no primary source confirms.
+- **Totals that are lower bounds.** For PixVerse, GenRobot AI, Atinary, Chemix,
+  ChemLex, Orbital Industries and Iktos, earlier rounds are not itemised, so total
+  funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's and
+  Radical AI's totals are the "more than" figures the companies state, and
+  Genspark's is Dealroom's "more than $645M". Owkin's total is left
+  blank: trackers put it at about $300M to $325M, which no primary source confirms.
 - **Details not public.** Pine's $25M Series A has no public date or investors;
   Hub's total is the more than $20M the company states on its Y Combinator page;
-  Underdog's headquarters city is not stated.
+  Underdog's headquarters city is not stated. Sponge's headquarters and Y Combinator
+  batch come from startup directories and Locus's headquarters from trade press;
+  neither company's funding amount is public, so both are drawn hollow.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.

@@ -904,6 +904,61 @@
             "why": "Re-checked: tab.bot shows it watching prices and resales and asking before it buys, as folk does at 65. It is a private beta, which counts as shipped."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Second audit review, November 7, 2026: scores moved onto the anchor their evidence matches and each row pinned to one product release. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "folk",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 75,
+            "why": "folk’s own pages show background watchers, texting first and purchases completed on connected store accounts with approval only for big-ticket items: the 75 anchor. The earlier “never moves money” wording was out of date."
+          },
+          {
+            "id": "folk",
+            "axis": "breadth",
+            "from": 55,
+            "to": 75,
+            "why": "Bookings and purchases across work and personal life: the same evidence that gives Tab 75."
+          },
+          {
+            "id": "simular",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 75,
+            "why": "Simular documents scheduled runs, event triggers and webhooks for Sai: background routines, the 75 anchor."
+          },
+          {
+            "id": "simular",
+            "axis": "distribution",
+            "from": 25,
+            "to": 60,
+            "why": "Its own apps plus texting over iMessage, SMS or Telegram is the evidence that gives Littlebird 60."
+          },
+          {
+            "id": "pine",
+            "axis": "breadth",
+            "from": 40,
+            "to": 45,
+            "why": "Pine sends emails as well as making calls, so “does not reach your mail” no longer holds; still short of the 50 anchor."
+          },
+          {
+            "id": "town",
+            "axis": "breadth",
+            "from": 55,
+            "to": 50,
+            "why": "All of work life and nothing beyond it is the 50 anchor, the same evidence as Lindy’s 50."
+          },
+          {
+            "id": "genspark",
+            "axis": "distribution",
+            "from": 35,
+            "to": 25,
+            "why": "Its own apps on several platforms that you go to: the 25 anchor."
+          }
+        ]
       }
     ]
   },
@@ -1203,8 +1258,8 @@
           "rationale": "Runs recurring routines and cross-tool tasks in the background, across email, Slack, the browser and phone, within the permissions you set."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Aimed at professional life: email, calendar, documents, Slack, phone, browser tasks and maps; payments and home are not described."
+          "score": 50,
+          "rationale": "Town covers professional life: email, calendar, documents, Slack, phone, browser tasks and maps, all of work, the 50 anchor, as for Lindy; payments and home are not described."
         },
         "distribution": {
           "score": 50,
@@ -2898,7 +2953,7 @@
         },
         "distribution": {
           "score": 80,
-          "rationale": "Lives in Messages, WhatsApp and Telegram."
+          "rationale": "Poke lives inside Messages, WhatsApp and Telegram with no app to install: inside the messaging apps you already use (75), lifted because it spans several of them, as for Martin and Wajo."
         }
       },
       "lastRound": {
@@ -3107,7 +3162,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.folk.com",
-      "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp and texts you first. It books tables, watches flights and handles email when asked, runs background watchers, and works through multi-step tasks from its own cloud computer. With read-only bank access it also drafts emails to recover money lost to forgotten subscriptions, double charges and fees, sending them once you approve; it never moves money itself.",
+      "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp, with an optional iOS app and web, and texts you first. It books tables, watches flights and prices, handles email, runs background watchers and works through multi-step tasks from its own cloud computer. On a connected store account it completes purchases, checking with you first on big-ticket items; with read-only bank access it drafts emails to recover money lost to forgotten subscriptions, double charges and fees, sending them once you approve.",
       "founded": 2025,
       "founders": [
         {
@@ -3117,19 +3172,19 @@
         }
       ],
       "parent": null,
-      "traction": "Free plan with unlimited chatting and three background watchers; Pro $9.99 a month (folk.com, October 5, 2026).",
+      "traction": "Free with 100 messages a day and three background watchers; Pro adds unlimited watchers (folk.com, November 7, 2026).",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Texts first and runs background watchers on flights and prices, the kind of work the 75 anchor describes, but its errands are bookings and email drafts that wait for your yes and it never moves money, so it sits between 50 and 75, level with Martin."
+          "score": 75,
+          "rationale": "folk texts you first, runs background watchers on flights, prices and habits, and completes purchases on connected store accounts, checking with you only on big-ticket items: background work that follows up and reaches out first, the 75 anchor."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Messaging, email, restaurant bookings, flight and price watching, and money recovery: with read-only bank access through Plaid it drafts emails to claw back forgotten subscriptions, double charges and fees, sending them once you approve. That covers personal admin (50), lifted by money; it never moves money and makes no calls, so it is short of 75."
+          "score": 75,
+          "rationale": "Messaging, email, calendar, restaurant bookings, flight and price watching, purchases on connected store accounts and money recovery from read-only bank access: work and personal life together, including bookings and purchases, the 75 anchor, as for Tab; health and home are not covered."
         },
         "distribution": {
           "score": 80,
-          "rationale": "Lives entirely inside iMessage, Telegram and WhatsApp, with no app to install."
+          "rationale": "folk lives inside iMessage, Telegram and WhatsApp, where its app is optional: inside the messaging apps you already use (75), lifted because it spans several of them, as for Martin and Wajo."
         }
       },
       "lastRound": {
@@ -3194,6 +3249,24 @@
         {
           "title": "folk Money: drafts money-recovery emails after your yes, read-only bank access, never moves money",
           "url": "https://www.folk.com/money",
+          "publisher": "folk",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "folk AI shopping agent: completes purchases on connected store accounts, confirms big-ticket items",
+          "url": "https://www.folk.com/use-cases/ai-shopping-agent.md",
+          "publisher": "folk",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "folk FAQ: optional iOS app, free with 100 messages a day",
+          "url": "https://www.folk.com/faq.md",
+          "publisher": "folk",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "folk site: iMessage, Telegram and WhatsApp; background watchers; texts first",
+          "url": "https://www.folk.com/",
           "publisher": "folk",
           "date": "2026-11-07"
         }
@@ -3332,8 +3405,8 @@
           "rationale": "Email, calendar, phone calls, documents and the web; no payments, home or health."
         },
         "distribution": {
-          "score": 35,
-          "rationale": "Its own web app, browser and mobile apps; it reaches other people by phone, but you have to come to Genspark."
+          "score": 25,
+          "rationale": "Genspark’s own web, browser and mobile apps: you go to it to hand over each task, the 25 anchor. It reaches other people by phone, but you still come to Genspark."
         }
       },
       "lastRound": {
@@ -3358,7 +3431,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 645000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://dealroom.co/news/134547-genspark-raises-100m-series-b-extension-at-2-6b-valuation/",
           "publisher": "Dealroom",
@@ -3426,7 +3499,7 @@
         },
         "distribution": {
           "score": 80,
-          "rationale": "Lives in iMessage and WhatsApp with no app to install; still a waitlisted private beta."
+          "rationale": "Tab lives inside iMessage and WhatsApp with no app to install: inside the messaging apps you already use (75), lifted because it spans more than one, as for Martin and Wajo; still a waitlisted private beta."
         }
       },
       "lastRound": {
@@ -3735,12 +3808,12 @@
       "traction": "Generally available since September 2026; Simular says Sai can run for hours and across 100 machines at once.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Runs a delegated task end to end on its own computer (50), lifted by hours-long runs and helper agents working in parallel; routines or watchers that follow up and reach out first are not shown, so it is short of 75."
+          "score": 75,
+          "rationale": "Sai runs on schedules, daily, weekly or on a custom cadence, and on event triggers and webhooks such as a new email or an opened pull request, working for hours on its own computer: routines that follow up in the background, the 75 anchor."
         },
         "distribution": {
-          "score": 25,
-          "rationale": "Its own apps on the web, Windows, macOS and Linux, plus an API: you go to Sai to hand it work, the 25 anchor."
+          "score": 60,
+          "rationale": "Sai’s own apps on the web, Windows, macOS and Linux (25), and you can also text it over iMessage, SMS or Telegram: the 50 anchor, lifted because those are messaging apps you already use, as for Littlebird. Its work still runs on its own computer, so it is short of 75."
         },
         "breadth": {
           "score": 50,
@@ -3797,6 +3870,18 @@
         {
           "title": "Sai: your first robosecretary",
           "url": "https://www.simular.ai/articles/sai-your-first-robosecretary",
+          "publisher": "Simular",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Simular comparison page: Sai’s schedules, event triggers, webhooks; iMessage, SMS and Telegram",
+          "url": "https://www.simular.ai/compare/chatgpt-vs-sai",
+          "publisher": "Simular",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Simular site: Sai for individuals, Simular for Business, API",
+          "url": "https://www.simular.ai/",
           "publisher": "Simular",
           "date": "2026-11-07"
         }
@@ -3921,7 +4006,7 @@
       "region": "US",
       "hq": "Palo Alto, California",
       "website": "https://pine.im",
-      "description": "A personal agent for the calls and customer-service chores people put off: it phones companies, waits on hold, negotiates bills for insurance, cable, phone and internet within limits you set, and books appointments, then reports the result. Pine Computer, a cloud computer for AI agents, is in private beta for developers.",
+      "description": "Pine Assistant, a personal agent for the calls and customer-service chores people put off: it phones companies, waits on hold, negotiates bills for insurance, cable, phone and internet within limits you set, chases refunds, sends emails and books appointments, then reports the result. The company now leads with Pine Work, an AI operator for owner-led businesses; Pine Computer, a cloud computer for AI agents, is in private beta for developers.",
       "founded": 2024,
       "founders": [
         {
@@ -3947,8 +4032,8 @@
           "rationale": "Its own app: you go to Pine to hand over each task, the 25 anchor."
         },
         "breadth": {
-          "score": 40,
-          "rationale": "Bills, insurance, service providers and appointments: several surfaces of home life (25), lifted by handling them by phone and on the web; it does not reach your mail, calendar or shopping, so it is short of all of home life (50)."
+          "score": 45,
+          "rationale": "Pine Assistant handles bills, subscriptions, refunds, insurance, service providers and appointments by phone, email and on the web: several surfaces of home life (25), lifted because it covers most household admin; calendar and shopping are not described, so it is short of all of home life (50)."
         }
       },
       "lastRound": {
@@ -3992,14 +4077,20 @@
       ],
       "checks": [
         {
-          "title": "About Pine: $30M raised, including a $25M Series A",
-          "url": "https://pine.im/about",
+          "title": "Pine phone agent: calls, negotiation within your boundaries",
+          "url": "https://pine.im/features/phone",
           "publisher": "Pine AI",
           "date": "2026-11-07"
         },
         {
-          "title": "Pine phone agent: calls, negotiation within your boundaries",
-          "url": "https://pine.im/features/phone",
+          "title": "Pine site: leads with Pine Work for owner-led businesses; phone, email and computer",
+          "url": "https://pine.im/",
+          "publisher": "Pine AI",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "About Pine: Pine Assistant for individuals and Pine Work for businesses; makes calls and sends emails",
+          "url": "https://pine.im/about",
           "publisher": "Pine AI",
           "date": "2026-11-07"
         }

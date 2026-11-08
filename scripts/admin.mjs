@@ -211,19 +211,22 @@ async function saveCompany(){
   const r = await (await fetch('/api/save',{method:'POST',headers:{'content-type':'application/json'},
     body:JSON.stringify({file:cur.file,id:cur.id,values,locked:[...locked]})})).json();
   const lines=[...(r.problems||[]).map(p=>['err',p]),...(r.notes||[]).map(n=>['note',n]),...(r.warnings||[]).map(w=>['warn',w])];
-  list.innerHTML=lines.map(([kind,text])=>\`<li class="\${kind}">\${esc(text)}</li>\`).join('');
-  list.hidden=!lines.length;
+  const report=(cls,text)=>{
+    const msg=document.getElementById('msg'), list=document.getElementById('problems');
+    list.innerHTML=lines.map(([kind,line])=>\`<li class="\${kind}">\${esc(line)}</li>\`).join('');
+    list.hidden=!lines.length;
+    msg.className=cls; msg.textContent=text;
+  };
   if(r.ok){
-    msg.className='msg ok'; msg.textContent='saved · last check '+(r.lastVerified||'none recorded')+' · passes validation';
     markets = await (await fetch('/api/markets')).json();
     const m=markets.find(x=>x.file===cur.file);
     cur.c=m.doc.companies.find(x=>x.id===cur.id); cur.market=m.doc.market; cur.fields=m.fields;
     locked=new Set(cur.c.locked||[]);
-    document.querySelectorAll('.lockbtn').forEach(b=>b.setAttribute('aria-pressed',locked.has(b.dataset.p)));
-    const reason=document.querySelector('[data-p="_scoreReason"]'); if(reason) reason.value='';
-    renderList();
-  } else { msg.className='msg err'; msg.textContent=r.error; }
-  btn.disabled=false;
+    // Redraw the form from the saved record: the save may have marked a figure
+    // manual, and a form still showing the old confidence would post it back.
+    renderList(); renderPane();
+    report('msg ok','saved · last check '+(r.lastVerified||'none recorded')+' · passes validation');
+  } else { report('msg err',r.error); btn.disabled=false; }
 }
 boot();
 </script></body></html>`;

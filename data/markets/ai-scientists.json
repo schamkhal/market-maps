@@ -18,7 +18,7 @@
       "France",
       "Switzerland"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), Drylab (Singapore), Atinary (Switzerland), and Chemify and Orbital Industries (UK). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), ChemLex and Drylab (Singapore), Atinary (Switzerland), and Chemify, LabGenius and Orbital Industries (UK). Each profile gives the headquarters.",
     "inclusion": [
       "Runs research steps itself: proposes, runs and learns from experiments, computational or physical",
       "Aimed at discovery: new findings in science or AI research, not writing help or search",
@@ -344,6 +344,68 @@
             "why": "Re-checked: thedrylab.com/pricing lists self-serve paid plans and a free tier."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Second audit review, November 7, 2026: scores moved onto the anchor their evidence matches and each row pinned to one product release. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "autolab",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 75,
+            "why": "Its site says every result helps it propose a better next experiment, with people setting the goal: the 75 anchor, the same evidence as Intology’s 75."
+          },
+          {
+            "id": "autolab",
+            "axis": "access",
+            "from": 45,
+            "to": 50,
+            "why": "Early-access sign-up with an installer is the 50 anchor."
+          },
+          {
+            "id": "sakana-ai-scientist",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 75,
+            "why": "The AI Scientist-v2 runs a best-first tree search over experiments and an open-ended loop that builds on earlier ideas: many cycles chosen from results, the 75 anchor."
+          },
+          {
+            "id": "iktos",
+            "axis": "access",
+            "from": 50,
+            "to": 25,
+            "why": "The qualifying lab loop is offered through partnerships, the 25 anchor; Makya and Spaya alone are design tools, which the map excludes."
+          },
+          {
+            "id": "phylo",
+            "axis": "access",
+            "from": 80,
+            "to": 75,
+            "why": "Scores Biomni Lab, a generally available paid product (75); the open-source Biomni agent is Stanford’s and is no longer on Phylo’s site."
+          },
+          {
+            "id": "lila-sciences",
+            "axis": "access",
+            "from": 30,
+            "to": 25,
+            "why": "Access by arrangement through partnerships is the 25 anchor."
+          },
+          {
+            "id": "medra",
+            "axis": "access",
+            "from": 35,
+            "to": 25,
+            "why": "Deployed with customers by arrangement: the 25 anchor."
+          },
+          {
+            "id": "radical-ai",
+            "axis": "access",
+            "from": 20,
+            "to": 25,
+            "why": "Discovery work with industrial partners by arrangement is the 25 anchor."
+          }
+        ]
       }
     ]
   },
@@ -386,8 +448,8 @@
           "rationale": "Life sciences, chemistry, materials and energy."
         },
         "access": {
-          "score": 30,
-          "rationale": "Enterprise access and partnerships by arrangement."
+          "score": 25,
+          "rationale": "Lila’s Catalyst platform and Creation partnerships are reached through “Get in Touch”: partnerships by arrangement, the 25 anchor."
         }
       },
       "lastRound": {
@@ -443,10 +505,16 @@
           "url": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
           "publisher": "Lila Sciences",
           "date": "2026-11-06"
+        },
+        {
+          "title": "LILA site: Catalyst and Creation, reached through “Get in Touch”",
+          "url": "https://www.lila.ai/",
+          "publisher": "Lila Sciences",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "periodic-labs",
@@ -492,7 +560,7 @@
         "series": "Seed",
         "amountUsd": 300000000,
         "postMoneyUsd": 7500000000,
-        "date": "2025-10-01",
+        "date": "2025-09-30",
         "leads": [
           "Andreessen Horowitz"
         ],
@@ -506,9 +574,9 @@
         "postMoneyConfidence": "rumored",
         "note": "The $7.5B is from Forbes, which reported in May 2026 that Periodic was in advanced talks to raise at least $500M at that valuation; the close has not been confirmed. Sources differ on whether a16z or Felicis led the seed.",
         "source": {
-          "url": "https://www.maginative.com/article/periodic-labs-launches-with-300m-to-build-an-ai-scientist/",
-          "publisher": "Maginative",
-          "date": "2025-10-01"
+          "url": "https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/",
+          "publisher": "TechCrunch",
+          "date": "2025-09-30"
         },
         "postMoneySource": {
           "url": "https://www.forbes.com/sites/iainmartin/2026/05/07/former-openai-researcher-to-raise-500-million-for-ai-science-startup/",
@@ -520,9 +588,9 @@
         "totalRaisedUsd": 300000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://www.maginative.com/article/periodic-labs-launches-with-300m-to-build-an-ai-scientist/",
-          "publisher": "Maginative",
-          "date": "2025-10-01"
+          "url": "https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/",
+          "publisher": "TechCrunch",
+          "date": "2025-09-30"
         }
       },
       "news": [
@@ -545,10 +613,22 @@
           "url": "https://periodic.com",
           "publisher": "Periodic Labs",
           "date": "2026-11-06"
+        },
+        {
+          "title": "TechCrunch: Periodic Labs came out of stealth with a $300M seed on September 30, 2025",
+          "url": "https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Periodic Labs news: “Introducing Periodic Labs”, September 30, 2025",
+          "url": "https://periodic.com/news",
+          "publisher": "Periodic Labs",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "medra",
@@ -581,8 +661,8 @@
           "rationale": "Biology and biotech lab work, run on each lab’s own protocols: one science, the 50 anchor."
         },
         "access": {
-          "score": 35,
-          "rationale": "Deployed with biotech customers by arrangement."
+          "score": 25,
+          "rationale": "The Medra Platform is deployed with customers such as Genentech by arrangement, starting with “Book intro”: partnerships by arrangement, the 25 anchor."
         }
       },
       "lastRound": {
@@ -637,13 +717,19 @@
           "url": "https://www.genengnews.com/topics/artificial-intelligence/data-is-a-robotics-problem-medra-ceo-says-physical-ai-will-transform-biology/",
           "publisher": "GEN",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Medra site: Physical AI Scientist platform, Genentech collaboration, “Book intro”",
+          "url": "https://www.medra.ai/",
+          "publisher": "Medra",
+          "date": "2026-11-07"
         }
       ],
       "locked": [
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "radical-ai",
@@ -676,8 +762,8 @@
           "rationale": "Materials science in aim, but its lab today mixes, melts and tests alloys, more than 25 a day: a subfield, like the 25 anchor’s battery materials, lifted slightly because it says it is also pursuing batteries, semiconductors and heat-resistant alloys."
         },
         "access": {
-          "score": 20,
-          "rationale": "Discovery work with industrial partners."
+          "score": 25,
+          "rationale": "Radical AI’s discovery work is done with industrial partners by arrangement: the 25 anchor."
         }
       },
       "lastRound": {
@@ -706,7 +792,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 65000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
           "publisher": "Bulletin of the Atomic Scientists",
@@ -1290,8 +1376,8 @@
           "rationale": "Built for biomedicine across the biopharma value chain, with 100+ prebuilt workflows; one science."
         },
         "access": {
-          "score": 80,
-          "rationale": "Generally available with a free plan and paid tiers, and the original Biomni agent is open source."
+          "score": 75,
+          "rationale": "Biomni Lab is generally available, with free, Pro ($100 a month), Team and Enterprise plans: a generally available paid product, the 75 anchor. The open-source Biomni agent came from Stanford and no longer appears on Phylo’s site."
         }
       },
       "lastRound": {
@@ -1353,13 +1439,19 @@
           "url": "https://phylo.bio/pricing",
           "publisher": "Phylo",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Phylo site: Biomni Lab and enterprise offer; open-source agent not linked",
+          "url": "https://phylo.bio/",
+          "publisher": "Phylo",
+          "date": "2026-11-07"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "intology",
@@ -1475,16 +1567,16 @@
       "traction": "Early access with a command-line installer and demos; publishes running benchmarks of frontier models on research tasks. Hiring its first engineers in San Francisco.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Given a target metric, its agents propose code changes, run each as a training experiment on the customer’s GPUs, stop weak runs early and return the winning change: a little beyond one cycle (50). People approve the result and it does not set new directions from what it learns, so it is well short of 75."
+          "score": 75,
+          "rationale": "Autolab’s agents run experiments on the customer’s GPUs and learn from every result, each one helping them propose a better next experiment, while people set the target metric and approve what ships: many cycles, each chosen from the last results, the 75 anchor, as for Intology."
         },
         "range": {
           "score": 15,
           "rationale": "Optimizes machine-learning models against a chosen metric: one problem type within AI research."
         },
         "access": {
-          "score": 45,
-          "rationale": "Available through early access and demos rather than general release."
+          "score": 50,
+          "rationale": "Autolab is in early access, with a sign-up and a command-line installer: a product researchers can apply for or use in preview, the 50 anchor."
         }
       },
       "lastRound": {
@@ -1526,13 +1618,19 @@
           "url": "https://www.autolab.ai",
           "publisher": "Autolab",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Autolab site: agents learn from every result; early access and installer",
+          "url": "https://autolab.ai/",
+          "publisher": "Autolab",
+          "date": "2026-11-07"
         }
       ],
       "locked": [
         "lastRound.leads",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "sakana-ai-scientist",
@@ -1548,23 +1646,23 @@
       "region": "Japan",
       "hq": "Tokyo, Japan",
       "website": "https://sakana.ai/ai-scientist/",
-      "description": "Open-source system from Tokyo's Sakana AI that automates machine-learning research end to end: it generates ideas, writes and runs experiment code, evaluates results and drafts papers with minimal human direction; a second version followed.",
+      "description": "Open-source system from Tokyo’s Sakana AI that automates machine-learning research end to end: it generates ideas, writes and runs experiment code, evaluates results and drafts papers with minimal human direction. The AI Scientist-v2 (2025) drops the first version’s human-written code templates and explores experiments with an agentic tree search.",
       "founded": null,
       "founders": [],
       "parent": "Sakana AI — private Tokyo AI company, valued at about $2.6B after a $135M Series B in November 2025. The AI Scientist is one open-source research system; the company's valuation is not a standalone figure for it.",
       "traction": "Code released openly on GitHub; a paper written by its second version passed peer review at an ICLR 2025 workshop, and the system was described in Nature in March 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Runs a full computational research cycle, from idea to paper."
+          "score": 75,
+          "rationale": "The AI Scientist-v2 explores experiments with an agentic tree search, run by an experiment-manager agent that expands the most promising branches from earlier results, and the system can run in an open-ended loop that builds on its earlier ideas; people supply the research topic: many cycles, the 75 anchor."
         },
         "range": {
           "score": 25,
-          "rationale": "Machine-learning research: one subfield, the 25 anchor’s own example."
+          "rationale": "The AI Scientist-v2 does machine-learning research: one subfield, the 25 anchor’s own example."
         },
         "access": {
           "score": 100,
-          "rationale": "Open source that anyone can run."
+          "rationale": "The AI Scientist-v2’s code is public on GitHub under Sakana’s source-code licence, which requires disclosing the use of AI in what it writes: open source that anyone can run, the 100 anchor."
         }
       },
       "lastRound": {
@@ -1606,10 +1704,22 @@
           "url": "https://www.nature.com/articles/s41586-026-10265-5",
           "publisher": "Nature",
           "date": "2026-11-06"
+        },
+        {
+          "title": "AI Scientist-v2 repository: agentic tree search, no human-written templates, licence",
+          "url": "https://github.com/SakanaAI/AI-Scientist-v2",
+          "publisher": "GitHub",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "The AI Scientist: open-ended loop that builds on earlier ideas",
+          "url": "https://sakana.ai/ai-scientist/",
+          "publisher": "Sakana AI",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-11-07"
     },
     {
       "id": "atinary",
@@ -1674,7 +1784,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 5000000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
           "publisher": "AgFunderNews",
@@ -1748,7 +1858,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Earlier rounds are not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "note": "Earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
         "source": {
           "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
           "publisher": "CITRIS",
@@ -1757,7 +1867,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 20000000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
           "publisher": "CITRIS",
@@ -1837,7 +1947,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Earlier rounds are not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "note": "NVentures, NVIDIA’s venture arm, made an undisclosed investment in October 2024, and earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
         "source": {
           "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
           "publisher": "Fortune",
@@ -1846,7 +1956,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 50000000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
           "publisher": "Fortune",
@@ -1866,6 +1976,12 @@
           "title": "Orbital Industries signs BASF deal to speed research",
           "url": "https://itbrief.co.uk/story/orbital-industries-signs-basf-deal-to-speed-research",
           "publisher": "IT Brief UK",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Orbital Materials: undisclosed NVentures investment, October 22, 2024",
+          "url": "https://www.orbitalindustries.com/news/announcements/press-release-orbital-materials-to-advance-materials-and-climate-technologies-with-ai-using-investment-from-nventures",
+          "publisher": "Orbital Industries",
           "date": "2026-11-07"
         }
       ],
@@ -2219,8 +2335,8 @@
           "rationale": "Small-molecule drug discovery: one subfield, the 25 anchor."
         },
         "access": {
-          "score": 50,
-          "rationale": "Makya and Spaya are commercial software (75), while the AI-run lab loop, Iktos Robotics, is a service by arrangement (25): between them."
+          "score": 25,
+          "rationale": "Iktos Robotics, the AI-run lab loop that puts Iktos on this map, is offered through partnerships, among more than 60 collaborations with pharma, biotech and academic groups: the 25 anchor. Makya, sold as SaaS, is a design tool on its own."
         }
       },
       "lastRound": {
@@ -2232,7 +2348,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "The round was €15.5M, converted at the rate when announced. Earlier funding is not itemised, so total funding shows this round only. Valuation not disclosed.",
+        "note": "The round was €15.5M, converted at the rate when announced. Earlier funding is not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
         "source": {
           "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
           "publisher": "Tech.eu",
@@ -2241,7 +2357,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 16400000,
-        "totalRaisedConfidence": "estimated",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
           "publisher": "Tech.eu",
@@ -2261,6 +2377,12 @@
           "title": "Iktos Series A: AI and robotics drug discovery service",
           "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
           "publisher": "Tech.eu",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Iktos site: Makya SaaS, Spaya, Iktos Robotics autonomous lab, 60+ collaborations",
+          "url": "https://iktos.ai/",
+          "publisher": "Iktos",
           "date": "2026-11-07"
         }
       ],
@@ -2299,27 +2421,38 @@
         }
       },
       "lastRound": {
-        "series": "Venture and grants",
+        "series": "Discovery round expansion",
         "amountUsd": 8900000,
         "postMoneyUsd": null,
         "date": "2025-07-07",
-        "leads": [],
-        "otherInvestors": [],
+        "leads": [
+          "JSL Health Capital"
+        ],
+        "otherInvestors": [
+          "SRI Ventures",
+          "WERU Investments",
+          "Ferocity Capital",
+          "High Water Venture Partners",
+          "Foothill Ventures",
+          "Trust Ventures",
+          "Gaingels",
+          "Mana Ventures"
+        ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "The $8.9M combines venture funding and grants, so not all of it is equity. Valuation not disclosed.",
+        "note": "An $8.9M expansion of Synfini’s discovery round, led by JSL Health Capital. Synfini puts its total funding at $53M, a mix of non-dilutive grants and venture investment, so not all of it is equity. Valuation not disclosed.",
         "source": {
-          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
-          "publisher": "SiliconANGLE",
+          "url": "https://synfini.com/press/seed-round-discovery-funding/",
+          "publisher": "Synfini",
           "date": "2025-07-07"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 8900000,
+        "totalRaisedUsd": 53000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
-          "publisher": "SiliconANGLE",
+          "url": "https://synfini.com/press/seed-round-discovery-funding/",
+          "publisher": "Synfini",
           "date": "2025-07-07"
         }
       },
@@ -2336,6 +2469,220 @@
           "title": "Synfini funding: AI dry lab and robotic wet lab",
           "url": "https://siliconangle.com/2025/07/07/synfini-gets-8-9m-accelerate-drug-discovery-ai/",
           "publisher": "SiliconANGLE",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Synfini press release: $8.9M discovery-round expansion, $53M total including grants",
+          "url": "https://synfini.com/press/seed-round-discovery-funding/",
+          "publisher": "Synfini",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "labgenius",
+      "name": "LabGenius",
+      "company": "LabGenius",
+      "aliases": [
+        "LabGenius Therapeutics",
+        "EVA"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "UK",
+      "hq": "London, UK",
+      "website": "https://labgeniustx.com",
+      "description": "Antibody discovery run by EVA, a platform that joins machine learning to an automated lab in a closed loop: models design panels of about 3,000 multispecific antibodies from what earlier cycles taught them, the lab builds and tests them, and the results shape the next designs, in a design-build-test-learn cycle of under six weeks. It works with pharma partners alongside its own pipeline.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Partners include Sanofi, for Nanobody optimisation, and LG Chem, which signed a research collaboration, option and licence agreement for an oncology antibody in June 2026. Its own lead candidate, LGTX-101, came out of EVA.",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "EVA designs each antibody panel from what its models learned in earlier cycles, using multi-objective Bayesian optimisation, and its automated lab builds and tests them, cycle after cycle; scientists choose the targets: many cycles, each chosen from the last results, the 75 anchor."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "EVA works on therapeutic antibodies, multispecifics among them: one subfield, the 25 anchor."
+        },
+        "access": {
+          "score": 25,
+          "rationale": "EVA is offered through Discovery and Optimisation partnerships that start with a conversation: partnerships by arrangement, the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Series B",
+        "amountUsd": 44500000,
+        "postMoneyUsd": null,
+        "date": "2024-05-21",
+        "leads": [
+          "M Ventures"
+        ],
+        "otherInvestors": [
+          "Octopus Ventures",
+          "LG Corp",
+          "Atomico",
+          "Kindred Capital",
+          "Lux Capital",
+          "Obvious Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "The round was £35M and brought total funding to £58M, both converted at the rate when announced. M Ventures, Merck KGaA’s venture arm, announced it on May 21, 2024; Tech.eu reported it on May 22. Valuation not disclosed.",
+        "source": {
+          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2024-05-22"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 73800000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2024-05-22"
+        }
+      },
+      "news": [
+        {
+          "title": "LabGenius secures £35M Series B funding for therapeutic antibody discovery",
+          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2024-05-22"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Tech.eu: £35M Series B led by M Ventures, £58M total",
+          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "LabGenius technology: ML-designed panels, design-build-test-learn cycle under six weeks",
+          "url": "https://labgeniustx.com/technology/",
+          "publisher": "LabGenius",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "LabGenius partnerships: Discovery and Optimisation partnerships, Sanofi and LG Chem",
+          "url": "https://labgeniustx.com/partnerships/",
+          "publisher": "LabGenius",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "LabGenius pipeline: LGTX-101 generated by EVA",
+          "url": "https://labgeniustx.com/pipeline/",
+          "publisher": "LabGenius",
+          "date": "2026-11-07"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "chemlex",
+      "name": "ChemLex",
+      "company": "ChemLex",
+      "aliases": [],
+      "class": "independent",
+      "category": "lab",
+      "region": "Singapore",
+      "hq": "Singapore",
+      "website": "https://www.chemlex.com",
+      "description": "A chemistry service for drug discovery run by AI and robots: AI in its dry lab plans synthesis routes and reaction conditions, robots in its wet lab run more than 1,000 reactions a day, and the AI plans what data to collect next from the results. It delivers compounds to pharma clients and has set up its global headquarters and a 24/7 self-driving lab in Singapore.",
+      "founded": 2022,
+      "founders": [
+        {
+          "name": "Sean Lin",
+          "role": "Founder and CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Says it serves more than 70 customers worldwide, including six of the world’s ten largest pharmaceutical companies (December 2025).",
+      "axes": {
+        "autonomy": {
+          "score": 75,
+          "rationale": "ChemLex’s robots run thousands of reactions and its dry-lab AI “autonomously makes further data collecting plans” from the results, around the clock in its self-driving lab, while clients set the compounds they want: many cycles, each planned from the last results, the 75 anchor."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Small-molecule synthesis for drug discovery: one subfield, the 25 anchor. It mentions materials projects, but none is shown."
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Sold to pharma clients as a chemistry service by contract: beyond pilots by arrangement (25), but not open sign-up, so the 50 anchor, as for Synfini."
+        }
+      },
+      "lastRound": {
+        "series": "Venture round",
+        "amountUsd": 45000000,
+        "postMoneyUsd": null,
+        "date": "2025-12-08",
+        "leads": [
+          "Granite Asia"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Stage and other investors were not disclosed, and earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
+          "publisher": "Singapore Economic Development Board",
+          "date": "2025-12-08"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 45000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
+          "publisher": "Singapore Economic Development Board",
+          "date": "2025-12-08"
+        }
+      },
+      "news": [
+        {
+          "title": "ChemLex raises USD45 million for AI drug discovery lab in Singapore",
+          "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
+          "publisher": "Singapore Economic Development Board",
+          "date": "2025-12-08"
+        },
+        {
+          "title": "AI for Science startup ChemLex raises $45M, launching self-driving lab for drug discovery in Singapore",
+          "url": "https://technode.global/2025/12/08/ai-for-science-startup-chemlex-raises-45m-launching-self-driving-lab-for-drug-discovery-in-singapore/",
+          "publisher": "TechNode Global",
+          "date": "2025-12-08"
+        }
+      ],
+      "checks": [
+        {
+          "title": "EDB: $45M round led by Granite Asia, Singapore headquarters and self-driving lab",
+          "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
+          "publisher": "Singapore Economic Development Board",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "TechNode Global: $45M round, founded 2022, 70+ customers",
+          "url": "https://technode.global/2025/12/08/ai-for-science-startup-chemlex-raises-45m-launching-self-driving-lab-for-drug-discovery-in-singapore/",
+          "publisher": "TechNode Global",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "ChemLex approach: robots run 1,000+ reactions a day; AI plans further data collection",
+          "url": "https://www.chemlex.com/our-approach.html",
+          "publisher": "ChemLex",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "ChemLex site: CRO service with automation and AI",
+          "url": "https://www.chemlex.com/",
+          "publisher": "ChemLex",
           "date": "2026-11-07"
         }
       ],

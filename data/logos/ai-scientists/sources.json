@@ -35,6 +35,12 @@
     "file": "chemix.png",
     "fetched": "2026-11-07"
   },
+  "chemlex": {
+    "page": "https://www.chemlex.com",
+    "light": "https://www.chemlex.com/img/favicon.ico",
+    "file": "chemlex.ico",
+    "fetched": "2026-11-08"
+  },
   "computational-discovery": {
     "page": "https://labs.google/science",
     "light": "https://labs.google/assets/icons/apple-touch-icon.png",
@@ -70,6 +76,12 @@
     "light": "https://intology.ai/apple-touch-icon.png",
     "file": "intology.png",
     "fetched": "2026-11-06"
+  },
+  "labgenius": {
+    "page": "https://labgeniustx.com",
+    "light": "https://labgeniustx.com/wp-content/uploads/2025/02/cropped-labgenius-favicon-dark-3-180x180.png",
+    "file": "labgenius.png",
+    "fetched": "2026-11-08"
   },
   "lila-sciences": {
     "page": "https://www.lila.ai",

@@ -89,3 +89,37 @@ test('clearing a citation does not vouch for a new figure', () => {
   assert.ok(company.locked.includes('lastRound.postMoneyUsd'));
   assert.match(notes.join('\n'), /marked manual/);
 });
+test('a round size typed by hand is marked manual and locked', () => {
+  // The guard used to cover valuations and totals but not the round itself.
+  const { company, notes, errors } = save('hark', { 'lastRound.amountUsd': '750000000' });
+  assert.equal(company.lastRound.confidence, 'manual');
+  assert.ok(company.locked.includes('lastRound.amountUsd'));
+  assert.match(notes.join('\n'), /Round size marked manual/);
+  assert.equal(company.lastRound.postMoneyConfidence, 'reported', 'the cited valuation keeps its own confidence');
+  assert.deepEqual(errors, []);
+  // A new link with the new figure keeps the round as reported.
+  const sourced = save('hark', { 'lastRound.amountUsd': '750000000', 'lastRound.source.url': 'https://example.com/hark-round' });
+  assert.equal(sourced.company.lastRound.confidence, 'reported');
+});
+test('a second save from a form still showing the old confidence keeps the figure manual', () => {
+  // Save once: a hand-typed valuation becomes manual. Then save again from the
+  // same form, which still shows the old blank confidence, changing only the
+  // description. The valuation must stay manual, not fall back to reported.
+  const doc = structuredClone(dataset);
+  const form = untouched(doc, 'hark');
+  const first = { ...form, 'lastRound.postMoneyUsd': '7000000000', 'lastRound.note': 'Owner estimate.' };
+  applyEdits(doc, { id: 'hark', values: first, locked: doc.companies.find(x => x.id === 'hark').locked }, { today: '2026-09-26' });
+  const afterFirst = doc.companies.find(x => x.id === 'hark');
+  assert.equal(afterFirst.lastRound.postMoneyConfidence, 'manual');
+  const { company, notes } = applyEdits(doc, { id: 'hark', values: { ...first, description: 'A changed description for the second save.' }, locked: afterFirst.locked }, { today: '2026-09-26' });
+  assert.equal(company.lastRound.postMoneyConfidence, 'manual');
+  assert.match(notes.join('\n'), /kept as manual/);
+  assert.deepEqual(validateMarket(doc).errors, []);
+});
+test('a hand-typed round and valuation together are both manual', () => {
+  const { company, errors } = save('hark', { 'lastRound.amountUsd': '750000000', 'lastRound.postMoneyUsd': '7000000000', 'lastRound.note': 'Owner estimate.' });
+  assert.equal(company.lastRound.confidence, 'manual');
+  assert.equal(company.lastRound.postMoneyConfidence, 'manual');
+  assert.ok(company.locked.includes('lastRound.amountUsd') && company.locked.includes('lastRound.postMoneyUsd'));
+  assert.deepEqual(errors, []);
+});

@@ -39,11 +39,11 @@ const muted = (text = '—') => `<span class="cell-muted">${text}</span>`;
 const caveatChip = level => isCaveat(level) ? `<span class="cell-secondary"><span class="confidence ${level}">${esc(CONFIDENCE[level])}</span></span>` : '';
 function valuationMarkup(company) {
   if (company.valuation == null) return '<span class="cell-secondary">Unknown</span>';
-  return `<span class="value-amount">${money(company.valuation)}</span>${caveatChip(valueConfidence(company))}${isDealPrice(company) ? '<span class="cell-secondary">Acquisition price</span>' : ''}`;
+  return `<span class="value-amount">${figure(company, 'valuation')}</span>${caveatChip(valueConfidence(company))}${isDealPrice(company) ? '<span class="cell-secondary">Acquisition price</span>' : ''}`;
 }
 function raisedMarkup(company) {
   if (company.raised == null) return '<span class="cell-secondary">Unknown</span>';
-  return `<span class="value-amount">${money(company.raised)}</span>${caveatChip(raisedConfidence(company))}`;
+  return `<span class="value-amount">${figure(company, 'raised')}</span>${caveatChip(raisedConfidence(company))}`;
 }
 // The list's ownership tag: one short word beside the focus colour.
 const OWNERSHIP_TAG = { independent: 'Independent', platform: 'Platform', acquired: 'Acquired' };
@@ -311,7 +311,7 @@ function renderMap(rows) {
     x: x(company[xKey]), y: y(company[yKey]), r: markRadius(company, state.size, max, maxRadius),
     dot: bubbleRadius(company, state.size, max, maxRadius),
   }));
-  separateTies(nodes);
+  separateTies(nodes, { shareCircles: compact });
   const ticks = compact ? [0, 50, 100] : [0, 25, 50, 75, 100];
   let grid = '';
   for (const value of ticks) {
@@ -425,7 +425,7 @@ function renderList(rows) {
   $('#tableRows').innerHTML = rows.map(c => `<tr class="${c.cls === 'platform' ? 'is-platform' : ''}"><td><button class="company-button" data-company="${esc(c.id)}">${avatar(c)}<span>${esc(c.name)}${c.company && c.company !== c.name ? `<span class="cell-secondary">${esc(c.company)}</span>` : ''}</span></button></td><td>${focusCell(c)}</td>${AXES.all.map(axis => scoreCell(c, axis)).join('')}${moneyCells(c)}</tr>`).join('');
   // Cards show the horizontal axis and whichever vertical axis the map uses.
   const cardAxes = [AXES.x, state.axis].filter((axis, index, all) => axis && all.indexOf(axis) === index);
-  $('#mobileRows').innerHTML = rows.map(c => `<button class="company-card" data-company="${esc(c.id)}"><div class="card-top">${avatar(c)}<div><h3>${esc(c.name)}</h3><p>${esc(CATEGORIES[c.cat].name)} · ${OWNERSHIP[c.cls]}</p></div><span aria-hidden="true">↗</span></div><dl class="card-metrics">${cardAxes.map(axis => `<div><dt>${esc(AXIS_NAMES[axis])}</dt><dd><span class="card-score">${esc(c[axis])}</span><span class="mini-track" aria-hidden="true"><i style="width:${Number(c[axis]) || 0}%"></i></span></dd></div>`).join('')}<div><dt>Valuation</dt><dd>${c.cls === 'platform' ? '<span class="cell-muted">Platform</span>' : `<span class="card-value">${money(c.valuation)}</span>`}${c.cls !== 'platform' && c.valuation != null && isCaveat(valueConfidence(c)) ? confidenceChip(c) : ''}${isDealPrice(c) ? '<span class="card-note">Acquisition price</span>' : ''}</dd></div></dl></button>`).join('');
+  $('#mobileRows').innerHTML = rows.map(c => `<button class="company-card" data-company="${esc(c.id)}"><div class="card-top">${avatar(c)}<div><h3>${esc(c.name)}</h3><p>${esc(CATEGORIES[c.cat].name)} · ${OWNERSHIP[c.cls]}</p></div><span aria-hidden="true">↗</span></div><dl class="card-metrics">${cardAxes.map(axis => `<div><dt>${esc(AXIS_NAMES[axis])}</dt><dd><span class="card-score">${esc(c[axis])}</span><span class="mini-track" aria-hidden="true"><i style="width:${Number(c[axis]) || 0}%"></i></span></dd></div>`).join('')}<div><dt>Valuation</dt><dd>${c.cls === 'platform' ? '<span class="cell-muted">Platform</span>' : `<span class="card-value">${figure(c, 'valuation')}</span>`}${c.cls !== 'platform' && c.valuation != null && isCaveat(valueConfidence(c)) ? confidenceChip(c) : ''}${isDealPrice(c) ? '<span class="card-note">Acquisition price</span>' : ''}</dd></div></dl></button>`).join('');
 }
 
 function renderResearch(rows) {

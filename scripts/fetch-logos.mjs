@@ -60,6 +60,7 @@ const PAGES = {
   'cloudflare-pay-per-use': 'https://www.cloudflare.com',
   'xiaodu-ai-glasses': 'https://www.baidu.com',
   'computational-discovery': 'https://labs.google',
+  'galaxea-open-world': 'https://galaxea-ai.com/en',
 };
 
 const HEADERS = {

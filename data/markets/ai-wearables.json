@@ -236,6 +236,40 @@
             "why": "The revised availability rubric counts online-only sales: anyone in a major market can buy it."
           }
         ]
+      },
+      {
+        "date": "2026-11-07",
+        "note": "Second audit review, November 7, 2026: scores moved onto the anchor their evidence matches and each row pinned to one product release. Each change gives its reason.",
+        "changes": [
+          {
+            "id": "halliday",
+            "axis": "availability",
+            "from": 35,
+            "to": 75,
+            "why": "Its product page says non-prescription orders ship within three days, and its shipping policy lists about 40 countries: the evidence that gives Friend 75."
+          },
+          {
+            "id": "sandbar",
+            "axis": "capture",
+            "from": 5,
+            "to": 0,
+            "why": "Recording only while touched is the 0 anchor."
+          },
+          {
+            "id": "sandbar",
+            "axis": "agency",
+            "from": 30,
+            "to": 25,
+            "why": "Summarizing and answering questions about what it captured is the 25 anchor."
+          },
+          {
+            "id": "persona",
+            "axis": "capture",
+            "from": 20,
+            "to": 25,
+            "why": "Summoned by a press or a flick is the 25 anchor, which names taps and gestures."
+          }
+        ]
       }
     ]
   },
@@ -263,8 +297,8 @@
       "traction": "Free iMessage beta with \"a few thousand\" users; wristband preorders reported in the five figures of revenue, shipping in December 2026. Also on the Personal AI Agents map.",
       "axes": {
         "capture": {
-          "score": 20,
-          "rationale": "Summoned by a button press or a flick of the wrist; the flick is a gesture, which the 25 anchor covers, but the band does not listen otherwise and the button is the main way in."
+          "score": 25,
+          "rationale": "The Persona band summons the agent with a button press or a flick of the wrist, a gesture: wakes on a tap or gesture, the 25 anchor. It does not listen otherwise."
         },
         "agency": {
           "score": 80,
@@ -461,12 +495,12 @@
       "traction": "First preorder batch sold out in 2025; a second batch was scheduled to ship in summer 2026 at $249 (silver) and $299 (gold), iOS first.",
       "axes": {
         "capture": {
-          "score": 5,
-          "rationale": "Records only while you touch and talk to it."
+          "score": 0,
+          "rationale": "Stream records only while you touch it and talk: the 0 anchor, press or hold."
         },
         "agency": {
-          "score": 30,
-          "rationale": "Organizes voice notes and answers about them; it does not act in other apps."
+          "score": 25,
+          "rationale": "Stream organizes voice notes and answers questions about them: the 25 anchor. It does not push reminders or act in other apps."
         },
         "availability": {
           "score": 35,
@@ -1293,7 +1327,7 @@
       "region": "Singapore",
       "hq": "Singapore",
       "website": "https://brilliant.xyz",
-      "description": "Halo, open-source AI glasses with a small colour display, camera, microphones and on-device processing, running Noa, an assistant with long-term memory: its Narrative system builds a personal knowledge base from what you see and hear, so it can recall people, places and conversations.",
+      "description": "Halo, open-source AI glasses with a small colour display, camera, microphones and on-device processing, running Noa, an assistant you talk with about what you see and hear, which remembers what it saw, heard and said to become more personal over time. Narrative, a separate feature, is a real-world game played through the glasses.",
       "founded": 2019,
       "founders": [
         {
@@ -1380,6 +1414,12 @@
           "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
           "publisher": "GamesBeat",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Brilliant Labs site: Noa remembers what it saw and heard; Narrative is Halo’s game",
+          "url": "https://brilliant.xyz/",
+          "publisher": "Brilliant Labs",
+          "date": "2026-11-07"
         }
       ],
       "locked": [],
@@ -1403,7 +1443,7 @@
       "founded": null,
       "founders": [],
       "parent": null,
-      "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 preorders opened July 21, 2026 at $599, with full shipments planned from September 2026.",
+      "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 orders opened July 21, 2026 at $599; non-prescription orders now ship within three days, and the G2 was $499 in a November sale.",
       "axes": {
         "capture": {
           "score": 50,
@@ -1414,8 +1454,8 @@
           "rationale": "Pushes translations, lookups and answers during live conversations without being asked: proactive insights, the 50 anchor."
         },
         "availability": {
-          "score": 35,
-          "rationale": "Preorders opened July 21, 2026, with shipments planned from September; broad retail is not shown: between preorder (25) and shipping in limited quantities (50)."
+          "score": 75,
+          "rationale": "Halliday G2 is on sale from its own site, with non-prescription orders shipping within three days to about 40 countries across North America, Europe, Asia and Oceania: on sale broadly in a major market, the 75 anchor, as for Friend."
         }
       },
       "lastRound": {
@@ -1452,6 +1492,18 @@
           "title": "Halliday Kickstarter: most-funded smart glasses campaign",
           "url": "https://www.kickstarter.com/projects/halliday-ai-glasses/halliday-proactive-ai-glasses-with-invisible-display",
           "publisher": "Kickstarter",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Halliday G2 product page: order now, non-prescription orders ship within 3 days",
+          "url": "https://www.hallidayglobal.com/products/halliday-g2",
+          "publisher": "Halliday",
+          "date": "2026-11-07"
+        },
+        {
+          "title": "Halliday shipping policy: shipping areas across North America, Europe, Asia and Oceania",
+          "url": "https://www.hallidayglobal.com/policies/shipping-policy",
+          "publisher": "Halliday",
           "date": "2026-11-07"
         }
       ],

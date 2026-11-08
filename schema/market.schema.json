@@ -176,7 +176,7 @@
 
     "confidence": {
       "type": "string",
-      "enum": ["reported", "estimated", "rumored", "manual", "undisclosed"]
+      "enum": ["reported", "minimum", "estimated", "rumored", "manual", "undisclosed"]
     },
 
     "score": {
@@ -254,7 +254,7 @@
             "confidence": { "$ref": "#/$defs/confidence" },
             "postMoneyConfidence": {
               "type": ["string", "null"],
-              "enum": ["reported", "estimated", "rumored", "manual", "undisclosed", null],
+              "enum": ["reported", "minimum", "estimated", "rumored", "manual", "undisclosed", null],
               "description": "Confidence in the valuation specifically. Falls back to `confidence` when absent — a round can be well reported while its post-money is a hand-entered figure."
             },
             "postMoneyBasis": {

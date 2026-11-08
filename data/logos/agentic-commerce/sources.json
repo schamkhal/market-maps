@@ -11,6 +11,12 @@
     "file": "agentcore-payments.png",
     "fetched": "2026-11-07"
   },
+  "alchemy-agentcard": {
+    "page": "https://agentcard.ai",
+    "light": "https://agentcard.ai/apple-touch-icon.png",
+    "file": "alchemy-agentcard.png",
+    "fetched": "2026-11-08"
+  },
   "alipay-ai-pay": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/9f/48/af9f485f-b1bd-fbe3-b8d9-b565bf037838/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
@@ -82,6 +88,12 @@
     "light": "https://gokite.ai/favicon.svg",
     "file": "kite.svg",
     "fetched": "2026-11-05"
+  },
+  "locus": {
+    "page": "https://paywithlocus.com",
+    "light": "https://paywithlocus.com/apple-touch-icon.png",
+    "file": "locus.png",
+    "fetched": "2026-11-08"
   },
   "mastercard": {
     "page": "https://www.mastercard.com",
@@ -169,6 +181,12 @@
     "light": "https://solvapay.com/favicon.svg",
     "file": "solvapay.svg",
     "fetched": "2026-11-06"
+  },
+  "sponge": {
+    "page": "https://paysponge.com",
+    "light": "https://paysponge.com/icon.png",
+    "file": "sponge.png",
+    "fetched": "2026-11-08"
   },
   "stripe": {
     "page": "https://stripe.com",

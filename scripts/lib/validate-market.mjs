@@ -168,7 +168,7 @@ export function validateMarket(doc) {
 
     // Rule 15: total funding follows the valuation's provenance rules. A sourced
     // label needs its source; a hand-entered total must be locked.
-    if (totalRaised != null && ['reported', 'estimated', 'rumored'].includes(totalConf) && !c.metrics.totalRaisedSource) {
+    if (totalRaised != null && ['reported', 'minimum', 'estimated', 'rumored'].includes(totalConf) && !c.metrics.totalRaisedSource) {
       fail(at, `total funding is "${totalConf}" but no totalRaisedSource is attached`);
     }
     if (totalRaised != null && totalConf === 'manual' && !isLocked(c, 'metrics.totalRaisedUsd')) {
