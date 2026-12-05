@@ -27,7 +27,8 @@ test('saving a company unchanged leaves the file valid and the company as it was
 });
 test('a sourceless company never gains a hollow source object', () => {
   // The bug this module replaced: saving a company with no source wrote { url: null, publisher: null, date: null }.
-  for (const id of ['lindy', 'wajo']) assert.equal(save(id).company.lastRound.source, null, id);
+  // Wajo is the map's only company with no round source since Lindy left the map.
+  for (const id of ['wajo']) assert.equal(save(id).company.lastRound.source, null, id);
 });
 test('a valuation typed by hand is marked manual and locked, and needs its note', () => {
   const { company, notes, errors } = save('hark', { 'lastRound.postMoneyUsd': '7000000000', 'lastRound.note': '' });
@@ -48,7 +49,7 @@ test('a new figure that arrives with its own source keeps its confidence', () =>
   assert.deepEqual(notes, []);
 });
 test('a hand-typed funding total is manual and locked too', () => {
-  const { company } = save('folk', { 'metrics.totalRaisedUsd': '80000000' });
+  const { company } = save('instinct', { 'metrics.totalRaisedUsd': '80000000' });
   assert.equal(company.metrics.totalRaisedConfidence, 'manual');
   assert.ok(company.locked.includes('metrics.totalRaisedUsd'));
 });

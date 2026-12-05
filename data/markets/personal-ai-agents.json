@@ -47,6 +47,12 @@
         "company": "Orbits (Bit)",
         "hq": "Canada",
         "note": "Household agent that books, buys and gathers service quotes; qualifies on the criteria but is Canadian."
+      },
+      {
+        "name": "Sones",
+        "company": "Sones",
+        "hq": "United Kingdom",
+        "note": "London personal agent reached over iMessage, WhatsApp or phone that books, chases, negotiates and cancels for you; €920.6K pre-seed led by Future Present (Dealroom). Qualifies on the criteria but is British."
       }
     ],
     "judgedExcluded": [
@@ -159,6 +165,31 @@
         "name": "Ollie",
         "fails": "still operating",
         "why": "San Diego family assistant reached by text; its CEO announced on October 30, 2026 that it would shut down on November 6, weeks after a $7.5M seed led by Khosla Ventures"
+      },
+      {
+        "name": "Lindy",
+        "fails": "on behalf of an individual",
+        "why": "Now sold as an AI employee that “knows everything about your company” and does work for the whole team, such as chasing invoices, answering leads, client reports and CRM updates. It was on the map until December 5, 2026."
+      },
+      {
+        "name": "Photon",
+        "fails": "scope",
+        "why": "Infrastructure for running other companies’ AI agents inside iMessage and WhatsApp ($4.5M seed, October 2026): agent infrastructure, explicitly out of scope"
+      },
+      {
+        "name": "Linq",
+        "fails": "scope",
+        "why": "Messaging infrastructure that companies such as Tomo use to run their agents over iMessage, RCS and SMS: agent infrastructure, explicitly out of scope"
+      },
+      {
+        "name": "folk",
+        "fails": "scope",
+        "why": "Now a feed of AI characters that text you first, made by Nozomio Labs: companionship AI, explicitly out of scope. It was on the map until December 5, 2026."
+      },
+      {
+        "name": "Pine",
+        "fails": "on behalf of an individual",
+        "why": "Pine Assistant (pine.im) is now sold to owner-led businesses to handle their calls, customers and revenue tasks, alongside Pine Work and Pine Computer for businesses. It was on the map until December 5, 2026."
       }
     ],
     "axes": {
@@ -199,7 +230,7 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-11-07",
+    "asOf": "2026-12-05",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -959,6 +990,53 @@
             "why": "Its own apps on several platforms that you go to: the 25 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-11-08",
+        "note": "Anchor review, November 8, 2026: every score between anchors now names the anchor it meets; one score whose evidence matches an anchor moves onto it.",
+        "changes": [
+          {
+            "id": "martin",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 75,
+            "why": "Daily summaries and reminders it sends unprompted, alongside delegated messages and calls, are routines that reach out first: the 75 anchor, the same evidence as folk’s 75."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "note": "December 5, 2026 refresh: Gemini Spark is now Tasks in Gemini; purchases with approval lift three rows. Lindy, folk and Pine left the map (two now work for businesses, folk is now AI characters) and Wabi joined it. Persona is now Agent and also works in WhatsApp, and Underdog is now Loyal.",
+        "changes": [
+          {
+            "id": "cowork",
+            "axis": "breadth",
+            "from": 55,
+            "to": 65,
+            "why": "Claude Duet now pays for purchases you approve with Shop Pay, each on a one-time card (US Pro, Max and Ultra, November 2026): all of work lifted by purchases, the same evidence that gives Grok Bot 65."
+          },
+          {
+            "id": "spark",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Since November 17, 2026 Tasks in Gemini (formerly Gemini Spark) checks out with Google Pay, calls businesses and books appointments, and handles bills and school schedules: work and personal life with bookings and purchases (75), lifted by household admin, as for Muse and ChatGPT at 80."
+          },
+          {
+            "id": "tomo",
+            "axis": "breadth",
+            "from": 60,
+            "to": 65,
+            "why": "The rationale said Tomo was not shown buying for you; since September 9, 2026 it does, with each purchase approved in Stripe’s Link. Purchases with approval lift it as they lift Grok Bot and Claude to 65."
+          },
+          {
+            "id": "persona",
+            "axis": "distribution",
+            "from": 75,
+            "to": 80,
+            "why": "Agent now works in WhatsApp as well as iMessage: several messaging apps you already use, the same evidence that gives Poke, Martin and Wajo 80."
+          }
+        ]
       }
     ]
   },
@@ -1090,10 +1168,16 @@
           "url": "https://hark.com",
           "publisher": "Hark",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Hark Pro apps and Handoff computer-use agent",
+          "url": "https://hark.com",
+          "publisher": "Hark",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "instinct",
@@ -1221,10 +1305,16 @@
           "url": "https://instinct.com",
           "publisher": "Instinct",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Instinct site: personal assistant acting across apps and devices",
+          "url": "https://instinct.com",
+          "publisher": "Instinct",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "town",
@@ -1259,7 +1349,7 @@
         },
         "breadth": {
           "score": 50,
-          "rationale": "Town covers professional life: email, calendar, documents, Slack, phone, browser tasks and maps, all of work, the 50 anchor, as for Lindy; payments and home are not described."
+          "rationale": "Town covers professional life: email, calendar, documents, Slack, phone, browser tasks and maps, all of work, the 50 anchor; payments and home are not described."
         },
         "distribution": {
           "score": 50,
@@ -1376,10 +1466,16 @@
           "url": "https://www.town.com",
           "publisher": "Town",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Town homepage: plans for you, your team and your company",
+          "url": "https://www.town.com",
+          "publisher": "Town",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "superhuman-go",
@@ -1400,11 +1496,11 @@
       "founded": 2009,
       "founders": [],
       "parent": "Superhuman (formerly Grammarly) — private, and valued as a writing and productivity-software business rather than as a personal-agent product. Go is one of four products in its suite, alongside Grammarly, Coda and Superhuman Mail.",
-      "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack.",
+      "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack. More than 1 million monthly active users (November 2026). A personal assistant inside Go was announced on November 19, 2026; it has not shipped and is not scored.",
       "axes": {
         "autonomy": {
           "score": 30,
-          "rationale": "Proactive: it looks for chances to help without being prompted, and it can draft, sort, schedule and update across connected apps. But every action waits for your approval (Go suggests, you decide), so it does not act on its own."
+          "rationale": "Superhuman Go drafts, sorts, schedules and updates across connected apps, stopping for your approval before anything goes out: the 25 anchor, lifted because it looks for chances to help without being prompted. Every action waits for you (“Go suggests, you decide”), so it does not run errands on its own (50)."
         },
         "breadth": {
           "score": 45,
@@ -1412,7 +1508,7 @@
         },
         "distribution": {
           "score": 80,
-          "rationale": "Chrome and Edge extensions, Windows and Mac apps, phones, the web and Slack: it shows up inside the tools you already use."
+          "rationale": "Superhuman Go runs as Chrome and Edge extensions, Windows and Mac apps, on phones, on the web and inside Slack: inside the work tools you already use (75), lifted because it spans several of them, as for Martin and Wajo."
         }
       },
       "lastRound": {
@@ -1435,6 +1531,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Superhuman Expands Go Across the Suite, Unveils Personal AI Assistant",
+          "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
+          "publisher": "Superhuman",
+          "date": "2026-11-19"
+        },
         {
           "title": "Grammarly Rebrands Company as Superhuman, Introduces Superhuman Suite and Superhuman Go",
           "url": "https://www.grammarly.com/blog/company/announcing-company-rebrand-to-superhuman/",
@@ -1466,10 +1568,16 @@
           "url": "https://superhuman.com/products/go-ai-assistant",
           "publisher": "Superhuman",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Go personal assistant announcement and usage",
+          "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
+          "publisher": "Superhuman",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "duckbill",
@@ -1495,11 +1603,11 @@
       "axes": {
         "autonomy": {
           "score": 40,
-          "rationale": "You hand over an errand, such as a return, an appointment or a gift, and it is done end to end, but a human is still in the loop on execution, so the software’s own autonomy is capped."
+          "rationale": "You hand Duckbill an errand, such as a return, an appointment or a gift, and it is done end to end without step-by-step approvals, which lifts it above 25. Duckbill’s human staff carry out much of the work, so the software alone is held below the 50 anchor."
         },
         "breadth": {
           "score": 55,
-          "rationale": "Household errands, returns, appointments, gifts and bookings: broad personal life, though not your inbox or calendar."
+          "rationale": "Duckbill handles household errands, returns, appointments, gifts and bookings: all of home errands (50), lifted by bookings and purchases. It does not reach your inbox or calendar, so short of 75’s work and personal life together."
         },
         "distribution": {
           "score": 50,
@@ -1561,98 +1669,19 @@
           "url": "https://www.getduckbill.com",
           "publisher": "Duckbill",
           "date": "2026-11-06"
+        },
+        {
+          "title": "AI plus trained humans for calls, scheduling, refunds and errands",
+          "url": "https://www.getduckbill.com",
+          "publisher": "Duckbill",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-06"
-    },
-    {
-      "id": "lindy",
-      "name": "Lindy",
-      "company": "Lindy",
-      "aliases": [],
-      "class": "independent",
-      "category": "workflow",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://www.lindy.ai",
-      "description": "AI assistant for individual work and team workflows, connecting email, calendars, meetings and other tools. Personal conversations and connected context remain separate from shared team sources.",
-      "founded": 2021,
-      "founders": [
-        {
-          "name": "Flo Crivello",
-          "role": "Founder & CEO; previously founded Teamflow",
-          "linkedin": "https://www.linkedin.com/in/florentcrivello"
-        }
-      ],
-      "parent": null,
-      "traction": "Plans advertised from $29.99 per user per month; seven-day free trial. Usage and connected-inbox limits vary by plan.",
-      "axes": {
-        "autonomy": {
-          "score": 75,
-          "rationale": "Runs delegated workflows in the background, started by triggers such as a new email, a meeting or a schedule, within the permissions you set; you still define each workflow."
-        },
-        "breadth": {
-          "score": 50,
-          "rationale": "Work-shaped: email, calendar, meetings, Slack and other work tools cover the whole of work life; it does not reach payments, health or home."
-        },
-        "distribution": {
-          "score": 50,
-          "rationale": "Works through email, Slack and phone as well as its own web app."
-        }
-      },
-      "lastRound": {
-        "series": "Venture round",
-        "amountUsd": 4000000,
-        "postMoneyUsd": 235000000,
-        "date": "2023-08-01",
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": "manual",
-        "note": "Entered manually: total funding of $53.6M, the latest raise of $4M on August 1, 2023, and a $235M valuation after a $35M Series B on July 26, 2021. That Series B is the round reported in July 2021 for Teamflow, the virtual-office company Lindy's founder Flo Crivello ran before Lindy (reported then at a $225M valuation, led by Coatue); funding databases list it under Lindy. No later round has been reported.",
-        "source": null
-      },
-      "metrics": {
-        "totalRaisedUsd": 53620000,
-        "totalRaisedConfidence": "manual"
-      },
-      "news": [
-        {
-          "title": "Lindy — valuation, funding rounds and secondary pricing",
-          "url": "https://www.caplight.com/company/lindy-businessproductivity-software",
-          "publisher": "Caplight",
-          "date": "2026-09-12"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Lindy plans and personal-assistant availability",
-          "url": "https://www.lindy.ai/",
-          "publisher": "Lindy",
-          "date": "2026-09-26"
-        },
-        {
-          "title": "Funding records: no round after 2023",
-          "url": "https://www.clay.com/dossier/lindy-funding",
-          "publisher": "Clay",
-          "date": "2026-10-06"
-        },
-        {
-          "title": "Lindy site; no new round found",
-          "url": "https://www.lindy.ai",
-          "publisher": "Lindy",
-          "date": "2026-11-06"
-        }
-      ],
-      "locked": [
-        "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
-      ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "littlebird",
@@ -1692,7 +1721,7 @@
         },
         "breadth": {
           "score": 30,
-          "rationale": "Everything on your work screen plus meetings and connected apps; little reach into personal errands."
+          "rationale": "Littlebird sees your active window and meetings and works through connected apps: several surfaces within work, the 25 anchor, lifted because it reads whatever is on screen. It sees one window at a time rather than your whole mail, calendar and documents, and little personal life, so short of 50."
         },
         "distribution": {
           "score": 60,
@@ -1767,10 +1796,16 @@
           "url": "https://littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai",
           "publisher": "Littlebird",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Product and features: Mac and Windows, routines",
+          "url": "https://littlebird.ai",
+          "publisher": "Littlebird",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "ohai",
@@ -1796,7 +1831,7 @@
       "axes": {
         "autonomy": {
           "score": 30,
-          "rationale": "Turns forwarded emails, texts and voice requests into schedules, reminders and plans, and coordinates calendars, chores and meals across the family; you start each task."
+          "rationale": "Ohai turns forwarded emails, texts and voice requests into schedules, reminders and plans: multi-step tasks you start, the 25 anchor, lifted because it coordinates calendars, chores and meals across the family. It does not run errands end to end on its own, so short of 50."
         },
         "breadth": {
           "score": 50,
@@ -1878,13 +1913,19 @@
           "url": "https://www.ohai.ai/",
           "publisher": "Ohai",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Household manager by text and voice",
+          "url": "https://www.ohai.ai",
+          "publisher": "Ohai",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "pally",
@@ -1915,7 +1956,7 @@
       "axes": {
         "autonomy": {
           "score": 35,
-          "rationale": "Runs briefs, reminders and automations on its own, and makes calls, bookings and purchases, but asks for approval before sending messages, paying or creating invitations."
+          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 25 anchor, lifted because its briefs, reminders and automations run on their own. Those approvals hold it below 50."
         },
         "breadth": {
           "score": 75,
@@ -2007,12 +2048,18 @@
           "url": "https://pally.com",
           "publisher": "Pally",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Free assistant over iMessage and Telegram: books, chases and calls",
+          "url": "https://pally.com",
+          "publisher": "Pally",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "martin",
@@ -2042,8 +2089,8 @@
       "traction": "Basic $35/month or $21/month billed annually; Pro $49/month or $30/month billed annually. Seven-day trial advertised.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Proactive by design: it sends daily summaries of what needs attention and acts for you by sending messages or making phone calls; its integrations are shallower than the funded leaders."
+          "score": 75,
+          "rationale": "Martin sends daily summaries of what needs attention and reminders on its own, and acts for you by sending messages and making phone calls: background routines that reach out first, the 75 anchor. Standing goals with minimal oversight are not described."
         },
         "breadth": {
           "score": 50,
@@ -2058,18 +2105,24 @@
         "series": "Seed",
         "amountUsd": 2000000,
         "postMoneyUsd": null,
-        "date": "2025-02-19",
-        "leads": [
-          "Y Combinator"
+        "date": "2025-01-30",
+        "leads": [],
+        "otherInvestors": [
+          "Y Combinator",
+          "Pioneer Fund",
+          "FoundersX Ventures",
+          "Eight Capital",
+          "SV Tech Ventures",
+          "Sandhill Markets",
+          "Splash Capital"
         ],
-        "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": null,
-        "note": null,
+        "note": "Announced January 30, 2025. VentureBeat calls Martin Y Combinator-backed and names its investors but no lead.",
         "source": {
           "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
           "publisher": "VentureBeat",
-          "date": "2025-02-19"
+          "date": "2025-01-30"
         }
       },
       "metrics": {
@@ -2078,7 +2131,7 @@
         "totalRaisedSource": {
           "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
           "publisher": "VentureBeat",
-          "date": "2025-02-19"
+          "date": "2025-01-30"
         }
       },
       "news": [
@@ -2086,7 +2139,7 @@
           "title": "These Yale and Berkeley dropouts just raised $2 million to build an AI assistant that could rival OpenAI",
           "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
           "publisher": "VentureBeat",
-          "date": "2025-02-19"
+          "date": "2025-01-30"
         },
         {
           "title": "19-year-old UC Berkeley dropout receives $2M for AI startup",
@@ -2125,10 +2178,22 @@
           "url": "https://docs.trymartin.com/introduction",
           "publisher": "Martin",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Assistant reached by call, text or email; calendar, inbox, SMS, WhatsApp, Slack",
+          "url": "https://www.trymartin.com",
+          "publisher": "Martin",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Seed round: $2M announced January 30, 2025; investors named, no lead",
+          "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
+          "publisher": "VentureBeat",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "comet",
@@ -2158,7 +2223,7 @@
         },
         "distribution": {
           "score": 35,
-          "rationale": "You have to switch to Perplexity's browser to use it."
+          "rationale": "Comet is Perplexity’s own browser, which you switch to, the 25 anchor, lifted because once you browse in it, it works inside every site you are signed into. It is not reachable through channels you already use, so short of 50."
         }
       },
       "lastRound": {
@@ -2222,15 +2287,15 @@
       "founded": 2004,
       "founders": [],
       "parent": "Meta Platforms — public (NASDAQ: META). Muse is a first-party personal agent, available through its own app and WhatsApp; the parent’s market capitalization is not a standalone product valuation.",
-      "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026; voice and expressive avatars arrived in the Muse app on November 5.",
+      "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026; voice and expressive avatars arrived in the Muse app on November 5. Spaces, custom views you build by describing them, arrived on November 6. Muse Charm, a $299 pocket device for Muse, went on sale in the US in the first week of December 2026.",
       "axes": {
         "autonomy": {
           "score": 80,
-          "rationale": "Works in the background in its own virtual computer and keeps making progress on longer goals after you close the app; it can book, fill forms, negotiate and pay, but asks when it needs approval."
+          "rationale": "Muse works in the background in its own virtual computer and keeps making progress on longer goals after you close the app, the 75 anchor, lifted because it books, fills forms, negotiates and pays. It asks when it needs approval, so short of 100’s minimal oversight."
         },
         "breadth": {
           "score": 80,
-          "rationale": "Email, travel, forms, shopping and payments across connected apps; health and home are not described."
+          "rationale": "Muse covers email, travel, forms, shopping and payments across connected apps: work and personal life together, including bookings and purchases (75), lifted by payments, as for Wajo. Health and home are not described, so short of 100."
         },
         "distribution": {
           "score": 100,
@@ -2257,6 +2322,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "publisher": "Meta",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Design the Muse App, Just for You",
+          "url": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
+          "publisher": "Meta",
+          "date": "2026-11-06"
+        },
         {
           "title": "Give Your Muse a Voice",
           "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
@@ -2331,44 +2408,60 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "checks": [
         {
           "title": "Meta: Muse gets a voice and avatars (November 5, 2026)",
           "url": "https://about.fb.com/news/2026/11/introducing-muse-ai-voice-expressive-avatars/",
           "publisher": "Meta",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Muse spaces",
+          "url": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/",
+          "publisher": "Meta",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Muse Charm: price and US availability",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+          "publisher": "Meta",
+          "date": "2026-12-05"
         }
       ]
     },
     {
       "id": "spark",
-      "name": "Gemini Spark",
+      "name": "Tasks in Gemini",
       "company": "Alphabet",
-      "aliases": [],
+      "aliases": [
+        "Gemini Spark",
+        "Gemini Tasks",
+        "Spark"
+      ],
       "class": "platform",
       "category": "executive",
       "brand": "Google",
       "region": "US",
       "hq": "Mountain View, CA",
       "website": "https://gemini.google.com",
-      "description": "Google’s personal agent runs in the cloud around the clock, connecting Workspace tools and recurring workflows. Chrome integration can use signed-in accounts with permission for web errands; sensitive actions such as payments are handed back to the user.",
+      "description": "Google’s personal agent, called Gemini Spark until November 2026, is the Task mode of the Gemini app. It works in the background in an isolated cloud machine: it calls businesses and books appointments, analyzes bills, watches flight and hotel prices, works across Gmail, Calendar and more than 60 connected apps, and checks out with Google Pay through the Agent Payments Protocol. It asks before it clicks “Buy” unless you have set “Always allow”. You can also text it over RCS or forward email to it, and on the Mac it can work through local files, desktop apps and websites.",
       "founded": 1998,
       "founders": [],
-      "parent": "Alphabet — public (NASDAQ: GOOGL). Spark is a Google product connected to Workspace tools and Chrome; the parent’s market capitalization is not a standalone product valuation.",
-      "traction": "Google AI Pro and Ultra access in supported countries; Chrome browsing rollout initially covers the US.",
+      "parent": "Alphabet — public (NASDAQ: GOOGL). Tasks is a mode of the Gemini app, connected to Workspace tools, Chrome and Google Pay; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Free since November 17, 2026 in the US, Japan, Korea, Canada, Australia and India on the Gemini 4 Hydrogen model, and from December 2, 2026 in 190 countries and territories, not including Europe. Up to 15 tasks can run at once. Computer use in the Gemini app for Mac began rolling out on November 19, 2026, in English in the US.",
       "axes": {
         "autonomy": {
           "score": 80,
-          "rationale": "Runs continuously rather than per-session, from inside the inbox and documents most people already live in; payments and other sensitive actions are handed back to you."
+          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) works in the background in its own cloud machine, runs scheduled tasks you can pause and resume, and notifies you as updates come in: the 75 anchor, lifted because up to 15 tasks run around the clock, toward the 100 anchor’s standing goals. It still pauses before critical steps such as clicking “Buy” unless you set “Always allow”, and some sites hand the last click back to you, so short of 100."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Gmail, Docs and other Workspace tools plus the web through Chrome: work and personal life together; payments are handed back to you."
+          "score": 80,
+          "rationale": "Tasks in Gemini covers work and personal life with bookings and purchases: it calls businesses and books appointments, checks out with Google Pay, watches prices and works across Gmail, Calendar and 60+ connected apps, the 75 anchor. It is lifted because household admin is in reach too: utility bills, school schedules, groceries, medical bills and insurance renewals. Health and the home itself are not, so short of 100."
         },
         "distribution": {
           "score": 100,
-          "rationale": "Inside Gmail, Chrome and the Gemini app that most people already have: the 100 anchor, which names Gmail."
+          "rationale": "Inside Gmail, Chrome and the Gemini app that most people already have, free in 190 countries and territories since December 2, 2026, and reachable in the US by RCS text and by forwarding email: the 100 anchor, which names Gmail."
         }
       },
       "lastRound": {
@@ -2392,6 +2485,24 @@
       },
       "news": [
         {
+          "title": "Google rolling out free access to Gemini Tasks around the world",
+          "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
+          "publisher": "9to5Google",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Let Gemini tackle repetitive chores on your Mac",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+          "publisher": "Google",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Put Gemini to work for you",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+          "publisher": "Google",
+          "date": "2026-11-17"
+        },
+        {
           "title": "Gemini Spark adds Chrome browsing and expands Pro access",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
           "publisher": "Google",
@@ -2411,13 +2522,25 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "checks": [
         {
           "title": "Google: Gemini Spark works in Chrome",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
           "publisher": "Google",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Tasks in Gemini: free rollout, Google Pay checkout, approvals",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+          "publisher": "Google",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Gemini for Mac: computer use, US English rollout",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+          "publisher": "Google",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2439,7 +2562,7 @@
       "founded": 2015,
       "founders": [],
       "parent": "OpenAI — private. ChatGPT is a product within the broader company, not a separately valued personal-agent business.",
-      "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers in eligible markets, with the first dot included in the plan. Since late October 2026, US Pro users can text their dot over iMessage or RCS in beta, and the dot can text them first. Tools and access vary by plan, region and workspace settings.",
+      "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers in eligible markets, with the first dot included in the plan. Since late October 2026, US Pro users can text their dot over iMessage or RCS in beta, and the dot can text them first. Tools and access vary by plan, region and workspace settings. ChatGPT Wallet, which lets dots pay with a security check for every purchase, launched on November 13, 2026 for US Pro subscribers; on November 19 OpenAI began testing dots with a small number of Plus subscribers.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -2474,6 +2597,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "OpenAI begins testing dots with ChatGPT Plus users, expands Business access",
+          "url": "https://9to5mac.com/2026/11/19/openai-begins-testing-dots-with-chatgpt-plus-users-expands-business-access/",
+          "publisher": "9to5Mac",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+          "publisher": "OpenAI",
+          "date": "2026-11-13"
+        },
         {
           "title": "Text your dot",
           "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
@@ -2529,10 +2664,16 @@
           "url": "https://openai.com/index/instacart-partnership/",
           "publisher": "OpenAI",
           "date": "2026-11-07"
+        },
+        {
+          "title": "ChatGPT Wallet: US Pro availability, approval per purchase",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+          "publisher": "OpenAI",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "cowork",
@@ -2551,19 +2692,19 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://claude.ai",
-      "description": "Anthropic's assistant. Since September 16, 2026, Cowork's delegated, multi-step work runs inside ordinary Claude conversations, with files, connectors, skills and the new Docs, Slides and Design, and cloud work can continue after the laptop closes. It is built for work rather than personal life. Claude Duet (October 21, 2026) is a separate proactive app on iOS, Android and claude.ai: it sends a morning brief, watches your connected apps through the day, messages you when something needs attention and checks with you before it acts.",
+      "description": "Anthropic's assistant. Since September 16, 2026, Cowork's delegated, multi-step work runs inside ordinary Claude conversations, with files, connectors, skills and the new Docs, Slides and Design, and cloud work can continue after the laptop closes. It is built for work rather than personal life. Claude Duet (October 21, 2026) is a separate proactive app on iOS, Android and claude.ai: it sends a morning brief, watches your connected apps through the day, messages you when something needs attention and checks with you before it acts. Since November 2026 Claude Duet can also pay with Shop Pay for purchases you approve.",
       "founded": 2021,
       "founders": [],
       "parent": "Anthropic — private, and valued as a frontier-model company. Cowork is a mode within Claude, scoped deliberately at work rather than personal life.",
-      "traction": "Rolling out to Pro and Max plans on web, desktop and mobile from September 16, 2026; Team and Free plans next, with 30 days notice for Enterprise. Claude Duet opened as a research preview by waitlist on October 21, 2026, for US Pro, Max and Ultra subscribers; its background checks count against normal Claude usage limits. Personal Finance, read-only access to connected bank and card accounts, began rolling out in beta to US Pro, Max and Ultra users on November 5, 2026.",
+      "traction": "Rolling out to Pro and Max plans on web, desktop and mobile from September 16, 2026; Team and Free plans next, with 30 days notice for Enterprise. Claude Duet opened as a research preview by waitlist on October 21, 2026, for US Pro, Max and Ultra subscribers; its background checks count against normal Claude usage limits. Personal Finance, read-only access to connected bank and card accounts, began rolling out in beta to US Pro, Max and Ultra users on November 5, 2026. Shop Pay in Claude Duet, for US Pro, Max and Ultra plans, from November 4, 2026.",
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Claude Duet watches your connected apps, follows up and reaches out first, and keeps working while you are away; it checks with you before acting on your behalf, and it is a waitlisted research preview."
+          "rationale": "Claude Duet watches your connected apps, follows up, reaches out first and keeps working while you are away: background work, the 75 anchor, held just below it because it checks with you before acting on your behalf."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Work and business life through 6,000+ connectors: email, Slack, calendar, documents and finance tools such as QuickBooks and Stripe. Personal Finance (November 2026) adds read-only access to your own bank and card accounts; still no personal errands, home or health."
+          "score": 65,
+          "rationale": "Claude reaches work and business life through 6,000+ connectors: email, Slack, calendar, documents and finance tools such as QuickBooks and Stripe, all of work (50). It is lifted because Personal Finance (November 2026) adds read-only access to your own bank and card accounts, and because Claude Duet, the research preview for US Pro, Max and Ultra plans, pays with Shop Pay for purchases you approve, each on a one-time card (November 2026). No bookings, home or health, so short of 75."
         },
         "distribution": {
           "score": 60,
@@ -2597,6 +2738,12 @@
           "date": "2026-11-05"
         },
         {
+          "title": "How to use Shop Pay with Claude Duet",
+          "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-11-04"
+        },
+        {
           "title": "Anthropic joins Meta and OpenAI's personal AI assistant race with Claude Duet",
           "url": "https://fortune.com/2026/10/23/anthropic-joins-meta-and-openais-personal-ai-assistant-race-with-duet/",
           "publisher": "Fortune",
@@ -2622,7 +2769,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07",
+      "lastVerified": "2026-12-05",
       "checks": [
         {
           "title": "Anthropic announcement: Cowork merged into Claude",
@@ -2647,6 +2794,18 @@
           "url": "https://support.claude.com/en/articles/12650343-use-claude-for-excel",
           "publisher": "Anthropic",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Claude Duet: research preview for US Pro, Max and Ultra",
+          "url": "https://claude.com/blog/claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Shop Pay in Claude Duet: approval per purchase, one-time card",
+          "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2673,11 +2832,11 @@
         },
         "breadth": {
           "score": 65,
-          "rationale": "Smart home, shopping, reservations, rides, home services and family calendars."
+          "rationale": "Alexa+ covers smart home, shopping, restaurant reservations, rides, home services and family calendars: all of home life (50), lifted by bookings and purchases. It reaches little of work, so short of 75’s work and personal life together."
         },
         "distribution": {
           "score": 85,
-          "rationale": "Hundreds of millions of Alexa devices plus the app and the web."
+          "rationale": "Alexa+ is built into hundreds of millions of Alexa devices plus the app and the web: past living in tools you already use (75) toward the 100 anchor’s built-in assistant, held below it because Alexa devices number in the hundreds of millions rather than billions."
         }
       },
       "lastRound": {
@@ -2748,11 +2907,11 @@
       "founded": 1976,
       "founders": [],
       "parent": "Apple — public (NASDAQ: AAPL). Siri is integrated into Apple operating systems; access to the new Siri AI beta depends on compatible hardware, software and region.",
-      "traction": "English beta in the 27-series operating systems from September 14, 2026. Device, language and regional restrictions apply.",
+      "traction": "English beta in the 27-series operating systems from September 14, 2026. Device, language and regional restrictions apply. iOS 27.3, in developer beta since November 3, 2026, extends Siri AI’s actions across Apple’s own apps; it is not scored until it ships.",
       "axes": {
         "autonomy": {
           "score": 5,
-          "rationale": "Based on the shipping beta: Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), chaining a lookup to an action, but only on request and with no background work."
+          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor, lifted slightly because it chains a lookup to an action. It does not carry out multi-step tasks you start, so short of 25."
         },
         "breadth": {
           "score": 50,
@@ -2784,6 +2943,18 @@
       },
       "news": [
         {
+          "title": "Siri AI Gets More Capable in iOS 27.3",
+          "url": "https://www.macrumors.com/2026/11/03/ios-27-3-siri-ai/",
+          "publisher": "MacRumors",
+          "date": "2026-11-03"
+        },
+        {
+          "title": "Apple starts shipping Siri AI with app access and cloud limits",
+          "url": "https://www.therundown.ai/news/apple-siri-ai-rollout-ios-27",
+          "publisher": "The Rundown AI",
+          "date": "2026-09-15"
+        },
+        {
           "title": "Apple begins Siri AI English beta rollout",
           "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
           "publisher": "Apple",
@@ -2794,22 +2965,22 @@
           "url": "https://www.1000.software/post/siri-ai-is-back-again-the-real-story-isn-t-apple-catching-up-it-s-apple-betting-on-on-device-agen",
           "publisher": "1000.software",
           "date": "2026-06-01"
-        },
-        {
-          "title": "Apple starts shipping Siri AI with app access and cloud limits",
-          "url": "https://www.therundown.ai/news/apple-siri-ai-rollout-ios-27",
-          "publisher": "The Rundown AI",
-          "date": "2026-09-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "checks": [
         {
           "title": "Apple Siri page: Siri AI",
           "url": "https://www.apple.com/siri/",
           "publisher": "Apple",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Siri AI available in English",
+          "url": "https://www.apple.com/apple-intelligence/",
+          "publisher": "Apple",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2840,7 +3011,7 @@
       "axes": {
         "autonomy": {
           "score": 60,
-          "rationale": "Editorial estimate: Fo runs real-world errands end to end with its own email address, phone number and payment card, within permission boundaries, and hands off to a human assistant when it gets stuck; no background routines or watchers are described."
+          "rationale": "Editorial estimate: Fo runs real-world errands end to end within permission boundaries, the 50 anchor, lifted because it acts and pays with its own email address, phone number and payment card, handing off to a human assistant when stuck. No background routines or watchers are described, so short of 75."
         },
         "breadth": {
           "score": 80,
@@ -2911,13 +3082,19 @@
           "url": "https://wajo.ai",
           "publisher": "Wajo",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Fo calls, books and pays with single-use cards after approval",
+          "url": "https://wajo.ai",
+          "publisher": "Wajo",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "poke",
@@ -2945,7 +3122,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Editorial estimate: persistent messaging-based help and background recipes across connected services; capability varies with integrations and approvals."
+          "rationale": "Editorial estimate: Poke runs recurring recipes and reminders in the background across connected services and messages you first: the 75 anchor, held just below it because what it can do varies with each integration and the approvals you set."
         },
         "breadth": {
           "score": 75,
@@ -3026,10 +3203,16 @@
           "url": "https://poke.com",
           "publisher": "The Interaction Company",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Poke site: service live, Free, Pro and Ultra plans",
+          "url": "https://poke.com",
+          "publisher": "Poke",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "grok-bot",
@@ -3049,15 +3232,15 @@
       "founded": null,
       "founders": [],
       "parent": "SpaceXSI (formerly SpaceXAI) — US-based provider of Grok and related products. Grok Bot has no separately disclosed financing or product valuation; parent-company financing is not a comparable market-map value.",
-      "traction": "Beta launched August 11, 2026; access expanded August 26 to SuperGrok and Cursor Pro and Teams plans. Online purchases through Stripe Link for US users from August 28, 2026; each purchase needs your approval. Since October 12, 2026 it is included in the Premium ($30 a month), Super and Ultra tiers of the X Subscription, which bundles Grok, Grok Bot, Cursor and X Premium.",
+      "traction": "Beta launched August 11, 2026; access expanded August 26 to SuperGrok and Cursor Pro and Teams plans. Online purchases through Stripe Link for US users from August 28, 2026; each purchase needs your approval. Since October 12, 2026 it is included in the Premium ($30 a month), Super and Ultra tiers of the X Subscription, which bundles Grok, Grok Bot, Cursor and X Premium. Grok Bot 1.0 (November 11, 2026) lets you share Bots with a team in Slack, Microsoft Teams and video calls and has them offer to take on work unprompted; on December 2 small-business connectors such as QuickBooks, Gusto, HubSpot and Shopify followed. You can still create a Bot just for yourself.",
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Editorial estimate: persistent computer use, scheduled routines and connected apps enable delegated work; each purchase waits for your approval, and access depends on setup and permission review."
+          "rationale": "Editorial estimate: Grok Bot runs scheduled routines on persistent cloud computers and connected apps, the 75 anchor, held just below it because each purchase waits for your approval and access depends on setup and permission review."
         },
         "breadth": {
           "score": 65,
-          "rationale": "Research, inbox and calendar, scheduled routines and completed purchases: since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase. Bots can also have their own email address."
+          "rationale": "Grok Bot covers research, inbox, calendar and scheduled routines, all of work (50), lifted because since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase. Bookings and the rest of personal life are not described, so short of 75."
         },
         "distribution": {
           "score": 60,
@@ -3084,6 +3267,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Introducing Grok Bot connectors for small businesses",
+          "url": "https://grok.com/news/grok-bot-small-business-connectors",
+          "publisher": "SpaceX Super Intelligence",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Introducing Grok Bot 1.0",
+          "url": "https://grok.com/news/grok-bot-1-0",
+          "publisher": "SpaceX Super Intelligence",
+          "date": "2026-11-11"
+        },
         {
           "title": "X bundles Premium, Grok and Cursor under a single monthly subscription",
           "url": "https://www.engadget.com/2284943/x-subscription-bundles-premium-grok-cursor/",
@@ -3145,134 +3340,22 @@
           "url": "https://docs.x.ai/x-subscription/grok-bot",
           "publisher": "xAI",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Grok Bot 1.0: team bots, proactive offers, personal bots",
+          "url": "https://grok.com/news/grok-bot-1-0",
+          "publisher": "SpaceX Super Intelligence",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Grok Bot small-business connectors",
+          "url": "https://grok.com/news/grok-bot-small-business-connectors",
+          "publisher": "SpaceX Super Intelligence",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
-    },
-    {
-      "id": "folk",
-      "name": "folk",
-      "company": "Nozomio Labs",
-      "aliases": [
-        "Nozomio"
-      ],
-      "class": "independent",
-      "category": "executive",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://www.folk.com",
-      "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp, with an optional iOS app and web, and texts you first. It books tables, watches flights and prices, handles email, runs background watchers and works through multi-step tasks from its own cloud computer. On a connected store account it completes purchases, checking with you first on big-ticket items; with read-only bank access it drafts emails to recover money lost to forgotten subscriptions, double charges and fees, sending them once you approve.",
-      "founded": 2025,
-      "founders": [
-        {
-          "name": "Arlan Rakhmetzhanov",
-          "role": "Founder",
-          "linkedin": "https://www.linkedin.com/in/arlan-rakhmetzhanov/"
-        }
-      ],
-      "parent": null,
-      "traction": "Free with 100 messages a day and three background watchers; Pro adds unlimited watchers (folk.com, November 7, 2026).",
-      "axes": {
-        "autonomy": {
-          "score": 75,
-          "rationale": "folk texts you first, runs background watchers on flights, prices and habits, and completes purchases on connected store accounts, checking with you only on big-ticket items: background work that follows up and reaches out first, the 75 anchor."
-        },
-        "breadth": {
-          "score": 75,
-          "rationale": "Messaging, email, calendar, restaurant bookings, flight and price watching, purchases on connected store accounts and money recovery from read-only bank access: work and personal life together, including bookings and purchases, the 75 anchor, as for Tab; health and home are not covered."
-        },
-        "distribution": {
-          "score": 80,
-          "rationale": "folk lives inside iMessage, Telegram and WhatsApp, where its app is optional: inside the messaging apps you already use (75), lifted because it spans several of them, as for Martin and Wajo."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 6200000,
-        "postMoneyUsd": null,
-        "date": "2025-09-01",
-        "leads": [
-          "CRV"
-        ],
-        "otherInvestors": [
-          "BoxGroup",
-          "LocalGlobe",
-          "Y Combinator",
-          "Paul Graham"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": null,
-        "note": "Company-level seed for Nozomio Labs, which also builds Nia, a context tool for coding agents, so it is not a folk-only round; announced September 1, 2025 per startup press. An aggregator lists a further $62M round in February 2026 that no company statement or reporting confirms, so it is not counted.",
-        "source": {
-          "url": "https://www.nozomio.com/about",
-          "publisher": "Nozomio Labs",
-          "date": "2026-10-05"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 6200000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.nozomio.com/about",
-          "publisher": "Nozomio Labs",
-          "date": "2026-10-05"
-        }
-      },
-      "news": [
-        {
-          "title": "All the AI agents that can live in your text messages",
-          "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-03"
-        }
-      ],
-      "checks": [
-        {
-          "title": "folk product, channels and pricing",
-          "url": "https://www.folk.com/",
-          "publisher": "Nozomio Labs",
-          "date": "2026-10-05"
-        },
-        {
-          "title": "Nozomio Labs location and seed round",
-          "url": "https://www.nozomio.com/about",
-          "publisher": "Nozomio Labs",
-          "date": "2026-10-05"
-        },
-        {
-          "title": "folk site; no new round found",
-          "url": "https://www.folk.com",
-          "publisher": "Nozomio",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "folk Money: drafts money-recovery emails after your yes, read-only bank access, never moves money",
-          "url": "https://www.folk.com/money",
-          "publisher": "folk",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "folk AI shopping agent: completes purchases on connected store accounts, confirms big-ticket items",
-          "url": "https://www.folk.com/use-cases/ai-shopping-agent.md",
-          "publisher": "folk",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "folk FAQ: optional iOS app, free with 100 messages a day",
-          "url": "https://www.folk.com/faq.md",
-          "publisher": "folk",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "folk site: iMessage, Telegram and WhatsApp; background watchers; texts first",
-          "url": "https://www.folk.com/",
-          "publisher": "folk",
-          "date": "2026-11-07"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "microsoft-copilot",
@@ -3402,7 +3485,7 @@
         },
         "breadth": {
           "score": 55,
-          "rationale": "Email, calendar, phone calls, documents and the web; no payments, home or health."
+          "rationale": "Genspark’s Super Agent works across email, calendar, phone calls, documents and the web: all of work (50), lifted by phone calls that book appointments and reservations. No payments, home or health, so short of 75."
         },
         "distribution": {
           "score": 25,
@@ -3413,20 +3496,20 @@
         "series": "Series B extension",
         "amountUsd": 100000000,
         "postMoneyUsd": 2600000000,
-        "date": "2026-06-11",
+        "date": "2026-06-17",
         "leads": [
           "Sozo Ventures",
-          "UpHonest Capital",
-          "Mirae Asset"
+          "Korea Mirae Asset",
+          "UpHonest Capital"
         ],
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "The extension follows a $275M Series B at $1.3B in November 2025, led by Emergence Capital. Dealroom reports total funding of more than $645M.",
+        "note": "Genspark announced the extension on June 17, 2026; Axios Pro reported it on June 11. It brings the Series B, which opened with $275M at $1.3B in November 2025 led by Emergence Capital, to $485M, and lifts the valuation from $1.6B in March. Dealroom reports total funding of more than $645M.",
         "source": {
-          "url": "https://dealroom.co/news/134547-genspark-raises-100m-series-b-extension-at-2-6b-valuation/",
-          "publisher": "Dealroom",
-          "date": "2026-06-11"
+          "url": "https://www.01net.it/genspark-ai-extends-series-b-to-485m-at-2-6b-post-money-valuation-appoints-jamison-powell-as-chief-revenue-officer/",
+          "publisher": "Genspark / Business Wire",
+          "date": "2026-06-17"
         }
       },
       "metrics": {
@@ -3452,10 +3535,16 @@
           "url": "https://dealroom.co/news/134547-genspark-raises-100m-series-b-extension-at-2-6b-valuation/",
           "publisher": "Dealroom",
           "date": "2026-10-06"
+        },
+        {
+          "title": "Genspark release (Business Wire, republished by 01net): $100M Series B extension at $2.6B post-money, Series B now $485M",
+          "url": "https://www.01net.it/genspark-ai-extends-series-b-to-485m-at-2-6b-post-money-valuation-appoints-jamison-powell-as-chief-revenue-officer/",
+          "publisher": "Genspark / Business Wire",
+          "date": "2026-11-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-10-06"
+      "lastVerified": "2026-11-08"
     },
     {
       "id": "tab",
@@ -3563,44 +3652,54 @@
           "url": "https://tab.bot/",
           "publisher": "Tab",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Private beta: books tables and flights, calls, buys after approval",
+          "url": "https://tab.bot",
+          "publisher": "Tab",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "persona",
-      "name": "Persona",
-      "company": "Persona",
-      "aliases": [],
+      "name": "Agent",
+      "company": "Agent",
+      "aliases": [
+        "Persona",
+        "Agent Band",
+        "Iris Assistant, Inc."
+      ],
       "class": "independent",
       "category": "executive",
       "region": "US",
       "hq": "Miami, FL",
-      "website": "https://yourpersona.com",
-      "description": "Proactive personal assistant from Cal AI co-founder Zach Yadegari, in free beta over iMessage. It books flights, schedules and replies to email, with purchases requiring approval; a $179 wristband that summons it with a button or a flick of the wrist ships in December. It plans to earn from sponsored product recommendations rather than subscriptions.",
+      "website": "https://meetagent.com",
+      "description": "Personal agent from Cal AI co-founder Zach Yadegari, called Persona until late 2026. You ask it in the Agent app on iOS or Android, in iMessage or WhatsApp, or on the $179 Agent Band: it makes calls, books tables and appointments, handles bills and subscriptions, writes and sends messages, plans trips and keeps your calendar straight. Anything that spends money, speaks in your name or cannot be undone waits for your yes. No subscription is required.",
       "founded": 2026,
       "founders": [
         {
           "name": "Zach Yadegari",
           "role": "Founder; co-founded Cal AI (acquired by MyFitnessPal)",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/zachyadegari/"
         }
       ],
       "parent": null,
-      "traction": "Free iMessage beta with \"a few thousand\" users; wristband preorders in the five figures of revenue, shipping in December 2026. An app is in development.",
+      "traction": "The Agent app is on iOS and Android. The $179 Agent Band ships in early January 2027, after an earlier December target. In October 2026 the free iMessage beta had \"a few thousand\" users and band preorders had reached five figures in revenue.",
       "axes": {
         "autonomy": {
           "score": 50,
-          "rationale": "Editorial estimate: pitched as proactive and runs errands such as flight bookings end to end, asking approval before purchases; how far it acts unprompted is not yet shown."
+          "rationale": "Editorial estimate: Agent runs errands such as calls, bookings and cancellations end to end and waits for your yes before anything that spends money or speaks in your name: the 50 anchor. It says it has things ready before you ask, but routines that reach out first are not yet shown, so short of 75."
         },
         "breadth": {
           "score": 75,
-          "rationale": "Travel, scheduling, email and shopping with purchases on approval: work and personal life together, the 75 anchor; no health or home."
+          "rationale": "Agent covers travel, scheduling, email and messages, bills and subscriptions, with purchases on approval: work and personal life together, the 75 anchor; no health or home."
         },
         "distribution": {
-          "score": 75,
-          "rationale": "Lives in iMessage with no app to install; a wristband adds a second way in from December."
+          "score": 80,
+          "rationale": "Agent lives in iMessage and WhatsApp with no app to install: inside the messaging apps you already use (75), lifted because it spans more than one of them. Its own iOS and Android app and the Band are further ways in."
         }
       },
       "lastRound": {
@@ -3661,13 +3760,25 @@
           "url": "https://yourpersona.com",
           "publisher": "Persona",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Persona is now Agent: yourpersona.com redirects to meetagent.com",
+          "url": "https://meetagent.com",
+          "publisher": "Agent",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agent Band: $179, ships early January; Agent in its app, iMessage and WhatsApp",
+          "url": "https://meetagent.com/band",
+          "publisher": "Agent",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "tomo",
@@ -3681,7 +3792,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://tomo.ai",
-      "description": "Personal AI that lives in your text messages: a number you text for motivation, reminders, accountability and everyday help, from food-photo tracking and budgeting from bank screenshots to reminders, calendar and shopping. It remembers your goals, checks in on its own, joins group chats, and connects to calendar, email, Notion and Google Drive.",
+      "description": "Personal AI that lives in your text messages: a number you text for motivation, reminders, accountability and everyday help, from food-photo tracking and budgeting from bank screenshots to reminders, calendar and shopping. It remembers your goals, checks in on its own, joins group chats, and connects to calendar, email, Notion and Google Drive. Since September 2026 it can buy things for you, each purchase approved in Stripe’s Link.",
       "founded": null,
       "founders": [
         {
@@ -3696,15 +3807,15 @@
         }
       ],
       "parent": null,
-      "traction": "Grew by word of mouth to more than 10,000 paying subscribers in about 3.5 months while in stealth; users text it on average 20 days a month. Plans from $19.99 a month. A companion app for its most active users generates personalized trackers. Named to Newcomer and Felicis’s Emergent list in November 2026.",
+      "traction": "More than 100,000 users (October 2026), grown by word of mouth from more than 10,000 paying subscribers in about 3.5 months in stealth; users text it on average 20 days a month. Plans from $19.99 a month. In October 2026 it agreed to acquire Fae, an iMessage agent for Gen Z, whose users began moving to Tomo on November 2; on November 6 it introduced Dachi 1.0, its first in-house model. A companion app for its most active users generates personalized trackers. Named to Newcomer and Felicis’s Emergent list in November 2026.",
       "axes": {
         "autonomy": {
           "score": 50,
           "rationale": "Plans and checks in on its own to keep goals and streaks on track, and handles reminders, calendar and shopping when asked; fewer end-to-end errands than the leading agents."
         },
         "breadth": {
-          "score": 60,
-          "rationale": "Fitness and food tracking, budgeting, screen time, reminders, calendar, email, Notion and Drive: much of personal life plus some work tools."
+          "score": 65,
+          "rationale": "Tomo covers fitness and food tracking, budgeting, screen time, reminders, calendar and shopping: much of personal life (50). It is lifted because since September 9, 2026 it buys things for you once you approve each purchase in Stripe’s Link, and because it reaches email, Notion and Drive. It is not shown making bookings, and work is a side use, so short of 75."
         },
         "distribution": {
           "score": 75,
@@ -3747,16 +3858,34 @@
       },
       "news": [
         {
+          "title": "Dachi 1.0",
+          "url": "https://www.tomo.ai/blog/dachi-1-0",
+          "publisher": "Tomo",
+          "date": "2026-11-06"
+        },
+        {
           "title": "Introducing Emergent: The Founder-Generated Startup List",
           "url": "https://www.newcomer.co/p/emergent-2026",
           "publisher": "Newcomer",
           "date": "2026-11-05"
         },
         {
+          "title": "Tomo acquires Fae",
+          "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+          "publisher": "Tomo",
+          "date": "2026-10-21"
+        },
+        {
           "title": "All the AI agents that can live in your text messages",
           "url": "https://techcrunch.com/2026/10/10/all-the-ai-agents-that-can-live-in-your-text-messages/",
           "publisher": "TechCrunch",
           "date": "2026-10-10"
+        },
+        {
+          "title": "Partnering with Link",
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "publisher": "Tomo",
+          "date": "2026-09-09"
         },
         {
           "title": "Tomo Raises $5 Million Seed Round Led By Bain Capital Ventures",
@@ -3783,10 +3912,34 @@
           "url": "https://tomo.ai",
           "publisher": "Tomo",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Tomo blog: Link purchases, Fae acquisition, Dachi 1.0",
+          "url": "https://www.tomo.ai/blog",
+          "publisher": "Tomo",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Purchases approved through Stripe’s Link",
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "publisher": "Tomo",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Fae acquisition and user count",
+          "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+          "publisher": "Tomo",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Product and features",
+          "url": "https://www.tomo.ai",
+          "publisher": "Tomo",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "simular",
@@ -3803,7 +3956,18 @@
       "website": "https://www.sai.work",
       "description": "Sai, a computer-use agent that works its own cloud computer, or your own Mac or PC, clicking and typing through browsers, desktop apps, files and terminals to clear one person’s screen work. It runs for hours, spawns helper agents, and gets cheaper on tasks it has done before; plans start free, with an API for developers.",
       "founded": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Ang Li",
+          "role": "Co-founder & CEO; former Google DeepMind",
+          "linkedin": null
+        },
+        {
+          "name": "Jiachen Yang",
+          "role": "Co-founder & CTO; former Google DeepMind",
+          "linkedin": null
+        }
+      ],
       "parent": null,
       "traction": "Generally available since September 2026; Simular says Sai can run for hours and across 100 machines at once.",
       "axes": {
@@ -3884,10 +4048,28 @@
           "url": "https://www.simular.ai/",
           "publisher": "Simular",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Simular about page: Ang, co-founder and CEO; Jiachen, co-founder and CTO, both ex-DeepMind",
+          "url": "https://www.simular.ai/about",
+          "publisher": "Simular",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "TechCrunch: co-founder and CEO Ang Li met co-founder Jiachen Yang at Google DeepMind",
+          "url": "https://techcrunch.com/2025/12/02/simular-releases-mac-os-ai-agent-raises-21-5m-from-felicis-with-windows-coming-soon/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Sai computer-use agent: cloud VM or your own device",
+          "url": "https://www.sai.work",
+          "publisher": "Simular",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "yutori",
@@ -3914,7 +4096,7 @@
         {
           "name": "Devi Parikh",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/deviparikh/"
         },
         {
           "name": "Dhruv Batra",
@@ -3993,148 +4175,43 @@
       "lastVerified": "2026-11-07"
     },
     {
-      "id": "pine",
-      "name": "Pine",
-      "company": "Pine AI",
-      "aliases": [
-        "Pine AI",
-        "PineAI",
-        "Pine Computer"
-      ],
-      "class": "independent",
-      "category": "executive",
-      "region": "US",
-      "hq": "Palo Alto, California",
-      "website": "https://pine.im",
-      "description": "Pine Assistant, a personal agent for the calls and customer-service chores people put off: it phones companies, waits on hold, negotiates bills for insurance, cable, phone and internet within limits you set, chases refunds, sends emails and books appointments, then reports the result. The company now leads with Pine Work, an AI operator for owner-led businesses; Pine Computer, a cloud computer for AI agents, is in private beta for developers.",
-      "founded": 2024,
-      "founders": [
-        {
-          "name": "Stanley Wei",
-          "role": "Co-founder & CEO",
-          "linkedin": null
-        },
-        {
-          "name": "Vincent Sun",
-          "role": "Co-founder & CTO",
-          "linkedin": null
-        }
-      ],
-      "parent": null,
-      "traction": "Pine Computer entered private beta for developers in October 2026.",
-      "axes": {
-        "autonomy": {
-          "score": 50,
-          "rationale": "Takes a task, such as lowering a bill, and carries it through by phone and on the web within the boundaries you set, returning the new rate or an escalation: a delegated errand end to end, the 50 anchor."
-        },
-        "distribution": {
-          "score": 25,
-          "rationale": "Its own app: you go to Pine to hand over each task, the 25 anchor."
-        },
-        "breadth": {
-          "score": 45,
-          "rationale": "Pine Assistant handles bills, subscriptions, refunds, insurance, service providers and appointments by phone, email and on the web: several surfaces of home life (25), lifted because it covers most household admin; calendar and shopping are not described, so it is short of all of home life (50)."
-        }
-      },
-      "lastRound": {
-        "series": "Series A",
-        "amountUsd": 25000000,
-        "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Pine states $30M raised in total, including a $25M Series A; the round’s date and investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://pine.im/about",
-          "publisher": "Pine AI",
-          "date": "2026-11-07"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 30000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://pine.im/about",
-          "publisher": "Pine AI",
-          "date": "2026-11-07"
-        }
-      },
-      "news": [
-        {
-          "title": "Pine AI Introduces Pine Computer, a Computer Built for AI",
-          "url": "https://www.prnewswire.com/news-releases/pine-ai-introduces-pine-computer-a-computer-built-for-ai-302903667.html",
-          "publisher": "Pine AI / PR Newswire",
-          "date": "2026-10-10"
-        },
-        {
-          "title": "Pine AI aims consumer AI agent at complex customer service interactions",
-          "url": "https://siliconangle.com/2026/05/06/pine-ai-aims-consumer-ai-agent-complex-customer-service-interactions/",
-          "publisher": "SiliconANGLE",
-          "date": "2026-05-06"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Pine phone agent: calls, negotiation within your boundaries",
-          "url": "https://pine.im/features/phone",
-          "publisher": "Pine AI",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Pine site: leads with Pine Work for owner-led businesses; phone, email and computer",
-          "url": "https://pine.im/",
-          "publisher": "Pine AI",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "About Pine: Pine Assistant for individuals and Pine Work for businesses; makes calls and sends emails",
-          "url": "https://pine.im/about",
-          "publisher": "Pine AI",
-          "date": "2026-11-07"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-07"
-    },
-    {
       "id": "underdog",
-      "name": "Underdog",
+      "name": "Loyal",
       "company": "Conway",
       "aliases": [
+        "Underdog",
+        "Underdog AI",
         "Conway",
-        "Conway Research",
-        "Underdog AI"
+        "Conway Research"
       ],
       "class": "independent",
       "category": "executive",
       "region": "US",
       "hq": "United States",
-      "website": "https://underdog.ai",
-      "description": "A private assistant that runs on your own computer rather than in the cloud: it handles email, calendar, meeting notes and dictation, and runs errands such as booking flights and tables or cancelling subscriptions, asking before it acts on sensitive tasks. Conway plans to earn a fee on purchases made through it.",
+      "website": "https://loyal.ai",
+      "description": "A private assistant, called Underdog until late 2026, that runs on your own computer rather than in the cloud: it handles email, calendar, meeting notes and dictation, and runs errands such as booking flights and tables or cancelling subscriptions, asking before it acts on sensitive tasks. Conway’s own local models run it on the Mac, iPhone and iPad. Conway plans to earn a fee on purchases made through it.",
       "founded": null,
       "founders": [
         {
           "name": "Sigil Wen",
           "role": "Founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/sigil"
         }
       ],
       "parent": null,
-      "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; on November 6 it demonstrated a 32MB on-device speech model.",
+      "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; renamed Loyal (loyal.ai) by December 2026. On November 6 it demonstrated a 32MB on-device speech model.",
       "axes": {
         "autonomy": {
           "score": 25,
-          "rationale": "Carries out multi-step errands, but asks for your approval before booking, buying or other sensitive tasks: the 25 anchor."
+          "rationale": "Loyal carries out multi-step errands, but asks for your approval before booking, buying or other sensitive tasks: the 25 anchor."
         },
         "distribution": {
           "score": 25,
-          "rationale": "Its own app on Apple devices and Windows, invite-only, with Linux and Android planned: own apps you go to, the 25 anchor."
+          "rationale": "Loyal is its own app on Apple devices and Windows, invite-only, with Linux and Android planned: own apps you go to, the 25 anchor."
         },
         "breadth": {
           "score": 75,
-          "rationale": "Email, calendar and meeting notes for work, plus flights, restaurant tables and subscriptions in personal life, with purchases: work and personal life together, the 75 anchor."
+          "rationale": "Loyal covers email, calendar and meeting notes for work, plus flights, restaurant tables and subscriptions in personal life, with purchases: work and personal life together, the 75 anchor."
         }
       },
       "lastRound": {
@@ -4187,10 +4264,115 @@
           "url": "https://runtimewire.com/article/conway-underdog-on-device-ai-payment-fees",
           "publisher": "Runtime Wire",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Underdog is now Loyal: product, platforms, invite-only beta",
+          "url": "https://loyal.ai",
+          "publisher": "Loyal",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "wabi",
+      "name": "Wabi",
+      "company": "Wabi",
+      "aliases": [
+        "Wabi 2.0"
+      ],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://wabi.ai",
+      "description": "Personal agent from Replika founder Eugenia Kuyda that organizes your life in one app. It plans trips and books stays, sorts bills and subscriptions, readies grocery baskets for your approval, coordinates family and group plans, and builds mini apps for things like meal planning, fitness or a group game. Apps for iOS, Android, Mac and Windows.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Eugenia Kuyda",
+          "role": "Founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Began as a prompt-to-app builder and relaunched as a personal agent, Wabi 2.0, in September 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Wabi 2.0 carries out errands you hand it, such as booking a stay or readying a grocery basket for your approval: the 50 anchor. Its site says it takes care of things before you ask, but it documents no background routines, so it is held at 50."
+        },
+        "breadth": {
+          "score": 75,
+          "rationale": "Wabi 2.0 spans personal and family life (trips, bills, groceries, school, birthdays, group plans) and work (meeting prep, introductions, invoices), with bookings and purchases you approve: the 75 anchor."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Wabi 2.0 is its own app on iOS, Android, Mac and Windows, which you go to: the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Venture round",
+        "amountUsd": 55000000,
+        "postMoneyUsd": 1250000000,
+        "date": "2026-10-29",
+        "leads": [
+          "IVP"
+        ],
+        "otherInvestors": [
+          "Andreessen Horowitz",
+          "Forerunner",
+          "Amazon Alexa Fund"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "reported",
+        "note": "TechCrunch reports $55M at a $1.25B valuation and does not name the series. Angel investors included Tobi Lütke, Marc Benioff, Marissa Mayer, Dick Costolo and Alex Pall.",
+        "source": {
+          "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1.25b-after-latest-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-29"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 55000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1.25b-after-latest-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-29"
+        }
+      },
+      "news": [
+        {
+          "title": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
+          "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1.25b-after-latest-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-29"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Product and features",
+          "url": "https://wabi.ai",
+          "publisher": "Wabi",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Apps for iOS, Android, Mac and Windows",
+          "url": "https://wabi.ai/download",
+          "publisher": "Wabi",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Wabi, Inc.: San Francisco address",
+          "url": "https://wabi.ai/terms",
+          "publisher": "Wabi",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
     }
   ]
 }

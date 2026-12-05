@@ -368,15 +368,17 @@ and builds a third market to check every link in both link modes.
 
 US-headquartered companies only. A company is included if it acts on behalf of an *individual* (not a team), spans at least two life surfaces, and *takes actions* rather than only answering questions.
 
-Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada).
+Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada), Sones (UK).
 
 ### Judged and excluded
 
-Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion and Szn (on behalf of an individual: Motion now sells AI employees to businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), and Ollie (still operating: it shut down on November 6, 2026).
+Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy and Pine (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, and Pine its assistant to owner-led businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), and Ollie (still operating: it shut down on November 6, 2026).
 
 Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman (formerly Grammarly) that drafts, sorts, schedules and updates across work apps, each action on your approval; **Microsoft Copilot**, the consumer assistant that books and buys through partner sites with your confirmation; and **Genspark**, a general agent that makes calls, handles email and produces documents. **Comet (Perplexity)** was judged *in* and added earlier: it acts across every authenticated site. Cora and Motion were on the map and moved to the judged list. **Manus** qualified on the criteria but is Singapore-based, so it falls to the US-only scope rule. **Muse** was already on the map.
 
-Added in November 2026: **Simular**, whose agent Sai works a computer (its own in the cloud, or your Mac or PC) through browsers, apps, files and terminals; **Yutori**, web agents that browse, fill in forms and run recurring tasks, with Scouts that watch the web and report back; **Pine**, which phones companies, waits on hold and negotiates bills within limits you set; and **Underdog**, a private assistant that runs on your own computer and books, cancels and buys, asking first on sensitive tasks. Underdog had been on the judged list and moved onto the map. The map has 30 entries.
+Added in November 2026: **Simular**, whose agent Sai works a computer (its own in the cloud, or your Mac or PC) through browsers, apps, files and terminals; **Yutori**, web agents that browse, fill in forms and run recurring tasks, with Scouts that watch the web and report back; **Pine**, which phones companies, waits on hold and negotiates bills within limits you set; and **Underdog**, a private assistant that runs on your own computer and books, cancels and buys, asking first on sensitive tasks. Underdog had been on the judged list and moved onto the map.
+
+Changed in December 2026: **Wabi**, Eugenia Kuyda's personal agent that plans, books and coordinates family, group and work life in one app, joined the map. Three rows left it. **Lindy** now sells itself as an AI employee for the whole team and **Pine** sells its assistant to owner-led businesses, so both fail "on behalf of an individual"; **folk** is now a feed of AI characters, companionship AI that is out of scope. Three rows were renamed after their products: Gemini Spark is now **Tasks in Gemini**, Persona is now **Agent** and Underdog is now **Loyal**. The map has 28 entries.
 
 ## Scope of map 02
 
@@ -494,14 +496,13 @@ at discovery).
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass.
+As of the November 7, 2026 audit pass, with Personal AI Agents updated on December 5.
 
-- **Figures entered by hand.** Ten valuations across four maps have no public source
-  (five on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
+- **Figures entered by hand.** Nine valuations across four maps have no public source
+  (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
   World Models). They are marked `manual` and locked, and each profile says so.
-- **Old or borrowed figures still size some bubbles.** Lindy's $235M valuation
-  follows a July 2021 Series B reported for Teamflow, its founder's previous
-  company; Duckbill's and Rye's latest public rounds are from 2023 and 2022.
+- **Old figures still size some bubbles.** Duckbill's and Rye's latest public
+  rounds are from 2023 and 2022.
   Bootstrapped companies such as Plaud have no figure and are drawn hollow.
   World Labs is drawn at the $8.2B price of AMD's agreement to buy it, beside
   companies drawn at round valuations.
@@ -524,9 +525,8 @@ As of the November 7, 2026 audit pass.
   Radical AI's totals are the "more than" figures the companies state, and
   Genspark's is Dealroom's "more than $645M". Owkin's total is left
   blank: trackers put it at about $300M to $325M, which no primary source confirms.
-- **Details not public.** Pine's $25M Series A has no public date or investors;
-  Hub's total is the more than $20M the company states on its Y Combinator page;
-  Underdog's headquarters city is not stated. Sponge's headquarters and Y Combinator
+- **Details not public.** Hub's total is the more than $20M the company states on
+  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Sponge's headquarters and Y Combinator
   batch come from startup directories and Locus's headquarters from trade press;
   neither company's funding amount is public, so both are drawn hollow.
   6thSense, a Y Combinator company, has no public round size either and is drawn

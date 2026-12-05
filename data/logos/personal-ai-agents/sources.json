@@ -117,10 +117,10 @@
     "fetched": "2026-10-07"
   },
   "persona": {
-    "page": "https://yourpersona.com",
-    "light": "https://yourpersona.com/apple-icon.png?apple-icon.2t-4z5-1l-xze.png",
+    "page": "https://meetagent.com",
+    "light": "https://meetagent.com/img/apple-touch-icon.png",
     "file": "persona.png",
-    "fetched": "2026-10-12"
+    "fetched": "2026-12-05"
   },
   "pine": {
     "page": "https://pine.im",
@@ -177,10 +177,16 @@
     "fetched": "2026-10-07"
   },
   "underdog": {
-    "page": "https://underdog.ai",
-    "light": "https://underdog.ai/apple-icon.png?4b0c4b3c207e3dad",
+    "page": "https://loyal.ai",
+    "light": "https://loyal.ai/apple-icon.png?4b0c4b3c207e3dad",
     "file": "underdog.png",
-    "fetched": "2026-11-07"
+    "fetched": "2026-12-05"
+  },
+  "wabi": {
+    "page": "https://wabi.ai",
+    "light": "https://wabi.ai/apple-icon.png",
+    "file": "wabi.png",
+    "fetched": "2026-12-05"
   },
   "wajo": {
     "page": "https://wajo.ai",
