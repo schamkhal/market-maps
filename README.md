@@ -232,7 +232,7 @@ Two details carry the design:
 an announced acquisition. The map label shows just the figure; everywhere else
 says what it is ("$8.2B deal" in the tooltip, "Acquisition price" in the list, its
 own wording on the profile), so it is never mistaken for a round valuation. World Labs, which
-AMD agreed to buy for $8.2B, is the only one so far.
+AMD bought in a deal valued at $8.2B, is the only one so far.
 
 `confidence` describes the **round**; `postMoneyConfidence` describes the **valuation**, falling back to `confidence` when absent. They are separate because a round can be well reported while the post-money beside it was typed in by hand — Pally's $5.2M seed is sourced to Dealroom, but its valuation is not. The company page reflects this: the round row cites Dealroom, the valuation row does not.
 
@@ -395,21 +395,34 @@ from a player or a robot controller),
 vertical axis, **access** (lab demo → open weights). Focus groups: interactive worlds
 and physical AI.
 
-20 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
-Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI and PixVerse
-(China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
+21 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
+Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI, Manifold AI and
+PixVerse (China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
 (Muse), Meta (V-JEPA 2), Tencent (HY-World; the row scores HY-World 1.5, and the profile also covers HY-World 2.0 and Hy-Nomas),
-Alibaba (Happy Oyster, and ABot-World from its Amap unit), Ant Group (LingBot-World)
+Alibaba (Happy Oyster, and ABot-World from its Amap unit), Ant Group (LingBot-World; the row scores LingBot-World 2.0)
 and Kunlun Tech's Skywork AI (Matrix-Game).
 
 Out of scope: video generators without camera or action control, robot and
 self-driving companies whose world models stay in-house, robot policy models, and 3D
 asset generators or game engines without a learned world model. Judged and excluded:
-Sora and Luma AI (responds to actions), Physical Intelligence (builds a world model),
-Reactor (builds a world model), and Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI and
-Third Dimension (the model is the product: AMI Labs and Veeda AI have not released a
-model yet; Rhoda AI's, Tesla's and Wayve's world models serve their own robots and
-driving software).
+Sora and Luma AI (responds to actions); Physical Intelligence, Reactor and Genesis AI
+(builds a world model: Genesis AI trains its robots in a physics engine); Rhoda AI,
+Tesla, AMI Labs, Wayve, Veeda AI, Third Dimension, One Robot, Embo, Baidu Apollo World
+and Huawei CloudRobo-WM1.2 (the model is the product: AMI Labs, Veeda AI, One Robot
+and Embo have not released a model yet; Rhoda AI's, Tesla's, Wayve's and Baidu's world
+models serve their own robots and driving software; Huawei had not released the
+weights it promised by December 5); and PAN 2 (scope: it comes from MBZUAI, a
+university rather than a company).
+
+Changed in December 2026: **Manifold AI**, a Beijing company whose open-weight
+WorldScape Policy models predict what a robot will see along with its next actions,
+joined the map. Google's **Genie 4** reached the paid tier of the Gemini API, SpAItial's
+API became self-serve, PixVerse R2's characters now react to prompts, and GigaAI's
+GigaWorld-0 and GigaWorld-1 are scored as the Apache 2.0 open weights they are. The
+LingBot-World row now scores version 2.0, whose weights bar commercial use. AMD
+completed its purchase of World Labs on November 16, 2026, and on November 23 Amazon
+agreed to buy the technology behind Decart's chip-optimization software and hire its
+founders; Decart still offers Lucy and Oasis. The map has 21 entries.
 
 ## Scope of map 03: Agentic Commerce
 
@@ -496,7 +509,7 @@ at discovery).
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass, with Personal AI Agents updated on December 5.
+As of the November 7, 2026 audit pass, with Personal AI Agents and World Models updated on December 5.
 
 - **Figures entered by hand.** Nine valuations across four maps have no public source
   (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -504,8 +517,8 @@ As of the November 7, 2026 audit pass, with Personal AI Agents updated on Decemb
 - **Old figures still size some bubbles.** Duckbill's and Rye's latest public
   rounds are from 2023 and 2022.
   Bootstrapped companies such as Plaud have no figure and are drawn hollow.
-  World Labs is drawn at the $8.2B price of AMD's agreement to buy it, beside
-  companies drawn at round valuations.
+  World Labs is drawn at the $8.2B value of AMD's all-stock purchase, which closed
+  on November 16, 2026, beside companies drawn at round valuations.
 - **Figures that disagree with the company's own.** Chemify says it has secured more
   than £110M (about $150M) including grants; the manual total is $120.65M. Prava's
   seed may be a non-dilutive grant. Both are left as entered.
@@ -519,7 +532,7 @@ As of the November 7, 2026 audit pass, with Personal AI Agents updated on Decemb
   review added companies from China, Singapore, France, Switzerland, the UK, the
   Netherlands and Australia to the other worldwide maps; they may still miss
   non-US players.
-- **Totals that are lower bounds.** For PixVerse, GenRobot AI, Atinary, Chemix,
+- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, Chemix,
   ChemLex, Orbital Industries and Iktos, earlier rounds are not itemised, so total
   funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's and
   Radical AI's totals are the "more than" figures the companies state, and

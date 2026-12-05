@@ -59,6 +59,12 @@
     "file": "lingbot-world.ico",
     "fetched": "2026-11-07"
   },
+  "manifold-ai": {
+    "page": "https://manifoldai.cn",
+    "light": "https://manifoldai.cn/assets/img/apple-touch-icon.png",
+    "file": "manifold-ai.ico",
+    "fetched": "2026-12-05"
+  },
   "matrix-game": {
     "page": "https://apps.apple.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/5a/34/f55a3422-429d-7491-8745-d70fc0a4b356/AppIcon-Global-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",

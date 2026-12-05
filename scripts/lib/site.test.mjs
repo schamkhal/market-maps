@@ -176,7 +176,9 @@ test('production builds carry a 404 page that lists every map; relative builds d
   assert.match(notFound, /href="\/world-models\/">World Models \(Global\)</);
   assert.match(notFound, /href="\/">See all maps/);
   assert.ok(![...production.keys()].some(file => file.startsWith('changelog/')), 'the site has no changelog');
-  assert.doesNotMatch([...production.values()].join(''), /[Cc]hangelog/);
+  // Sources may link to another site's changelog (Google's Gemini API release notes
+  // live at /docs/changelog); only the site's own pages and words are checked.
+  assert.doesNotMatch([...production.values()].join('').replace(/https?:\/\/[^\s"'<>)]+/g, ''), /[Cc]hangelog/);
   assert.ok(!buildSite(published, { templates, relative: true }).files.has('404.html'));
   assert.doesNotMatch(production.get('sitemap.xml'), /404/);
 });
