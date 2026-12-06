@@ -56,13 +56,15 @@ const SLIDES = [[0, 0], [0, -2], [0, 2], [0, -5], [0, 5], [-4, 0], [4, 0], [-10,
 // width, so it re-lays out rather than scrolling sideways.
 // `count` is the number of companies on the map (not the filtered view, so a
 // filter never changes the frame). On a narrow chart, a map of more than
-// CROWDED companies is drawn taller: its marks spread over more height, and a
-// crowded row has room above and below for every name.
-export const CROWDED = 30;
+// ROOMY companies is drawn a little taller, and one of more than CROWDED
+// companies taller still: its marks spread over more height, and a crowded row
+// has room above and below for every name.
+export const ROOMY = 28, CROWDED = 30;
 export function chartFrame(width, baseRadius = 40, count = 0) {
-  const compact = width < 700, tall = compact && count > CROWDED;
+  const compact = width < 700, tall = compact && count > CROWDED, roomy = compact && !tall && count > ROOMY;
   const W = Math.max(300, Math.round(width));
-  const H = compact ? Math.round(clamp(W * (tall ? 1.8 : 1.4), 440, tall ? 760 : 600)) : Math.round(clamp(W * .46, 460, 560));
+  const H = compact ? Math.round(clamp(W * (tall ? 1.8 : roomy ? 1.5 : 1.4), 440, tall ? 760 : roomy ? 640 : 600))
+    : Math.round(clamp(W * .46, 460, 560));
   const m = compact ? { l: 40, r: 14, t: 30, b: 62 } : { l: 74, r: 62, t: 39, b: 74 };
   const maxRadius = baseRadius * clamp(W / 1160, .55, 1.1);
   return { compact, W, H, m, maxRadius };
@@ -377,6 +379,64 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
       group.forEach((other, i) => put(other.id, theirs[i]));
     }
   }
+  // Last, a label still left off looks at each spot it could take and at the
+  // labels standing in that spot's way: overlapping it, or with a leader that
+  // would cross its own. It takes a spot that one to three labels block, and
+  // those labels find new spots, in any order; one that finds none may in turn
+  // move up to two labels in its own way. Same rule: every label fits, by name
+  // at least, or nothing moves.
+  const blockersOf = (box, node) => {
+    const ids = [], end = leaderEnd(node, box), long = Math.hypot(end.x - node.x, end.y - node.y) > node.r + 9;
+    for (const [id, prior] of placed) {
+      if (id === node.id) continue;
+      const other = nodeById.get(id), otherEnd = leaderEnd(other, prior);
+      const otherLong = Math.hypot(otherEnd.x - other.x, otherEnd.y - other.y) > other.r + 9;
+      if (overlapArea(box, prior) > 0 || (long && segmentHitsBox(node, end, prior)) || (otherLong && segmentHitsBox(other, otherEnd, box))
+        || (long && otherLong && segmentsCross(node, end, other, otherEnd))) ids.push(id);
+    }
+    return ids;
+  };
+  const orders = list => list.length < 2 ? [list] : list.flatMap((first, i) => orders([...list.slice(0, i), ...list.slice(i + 1)]).map(rest => [first, ...rest]));
+  const restore = saved => { for (const [id, label] of saved) put(id, label); };
+  const rescue = (node, depth, held) => {
+    const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
+    const most = depth ? 3 : 2, options = [];
+    for (const base of [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]) for (const [dx, dy] of compact ? SLIDES : [[0, 0]]) {
+      const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h) };
+      const ids = blockersOf(box, node);
+      if (!ids.length || ids.length > most || ids.some(id => held.has(id))) continue;
+      const theirs = ids.map(id => labels.get(id).box);
+      ids.forEach(id => placed.delete(id));
+      const fits = [STRICT, compact ? PHONE_LAST_RESORT : RELAXED].some(rules => valid(box, node, rules, farLimit));
+      ids.forEach((id, i) => placed.set(id, theirs[i]));
+      if (fits) options.push({ box, ids, score: ids.length * 100 + box.preference + Math.abs(dx) + Math.abs(dy) });
+    }
+    options.sort((a, b) => a.score - b.score);
+    const tried = new Set();
+    for (const { box, ids } of options) {
+      const key = ids.join(',') + ':' + Math.round(box.x / 6) + ',' + Math.round(box.y / 6);
+      if (tried.has(key)) continue;
+      if (tried.size >= (depth ? 12 : 4)) break;
+      tried.add(key);
+      const saved = new Map(labels);
+      ids.forEach(id => put(id, null));
+      put(node.id, { box, full: false, inline: false, score: 0, name: node.name, value: node.value });
+      const hold = new Set([...held, node.id]);
+      for (const order of orders(ids.map(id => nodeById.get(id)))) {
+        const before = new Map(labels);
+        const fitted = order.every(other => {
+          const spot = choose(other, true) ?? spots(other, 1, compact ? SLIDES : undefined)[0];
+          if (spot) { put(other.id, spot); return true; }
+          return depth > 0 && rescue(other, depth - 1, hold);
+        });
+        if (fitted) return true;
+        restore(before);
+      }
+      restore(saved);
+    }
+    return false;
+  };
+  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set());
   // Figures: a label showing only its name may borrow a neighbour's spot for
   // its value, as long as the neighbour finds another spot that costs it
   // neither its own value nor a leader it did not need. Either both labels

@@ -477,14 +477,27 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-23 entries, 14 US-based; the edition also covers Config (South Korea), microagi
+29 entries, 20 US-based; the edition also covers Config (South Korea), microagi
 (Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
-Open-World Dataset (China),
-Toloka (Netherlands) and Appen (Australia). Added in November 2026: GenRobot AI,
-Hub, Cortex AI, Maxinsights, 6thSense, and the physical-AI data lines of Toloka, Appen,
-iMerit and AgiBot, and Galaxea's Open-World Dataset. Judged and excluded: Sunday
-Robotics, Tacta Systems, Proception, Avatar Robotics and Genesis AI (the data is
-the product), and Encord (produces training data).
+Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
+November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
+6thSense, and the physical-AI data lines of Toloka, Appen, iMerit and AgiBot, and
+Galaxea's Open-World Dataset. Judged and excluded: Sunday Robotics, Tacta Systems,
+Proception, Avatar Robotics, Genesis AI and X Square Robot (the data is the
+product), Encord (produces training data), and Bifrost (built for physical AI:
+synthetic images for perception models).
+
+Changed in December 2026: **Midcentury**, a New York lab that licenses about
+2 million hours of first-person video plus gripper, glove and teleoperation data,
+**Memories.ai**, whose paid contributors film real work with its LUCI Pin camera,
+and **Luel's egocentric video**, a 20,000-task dataset from a data marketplace that
+mostly sells speech, joined the map. Hub released HubEgo-100K, 20,113 hours of
+first-person video under CC BY 4.0, so its openness rose from 25 to 75, and its
+breadth rose from 60 to 75 now that its site lists 680+ tasks in 100+ industries.
+Lightwheel's EgoSuite-Open100K, egocentric video with 3D hand pose under a licence
+that allows commercial training, lifted its grounding from 30 to 40 and its
+openness from 50 to 70. DoorDash now sells custom data collection to outside
+buyers, so its openness rose from 10 to 25. The map has 29 entries.
 
 ## Scope of map 05: AI Wearables
 
@@ -542,7 +555,8 @@ at discovery).
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass, with Personal AI Agents, World Models, Agentic Commerce and AI Wearables updated on December 5.
+As of the November 7, 2026 audit pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
+updated on December 5.
 
 - **Figures entered by hand.** Nine valuations across four maps have no public source
   (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -568,12 +582,15 @@ As of the November 7, 2026 audit pass, with Personal AI Agents, World Models, Ag
   total funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's
   and Radical AI's totals are the "more than" figures the companies state, RayNeo's
   latest round is the "more than 1 billion yuan" it announced, and Genspark's total
-  is Dealroom's "more than $645M". Owkin's total is left
+  is Dealroom's "more than $645M".
+  Midcentury's round and total are the $8.9M of equity its January 2026 Form D
+  reports sold; the $15M seed that Dealroom reports is not confirmed by the company
+  or a tier-1 outlet. Owkin's total is left
   blank: trackers put it at about $300M to $325M, which no primary source confirms.
 - **Details not public.** Hub's total is the more than $20M the company states on
   its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
-  (among them Sponge, Locus and 6thSense) have no public round size, so they are
-  drawn hollow.
+  (among them Sponge, Locus, Asimov, Praxis, Axonnic and 6thSense) have no public
+  round size, so they are drawn hollow.
   Memoket's Pre-A was reported only as tens of millions of yuan, so it is drawn
   hollow too. Looktech, from Hong Kong, is filed under China in the
   region filter.

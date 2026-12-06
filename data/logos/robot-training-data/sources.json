@@ -17,6 +17,18 @@
     "file": "appen-physical-ai.png",
     "fetched": "2026-11-07"
   },
+  "asimov": {
+    "page": "https://tryasimov.ai",
+    "light": "https://tryasimov.ai/apple-touch-icon.png",
+    "file": "asimov.png",
+    "fetched": "2026-11-08"
+  },
+  "axonnic": {
+    "page": "https://www.axonnic.com",
+    "light": "https://www.axonnic.com/icon.svg?icon.0dohf-617a98m.svg?dpl=dpl_6L5n4f3w1qpJLMN8cQb5z6DQaMH1",
+    "file": "axonnic.svg",
+    "fetched": "2026-11-08"
+  },
   "build-ai": {
     "page": "https://www.build.ai",
     "light": "https://www.build.ai/favicon.ico?favicon.1n6vr4wiqs-ld.ico?dpl=dpl_AP8ukesmWFfESGEtA2ZV6oe3Luf1",
@@ -77,6 +89,12 @@
     "file": "lightwheel.png",
     "fetched": "2026-11-05"
   },
+  "luel-egocentric-video": {
+    "page": "https://www.luel.ai",
+    "light": "https://www.luel.ai/pwa/icon-512x512.png",
+    "file": "luel-egocentric-video.png",
+    "fetched": "2026-12-05"
+  },
   "maxinsights": {
     "page": "https://www.maxinsights.ai",
     "light": "https://www.maxinsights.ai/apple-touch-icon.png?v=20261102",
@@ -88,6 +106,12 @@
     "light": "https://www.mecka.ai/icon-512.png",
     "file": "mecka.png",
     "fetched": "2026-11-05"
+  },
+  "memories-ai": {
+    "page": "https://memories.ai",
+    "light": "https://cdn.prod.website-files.com/6a26a66c0461307a4feed480/6a4bf1776d260986ce3902db_WebClip.jpg",
+    "file": "memories-ai.png",
+    "fetched": "2026-12-05"
   },
   "micro1-robotics": {
     "page": "https://www.micro1.ai",
@@ -101,11 +125,23 @@
     "file": "microagi.svg",
     "fetched": "2026-11-05"
   },
+  "midcentury": {
+    "page": "https://www.midcentury.xyz",
+    "light": "https://www.midcentury.xyz/apple-icon.png?apple-icon.2w0-rftlo8hrm.png",
+    "file": "midcentury.png",
+    "fetched": "2026-12-05"
+  },
   "nvidia-gr00t-dreams": {
     "page": "https://developer.nvidia.com/isaac",
     "light": "https://developer.nvidia.com/assets/favicon-81bff16cada05fcff11e5711f7e6212bdc2e0a32ee57cd640a8cf66c87a6cbe6.ico",
     "file": "nvidia-gr00t-dreams.ico",
     "fetched": "2026-11-05"
+  },
+  "praxis-robotics": {
+    "page": "https://www.praxisrobotics.io",
+    "light": "https://www.praxisrobotics.io/icon.svg?12c320cd3254fdcd",
+    "file": "praxis-robotics.svg",
+    "fetched": "2026-11-08"
   },
   "prismax": {
     "page": "https://prismax.ai",
