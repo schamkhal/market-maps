@@ -136,7 +136,7 @@ export function wrapDoc(body, { title, desc, url, head = '', image = null }) {
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${esc(url)}">
-<meta property="og:site_name" content="Market Maps">
+<meta property="og:site_name" content="AI Market Maps">
 ${previewTags(image)}
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f5f5f1" media="(prefers-color-scheme: light)">
@@ -169,7 +169,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   for (const [name, bytes] of Object.entries(images)) files.set(`assets/previews/${name}.png`, bytes);
   const preview = (name, alt) => images[name] ? { url: `${siteUrl}/assets/previews/${name}.png`, alt } : null;
   const mapAlt = m => `${m.market.name} market map: ${m.companies.length} companies placed by ${m.market.axes.x.label.toLowerCase()} and ${m.market.axes.y.label.toLowerCase()}`;
-  const hubAlt = `Market maps: ${maps.map(m => m.market.name).join(' and ')}`;
+  const hubAlt = `AI Market maps: ${maps.map(m => m.market.name).join(' and ')}`;
   const ICON_FILES = { 'icon.svg': 'favicon.svg', 'favicon.ico': 'favicon.ico', 'apple-touch-icon.png': 'apple-touch-icon.png' };
   for (const [source, target] of Object.entries(ICON_FILES)) if (brand[source]) files.set(target, brand[source]);
   const icons = depth => [
@@ -194,7 +194,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   const shell = (inner, { depth, title, desc, url, nav = '', mainClass = 'doc-page', head = '', image = null }) => wrapDoc(`<link rel="stylesheet" href="${link.asset(depth, 'site.css')}">
 <div class="page">
   <header class="masthead">
-    <a class="wordmark" href="${link.home(depth)}">${BRAND_ICON}Market maps</a>
+    <a class="wordmark" href="${link.home(depth)}">${BRAND_ICON}AI Market maps</a>
     ${nav ? `<nav aria-label="Main navigation">${nav}</nav>` : ''}
   </header>
   <main class="${mainClass}">${inner}</main>
@@ -215,7 +215,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
 `;
   files.set('index.html', shell(renderHub(maps, { link }), {
     depth: 0,
-    title: 'Market Maps',
+    title: 'AI Market Maps',
     desc: `Sourced, scored maps of emerging AI markets: ${maps.map(m => m.market.name).join(', ')}.`,
     url: `${siteUrl}/`,
     mainClass: 'hub-page',
@@ -292,7 +292,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
 <meta property="og:description" content="${esc(c.description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${esc(canonical)}">
-<meta property="og:site_name" content="Market Maps">
+<meta property="og:site_name" content="AI Market Maps">
 ${previewTags(preview(m.market.id, mapAlt(m)))}
 ${icons(2)}</head>
 <body>
@@ -317,7 +317,7 @@ ${icons(2)}</head>
   <p><a href="${link.home(0)}">See all maps</a></p>
   </article>`;
     files.set('404.html', shell(notFound, {
-      depth: 0, title: 'Page not found — Market Maps', desc: 'This page does not exist.', url: `${siteUrl}/`,
+      depth: 0, title: 'Page not found — AI Market Maps', desc: 'This page does not exist.', url: `${siteUrl}/`,
       nav: backToMaps(0), image: preview('index', hubAlt),
     }));
   }

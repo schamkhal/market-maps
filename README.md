@@ -1,4 +1,4 @@
-# Market Maps
+# AI Market Maps
 
 Public, sourced VC market maps, refreshed by hand. Six maps so far: **Personal AI Agents (USA)**, **World Models**, **Agentic Commerce**, **Robot Training Data**, **AI Wearables** and **AI Scientists**. The site is built for up to ten.
 
