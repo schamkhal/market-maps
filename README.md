@@ -64,7 +64,7 @@ anchored to its market: 0 is the least a company must do to be on the map and
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
 or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding, World Models' interactivity and AI Wearables' always-on capture moved to six steps on December 6, 2026;
+gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding, World Models' interactivity, AI Wearables' always-on capture and AI Scientists' research autonomy moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -596,6 +596,16 @@ labs and machine-learning research agents, Lila, Mira and Medra among them, run 
 loops (50). Periodic Labs, whose AI does not yet choose its experiments, Iktos, Potato
 and ChemPilot run cycles that people direct (25), and seven companies run one cycle at
 a time (0). The map has 29 entries.
+
+Later on December 6, **research autonomy moved to six steps**: 0 is one full research cycle for people
+to review; 20 is cycle after cycle with people directing each round; 40 is a closed loop toward a target or
+evaluation people set; 60 is such a loop in which the AI also chooses its own approach, changing the
+methods, code or protocols it tries; 80 is an investigation in which it forms and revises its own
+hypotheses and reports what it found; 100 is unchanged. The thirteen closed loops split: Lila, Radical AI,
+Chemify, Autolab, Atinary, LabGenius, ChemLex and DP Technology choose the next test toward a set target
+(40), while Medra, which revises its own protocols, and Mira, Ascent, Aemon and Computational Discovery,
+which change their own code or methods, are at 60. Phylo's Biomni Swarm is at 65, Sakana's Agentic
+Scientist at 70, and Kosmos, Zochi and Columbus-1 at 80.
 
 ## Known gaps
 
