@@ -498,12 +498,25 @@ Axes: **always-on capture** (press to record → always-on audio and camera),
 (announced → mainstream retail in many countries). Focus groups: pendants, bands
 and rings, and AI glasses.
 
-15 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
-Xiaomi, Alibaba and Baidu (China) and Brilliant Labs (Singapore). Added in November
-2026: Brilliant Labs, Halliday and Baidu's Xiaodu AI Glasses. Judged and excluded: the OpenAI and Hark devices, Limitless
-Pendant, Humane Ai Pin, Samsung's Android XR glasses and Nirva (on sale or open for
-preorder), Rabbit r1 (worn on the body), Mentra (for a person's own use), XREAL and
-Legato (the AI is the point).
+20 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
+RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Looktech (Hong Kong), Samsung
+(South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Added in November
+2026: Brilliant Labs, Halliday, Baidu's Xiaodu AI Glasses, RayNeo iO and Looktech.
+Judged and excluded: the OpenAI and Hark devices, Limitless Pendant, Humane Ai Pin,
+Nirva and Lingverse's iKairos (on sale or open for preorder), Rabbit r1 (worn on the
+body), Mentra (for a person's own use), XREAL, Legato, RayNeo X3 Pro and Snap Specs
+(the AI is the point), and Pebble Index 01 and Solos AirGo (funding: no outside
+funding or sales figures shown).
+
+Changed in December 2026: **Samsung Intelligent Eyewear**, camera glasses with Gemini
+built in, sold in Gentle Monster and Warby Parker frames and on preorder in the US
+before its December 10 release, **Memoket Gem**, an 11-gram recorder worn on the
+wrist, from Shenzhen and on sale in the US since September, and **NeoSapien Neo 1**,
+an always-listening pendant from Bengaluru, joined the map; Samsung's glasses left
+the judged list. Plaud's agency rose from 30 to 75: Plaud Agent, relaunched in
+November, posts to Slack, Notion, Linear and Google Calendar after you confirm.
+Persona's wristband is now the **Agent Band**, shipping in early January 2027. The
+map has 20 entries.
 
 ## Scope of map 06: AI Scientists
 
@@ -529,7 +542,7 @@ at discovery).
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass, with Personal AI Agents, World Models and Agentic Commerce updated on December 5.
+As of the November 7, 2026 audit pass, with Personal AI Agents, World Models, Agentic Commerce and AI Wearables updated on December 5.
 
 - **Figures entered by hand.** Nine valuations across four maps have no public source
   (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -542,23 +555,28 @@ As of the November 7, 2026 audit pass, with Personal AI Agents, World Models and
 - **Figures that disagree with the company's own.** Chemify says it has secured more
   than £110M (about $150M) including grants; the manual total is $120.65M. Prava's
   seed may be a non-dilutive grant. Both are left as entered.
-- **Genspark** was last verified on October 6, 2026: its site refused connections
-  during the November refresh.
+- **Genspark's** June 2026 round is cited from its Business Wire release as
+  republished by 01net, because Business Wire and Dealroom block automated reading.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
-  Xiaomi's and Alibaba's glasses joined AI Wearables then. The November candidate
+  Xiaomi's and Alibaba's glasses joined AI Wearables then; Samsung's glasses,
+  Memoket (China) and NeoSapien (India) joined it in December. The November candidate
   review added companies from China, Singapore, France, Switzerland, the UK, the
   Netherlands and Australia to the other worldwide maps; they may still miss
   non-US players.
 - **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, Chemix,
-  ChemLex, Orbital Industries and Iktos, earlier rounds are not itemised, so total
-  funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's and
-  Radical AI's totals are the "more than" figures the companies state, and
-  Genspark's is Dealroom's "more than $645M". Owkin's total is left
+  ChemLex, Orbital Industries, Iktos and RayNeo, earlier rounds are not itemised, so
+  total funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's
+  and Radical AI's totals are the "more than" figures the companies state, RayNeo's
+  latest round is the "more than 1 billion yuan" it announced, and Genspark's total
+  is Dealroom's "more than $645M". Owkin's total is left
   blank: trackers put it at about $300M to $325M, which no primary source confirms.
 - **Details not public.** Hub's total is the more than $20M the company states on
   its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
   (among them Sponge, Locus and 6thSense) have no public round size, so they are
   drawn hollow.
+  Memoket's Pre-A was reported only as tens of millions of yuan, so it is drawn
+  hollow too. Looktech, from Hong Kong, is filed under China in the
+  region filter.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.

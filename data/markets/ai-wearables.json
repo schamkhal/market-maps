@@ -12,9 +12,11 @@
     "regions": [
       "US",
       "China",
+      "South Korea",
+      "India",
       "Singapore"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Even Realities, Rokid, Halliday, Xiaomi, Alibaba and Baidu (China) and Brilliant Labs (Singapore). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Eight of the 20 are US-based; the others are Even Realities, Rokid, Halliday, RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Looktech (Hong Kong), Samsung (South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Each profile gives the headquarters.",
     "inclusion": [
       "Worn on the body: glasses, pendant, wristband, clip or ring",
       "The AI is the point: an assistant or memory, not a health tracker, display or camera with AI added",
@@ -58,11 +60,6 @@
         "why": "San Francisco ($8M seed, 2025); its Mentra Live camera glasses and open MentraOS are now sold mainly to enterprise frontline workers"
       },
       {
-        "name": "Samsung Android XR glasses",
-        "fails": "on sale or open for preorder",
-        "why": "Samsung's first Gemini glasses on Google's Android XR were shown in May and July 2026 and are due in November 2026, with no price or orders yet"
-      },
-      {
         "name": "XREAL",
         "fails": "the AI is the point",
         "why": "Raised $100M at a valuation above $1B in 2026 for display glasses built mainly around screens and media"
@@ -75,7 +72,32 @@
       {
         "name": "Nirva",
         "fails": "on sale or open for preorder",
-        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer; its site offers only an email list for preorder news. It comes back when preorders open"
+        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer. Reports said orders would open in November 2026 at $249, but Nirva's own site could not be read to confirm it; it comes back when its preorders are confirmed"
+      },
+      {
+        "name": "RayNeo X3 Pro",
+        "fails": "the AI is the point",
+        "why": "RayNeo sells it for immersive AR and spatial computing, with apps on a full-colour display; the brand’s AI-first glasses, RayNeo iO, are on the map."
+      },
+      {
+        "name": "Snap Specs",
+        "fails": "the AI is the point",
+        "why": "Augmented-reality glasses ($2,195, preorders from June 16, 2026, shipping from fall 2026) built around Lenses and apps; AI is one feature."
+      },
+      {
+        "name": "Pebble Index 01",
+        "fails": "funding",
+        "why": "Core Devices’ voice-note ring is shipping, but the company says it has no investors and has published no sales figures, so it counts as a small unfunded product."
+      },
+      {
+        "name": "Solos AirGo",
+        "fails": "funding",
+        "why": "Assistant glasses on sale from Solos; outside funding and sales figures are not yet shown."
+      },
+      {
+        "name": "Lingverse iKairos",
+        "fails": "on sale or open for preorder",
+        "why": "Singapore ($29M Pre-A); a modular wearable and desk companion shown at IFA 2026, whose preorders were planned for the third quarter of 2026. Its site offers only a waitlist"
       }
     ],
     "axes": {
@@ -119,7 +141,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-07",
+    "asOf": "2026-12-05",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -270,43 +292,74 @@
             "why": "Summoned by a press or a flick is the 25 anchor, which names taps and gestures."
           }
         ]
+      },
+      {
+        "date": "2026-11-08",
+        "note": "Anchor review, November 8, 2026: every score between anchors now names the anchor it meets; one score whose evidence matches an anchor moves onto it.",
+        "changes": [
+          {
+            "id": "plaud",
+            "axis": "availability",
+            "from": 95,
+            "to": 100,
+            "why": "Sold online and in retail across the US, Japan, Europe and elsewhere: mainstream retail in many countries, the 100 anchor, as for Meta’s glasses."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-05",
+        "note": "December 5, 2026 refresh: rescored on features shipped since the November review.",
+        "changes": [
+          {
+            "id": "plaud",
+            "axis": "agency",
+            "from": 30,
+            "to": 75,
+            "why": "Plaud Intelligence, relaunched November 17, 2026, lets Plaud Agent post to Slack, Notion, Linear, Google Calendar and Zapier after you confirm: actions in connected apps with approval, the 75 anchor. The earlier score left these features out because they were announced, not shipped."
+          }
+        ]
       }
     ]
   },
   "companies": [
     {
       "id": "persona",
-      "name": "Persona",
-      "company": "Persona",
-      "aliases": [],
+      "name": "Agent Band",
+      "company": "Agent",
+      "aliases": [
+        "Persona",
+        "Persona Band",
+        "Agent",
+        "Iris Assistant, Inc."
+      ],
       "class": "independent",
       "category": "audio",
       "region": "US",
       "hq": "Miami, FL",
-      "website": "https://yourpersona.com",
-      "description": "Personal AI agent from Cal AI co-founder Zach Yadegari, in free beta over iMessage, with a $179 screenless wristband that summons it with a button or a flick of the wrist. The agent books flights, schedules, replies to email and makes purchases with approval.",
+      "website": "https://meetagent.com",
+      "description": "The $179 wristband for Agent, the personal agent from Cal AI co-founder Zach Yadegari, called Persona until late 2026. Flick your wrist or press the button and speak: Agent makes calls, books tables and appointments, handles bills and subscriptions, writes and sends messages and keeps your calendar straight, and asks first before anything that spends money or speaks in your name. Agent also works without the band, in its app, iMessage and WhatsApp.",
       "founded": 2026,
       "founders": [
         {
-          "linkedin": null,
           "name": "Zach Yadegari",
-          "role": "Founder; co-founded Cal AI"
+          "role": "Founder; co-founded Cal AI (acquired by MyFitnessPal)",
+          "linkedin": "https://www.linkedin.com/in/zachyadegari/"
         }
       ],
       "parent": null,
-      "traction": "Free iMessage beta with \"a few thousand\" users; wristband preorders reported in the five figures of revenue, shipping in December 2026. Also on the Personal AI Agents map.",
+      "traction": "The Agent Band is on preorder at $179 with free US shipping and ships in early January 2027, after an earlier December target. In October 2026 the free iMessage beta had \"a few thousand\" users and band preorders had reached five figures in revenue. Also on the Personal AI Agents map, as Agent.",
       "axes": {
         "capture": {
           "score": 25,
-          "rationale": "The Persona band summons the agent with a button press or a flick of the wrist, a gesture: wakes on a tap or gesture, the 25 anchor. It does not listen otherwise."
+          "rationale": "The Agent Band wakes when you flick your wrist or press its button, a gesture or tap: the 25 anchor. Its microphone is off otherwise."
         },
         "agency": {
           "score": 80,
-          "rationale": "Runs errands such as flight bookings, scheduling and email, and makes purchases with approval."
+          "rationale": "Through the Agent Band, Agent makes calls, books tables and appointments, handles bills, and writes and sends messages, asking first before anything that spends money or speaks in your name: actions in connected apps with approval, the 75 anchor, lifted because it completes bookings and purchases, part of the 100 anchor. Each purchase still waits for your yes, so well short of 100."
         },
         "availability": {
           "score": 25,
-          "rationale": "The band is on preorder for December 2026; the agent itself is in free beta."
+          "rationale": "The Agent Band is on preorder at $179 and ships in early January 2027: open for preorder, the 25 anchor."
         }
       },
       "lastRound": {
@@ -361,13 +414,25 @@
           "url": "https://yourpersona.com",
           "publisher": "Persona",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Persona is now Agent: yourpersona.com redirects to meetagent.com",
+          "url": "https://meetagent.com",
+          "publisher": "Agent",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agent Band: $179, flick or press to speak, mic off until you ask, ships early January",
+          "url": "https://meetagent.com/band",
+          "publisher": "Agent",
+          "date": "2026-12-05"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "plaud",
@@ -382,29 +447,29 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.plaud.ai",
-      "description": "AI note-takers: the card-sized Plaud Note and the wearable NotePin record meetings, calls and conversations when switched on, then transcribe, summarize and pull out to-dos in its app, sold with transcription subscriptions. Plaud One, a pair of AI earbuds, is on limited preorder (2,000 units at $249.99), and Plaud describes agent features that act in connected apps as coming.",
+      "description": "AI note-takers: the card-sized Plaud Note and Note Pro and the wearable NotePin and NotePin S record meetings, calls and conversations when switched on, then transcribe and summarize them in its app. Plaud Agent, part of Plaud Intelligence since November 2026, turns recordings into finished documents, runs Routines on a schedule or trigger, and posts to Slack, Notion, Linear, Google Calendar and Zapier after you confirm. Plaud One, a pair of AI earbuds, is on preorder.",
       "founded": null,
       "founders": [
         {
           "name": "Nathan Xu",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/nathan-xu-80b48755/"
         }
       ],
       "parent": null,
-      "traction": "More than 3 million users (company); Bloomberg reported in June 2026 that it had passed $250M in annual recurring revenue and is targeting $500M in 2026 sales. Offices from San Francisco to Shenzhen and Tokyo.",
+      "traction": "More than 3 million users (company); Bloomberg reported in June 2026 that it had passed $250M in annual recurring revenue and is targeting $500M in 2026 sales. TIME named the NotePin S one of its Best Inventions of 2026. Offices from San Francisco to Shenzhen and Tokyo.",
       "axes": {
         "capture": {
           "score": 50,
           "rationale": "Records whole meetings and conversations when you switch it on."
         },
         "agency": {
-          "score": 30,
-          "rationale": "Scored on the NotePin and Note: it transcribes, summarizes and extracts to-dos and answers questions about recordings (25), lifted by pulling out action items. Plaud’s agent features that act in connected apps are announced as coming and are not scored."
+          "score": 75,
+          "rationale": "Scored on Plaud Intelligence as relaunched on November 17, 2026 and rolling out in phases: Plaud Agent posts summaries to Slack, creates Notion pages, logs action items in Linear and works with Google Calendar and Zapier, asking you to confirm before any send or post, and Routines run its tasks on a schedule or trigger: actions in connected apps with approval, the 75 anchor. It does not run errands or transactions for you (100)."
         },
         "availability": {
-          "score": 95,
-          "rationale": "Sold online and in retail across the US, Japan, Europe and elsewhere."
+          "score": 100,
+          "rationale": "Plaud Note and NotePin are sold online and in retail stores across the US, Japan, Europe and elsewhere: mainstream retail in many countries, the 100 anchor."
         }
       },
       "lastRound": {
@@ -424,6 +489,30 @@
       },
       "news": [
         {
+          "title": "Plaud now runs your workflow for you (Skills and Routines)",
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-skills-routines",
+          "publisher": "Plaud",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Meet the new Plaud Intelligence",
+          "url": "https://www.plaud.ai/blogs/news/meet-new-plaud-intelligence",
+          "publisher": "Plaud",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Your meeting notes are now finished work (Artifacts and Connectors)",
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
+          "publisher": "Plaud",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Plaud NotePin S named one of TIME's Best Inventions of 2026",
+          "url": "https://www.plaud.ai/blogs/news/plaud-notepin-s-named-one-of-time-s-best-inventions-of-2026",
+          "publisher": "Plaud",
+          "date": "2026-11-16"
+        },
+        {
           "title": "Plaud reached $250 million in recurring revenue without a single venture dollar and is now targeting $500 million in 2026 sales",
           "url": "https://startupfortune.com/plaud-reached-250-million-in-recurring-revenue-without-a-single-venture-dollar-and-is-now-targeting-500-million-in-2026-sales/",
           "publisher": "Startup Fortune",
@@ -436,12 +525,6 @@
           "url": "https://www.plaud.ai/pages/about-us",
           "publisher": "Plaud",
           "date": "2026-11-05"
-        },
-        {
-          "title": "Plaud site; no round or new figures since July 2026 found",
-          "url": "https://www.plaud.ai",
-          "publisher": "Plaud",
-          "date": "2026-11-06"
         },
         {
           "title": "Plaud news: NYSE spotlight with its co-founder and CEO",
@@ -460,10 +543,34 @@
           "url": "https://www.plaud.ai/blogs/news/introducing-plaud-intelligence",
           "publisher": "Plaud",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Plaud home page: Plaud One on preorder; Note Pro, NotePin S, Note and NotePin on sale; Plaud Agent, Skills, Connectors",
+          "url": "https://www.plaud.ai",
+          "publisher": "Plaud",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Plaud blog: new Plaud Intelligence, rolling out in phases",
+          "url": "https://www.plaud.ai/blogs/news/meet-new-plaud-intelligence",
+          "publisher": "Plaud",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Plaud blog: Connectors post to Slack, Notion, Linear, Google Calendar and Zapier after you confirm",
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
+          "publisher": "Plaud",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Plaud blog: Routines and Skills",
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-skills-routines",
+          "publisher": "Plaud",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sandbar",
@@ -481,7 +588,7 @@
       "founded": 2024,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/mina-fahmi/",
           "name": "Mina Fahmi",
           "role": "Co-founder & CEO; former Meta"
         },
@@ -492,7 +599,7 @@
         }
       ],
       "parent": null,
-      "traction": "First preorder batch sold out in 2025; a second batch was scheduled to ship in summer 2026 at $249 (silver) and $299 (gold), iOS first.",
+      "traction": "Batches one to five sold out and ship in fall and winter 2026; batch six ships in January 2027, at $249 (silver) and $299 (gold), in the US only. Notes are free; Upstream ($14.99 a month) adds chat, memory and connections to Claude and ChatGPT.",
       "axes": {
         "capture": {
           "score": 0,
@@ -504,7 +611,7 @@
         },
         "availability": {
           "score": 35,
-          "rationale": "Preorders with a summer 2026 shipping window; deliveries have not been independently confirmed."
+          "rationale": "Stream is sold through preorder batches (25): batches one to five ship in fall and winter 2026 and batch six in January 2027, which lifts it above preorder alone. Deliveries have not been independently confirmed, so short of shipping in limited quantities (50)."
         }
       },
       "lastRound": {
@@ -545,14 +652,20 @@
       ],
       "checks": [
         {
-          "title": "Sandbar site: Stream ring still on preorder",
+          "title": "Sandbar home page: Stream ring, notes, chat and dictation",
           "url": "https://www.sandbar.com",
           "publisher": "Sandbar",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Sandbar shop: batches 1–5 sold out, shipping fall/winter 2026; batch 6 ships January 2027; hold to speak",
+          "url": "https://shop.sandbar.com/",
+          "publisher": "Sandbar",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "taya",
@@ -571,7 +684,7 @@
       "founded": null,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/elena-wagenmans/",
           "name": "Elena Wagenmans",
           "role": "Founder & CEO; Stanford-trained product designer and mechanical engineer, formerly building hardware at Apple"
         }
@@ -581,7 +694,7 @@
       "axes": {
         "capture": {
           "score": 5,
-          "rationale": "Records only between two presses of its button; the company says there is no passive mode."
+          "rationale": "TAYA records only between two presses of its button, near the 0 anchor, lifted slightly because one press starts a recording that runs until the next. The company says there is no passive mode, and it is built for passing thoughts, not whole conversations, so well short of 25."
         },
         "agency": {
           "score": 25,
@@ -638,14 +751,14 @@
       ],
       "checks": [
         {
-          "title": "Taya FAQ: press-to-record, $89 deposit, ships fall 2026 — checked November 6, 2026",
+          "title": "Taya FAQ: preorder with deposit, ships fall 2026",
           "url": "https://tayanecklace.com/faq",
           "publisher": "Taya",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "omi",
@@ -663,13 +776,13 @@
       "founded": null,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/nik-shevchenko-08565b18b/",
           "name": "Nik Shevchenko",
           "role": "Founder & CEO"
         }
       ],
       "parent": null,
-      "traction": "Sold online with a free plan and no required subscription; launched on Product Hunt again in September 2026.",
+      "traction": "Sold online at $129 with a free plan of five recording hours a month; all-day wear needs Pro ($29.99 a month). Omi says more than 300,000 professionals use it.",
       "axes": {
         "capture": {
           "score": 75,
@@ -677,7 +790,7 @@
         },
         "agency": {
           "score": 50,
-          "rationale": "Summaries and memories, plus add-on apps that push reminders to you and send items on to other tools: proactive reminders, the 50 anchor."
+          "rationale": "Omi turns conversations into summaries, memories and to-dos, sends action items to your task app and keeps Google Calendar and Gmail in sync, and add-on apps push reminders: proactive to-dos and reminders, the 50 anchor. It files its own notes in other apps rather than acting there for you (75)."
         },
         "availability": {
           "score": 75,
@@ -723,20 +836,20 @@
       ],
       "checks": [
         {
-          "title": "Omi site: sold with a free plan; no round since January 2025 found",
-          "url": "https://www.omi.me",
-          "publisher": "Omi",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Omi FAQ: price, shipping and plans",
           "url": "https://www.omi.me/pages/learn-omi-faq",
           "publisher": "Omi",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Omi home page: $129, free plan with 5 hours a month, Pro for all-day wear; calendar, email and task-app sync",
+          "url": "https://www.omi.me",
+          "publisher": "Omi",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "friend",
@@ -752,7 +865,7 @@
       "founded": null,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/avi-schiffmann/",
           "name": "Avi Schiffmann",
           "role": "Founder & CEO"
         }
@@ -766,7 +879,7 @@
         },
         "agency": {
           "score": 10,
-          "rationale": "Companion conversation by text; it does not organize information or take actions."
+          "rationale": "Friend (2026) talks with you about what it hears, more than recording alone (0), but as a companion: it does not summarize, organize or answer questions about what it captured, as the 25 anchor describes."
         },
         "availability": {
           "score": 75,
@@ -823,14 +936,14 @@
           "date": "2026-11-06"
         },
         {
-          "title": "Friend shop: orders usually ship within three days; free shipping in the US and Canada",
+          "title": "Friend shop: $249, worn on a necklace, always listening",
           "url": "https://friend.com/?page=shop",
           "publisher": "Friend",
-          "date": "2026-11-07"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "even-realities",
@@ -850,7 +963,7 @@
         {
           "name": "Will Wang",
           "role": "Founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/will-wang-80609159/"
         }
       ],
       "parent": null,
@@ -858,15 +971,15 @@
       "axes": {
         "capture": {
           "score": 30,
-          "rationale": "No camera; microphones work on demand and during conversation features."
+          "rationale": "Even G2 has no camera; its microphones wake on demand for short exchanges, the 25 anchor, lifted because translation and teleprompting listen for the length of a conversation or talk. It does not record whole meetings for you to keep, so short of 50."
         },
         "agency": {
           "score": 35,
-          "rationale": "Answers, translation, teleprompting and navigation; limited actions in other apps."
+          "rationale": "Even G2’s assistant answers questions, translates and shows navigation, the 25 anchor, lifted by live prompts during talks. It is not described pushing reminders or to-dos of its own (50), and its actions in other apps are limited."
         },
         "availability": {
           "score": 85,
-          "rationale": "On sale internationally."
+          "rationale": "Even G2 is on sale broadly in major markets, the 75 anchor, lifted because it ships to many countries. It sells mainly through its own store and selected opticians rather than mainstream retail, so short of 100."
         }
       },
       "lastRound": {
@@ -909,14 +1022,14 @@
       ],
       "checks": [
         {
-          "title": "Even Realities site: G2 and R1 on sale",
+          "title": "Even Realities home page: Even G2 and R1 on sale, retail locations, Even Hub apps",
           "url": "https://www.evenrealities.com",
           "publisher": "Even Realities",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "rokid",
@@ -948,11 +1061,11 @@
         },
         "agency": {
           "score": 40,
-          "rationale": "Visual answers, translation, recording and teleprompting."
+          "rationale": "Rokid Glasses answer questions about what you see and hear, the 25 anchor, lifted by visual answers through the camera, translation, recording and teleprompting. No proactive reminders or to-dos are described, so short of 50."
         },
         "availability": {
           "score": 85,
-          "rationale": "On sale in China and in international markets."
+          "rationale": "Rokid Glasses are on sale broadly in China, the 75 anchor, lifted by sales in international markets. They are not in mainstream retail across many countries, so short of 100."
         }
       },
       "lastRound": {
@@ -984,10 +1097,16 @@
           "url": "https://technode.com/2026/04/08/rokid-reportedly-prepares-hong-kong-ipo/",
           "publisher": "TechNode",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Rokid official store: Rokid Glasses (with display) and Rokid AI Glasses Style on sale",
+          "url": "https://global.rokid.com",
+          "publisher": "Rokid",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "bee",
@@ -1005,11 +1124,11 @@
         {
           "name": "Maria de Lourdes Zollo",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/mariadelourdeszollo/"
         }
       ],
       "parent": null,
-      "traction": "Bee Pro ($11.99 a month) connects it to Alexa+, Amazon shopping, Gmail, Google Calendar, Outlook and Apple Health, so Echo devices can answer questions about past conversations.",
+      "traction": "Bee Frontier sells for $74.99 on Amazon and Bee Eclipse is on preorder. Bee Pro ($11.99 a month) connects it to Alexa+, Amazon shopping, Gmail, Google Calendar, Outlook and Apple Health, so Echo devices can answer questions about past conversations.",
       "axes": {
         "capture": {
           "score": 75,
@@ -1049,20 +1168,20 @@
       ],
       "checks": [
         {
-          "title": "Bee site: Eclipse and Frontier under Amazon",
-          "url": "https://bee.computer",
-          "publisher": "Bee",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Pulse 2.0: Amazon buys Bee, announced by its co-founder",
           "url": "https://pulse2.com/amazon-buys-wearable-ai-technology-company-bee/",
           "publisher": "Pulse 2.0",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Bee home page: Bee Frontier $74.99 on Amazon, Bee Eclipse on preorder, Bee Pro integrations",
+          "url": "https://bee.computer",
+          "publisher": "Amazon",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "meta-ai-glasses",
@@ -1088,7 +1207,7 @@
       "axes": {
         "capture": {
           "score": 40,
-          "rationale": "Wakes on \"Hey Meta\" with the camera on request; live sessions can watch continuously when started."
+          "rationale": "Ray-Ban Meta and Oakley Meta glasses wake on “Hey Meta” with the camera on request, the 25 anchor, lifted because Meta AI’s live sessions watch and listen continuously once you start one. They are not for recording whole conversations or meetings, so short of 50."
         },
         "agency": {
           "score": 75,
@@ -1132,10 +1251,16 @@
           "url": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
           "publisher": "Meta",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Meta store: Ray-Ban Meta, Oakley Meta and Meta Ray-Ban Display on sale",
+          "url": "https://www.meta.com/ai-glasses/",
+          "publisher": "Meta",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "xiaomi-ai-glasses",
@@ -1164,7 +1289,7 @@
         },
         "agency": {
           "score": 55,
-          "rationale": "Answers about what you see, translates, and pays Alipay QR codes after a spoken confirmation; no wider actions in other apps."
+          "rationale": "Xiaomi’s Hyper XiaoAi answers about what you see and translates (25), and pays Alipay QR codes once you confirm the amount aloud: one action in a connected app with approval, part of the 75 anchor, which lifts it to 55. It takes no other actions in apps, so well short of 75."
         },
         "availability": {
           "score": 75,
@@ -1192,6 +1317,12 @@
       },
       "news": [
         {
+          "title": "Xiaomi reportedly plans December launch for second-generation AI glasses, including a display version",
+          "url": "https://technode.com/2026/11/27/xiaomi-reportedly-plans-december-launch-for-second-generation-ai-glasses-including-display-version/",
+          "publisher": "TechNode",
+          "date": "2026-11-27"
+        },
+        {
           "title": "Xiaomi AI Glasses Launch Alipay’s “Look and Pay” Feature",
           "url": "https://www.itiger.com/news/1130941498",
           "publisher": "Tiger Brokers",
@@ -1200,20 +1331,20 @@
       ],
       "checks": [
         {
-          "title": "Xiaomi AI Glasses product page",
-          "url": "https://www.mi.com/prod/xiaomi-ai-glasses",
-          "publisher": "Xiaomi",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Xiaomi 2025 annual report: AI glasses shipment ranking",
           "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf",
           "publisher": "Xiaomi",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Xiaomi store: Xiaomi AI Glasses on sale (buy now)",
+          "url": "https://www.mi.com/prod/xiaomi-ai-glasses",
+          "publisher": "Xiaomi",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "qwen-glasses",
@@ -1297,20 +1428,20 @@
       ],
       "checks": [
         {
-          "title": "Alibaba: Qwen Glasses at MWC Barcelona",
-          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen-glasses-at-mwc-barcelona-accelerating-ai-hardware-ambitions_602920",
-          "publisher": "Alibaba",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Alibaba: 2026 Apsara Conference wearables",
           "url": "https://www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599",
           "publisher": "Alibaba",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Alibaba Cloud: Qwen Glasses at MWC Barcelona, international version planned within 2026",
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen-glasses-at-mwc-barcelona-accelerating-ai-hardware-ambitions_602920",
+          "publisher": "Alibaba Cloud",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "brilliant-labs",
@@ -1333,7 +1464,7 @@
         {
           "name": "Bobak Tavangar",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/bobak-t-29445012/"
         },
         {
           "name": "Raj Nakarja",
@@ -1416,14 +1547,14 @@
           "date": "2026-11-07"
         },
         {
-          "title": "Brilliant Labs site: Noa remembers what it saw and heard; Narrative is Halo’s game",
+          "title": "Brilliant Labs home page: Halo on sale, Noa with all-day memory",
           "url": "https://brilliant.xyz/",
           "publisher": "Brilliant Labs",
-          "date": "2026-11-07"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "halliday",
@@ -1443,7 +1574,7 @@
       "founded": null,
       "founders": [],
       "parent": null,
-      "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 orders opened July 21, 2026 at $599; non-prescription orders now ship within three days, and the G2 was $499 in a November sale.",
+      "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 orders opened July 21, 2026 at $599; non-prescription orders ship within three days, prescription lenses were out of stock in December, and the G2 was $399 in a winter sale.",
       "axes": {
         "capture": {
           "score": 50,
@@ -1495,20 +1626,20 @@
           "date": "2026-11-07"
         },
         {
-          "title": "Halliday G2 product page: order now, non-prescription orders ship within 3 days",
-          "url": "https://www.hallidayglobal.com/products/halliday-g2",
-          "publisher": "Halliday",
-          "date": "2026-11-07"
-        },
-        {
           "title": "Halliday shipping policy: shipping areas across North America, Europe, Asia and Oceania",
           "url": "https://www.hallidayglobal.com/policies/shipping-policy",
           "publisher": "Halliday",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Halliday G2 store: $399 winter special, non-prescription ships in 3 business days, prescription out of stock",
+          "url": "https://www.hallidayglobal.com/products/halliday-g2",
+          "publisher": "Halliday",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "xiaodu-ai-glasses",
@@ -1582,6 +1713,474 @@
       ],
       "locked": [],
       "lastVerified": "2026-11-07"
+    },
+    {
+      "id": "rayneo-io",
+      "name": "RayNeo iO",
+      "company": "RayNeo",
+      "aliases": [
+        "RayNeo",
+        "雷鸟创新",
+        "TCL RayNeo"
+      ],
+      "class": "independent",
+      "category": "glasses",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://www.rayneo.com",
+      "description": "Display glasses built as an everyday AI assistant: a 33-gram frame with a transparent monochrome display and no camera, a “Hey RayNeo” voice assistant running RayNeo AI and Gemini, live captions and translation in 55 languages, and Lifelog, which records audio all day once switched on and turns it into summaries, action items and to-dos. RayNeo, incubated by TCL, also sells AR and media glasses.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Howie Li",
+          "role": "Founder & CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "On sale since September 4, 2026 through RayNeo’s store and Amazon, from $499.",
+      "axes": {
+        "capture": {
+          "score": 50,
+          "rationale": "RayNeo iO records meetings at a tap and logs audio all day once Lifelog is switched on: records whole conversations when you switch it on, the 50 anchor. It does not listen by default, so short of 75."
+        },
+        "agency": {
+          "score": 50,
+          "rationale": "Lifelog extracts action items and organizes to-dos, and schedules and notifications appear on the display: proactive to-dos pushed to you, the 50 anchor. Wareable reports calendar updates by head gesture; RayNeo’s own page does not describe actions in other apps, so short of 75."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "RayNeo iO is on sale to anyone through RayNeo’s store and Amazon, in stock and shipping: on sale broadly in a major market, the 75 anchor, which counts online sales."
+        }
+      },
+      "lastRound": {
+        "series": "Venture round",
+        "amountUsd": 143000000,
+        "postMoneyUsd": null,
+        "date": "2026-01-05",
+        "leads": [
+          "China Mobile Chain Leader Fund",
+          "CITIC Goldstone"
+        ],
+        "otherInvestors": [
+          "China Unicom Lianchuang Innovation Fund"
+        ],
+        "confidence": "minimum",
+        "postMoneyConfidence": "undisclosed",
+        "note": "RayNeo announced a round of more than 1 billion yuan, about $143M, on January 5, 2026; 36Kr and Caixin reported it. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.caixinglobal.com/2026-01-06/chinas-telecom-giants-back-smart-glasses-maker-rayneo-in-143-million-funding-round-102400654.html",
+          "publisher": "Caixin Global",
+          "date": "2026-01-06"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 143000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://www.caixinglobal.com/2026-01-06/chinas-telecom-giants-back-smart-glasses-maker-rayneo-in-143-million-funding-round-102400654.html",
+          "publisher": "Caixin Global",
+          "date": "2026-01-06"
+        }
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Wareable: RayNeo iO on sale from RayNeo’s store and Amazon",
+          "url": "https://www.wareable.com/ar/rayneos-io-ar-smart-glasses-and-cinema-gt-series-are-available-now",
+          "publisher": "Wareable",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "36Kr: RayNeo announces a round of more than 1 billion yuan",
+          "url": "https://eu.36kr.com/en/newsflashes/3625060140795139",
+          "publisher": "36Kr",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Caixin Global: round co-led by China Mobile’s fund and CITIC Goldstone",
+          "url": "https://www.caixinglobal.com/2026-01-06/chinas-telecom-giants-back-smart-glasses-maker-rayneo-in-143-million-funding-round-102400654.html",
+          "publisher": "Caixin Global",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "TCL sponsored feature: Howie Li, founder and CEO of TCL RayNeo",
+          "url": "https://sponsored.bloomberg.com/article/tcl/tcl-pushes-display-technology-beyond-the-television",
+          "publisher": "TCL (Bloomberg sponsored content)",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "RayNeo iO store: $499, in stock",
+          "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
+          "publisher": "RayNeo",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "looktech",
+      "name": "Looktech",
+      "company": "Looktech",
+      "aliases": [],
+      "class": "independent",
+      "category": "glasses",
+      "region": "China",
+      "hq": "Hong Kong",
+      "website": "https://www.looktech.ai",
+      "description": "Camera glasses with an AI assistant, Memo, built on Google's Gemini, that answers questions about what you see and hear, transcribes recordings and remembers your routines, preferences and past conversations; a 13MP camera takes photos and video on a voice command or a press. There is no display.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "4,774 Kickstarter backers pledged HK$9.27M, about $1.2M; backer shipments began in November 2025 and continued through mid-2026. Sold from its own site for $299, shipping in the contiguous US.",
+      "axes": {
+        "capture": {
+          "score": 25,
+          "rationale": "Wakes on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 25 anchor, as for the Rokid and Xiaomi glasses."
+        },
+        "agency": {
+          "score": 40,
+          "rationale": "Answers questions and transcribes recordings (25), lifted by a memory of routines, preferences and past conversations; proactive reminders are not described, so short of 50, as for Brilliant Labs."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Sold from its own site for the contiguous US while Kickstarter shipments that began in November 2025 were still being fulfilled in July 2026: shipping in limited quantities in one market, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Kickstarter",
+        "amountUsd": 1190000,
+        "postMoneyUsd": null,
+        "date": "2025-02-05",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "HK$9,265,054 pledged by 4,774 backers between December 11, 2024 and February 5, 2025; crowdfunding, not equity.",
+        "source": {
+          "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
+          "publisher": "Kickstarter",
+          "date": "2026-11-08"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [],
+      "checks": [
+        {
+          "title": "Kickstarter campaign: HK$9.27M from 4,774 backers, Hong Kong; shipping updates from November 2025 to July 2026",
+          "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
+          "publisher": "Kickstarter",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Looktech store: $299; Memo assistant powered by Gemini, “Hey Memo” or the AI button",
+          "url": "https://www.looktech.ai/products/ai-glasses-v2",
+          "publisher": "Looktech",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "samsung-intelligent-eyewear",
+      "name": "Samsung Intelligent Eyewear",
+      "shortName": "Intelligent Eyewear",
+      "company": "Samsung Electronics",
+      "aliases": [
+        "Samsung Android XR glasses",
+        "Gentle Monster Intelligent Eyewear",
+        "Warby Parker Intelligent Eyewear"
+      ],
+      "class": "platform",
+      "category": "glasses",
+      "brand": "Samsung",
+      "region": "South Korea",
+      "hq": "Suwon, South Korea",
+      "website": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "description": "Samsung's camera glasses with Gemini built in, developed with Google and sold in 30 Gentle Monster and Warby Parker designs. You ask Gemini about what you see, including in Gemini Live sessions, translate a menu, follow Google Maps directions, hear summarized notifications, make calls, reply to messages and save notes, such as a summarized whiteboard, to Samsung Notes. A 12MP camera, four microphones and open-ear speakers; there is no display, and the camera works only when you turn it on.",
+      "founded": null,
+      "founders": [],
+      "parent": "Samsung Electronics — public (KRX: 005930). Made with Google, Gentle Monster and Warby Parker; the parent's market capitalization is not a standalone product valuation.",
+      "traction": "US preorders opened November 12, 2026; general availability begins December 10 through Gentle Monster, Warby Parker and select Samsung stores. Warby Parker frames start at $395 and Gentle Monster frames cost $449 to $489. Works with Galaxy, Pixel and iPhone.",
+      "axes": {
+        "capture": {
+          "score": 40,
+          "rationale": "Samsung Intelligent Eyewear wakes Gemini on request, with the camera on only when you turn it on, the 25 anchor, lifted because Gemini Live sessions watch and listen continuously once you start one, as for Meta's glasses at 40. It is not for recording whole conversations or meetings, so short of 50."
+        },
+        "agency": {
+          "score": 75,
+          "rationale": "Samsung Intelligent Eyewear makes calls, replies to messages and saves Gemini's summaries to Samsung Notes on request: actions in connected apps, the 75 anchor, as for Meta's glasses. It does not run errands or transactions (100)."
+        },
+        "availability": {
+          "score": 25,
+          "rationale": "Samsung Intelligent Eyewear is on preorder in the US from November 12, 2026, with general availability set for December 10: open for preorder, the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-11-12",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Product preorder date, not a financing round.",
+        "source": {
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "publisher": "Samsung Newsroom",
+          "date": "2026-11-12"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Samsung announces December release for Intelligent Eyewear",
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "publisher": "Samsung Newsroom",
+          "date": "2026-11-12"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Samsung Newsroom: preorders from November 12, US release December 10, $395 to $489, Gemini Live, calls and messages, camera user-activated",
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "publisher": "Samsung",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "memoket",
+      "name": "Memoket Gem",
+      "shortName": "Memoket",
+      "company": "Memoket",
+      "aliases": [
+        "Memoket",
+        "Suisheng Technology"
+      ],
+      "class": "independent",
+      "category": "audio",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://memoket.ai",
+      "description": "Memoket Gem, an 11-gram recorder worn as a wristband, on an Apple Watch strap, as a clip or as a pendant. Hold its button to record a conversation and again to stop; the app transcribes and summarizes it, pulls out action items, links it to earlier conversations and flags claims that do not hold up. Events and to-dos sync to your calendars, recaps can post to Slack, and its memory is open to ChatGPT, Claude and Microsoft 365 Copilot.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Terrence Wang (Wang Shiyuan)",
+          "role": "Co-founder & CEO; formerly global CMO of Anker Innovations",
+          "linkedin": "https://www.linkedin.com/in/terrence-wang-3a403673/"
+        },
+        {
+          "name": "Elisa Lu",
+          "role": "Co-founder & COO",
+          "linkedin": "https://www.linkedin.com/in/elisa-liwen-lu-71757810/"
+        }
+      ],
+      "parent": null,
+      "traction": "$199 with a free starter plan, from its own store and Amazon in the US since September 2026, shipping to the US, UK, Canada, the EU, Japan, Australia, Singapore and elsewhere; it entered Japan in October. 36Kr reported that hardware sales and subscription revenue doubled after the Japan launch.",
+      "axes": {
+        "capture": {
+          "score": 50,
+          "rationale": "Memoket Gem records a whole conversation once you hold its button, until you hold it again: records whole conversations when you switch it on, the 50 anchor, as for Plaud. It is not always listening (75)."
+        },
+        "agency": {
+          "score": 50,
+          "rationale": "Memoket Gem's app summarizes, pulls out action items and links each recording to earlier ones, and writes events and to-dos into your calendars by default: to-dos pushed to you, the 50 anchor, as for Omi. It files its own notes in Slack, Asana and other apps rather than taking actions you ask for there (75)."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "Memoket Gem is on sale to anyone from its own store and Amazon in the US, delivered in two to seven business days, and ships to many other countries: on sale broadly in a major market, the 75 anchor, as for Halliday."
+        }
+      },
+      "lastRound": {
+        "series": "Pre-A",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-11-16",
+        "leads": [],
+        "otherInvestors": [
+          "NexTide Capital",
+          "Alpha Commune"
+        ],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "36Kr reported a Pre-A round of tens of millions of yuan from NexTide Capital and Alpha Commune for Suisheng Technology, Memoket's company, on November 16, 2026; the exact amount and valuation were not disclosed.",
+        "source": {
+          "url": "https://eu.36kr.com/en/p/4072342767047814",
+          "publisher": "36Kr",
+          "date": "2026-11-16"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Ex-Anker CMO's AI wearable startup secures Pre-A financing, products in mass production",
+          "url": "https://eu.36kr.com/en/p/4072342767047814",
+          "publisher": "36Kr",
+          "date": "2026-11-16"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Memoket home page: Memoket Gem $199, US delivery in 2–7 business days",
+          "url": "https://memoket.ai",
+          "publisher": "Memoket",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Memoket FAQ: hold to record, not always listening; ships to US, UK, Canada, EU, Japan and more; Shenzhen team; founders",
+          "url": "https://memoket.ai/pages/faq",
+          "publisher": "Memoket",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Memoket integrations: event and to-do auto-sync to calendars, Slack recaps, Asana, ChatGPT, Claude",
+          "url": "https://memoket.ai/pages/integrations",
+          "publisher": "Memoket",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Memoket about page: founding team",
+          "url": "https://memoket.ai/pages/about-us",
+          "publisher": "Memoket",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "36Kr: Pre-A of tens of millions of yuan from NexTide Capital and Alpha Commune; founded 2025; on sale from September 2026",
+          "url": "https://eu.36kr.com/en/p/4072342767047814",
+          "publisher": "36Kr",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "neosapien",
+      "name": "NeoSapien Neo 1",
+      "shortName": "NeoSapien",
+      "company": "NeoSapien",
+      "aliases": [
+        "Neo 1",
+        "NeoSapien",
+        "Zenithzephyr Wellness Private Limited"
+      ],
+      "class": "independent",
+      "category": "audio",
+      "region": "India",
+      "hq": "Bengaluru, India",
+      "website": "https://neosapien.ai",
+      "description": "Neo 1, a 20-gram AI pendant that listens all day without start or stop buttons, transcribes in more than 140 languages without keeping the audio, and turns conversations into summaries, to-dos, reminders and daily and weekly plans. Its memory can be used in ChatGPT and Claude, and a desktop app captures online meetings.",
+      "founded": 2024,
+      "founders": [
+        {
+          "name": "Dhananjay Yadav",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Aryan Yadav",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "₹12,999 (list ₹15,999) with no subscription, dispatched across India in two to three days and sold in the US on Amazon. Backed on Shark Tank India by Namita Thapar.",
+      "axes": {
+        "capture": {
+          "score": 75,
+          "rationale": "NeoSapien Neo 1 captures conversations automatically with no start or stop buttons: listens all day by default, the 75 anchor, as for Omi. It has no camera (100)."
+        },
+        "agency": {
+          "score": 50,
+          "rationale": "NeoSapien Neo 1 extracts to-dos, commitments and follow-ups, tracks reminders and plans your day and week: proactive reminders and to-dos, the 50 anchor, as for Omi. It does not act in other apps (75)."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "NeoSapien Neo 1 is on sale to anyone in India from its own store, dispatched in two to three days, and on Amazon in the US: on sale broadly in a major market, the 75 anchor, which counts online sales."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 2000000,
+        "postMoneyUsd": null,
+        "date": "2025-12-11",
+        "leads": [
+          "Merak Ventures"
+        ],
+        "otherInvestors": [
+          "Awais Ahmed",
+          "Anupam Mittal",
+          "Sameer Mehta",
+          "Namita Thapar",
+          "Aprameya Radhakrishna"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "$2M (₹18 crore) seed led by Merak Ventures, announced December 11, 2025; NeoSapien's site links the coverage. An earlier ₹80 lakh deal on Shark Tank India may be part of it. Valuation not disclosed.",
+        "source": {
+          "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
+          "publisher": "Indian Startup News",
+          "date": "2025-12-11"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 2000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
+          "publisher": "Indian Startup News",
+          "date": "2025-12-11"
+        }
+      },
+      "news": [
+        {
+          "title": "AI wearable startup NeoSapien raises $2 million led by Merak Ventures, angel investors",
+          "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
+          "publisher": "Indian Startup News",
+          "date": "2025-12-11"
+        }
+      ],
+      "checks": [
+        {
+          "title": "NeoSapien home page: Neo 1, Amazon US, seed coverage linked",
+          "url": "https://neosapien.ai",
+          "publisher": "NeoSapien",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "NeoSapien shop: ₹12,999, always-on listening, auto to-dos and reminders, dispatched in 2–3 days",
+          "url": "https://neosapien.ai/shop",
+          "publisher": "NeoSapien",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "NeoSapien about page: founded 2024 by Dhananjay and Aryan Yadav, Bengaluru",
+          "url": "https://neosapien.ai/about",
+          "publisher": "NeoSapien",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Indian Startup News: $2M seed led by Merak Ventures, December 11, 2025",
+          "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
+          "publisher": "Indian Startup News",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
     }
   ]
 }

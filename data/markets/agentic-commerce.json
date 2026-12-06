@@ -1594,15 +1594,15 @@
       ],
       "checks": [
         {
-          "title": "firmly About: executive team",
-          "url": "https://www.firmly.ai/about",
-          "publisher": "firmly",
-          "date": "2026-11-06"
-        },
-        {
           "title": "firmly site",
           "url": "https://www.firmly.ai",
           "publisher": "firmly",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Firmly about page: co-founder & CTO Murali Krishnamurthy",
+          "url": "https://www.firmly.ai/about",
+          "publisher": "Firmly",
           "date": "2026-12-05"
         }
       ],

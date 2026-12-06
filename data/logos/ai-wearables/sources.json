@@ -29,11 +29,29 @@
     "file": "halliday.png",
     "fetched": "2026-11-07"
   },
+  "looktech": {
+    "page": "https://www.looktech.ai",
+    "light": "https://www.looktech.ai/cdn/shop/files/favicon_fba1baac-5a54-4f14-a976-0f160ceea3db.png?v=1753431457&width=256",
+    "file": "looktech.webp",
+    "fetched": "2026-11-08"
+  },
+  "memoket": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/e4/1b/70e41b9e-2201-1f37-e654-1ec0806b4e1b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "file": "memoket.jpg",
+    "fetched": "2026-12-05"
+  },
   "meta-ai-glasses": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/c2/8b/adc28bb9-f169-d015-3317-b8b134fc3499/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg",
     "file": "meta-ai-glasses.jpg",
     "fetched": "2026-11-05"
+  },
+  "neosapien": {
+    "page": "https://neosapien.ai",
+    "light": "https://neosapien.ai/apple-touch-icon.png",
+    "file": "neosapien.png",
+    "fetched": "2026-12-05"
   },
   "nirva": {
     "page": "https://www.nirva.life",
@@ -50,10 +68,10 @@
     "fetched": "2026-11-05"
   },
   "persona": {
-    "page": "https://yourpersona.com",
-    "light": "https://yourpersona.com/apple-icon.png?apple-icon.2t-4z5-1l-xze.png",
+    "page": "https://meetagent.com",
+    "light": "https://meetagent.com/img/apple-touch-icon.png",
     "file": "persona.png",
-    "fetched": "2026-11-05"
+    "fetched": "2026-12-05"
   },
   "plaud": {
     "page": "https://is1-ssl.mzstatic.com",
@@ -67,11 +85,23 @@
     "file": "qwen-glasses.jpg",
     "fetched": "2026-11-06"
   },
+  "rayneo-io": {
+    "page": "https://www.rayneo.com",
+    "light": "https://www.rayneo.com/cdn/shop/files/02_d00fe858-1564-4996-be87-e66b1d8ba1a1.png?v=1752215404&width=256",
+    "file": "rayneo-io.png",
+    "fetched": "2026-11-08"
+  },
   "rokid": {
     "page": "https://is1-ssl.mzstatic.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/d0/9d/98d09d7c-2c6b-4349-521a-9130d9c02f7f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
     "file": "rokid.jpg",
     "fetched": "2026-11-05"
+  },
+  "samsung-intelligent-eyewear": {
+    "page": "https://www.samsung.com",
+    "light": "https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/pwa/icon/pwa_icon_192x192.png",
+    "file": "samsung-intelligent-eyewear.png",
+    "fetched": "2026-12-05"
   },
   "sandbar": {
     "page": "https://www.sandbar.com",
