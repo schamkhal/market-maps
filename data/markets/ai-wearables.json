@@ -607,10 +607,46 @@
       },
       "news": [
         {
+          "title": "Plaud One Review: ‘Agentic’ AI Earbuds May Actually Be a Good Idea",
+          "url": "https://gizmodo.com/plaud-one-earbuds-review-agentic-ai-2000847621",
+          "publisher": "Gizmodo",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Plaud One review: AI earbuds (almost) done right",
+          "url": "https://www.engadget.com/2331559/plaud-one-review/",
+          "publisher": "Engadget",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Plaud One AI Earbuds Review: Half-Baked for Now, With More Features Coming",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/plaud-one-ai-earbuds-review-half-baked-for-now-with-more-features-coming",
+          "publisher": "Bloomberg",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Plaud One Hands-On: The Versatile Recorder Offers AI Smarts And Call Capture",
+          "url": "https://www.forbes.com/sites/davidphelan/2026/12/03/plaud-one-hands-on-the-versatile-recorder-offers-ai-smarts-and-call-capture/",
+          "publisher": "Forbes",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Plaud’s futuristic AI earbuds are now available – and I’ve tried them out",
+          "url": "https://www.stuff.tv/features/plauds-futuristic-ai-earbuds-are-now-available-and-ive-tried-them-out/",
+          "publisher": "Stuff",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Plaud now runs your workflow for you (Skills and Routines)",
           "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-skills-routines",
           "publisher": "Plaud",
           "date": "2026-11-25"
+        },
+        {
+          "title": "From cafes to corridors, Plaud sees room for AI note-takers in India",
+          "url": "https://economictimes.indiatimes.com/ai/ai-insights/from-cafes-to-corridors-plaud-sees-room-for-ai-note-takers-in-india/articleshow/135950258.cms",
+          "publisher": "The Economic Times",
+          "date": "2026-11-18"
         },
         {
           "title": "Meet the new Plaud Intelligence",
@@ -621,6 +657,24 @@
         {
           "title": "Your meeting notes are now finished work (Artifacts and Connectors)",
           "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
+          "publisher": "Plaud",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Introducing Plaud Credits",
+          "url": "https://www.plaud.ai/blogs/news/introducing-plaud-credits",
+          "publisher": "Plaud",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "A better-organized knowledge base means smarter AI answers",
+          "url": "https://www.plaud.ai/blogs/news/plaud-knowledge-base",
+          "publisher": "Plaud",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Ask Plaud is about to work in a whole new way",
+          "url": "https://www.plaud.ai/blogs/news/ask-plaud-chat-work",
           "publisher": "Plaud",
           "date": "2026-11-17"
         },
@@ -1034,6 +1088,12 @@
       },
       "news": [
         {
+          "title": "Friend AI is missing one key element: Friends",
+          "url": "https://protos.com/friend-ai-is-missing-one-key-element-friends/",
+          "publisher": "Protos",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Avi Schiffmann’s controversial AI Friend is back. And now it can talk",
           "url": "https://sfstandard.com/2026/08/02/avi-schiffmann-new-ai-friend-can-talk/",
           "publisher": "The San Francisco Standard",
@@ -1132,6 +1192,30 @@
       },
       "news": [
         {
+          "title": "Risk, disrespect, and utility: Why Even Realities is walking a different line on smart glasses and winning",
+          "url": "https://www.digitaltrends.com/wearables/interview-even-realities-ceo-will-wang-smart-glasses-camera-ai-privacy-risks/",
+          "publisher": "Digital Trends",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Even Realities G2 Review: the future of AR is almost here",
+          "url": "https://www.phonearena.com/reviews/even-realities-g2-ar-glasses-review_id8089",
+          "publisher": "PhoneArena",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Even Realities’ enterprise push begins with the launch of an SDK",
+          "url": "https://9to5google.com/2026/11/11/even-realities-enterprise-sdk/",
+          "publisher": "9to5Google",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Introducing the Even G2 Enterprise SDK",
+          "url": "https://www.evenrealities.com/blogs/news/introducing-the-even-g2-enterprise-sdk",
+          "publisher": "Even Realities",
+          "date": "2026-11-10"
+        },
+        {
           "title": "Even Realities raises $150M in new funding",
           "url": "https://the-gadgeteer.com/2026/07/06/even-realities-raises-150m-funding-2026/",
           "publisher": "The Gadgeteer",
@@ -1220,6 +1304,18 @@
         }
       },
       "news": [
+        {
+          "title": "Rokid at Web Summit 2026: How AI Glasses Can Make Information More Accessible",
+          "url": "https://global.rokid.com/blogs/news/rokid-at-web-summit-2026-how-ai-glasses-can-make-information-more-accessible",
+          "publisher": "Rokid",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Step Into AI Glasses: Rokid Opens a Self-Service Experience Store in Hong Kong",
+          "url": "https://global.rokid.com/blogs/news/step-into-ai-glasses-rokid-opens-a-self-service-experience-store-in-hong-kong",
+          "publisher": "Rokid",
+          "date": "2026-11-17"
+        },
         {
           "title": "Rokid comes to Paris VivaTech 2026 and partners with Krys to expand smart glasses availability in France",
           "url": "https://www.prnewswire.com/news-releases/rokid-comes-to-paris-vivatech-2026-and-partners-with-krys-to-expand-smart-glasses-availability-in-france-302806223.html",
@@ -1314,6 +1410,12 @@
       },
       "news": [
         {
+          "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
+          "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
+          "publisher": "AWS",
+          "date": "2026-11-20"
+        },
+        {
           "title": "Amazon launches Bee Frontier and Bee Eclipse AI wearables",
           "url": "https://americanbazaaronline.com/2026/10/15/amazon-ai-wearables-bee-frontier-eclipse-490146/",
           "publisher": "American Bazaar",
@@ -1393,6 +1495,54 @@
       },
       "news": [
         {
+          "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+          "url": "https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai",
+          "publisher": "Tech Policy Press",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Mercedes-Benz and Meta announce strategic collaboration to bring AI glasses into the in-car experience",
+          "url": "https://group.mercedes-benz.com/technology/innovation/collaboration/ai-glasses.html",
+          "publisher": "Mercedes-Benz Group",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Meta’s AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+          "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+          "publisher": "Engadget",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Mercedes-Benz is the first carmaker to build in Meta AI glasses",
+          "url": "https://thenextweb.com/news/mercedes-benz-meta-ai-glasses-in-car-audio",
+          "publisher": "The Next Web",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
+          "url": "https://malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
+          "publisher": "Malwarebytes",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns",
+          "url": "https://kelo.com/2026/11/26/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns/",
+          "publisher": "Reuters via KELO",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Meta’s AI glasses to power new 49ers sponsorship deal",
+          "url": "https://www.sportcal.com/news/metas-ai-glasses-to-power-new-49ers-sponsorship-deal/",
+          "publisher": "Sportcal",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Ray-Ban Meta Gen 3 review: Minor upgrades that cost too much",
+          "url": "https://www.engadget.com/2322827/ray-ban-meta-gen-3-review/",
+          "publisher": "Engadget",
+          "date": "2026-11-20"
+        },
+        {
           "title": "The Biggest News From Connect 2026",
           "url": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
           "publisher": "Meta",
@@ -1470,6 +1620,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
+          "url": "https://technode.com/2026/12/04/xiaomi-ai-glasses-pro-reportedly-adds-eye-tracking-and-50mp-camera/",
+          "publisher": "TechNode",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Xiaomi Opens Pre-Orders For Next-Gen AI Glasses Ahead Of December Launch",
+          "url": "https://www.ubergizmo.com/2026/12/xiaomi-next-gen-ai-glasses/",
+          "publisher": "Ubergizmo",
+          "date": "2026-12-04"
+        },
         {
           "title": "Xiaomi reportedly plans December launch for second-generation AI glasses, including a display version",
           "url": "https://technode.com/2026/11/27/xiaomi-reportedly-plans-december-launch-for-second-generation-ai-glasses-including-display-version/",
@@ -1779,6 +1941,12 @@
       },
       "news": [
         {
+          "title": "I tested the Halliday G2 AI smart glasses and they turned me into a walking ‘cheat sheet’ — but everyone could tell",
+          "url": "https://www.tomsguide.com/computing/smart-glasses/i-tested-the-halliday-g2-ai-smart-glasses-and-they-turned-me-into-a-walking-cheat-sheet-but-everyone-could-tell",
+          "publisher": "Tom's Guide",
+          "date": "2026-11-15"
+        },
+        {
           "title": "These camera-free smart glasses want to give you a secret advantage in meetings",
           "url": "https://www.androidauthority.com/halliday-g2-smart-glasses-launch-3689649/",
           "publisher": "Android Authority",
@@ -1977,7 +2145,26 @@
           "date": "2026-01-06"
         }
       },
-      "news": [],
+      "news": [
+        {
+          "title": "RayNeo iO Review: These Smart Glasses Are Listening",
+          "url": "https://gizmodo.com/rayneo-io-smart-glasses-review-2000829940",
+          "publisher": "Gizmodo",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Can RayNeo’s smart glasses become a habit?",
+          "url": "https://technode.com/2026/11/18/can-rayneos-smart-glasses-become-a-habit/",
+          "publisher": "TechNode",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "RayNeo Finishes 2026 Strong: Unveils Black Friday Deals Across Smart Glasses Portfolio, Announces RayNeo iO Navigation Updates, and Debuts Call of Duty: Modern Warfare 4 Limited Edition",
+          "url": "https://www.prnewswire.com/news-releases/rayneo-finishes-2026-strong-unveils-black-friday-deals-across-smart-glasses-portfolio-announces-rayneo-io-navigation-updates-and-debuts-call-of-duty-modern-warfare-4-limited-edition-302943549.html",
+          "publisher": "PR Newswire",
+          "date": "2026-11-18"
+        }
+      ],
       "checks": [
         {
           "title": "Wareable: RayNeo iO on sale from RayNeo’s store and Amazon",
@@ -2141,9 +2328,87 @@
       },
       "news": [
         {
+          "title": "Samsung AI Glasses Sell Out in Hours as Preorders Open",
+          "url": "https://en.sedaily.com/business/2026/11/19/samsung-ai-glasses-sell-out-in-hours-as-preorders-open",
+          "publisher": "Seoul Economic Daily",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Warby Parker introduces first Intelligent Eyewear frame collection",
+          "url": "https://glance.eyesoneyecare.com/stories/2026-11-18/warby-parker-introduces-first-intelligent-eyewear-frame-collection/",
+          "publisher": "Glance by Eyes On Eyecare",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Samsung-Google AI glasses sell out in early preorders ahead of December launch",
+          "url": "https://www.koreaherald.com/article/10938540",
+          "publisher": "The Korea Herald",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Half of Samsung’s Intelligent Eyewear lineup sold out within hours",
+          "url": "https://www.sammobile.com/news/half-of-samsung-intelligent-eyewear-lineup-sold-out-within-hours/",
+          "publisher": "SamMobile",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Samsung and Google Open AI Glasses Preorders: What $395 Gets You",
+          "url": "https://www.techrepublic.com/article/news-samsung-google-ai-glasses-preorders/",
+          "publisher": "TechRepublic",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Samsung finally announces prices and dates for its Ray-Ban-rivalling smart glasses",
+          "url": "https://www.t3.com/tech/vr/samsung-finally-announces-prices-and-dates-for-its-ray-ban-rivalling-smart-glasses",
+          "publisher": "T3",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Google and Samsung’s smart glasses are finally here: The final piece of the Android XR puzzle",
+          "url": "https://chromeunboxed.com/google-and-samsungs-smart-glasses-are-finally-here-the-final-piece-of-the-android-xr-puzzle/",
+          "publisher": "Chrome Unboxed",
+          "date": "2026-11-13"
+        },
+        {
           "title": "Samsung announces December release for Intelligent Eyewear",
           "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
           "publisher": "Samsung Newsroom",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "See our intelligent eyewear lineup and pre-order your pair",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+          "publisher": "Google",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Warby Parker Opens Preorders for First Intelligent Eyewear Collection",
+          "url": "https://www.businesswire.com/news/home/20261112472878/en/Warby-Parker-Opens-Preorders-for-First-Intelligent-Eyewear-Collection",
+          "publisher": "Business Wire",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Google, Samsung Launch Sales of Smart Glasses With Warby Parker, Gentle Monster",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-12/google-samsung-launch-sales-of-smart-glasses-with-warby-parker-gentle-monster",
+          "publisher": "Bloomberg",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Google launches Intelligent Eyewear glasses: $395+, pre-order today, ships Dec. 10",
+          "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+          "publisher": "9to5Google",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "I tried Google’s new Intelligent Eyewear from Warby Parker and Gentle Monster — here’s what impressed me (and what still needs work)",
+          "url": "https://www.tomsguide.com/computing/smart-glasses/i-tried-googles-new-smart-glasses-and-a-5-minute-conversation-changed-my-mind-about-intelligent-eyewear",
+          "publisher": "Tom's Guide",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Samsung’s Intelligent Eyewear glasses are now up for pre-order",
+          "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_now_up_for_preorder-news-75454.php",
+          "publisher": "GSMArena",
           "date": "2026-11-12"
         }
       ],

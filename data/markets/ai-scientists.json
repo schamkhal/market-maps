@@ -925,10 +925,34 @@
       },
       "news": [
         {
+          "title": "Meet the team training AI to run its own experiments",
+          "url": "https://www.lila.ai/people-stories/meet-the-team-training-ai-to-run-its-own-experiments",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Amazon taps Lila's autonomous labs for nine of its hardest problems",
           "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
           "publisher": "Lila Sciences",
           "date": "2026-12-01"
+        },
+        {
+          "title": "A little ignorance can make AI more creative",
+          "url": "https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative",
+          "publisher": "Science",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Seeing molecules from any direction",
+          "url": "https://www.lila.ai/news/seeing-molecules-from-any-direction",
+          "publisher": "Lila Sciences",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "A new synthesis for the field of open-endedness",
+          "url": "https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness",
+          "publisher": "Lila Sciences",
+          "date": "2026-11-10"
         },
         {
           "title": "How an AI-run lab cracked open green hydrogen’s catalyst problem",
@@ -1282,6 +1306,30 @@
       },
       "news": [
         {
+          "title": "A First for Self-Driving Labs: Radical AI Simulates Millions of Atoms with CoreWeave",
+          "url": "https://www.radical-ai.com/news/radical-simulates-millions-of-atoms-with-coreweave",
+          "publisher": "Radical AI",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "AI’s Next Big Business Opportunity Is Faster Real-World Testing",
+          "url": "https://www.inc.com/larry-alton/ai-testing-bottleneck-self-driving-labs-opportunity/91438442",
+          "publisher": "Inc.",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "New materials can cost 10 years and up to $100 million to discover. That ‘decade tax’ is why America’s AI boom hasn’t reached the real economy",
+          "url": "https://fortune.com/2026/11/18/ai-boom-materials-discovery-decade-tax-radical-ai/",
+          "publisher": "Fortune",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Behind Radical AI’s Flywheel Powering Materials Discovery at Sandia Labs",
+          "url": "https://www.hpcwire.com/2026/11/09/behind-radical-ais-flywheel-powering-materials-discovery-at-sandia-labs/",
+          "publisher": "HPCwire",
+          "date": "2026-11-09"
+        },
+        {
           "title": "Wiley Partners With Radical AI To Superpower Materials Scientists",
           "url": "https://www.radical-ai.com/news/wiley-partners-with-radical-ai-to-superpower-materials-scientists",
           "publisher": "Radical AI",
@@ -1624,6 +1672,12 @@
         }
       },
       "news": [
+        {
+          "title": "Former Palantir Healthcare Leader Lewis Woolfson joins Edison as Head of Forward Deployed Engineering",
+          "url": "https://edisonscientific.com/news/edison-scientific-hires-former-palantir-healthcare-leader-lewis-woolfson-as-head-of-forward-deployed-engineering",
+          "publisher": "Edison Scientific",
+          "date": "2026-11-18"
+        },
         {
           "title": "Edison Announces Agreement with Pfizer",
           "url": "https://edisonscientific.com",
@@ -2284,6 +2338,24 @@
       },
       "news": [
         {
+          "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+          "url": "https://sakana.ai/sakana-defense/",
+          "publisher": "Sakana AI",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Introducing the Sakana AI Applied Research Lab",
+          "url": "https://sakana.ai/applied-research-lab/",
+          "publisher": "Sakana AI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Japan’s Sakana AI Eyes 2027 IPO With Record Valuation",
+          "url": "https://en.sedaily.com/world/2026/11/11/japans-sakana-ai-eyes-2027-ipo-with-record-valuation",
+          "publisher": "Seoul Economic Daily",
+          "date": "2026-11-11"
+        },
+        {
           "title": "The Agentic Scientist: Orchestrating Coding Agents for End-to-End Scientific Co-Discovery",
           "url": "https://sakana.ai/agentic-scientist/",
           "publisher": "Sakana AI",
@@ -2532,6 +2604,18 @@
           "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
           "publisher": "Orbital Industries",
           "date": "2026-12-03"
+        },
+        {
+          "title": "CurieOS: A frontier science and engineering harness at up to 58% lower cost than Claude Code",
+          "url": "https://www.orbitalindustries.com/news/blog/curieos-agent-harness-benchmarks",
+          "publisher": "Orbital Industries",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Two-Phase Direct-to-Chip Cooling: From Molecule to System, Built with CurieOS",
+          "url": "https://www.orbitalindustries.com/news/blog/two-phase-direct-to-chip-cooling-from-molecule-to-system",
+          "publisher": "Orbital Industries",
+          "date": "2026-11-25"
         },
         {
           "title": "BASF ECMS Deploys AI Materials Discovery Platform Built by Orbital Industries",
@@ -2870,6 +2954,12 @@
           "url": "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/",
           "publisher": "XtalPi",
           "date": "2026-12-02"
+        },
+        {
+          "title": "Laboratoires Pierre Fabre and XtalPi Announce an AI-Driven Collaboration Focused on Drug Discovery",
+          "url": "https://www.prnewswire.com/news-releases/laboratoires-pierre-fabre-and-xtalpi-announce-an-ai-driven-collaboration-focused-on-drug-discovery-302932390.html",
+          "publisher": "PR Newswire",
+          "date": "2026-11-09"
         }
       ],
       "checks": [
@@ -3522,7 +3612,14 @@
       "metrics": {
         "totalRaisedUsd": null
       },
-      "news": [],
+      "news": [
+        {
+          "title": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy",
+          "url": "https://www.scmp.com/business/companies/article/3376524/customers-become-rivals-hong-kong-listed-insilico-pivots-bigger-ai-drug-deals",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-02"
+        }
+      ],
       "checks": [
         {
           "title": "Insilico release on EurekAlert: LabClaw, an agent system for its LifeStar2 automated lab",

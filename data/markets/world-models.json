@@ -874,9 +874,33 @@
       },
       "news": [
         {
+          "title": "AMD completes acquisition of World Labs to bolster its spatial intelligence",
+          "url": "https://www.techzine.eu/news/applications/145860/amd-completes-acquisition-of-world-labs-to-bolster-its-spatial-intelligence/",
+          "publisher": "Techzine Global",
+          "date": "2026-11-17"
+        },
+        {
           "title": "AMD completes acquisition of World Labs",
           "url": "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/",
           "publisher": "HPCwire",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "AMD Completes Acquisition of World Labs",
+          "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+          "publisher": "AMD",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "AMD Closes World Labs Acquisition and Names Fei-Fei Li Chief Scientist",
+          "url": "https://www.unite.ai/amd-closes-world-labs-acquisition-and-names-fei-fei-li-chief-scientist/",
+          "publisher": "Unite.AI",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "AMD Completes World Labs Acquisition, Names Fei-Fei Li Chief Scientist",
+          "url": "https://theaiinsider.tech/2026/11/16/amd-completes-world-labs-acquisition-names-fei-fei-li-chief-scientist/",
+          "publisher": "The AI Insider",
           "date": "2026-11-16"
         },
         {
@@ -1042,6 +1066,18 @@
       },
       "news": [
         {
+          "title": "Odyssey CEO Details Few-Shot Adaptation Across Robot Bodies",
+          "url": "https://www.unite.ai/odyssey-ceo-details-few-shot-adaptation-across-robot-bodies/",
+          "publisher": "Unite.AI",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Odyssey-3 learned to drive in India from 25 hours of data",
+          "url": "https://tbreak.com/odyssey-3-world-model-robots-driving-india-aws-trainium/",
+          "publisher": "Tbreak",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Meet Odyssey-3: Our Most Powerful Foundation World Model",
           "url": "https://odyssey.systems/meet-odyssey-3",
           "publisher": "Odyssey",
@@ -1172,6 +1208,24 @@
       },
       "news": [
         {
+          "title": "Amazon's $7.5 billion Decart deal leads a busy month for Israeli tech acquisitions",
+          "url": "https://www.calcalistech.com/ctechnews/article/63qjt3e1i",
+          "publisher": "CTech",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Amazon buys Decart to tune Trainium",
+          "url": "https://www.jonpeddie.com/techwatch/amazon-buys-decart-to-tune-trainium/",
+          "publisher": "Jon Peddie",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Amazon acquires Decart AI tech and team",
+          "url": "https://www.siliconrepublic.com/business/amazon-acquires-decart-ai-tech-and-team",
+          "publisher": "Silicon Republic",
+          "date": "2026-11-24"
+        },
+        {
           "title": "Amazon to purchase Decart's AI optimization technology",
           "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
           "publisher": "Amazon",
@@ -1182,6 +1236,30 @@
           "url": "https://news.bgov.com/artificial-intelligence/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decarts-tech",
           "publisher": "Bloomberg",
           "date": "2026-11-23"
+        },
+        {
+          "title": "Amazon snaps up Decart's AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Amazon to acquire AI startup Decart's chip software, hire founders",
+          "url": "https://www.cnbc.com/2026/11/23/amazon-decarts-ai-acquisition.html",
+          "publisher": "CNBC",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Amazon inks reported $7.5 billion deal for Israeli AI startup Decart's technology",
+          "url": "https://www.ynetnews.com/business/article/s1adklfyme",
+          "publisher": "Ynetnews",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Decart Sharpens Its Live Video Model With Lucy 2.6 for Broadcast, Retail and Creator Streams",
+          "url": "https://startupfortune.com/decart-sharpens-its-live-video-model-with-lucy-26-for-broadcast-retail-and-creator-streams/",
+          "publisher": "Startup Fortune",
+          "date": "2026-11-12"
         },
         {
           "title": "Lucy 2.6: Ready for Live Commerce and Engagement",
@@ -1484,9 +1562,33 @@
       },
       "news": [
         {
+          "title": "Runway and Meta Bring Praxis-1 to ExecuTorch",
+          "url": "https://runway.com/news/company-news/runway-meta-praxis-1-executorch",
+          "publisher": "Runway",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Runway releases Praxis-1 open-weight world action model for robotics",
+          "url": "https://roboticsandautomationnews.com/2026/11/22/runway-releases-praxis-1-open-weight-world-action-model-for-robotics/107430/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-11-22"
+        },
+        {
+          "title": "Runway's open-source Praxis-1 turns video AI into a robot controller",
+          "url": "https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/",
+          "publisher": "The Decoder",
+          "date": "2026-11-14"
+        },
+        {
           "title": "Praxis-1 Is Now Available",
           "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
           "publisher": "Runway",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Runway Releases Praxis-1 Robot Model With Open Weights",
+          "url": "https://thedefiant.io/frontier/ai/runway-releases-praxis-1-robot-model-with-open-weights",
+          "publisher": "The Defiant",
           "date": "2026-11-11"
         },
         {
@@ -1869,9 +1971,51 @@
           "date": "2026-11-19"
         },
         {
+          "title": "Google charges developers about 10 cents a second for Genie 4 worlds",
+          "url": "https://ppc.land/google-charges-developers-about-10-cents-a-second-for-genie-4-worlds/",
+          "publisher": "PPC Land",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Google opens Genie 4 world model to developers in Gemini API",
+          "url": "https://www.testingcatalog.com/google-opens-genie-4-world-model-to-developers-in-gemini-api/",
+          "publisher": "TestingCatalog",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Genie 4 is now available on the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
+          "publisher": "Google",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Google rolls out Genie 4 world model to AI Ultra users",
+          "url": "https://www.techinasia.com/news/google-rolls-genie-4-world-model-ai-ultra-users",
+          "publisher": "Tech in Asia",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Google launches Genie 4: What’s new, what changes from Genie 3, and who all can try it",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/google-launches-genie-4-whats-new-what-changes-from-genie-3-and-who-all-can-try-it/articleshow/135983180.cms",
+          "publisher": "The Times of India",
+          "date": "2026-11-19"
+        },
+        {
           "title": "Genie 4 is now available in Project Genie",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
           "publisher": "Google",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Google Deepmind's Project Genie update brings Genie 4, chainable worlds, and a community gallery for remixing",
+          "url": "https://the-decoder.com/google-deepminds-project-genie-update-brings-genie-4-chainable-worlds-and-a-community-gallery-for-remixing/",
+          "publisher": "The Decoder",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Google opens its Genie 4 world model to AI Ultra subscribers",
+          "url": "https://thenextweb.com/news/google-genie-4-project-genie-ai-ultra-world-model",
+          "publisher": "The Next Web",
           "date": "2026-11-18"
         },
         {
@@ -2181,6 +2325,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+          "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+          "publisher": "The Decoder",
+          "date": "2026-11-27"
+        },
         {
           "title": "V-JEPA 2.1 released",
           "url": "https://github.com/facebookresearch/vjepa2",
@@ -2586,6 +2736,30 @@
         }
       },
       "news": [
+        {
+          "title": "Black Forest Labs Releases FLUX 3.1 Image with 4K Editing",
+          "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/",
+          "publisher": "Unite.AI",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Introducing FLUX 3.1 Image",
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Fashion production enters its next generation: Black Forest Labs and Graswald AI announce TEXTUR 1",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413748/0/en/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1.html",
+          "publisher": "GlobeNewswire",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+          "url": "https://bfl.ai/blog/textur1-graswald",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-02"
+        },
         {
           "title": "FLUX 3 Action",
           "url": "https://bfl.ai/blog/flux-3-action",
@@ -3115,6 +3289,24 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "What if robots could share the same brain? From factories to pharmacies, Robbyant is exploring the possibilities",
+          "url": "https://technode.com/2026/12/03/what-if-different-robots-could-share-the-same-brain-from-factories-to-pharmacies-robbyant-is-trying-to-make-it-happen/",
+          "publisher": "TechNode",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Robbyant open-sources AI models to improve robotic navigation and spatial memory",
+          "url": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "Robbyant Releases Open-Source AI Model to Improve Robots’ Sense of Touch",
+          "url": "https://theaiinsider.tech/2026/11/10/robbyant-releases-open-source-ai-model-to-improve-robots-sense-of-touch/",
+          "publisher": "AI Insider",
+          "date": "2026-11-10"
+        },
         {
           "title": "LingBot-World 2.0 (Infinity) released: code, weights and technical report",
           "url": "https://github.com/Robbyant/lingbot-world-v2",

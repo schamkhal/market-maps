@@ -788,6 +788,36 @@
       },
       "news": [
         {
+          "title": "Welcoming AI agents into banking",
+          "url": "https://www.natural.com/blog/welcoming-ai-agents-into-banking",
+          "publisher": "Natural",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Introducing Natural Voice",
+          "url": "https://www.natural.com/blog/voice",
+          "publisher": "Natural",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Natural Launches Accept to allow AI Agents to Take Card Payments",
+          "url": "https://www.prnewswire.com/news-releases/natural-launches-accept-to-allow-ai-agents-to-take-card-payments-302945809.html",
+          "publisher": "PR Newswire",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Introducing Natural Accept",
+          "url": "https://www.natural.com/blog/accept",
+          "publisher": "Natural",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Rigor over rigidity: how we built card acceptance for agents",
+          "url": "https://www.natural.com/blog/rigor-over-rigidity",
+          "publisher": "Natural",
+          "date": "2026-11-19"
+        },
+        {
           "title": "Natural raised $30M to build a Stripe for AI agents, before Stripe gets there",
           "url": "https://thenextweb.com/news/natural-series-a-agentic-payments-ai-agents",
           "publisher": "The Next Web",
@@ -885,6 +915,12 @@
         }
       },
       "news": [
+        {
+          "title": "Noah and Catena Launch Agentic Finance Platform for Autonomous Corporate Treasury",
+          "url": "https://ffnews.com/news/step-change-in-financial-services-through-agentic-finance-platform-launch-e4f980cd",
+          "publisher": "FF News",
+          "date": "2026-12-03"
+        },
         {
           "title": "Introducing Catena Assure",
           "url": "https://catena.com/blog/introducing-catena-assure",
@@ -1353,6 +1389,30 @@
       },
       "news": [
         {
+          "title": "Introducing quorum signers: built-in multisig for Crossmint Wallets",
+          "url": "https://www.crossmint.com/announcement/introducing-quorum-signers",
+          "publisher": "Crossmint",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Crossmint Launches Menta, The First Plugin That Lets Any AI Assistant Shop Anywhere Worldwide",
+          "url": "https://www.prnewswire.com/news-releases/crossmint-launches-menta-the-first-plugin-that-lets-any-ai-assistant-shop-anywhere-worldwide-302942957.html",
+          "publisher": "PR Newswire",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Introducing Menta",
+          "url": "https://www.crossmint.com/announcement/introducing-menta",
+          "publisher": "Crossmint",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Confidential Onramping on Solana: Fiat Straight to a Private Balance",
+          "url": "https://www.crossmint.com/announcement/confidential-onramping-solana",
+          "publisher": "Crossmint",
+          "date": "2026-11-17"
+        },
+        {
           "title": "Exclusive: Crossmint nets $24 million to build crypto developer platform",
           "url": "https://fortune.com/crypto/2025/03/18/crossmint-24-million-ribbit-capital-franklin-templeton-developer-platform-fundraise/",
           "publisher": "Fortune",
@@ -1782,6 +1842,12 @@
       },
       "news": [
         {
+          "title": "Half of holiday shoppers now ask AI. Is your store ready?",
+          "url": "https://www.firmly.ai/blog/holiday-ai-ready",
+          "publisher": "firmly",
+          "date": "2026-12-02"
+        },
+        {
           "title": "firmly Raises $15 Million Series A and Launches Ask Agent to Help Merchants More Easily Adopt Agentic Commerce",
           "url": "https://www.manilatimes.net/2026/11/05/tmt-newswire/globenewswire/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce/2463079",
           "publisher": "GlobeNewswire",
@@ -1946,6 +2012,18 @@
         }
       },
       "news": [
+        {
+          "title": "Spending limits: what your agent buys, not only how much",
+          "url": "https://nevermined.ai/blog/agent-spending-limits",
+          "publisher": "Nevermined",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Zinc in the catalog: retail data for agents",
+          "url": "https://nevermined.ai/blog/zinc-in-the-catalog",
+          "publisher": "Nevermined",
+          "date": "2026-11-11"
+        },
         {
           "title": "Nevermined Raises $4 Million to Help AI Agents Pay and Get Paid",
           "url": "https://pymnts.com/news/investment-tracker/2025/nevermined-raises-4-million-to-help-ai-agents-pay-and-get-paid",
@@ -2133,10 +2211,28 @@
       },
       "news": [
         {
+          "title": "Visa Adds PayPal and Stripe to Agentic Ready Program",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/visa-adds-paypal-and-stripe-to-agentic-ready-program/",
+          "publisher": "PYMNTS",
+          "date": "2026-11-18"
+        },
+        {
           "title": "Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally",
           "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
           "publisher": "Visa",
           "date": "2026-11-17"
+        },
+        {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+          "publisher": "OpenAI",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Visa Benchmark Exposes Reliability Gap in AI Shopping",
+          "url": "https://paymentsindustryintelligence.com/visa-benchmark-exposes-reliability-gap-in-ai-shopping/",
+          "publisher": "Payments Industry Intelligence",
+          "date": "2026-11-08"
         },
         {
           "title": "Visa Announces Enhanced Capabilities That Can Bring Trust and Control to the Future of Business Payments",
@@ -2250,10 +2346,46 @@
       },
       "news": [
         {
+          "title": "36 Hours to Build Trust in Machine-Driven Commerce",
+          "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2026/36-hours-to-build-trust-in-machine-driven-commerce.html",
+          "publisher": "Mastercard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentic tokenization explained",
+          "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay/insights/agentic-tokenization-explained.html",
+          "publisher": "Mastercard",
+          "date": "2026-11-20"
+        },
+        {
           "title": "Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific",
           "url": "https://kyodonewsprwire.jp/release/202611190548",
           "publisher": "Mastercard and Ant International (PR Newswire)",
           "date": "2026-11-19"
+        },
+        {
+          "title": "Mastercard tests AI-agent payments with Antom in Singapore",
+          "url": "https://www.techinasia.com/news/mastercard-tests-ai-agent-payments-with-antom-in-singapore",
+          "publisher": "Tech in Asia",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Temu and Mastercard Expand Partnership to Explore Agentic Commerce",
+          "url": "https://fintechnews.sg/141725/payments/temu-mastercard-partnership/",
+          "publisher": "Fintech Singapore",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Mastercard announces end-to-end flight booking completed by AI agents",
+          "url": "https://www.travolution.com/en/air/mastercard-announces-end-to-end-flight-booking-completed-by-ai-agents",
+          "publisher": "Travolution",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+          "publisher": "OpenAI",
+          "date": "2026-11-13"
         },
         {
           "title": "Watch Mastercard Agent Pay for Machines in action",
@@ -2342,6 +2474,30 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Black Friday AI agent spending on Stripe's Link beat the old record by 36%",
+          "url": "https://ppc.land/black-friday-ai-agent-spending-on-stripes-link-beat-the-old-record-by-36/",
+          "publisher": "PPC Land",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "publisher": "The Decoder",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Give your agents controlled access to analyze your data and move funds",
+          "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "publisher": "Stripe",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Visa Adds PayPal and Stripe to Agentic Ready Program",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/visa-adds-paypal-and-stripe-to-agentic-ready-program/",
+          "publisher": "PYMNTS",
+          "date": "2026-11-18"
+        },
         {
           "title": "Everything we announced at Sessions 2026",
           "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026",
@@ -2432,6 +2588,12 @@
       },
       "news": [
         {
+          "title": "Visa Adds PayPal and Stripe to Agentic Ready Program",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/visa-adds-paypal-and-stripe-to-agentic-ready-program/",
+          "publisher": "PYMNTS",
+          "date": "2026-11-18"
+        },
+        {
           "title": "Hey Savi and PayPal Launch UK’s First Agentic Commerce Platform with In-App Checkout",
           "url": "https://newsroom.paypal-corp.com/2026-06-02-Hey-Savi-and-PayPal-Launch-UKs-First-Agentic-Commerce-Platform-with-In-App-Checkout-Debenhams-Group-Joins-as-First-Retail-Adopter",
           "publisher": "PayPal",
@@ -2520,6 +2682,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+          "publisher": "AWS",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "The Brave Search API now accepts agentic payments via the x402 protocol",
+          "url": "https://brave.com/blog/search-api-agentic-payments/",
+          "publisher": "Brave",
+          "date": "2026-11-12"
+        },
         {
           "title": "AI agents can now buy domains on Atom using x402 payments via Coinbase",
           "url": "https://cryptobriefing.com/atom-ai-agents-buy-domains-x402-coinbase/",
@@ -2612,6 +2786,18 @@
       },
       "news": [
         {
+          "title": "Google Expands AI Mode Checkout From US To Include Australia & India",
+          "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+          "publisher": "Search Engine Roundtable",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google puts Target and Albertsons grocery carts inside Search and Gemini",
+          "url": "https://ppc.land/google-puts-target-and-albertsons-grocery-carts-inside-search-and-gemini/",
+          "publisher": "PPC Land",
+          "date": "2026-11-21"
+        },
+        {
           "title": "A new way to shop: Introducing a more intuitive, agentic shopping experience for consumers and retailers in Canada",
           "url": "https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada",
           "publisher": "Google",
@@ -2695,6 +2881,30 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Shopify’s BFCM 2026: Agentic Commerce Crosses the Revenue Threshold",
+          "url": "https://futurumgroup.com/insights/shopifys-bfcm-2026-agentic-commerce-crosses-the-revenue-threshold/",
+          "publisher": "The Futurum Group",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Entrepreneurship in action: Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday",
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "publisher": "Shopify",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Shopify says Black Friday AI agent sales rose 3.3x but gives no dollar figure",
+          "url": "https://startupfortune.com/shopify-says-black-friday-ai-agent-sales-rose-33x-but-gives-no-dollar-figure/",
+          "publisher": "Startup Fortune",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "More places to shop, one place to sell",
+          "url": "https://www.shopify.com/news/a-stronger-network",
+          "publisher": "Shopify",
+          "date": "2026-11-13"
+        },
         {
           "title": "Shopify opens checkout to browser-based AI agents",
           "url": "https://techcrunch.com/2026/09/28/shopify-opens-checkout-to-browser-based-ai-agents/",
@@ -2899,6 +3109,18 @@
       },
       "news": [
         {
+          "title": "Adyen Merchants Can Now Offer Klarna in AI Agent Checkout",
+          "url": "https://investors.klarna.com/News--Events/news/news-details/2026/Adyen-Merchants-Can-Now-Offer-Klarna-in-AI-Agent-Checkout/default.aspx",
+          "publisher": "Klarna (Business Wire)",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Adyen merchants can offer Klarna in AI agent checkout",
+          "url": "https://www.finextra.com/pressarticle/111751/adyen-merchants-can-offer-klarna-in-ai-agent-checkout",
+          "publisher": "Finextra",
+          "date": "2026-11-20"
+        },
+        {
           "title": "Adyen Announces Adyen Agentic As the Universal Translator for the Next Era of Commerce",
           "url": "https://www.adyen.com/press-and-media/adyen-agentic",
           "publisher": "Adyen",
@@ -2973,6 +3195,18 @@
         }
       },
       "news": [
+        {
+          "title": "Razorpay bets on customised AI agents to expand beyond its payments business",
+          "url": "https://www.moneycontrol.com/technology/razorpay-bets-on-customised-ai-agents-to-expand-beyond-its-payments-business-article-14082326.html",
+          "publisher": "Moneycontrol",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Razorpay Goes Live on Meta Business Agent, Enabling Payments Inside WhatsApp Business App",
+          "url": "https://razorpay.com/newsroom/razorpay-goes-live-on-meta-business-agent-enabling-payments-inside-whatsapp-business-app/",
+          "publisher": "Razorpay",
+          "date": "2026-11-17"
+        },
         {
           "title": "Razorpay & NPCI Launch Agentic Payments on Claude, Powering Zomato, Swiggy & Zepto",
           "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/",
@@ -3049,6 +3283,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "MoonPay Secures ISO 42001 Certification for Artificial Intelligence Governance",
+          "url": "https://ffnews.com/news/moonpay-secures-iso-42001-certification-for-artificial-intelligence-governance",
+          "publisher": "FF News",
+          "date": "2026-12-03"
+        },
         {
           "title": "MoonPay Agents: wallets and payments for AI agents",
           "url": "https://www.moonpay.com/newsroom/moonpay-agents",
@@ -3134,6 +3374,18 @@
       },
       "news": [
         {
+          "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+          "publisher": "AWS",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "AWS Marketplace helps humans and agents buy, deploy, and transact",
+          "url": "https://aws.amazon.com/blogs/awsmarketplace/aws-marketplace-helps-humans-and-agents-buy-deploy-and-transact/",
+          "publisher": "AWS",
+          "date": "2026-11-19"
+        },
+        {
           "title": "Amazon Bedrock AgentCore Payments is now generally available, enabling agents to transact safely and autonomously at scale",
           "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/",
           "publisher": "AWS",
@@ -3212,6 +3464,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "ChatGPT Wallet Rolling Out to More American Express Card Members",
+          "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/",
+          "publisher": "American Express",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Introducing ChatGPT Wallet",
+          "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+          "publisher": "OpenAI",
+          "date": "2026-11-13"
+        },
         {
           "title": "American Express Publishes Intent Intelligence Framework for Trusted Agentic Commerce",
           "url": "https://www.nasdaq.com/press-release/american-express-publishes-intent-intelligence-framework-trusted-agentic-commerce",
@@ -3297,6 +3561,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Cloudflare CEO Likens AI Agent Optimization To A New Version Of SEO",
+          "url": "https://www.searchenginejournal.com/cloudflare-ai-agent-optimization-new-seo/596248/",
+          "publisher": "Search Engine Journal",
+          "date": "2026-11-08"
+        },
         {
           "title": "Pay Per Use",
           "url": "https://blog.cloudflare.com/pay-per-use/",
@@ -3396,10 +3666,34 @@
       },
       "news": [
         {
+          "title": "Building interoperable standards as shields: Ant International’s global head of compliance on real-time trust in the age of agentic AI",
+          "url": "https://www.ant-intl.com/en/news/detail/building-interoperable-standards-as-shields-ant-internationals-global-head-of-compliance-on-real-time-trust-in-the-age-of-agentic-ai/",
+          "publisher": "Ant International",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific",
           "url": "https://kyodonewsprwire.jp/release/202611190548",
           "publisher": "Mastercard and Ant International (PR Newswire)",
           "date": "2026-11-19"
+        },
+        {
+          "title": "Mastercard tests AI-agent payments with Antom in Singapore",
+          "url": "https://www.techinasia.com/news/mastercard-tests-ai-agent-payments-with-antom-in-singapore",
+          "publisher": "Tech in Asia",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Nets and Ant International deepen partnership to empower Singapore businesses for a future in agentic commerce with Agentic Mobile Protocol",
+          "url": "https://www.ant-intl.com/en/news/detail/nets-and-ant-international-deepen-partnership-to-empower-singapore-businesses-for-a-future-in-agentic-commerce-with-agentic-mobile-protocol/",
+          "publisher": "Ant International",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "AI agents could change the future of payments",
+          "url": "https://www.ant-intl.com/en/news/detail/ai-agents-could-change-the-future-of-payments/",
+          "publisher": "Ant International",
+          "date": "2026-11-13"
         },
         {
           "title": "Ant International launches full-stack AI-native solutions for payment, account, FX, treasury and growth operations for global businesses",
@@ -3798,6 +4092,18 @@
         }
       },
       "news": [
+        {
+          "title": "Peak XV joins $8-M funding round of US-based fintech startup Agentcard",
+          "url": "https://news.ventureintelligence.com/private-equity/peak-xv-joins-$8-m-funding-round-of-us-based-fintech-startup-agentcard",
+          "publisher": "Venture Intelligence News",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Agentcard secures $8m to let AI agents shop online",
+          "url": "https://fintech.global/2026/11/13/agentcard-secures-8m-to-let-ai-agents-shop-online/",
+          "publisher": "FinTech Global",
+          "date": "2026-11-13"
+        },
         {
           "title": "We raised $8M to let agents buy anything online",
           "url": "https://agentcard.com/blog/agentcard-raises-8m",

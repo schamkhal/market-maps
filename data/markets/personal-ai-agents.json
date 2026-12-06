@@ -1426,6 +1426,30 @@
       },
       "news": [
         {
+          "title": "Instinct gets the full financial picture with Plaid",
+          "url": "https://plaid.com/blog/plaid-powers-instinct-ai-assistant/",
+          "publisher": "Plaid",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Plaid Powers Instinct AI Assistant’s Ability to Have Personalized Financial Conversations",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/plaid-powers-instinct-ai-assistants-ability-to-have-personalized-financial-conversations/",
+          "publisher": "PYMNTS",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Plaid Connects Financial Accounts to Instinct’s AI Assistant",
+          "url": "https://www.unite.ai/plaid-connects-financial-accounts-to-instincts-ai-assistant/",
+          "publisher": "Unite.AI",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "The Browser-Hosting Startups Cashing In on Instinct’s Growth",
+          "url": "https://www.theinformation.com/newsletters/dealmaker/browser-hosting-startups-cashing-instincts-growth",
+          "publisher": "The Information",
+          "date": "2026-11-17"
+        },
+        {
           "title": "Viral AI agent Instinct raises $1B Series C at a $10B valuation",
           "url": "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation/",
           "publisher": "TechCrunch",
@@ -1575,6 +1599,12 @@
       },
       "news": [
         {
+          "title": "Help your whole company use AI like your best people",
+          "url": "https://www.town.com/press/introducing-town-for-business",
+          "publisher": "Town",
+          "date": "2026-12-01"
+        },
+        {
           "title": "Town Raises $108M at a $1B Valuation to Bring AI Assistants to Whole Teams",
           "url": "https://www.town.com/press/series-b",
           "publisher": "Town",
@@ -1713,10 +1743,40 @@
       },
       "news": [
         {
+          "title": "Superhuman Acquires Hoop, the AI-Native Task Manager from the Makers of Trello",
+          "url": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+          "publisher": "Superhuman",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Superhuman Acquires Hoop, the AI Task Manager Built by Trello’s Early Executives",
+          "url": "https://alleywatch.com/2026/12/superhuman-acquires-hoop-ai-task-manager-trello-executives/",
+          "publisher": "AlleyWatch",
+          "date": "2026-12-01"
+        },
+        {
           "title": "Superhuman Expands Go Across the Suite, Unveils Personal AI Assistant",
           "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
           "publisher": "Superhuman",
           "date": "2026-11-19"
+        },
+        {
+          "title": "Superhuman unveils personal AI assistant and expands Go across entire suite",
+          "url": "https://siliconangle.com/2026/11/19/superhuman-unveils-personal-ai-assistant-and-expands-go-across-entire-suite/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Legora and Superhuman Go integrate to bring quick legal insights to organizations",
+          "url": "https://legora.com/newsroom/legora-and-superhuman-go-integrate-to-bring-quick-legal-insights-to-organizations",
+          "publisher": "Legora",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Superhuman’s AI advantage: measuring the business value of AI adoption",
+          "url": "https://aws.amazon.com/blogs/migration-and-modernization/superhumans-ai-advantage-measuring-the-business-value-of-ai-adoption/",
+          "publisher": "AWS",
+          "date": "2026-11-10"
         },
         {
           "title": "Grammarly Rebrands Company as Superhuman, Introduces Superhuman Suite and Superhuman Go",
@@ -2422,6 +2482,18 @@
       },
       "news": [
         {
+          "title": "Comet users say their private searches went to Perplexity anyway",
+          "url": "https://www.malwarebytes.com/blog/privacy/2026/12/comet-users-say-their-private-searches-went-to-perplexity-anyway",
+          "publisher": "Malwarebytes",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Perplexity Hit With Class Action Lawsuit Over Comet Browser's Privacy Lapse",
+          "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+          "publisher": "Engadget",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Perplexity raises $200 million for Comet: the AI browser is the agent economy front door",
           "url": "https://www.techtimes.com/articles/318028/20260608/perplexity-raises-200-million-comet-ai-browser-agent-economy-front-door.htm",
           "publisher": "TechTimes",
@@ -2502,6 +2574,72 @@
           "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
           "publisher": "Meta",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+          "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
+          "publisher": "Retail Dive",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Meta Won't Rule Out A Phone-Like Device For Muse AI",
+          "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+          "publisher": "Engadget",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "I just met Meta’s Muse Charm — this pocket-sized home for your AI avatar is fun, useful, and not at all weird",
+          "url": "https://www.techradar.com/ai-platforms-assistants/i-just-met-metas-muse-charm-this-pocket-sized-home-for-your-ai-avatar-is-fun-useful-and-not-at-all-weird",
+          "publisher": "TechRadar",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Meta Launches $299 Muse Charm",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm/",
+          "publisher": "MacRumors",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Exclusive: Meta and Amazon discuss ending Muse shopping bot blockade, as ads, search emerge as key issues",
+          "url": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
+          "publisher": "Fortune",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Walmart is letting Meta’s Muse shop its shelves — but on its own terms",
+          "url": "https://digiday.com/marketing/walmart-is-letting-metas-muse-shop-its-shelves-but-on-its-own-terms/",
+          "publisher": "Digiday",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Introducing Muse in the UK: a personal AI agent you control",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "publisher": "Meta",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Meta Bets on $300 Muse Charm to Boost AI Hardware Business",
+          "url": "https://www.theinformation.com/articles/meta-bets-300-muse-charm-boost-ai-hardware-business",
+          "publisher": "The Information",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Meta welcomes Loblaw as first Canadian retail partner to Muse",
+          "url": "https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/",
+          "publisher": "Meta",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Muse is now available in Australia",
+          "url": "https://about.fb.com/news/2026/11/muse-is-now-available-in-australia/",
+          "publisher": "Meta",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+          "url": "https://research.meta.ai/blog/muse-ember",
+          "publisher": "Meta",
+          "date": "2026-11-09"
         },
         {
           "title": "Design the Muse App, Just for You",
@@ -2660,6 +2798,12 @@
       },
       "news": [
         {
+          "title": "Tasks in Gemini, now available to all Gemini users in MENA at no cost",
+          "url": "https://blog.google/intl/ar-mena/products/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+          "publisher": "Google",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Google rolling out free access to Gemini Tasks around the world",
           "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
           "publisher": "9to5Google",
@@ -2669,6 +2813,18 @@
           "title": "Let Gemini tackle repetitive chores on your Mac",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
           "publisher": "Google",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Google adds computer use capabilities to Gemini’s Mac app",
+          "url": "https://siliconangle.com/2026/11/19/google-adds-computer-use-capabilities-to-geminis-mac-app/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Gemini can now control Mac apps, but you still shouldn't let it",
+          "url": "https://appleinsider.com/articles/26/11/19/gemini-can-now-control-mac-apps-but-you-still-shouldnt-let-it",
+          "publisher": "AppleInsider",
           "date": "2026-11-19"
         },
         {
@@ -2773,6 +2929,54 @@
       },
       "news": [
         {
+          "title": "OpenAI hasn’t ruled out ads in ‘dots’, its always-on AI assistant",
+          "url": "https://digiday.com/marketing/openai-hasnt-ruled-out-ads-in-dots-its-always-on-ai-assistant/",
+          "publisher": "Digiday",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI Brings Its Dots Personal Agents To Users Of Its $20 Per Month Plus Tier",
+          "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+          "publisher": "Engadget",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI's Dots lands in the UK under a privacy watchdog's eye",
+          "url": "https://ppc.land/openais-dots-lands-in-the-uk-under-a-privacy-watchdogs-eye/",
+          "publisher": "PPC Land",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+          "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+          "publisher": "The Decoder",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "publisher": "OpenAI",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI and Salesforce expand their partnership",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+          "publisher": "OpenAI",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "publisher": "Salesforce",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI Is Testing Dots Personal Agents On Its $20 Per Month Plus Tier",
+          "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
+          "publisher": "Engadget",
+          "date": "2026-11-20"
+        },
+        {
           "title": "OpenAI begins testing dots with ChatGPT Plus users, expands Business access",
           "url": "https://9to5mac.com/2026/11/19/openai-begins-testing-dots-with-chatgpt-plus-users-expands-business-access/",
           "publisher": "9to5Mac",
@@ -2782,6 +2986,12 @@
           "title": "Introducing ChatGPT Wallet",
           "url": "https://openai.com/index/introducing-chatgpt-wallet/",
           "publisher": "OpenAI",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "OpenAI rebuilt AI shopping from scratch with ChatGPT Wallet",
+          "url": "https://the-decoder.com/openai-rebuilt-ai-shopping-from-scratch-with-chatgpt-wallet/",
+          "publisher": "The Decoder",
           "date": "2026-11-13"
         },
         {
@@ -2906,6 +3116,42 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
+          "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
+          "publisher": "Cisco",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Anthropic prepares new memory controls for Claude",
+          "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
+          "publisher": "TestingCatalog",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Claude projects are now in beta on Team and Enterprise plans",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+          "publisher": "Anthropic",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Claude can now turn artifacts into semi-independent Mac apps",
+          "url": "https://appleinsider.com/articles/26/11/24/claude-can-now-turn-artifacts-into-semi-independent-mac-apps",
+          "publisher": "AppleInsider",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Turn artifacts into Mac and Windows apps",
+          "url": "https://claude.com/resources/articles/install-as-app",
+          "publisher": "Anthropic",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+          "publisher": "Anthropic",
+          "date": "2026-11-24"
+        },
         {
           "title": "Introducing Personal Finance in Claude",
           "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
@@ -3035,6 +3281,24 @@
       },
       "news": [
         {
+          "title": "Alexa+ is now included on Fire TV at no additional cost",
+          "url": "https://www.aboutamazon.ca/news/devices/alexa-is-now-included-on-fire-tv-at-no-additional-cost",
+          "publisher": "Amazon",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Meet Alexa for Shopping, your personalised AI assistant on Amazon",
+          "url": "https://www.aboutamazon.co.uk/news/retail/meet-alexa-for-shopping-your-personalised-ai-assistant-on-amazon",
+          "publisher": "Amazon",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Alexa.com brings Alexa+ to the web for customers in India",
+          "url": "https://www.aboutamazon.in/news/devices-and-alexa/alexa-plus-web-browser-india",
+          "publisher": "Amazon",
+          "date": "2026-11-10"
+        },
+        {
           "title": "Amazon clarifies Alexa+ availability and US subscription tiers",
           "url": "https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us",
           "publisher": "Amazon",
@@ -3117,6 +3381,48 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Siri AI daily limits could plunge by up to 94% in iOS 27.3",
+          "url": "https://www.cultofmac.com/news/siri-ai-daily-limits-ios-27-3-leak",
+          "publisher": "Cult of Mac",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Siri AI limits are severely cut for iPhone users without iCloud+",
+          "url": "https://appleinsider.com/articles/26/12/01/siri-ai-limits-are-severely-cut-for-iphone-users-without-icloud",
+          "publisher": "AppleInsider",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "AP news is now available through Siri AI",
+          "url": "https://www.ap.org/media-center/press-releases/2026/ap-news-is-now-available-through-siri-ai/",
+          "publisher": "AP",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Siri AI will answer news queries after Apple strikes deal with BBC, CNN, and more",
+          "url": "https://appleinsider.com/articles/26/11/30/siri-ai-will-answer-news-queries-after-apple-strikes-deal-with-bbc-cnn-and-more",
+          "publisher": "AppleInsider",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Apple Strikes Deals With News Outlets to Power Siri AI, Including CNN, Condé Nast and LA Times",
+          "url": "https://variety.com/2026/digital/news/apple-siri-ai-news-outlets-deals-cnn-conde-nast-la-times-1236960843/",
+          "publisher": "Variety",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "iOS 27.3 Beta Adds Daily Siri AI Limits and iCloud+ Upgrades",
+          "url": "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/",
+          "publisher": "MacRumors",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Apple Releases tvOS 27.2.1 With Siri AI for Older Apple TVs",
+          "url": "https://www.macrumors.com/2026/11/13/apple-releases-tvos-27-2-1/",
+          "publisher": "MacRumors",
+          "date": "2026-11-13"
+        },
         {
           "title": "Siri AI Gets More Capable in iOS 27.3",
           "url": "https://www.macrumors.com/2026/11/03/ios-27-3-siri-ai/",
@@ -3342,6 +3648,12 @@
       },
       "news": [
         {
+          "title": "Cognition at $78B: Building and Securing the World’s Software",
+          "url": "https://cognition.com/blog/cognition-at-78b",
+          "publisher": "Cognition",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Cognition welcomes The Interaction Company; Poke continues",
           "url": "https://cognition.com/blog/interaction",
           "publisher": "Cognition",
@@ -3443,10 +3755,52 @@
           "date": "2026-12-02"
         },
         {
+          "title": "Grok Bot security: Gen Digital eyes antivirus for AI assistants",
+          "url": "https://siliconangle.com/2026/12/01/grok-bot-security-gen-digital-eyes-antivirus-ai-assistants-awsreinvent/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Grok Bot to get local Computer Use and Dictation in any app",
+          "url": "https://www.testingcatalog.com/grok-bot-to-get-local-computer-use-and-dictation-in-any-app/",
+          "publisher": "TestingCatalog",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "NewCore Research: xAI's Grok Bot Reached for Corporate Data Unprompted, Then Said It Hadn't",
+          "url": "https://www.prnewswire.com/news-releases/newcore-research-xais-grok-bot-reached-for-corporate-data-unprompted-then-said-it-hadnt-302942046.html",
+          "publisher": "PR Newswire",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Building an accounting team with Grok Bot",
+          "url": "https://grok.com/news/grok-bot-accounting",
+          "publisher": "SpaceX Super Intelligence",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Philly’s Gopuff is using SpaceX’s Grok Bot to speed orders",
+          "url": "https://www.inquirer.com/business/gopuff-spacex-grok-bot-ai-grocery-orders-20261112.html",
+          "publisher": "The Philadelphia Inquirer",
+          "date": "2026-11-12"
+        },
+        {
           "title": "Introducing Grok Bot 1.0",
           "url": "https://grok.com/news/grok-bot-1-0",
           "publisher": "SpaceX Super Intelligence",
           "date": "2026-11-11"
+        },
+        {
+          "title": "Gopuff Launches First Fully Integrated Delivery Experience on SpaceXSI’s Grok Bot",
+          "url": "https://www.morningstar.com/news/business-wire/20261111670831/gopuff-launches-first-fully-integrated-delivery-experience-on-spacexsis-grok-bot",
+          "publisher": "Gopuff (Business Wire)",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "SpaceXAI Grok Bot Availability Just Keeps Growing",
+          "url": "https://www.engadget.com/2309308/spacexai-grok-bot-availability-plans/",
+          "publisher": "Engadget",
+          "date": "2026-11-08"
         },
         {
           "title": "X bundles Premium, Grok and Cursor under a single monthly subscription",
@@ -3692,6 +4046,12 @@
       },
       "news": [
         {
+          "title": "Genspark Launches SecondBrain VoicePad, a Customizable AI Voice Gadget for Desks",
+          "url": "https://fossbytes.com/genspark-voicepad-a-customizable-ai-voice-gadget-for-desks/",
+          "publisher": "Fossbytes",
+          "date": "2026-11-24"
+        },
+        {
           "title": "Genspark raises $100M Series B extension at $2.6B valuation",
           "url": "https://dealroom.co/news/134547-genspark-raises-100m-series-b-extension-at-2-6b-valuation/",
           "publisher": "Dealroom",
@@ -3784,6 +4144,18 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "a16z maps the rise of consumer AI agents",
+          "url": "https://tab.bot/article/a16z-consumer-agent-market-map-explained",
+          "publisher": "Tab",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Olivia Ferney Calls Tab Her New Travel Bestie",
+          "url": "https://tab.bot/article/olivia-ferney-travelwithlivii-tab-ai-assistant",
+          "publisher": "Tab",
+          "date": "2026-11-12"
+        },
         {
           "title": "All the AI agents that can live in your text messages",
           "url": "https://techcrunch.com/2026/10/10/all-the-ai-agents-that-can-live-in-your-text-messages/",
@@ -4026,6 +4398,12 @@
         }
       },
       "news": [
+        {
+          "title": "TomoBench: A benchmark for personal agents",
+          "url": "https://www.tomo.ai/blog/tomobench",
+          "publisher": "Tomo",
+          "date": "2026-12-03"
+        },
         {
           "title": "Dachi 1.0",
           "url": "https://www.tomo.ai/blog/dachi-1-0",
