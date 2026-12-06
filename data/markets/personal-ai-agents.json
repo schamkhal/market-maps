@@ -198,7 +198,7 @@
         "label": "Autonomy",
         "low": "Acts when asked",
         "high": "Acts within your guardrails",
-        "rubric": "0 = takes an action only when asked, one request at a time; 25 = carries out multi-step tasks you start, but stops for approval before anything goes out; 50 = runs a delegated errand end to end on its own; 75 = also works in the background, with routines, watchers or long tasks that follow up and reach out first; 100 = runs around the clock on standing goals, acting for you with minimal oversight"
+        "rubric": "0 = takes an action only when asked, one request at a time; 20 = carries out multi-step tasks you start, but stops for approval before anything goes out; 40 = runs a delegated errand end to end on its own; 60 = also runs tasks in the background that you set up, such as scheduled or recurring tasks, routines or watches that report back; 80 = also works toward longer goals in the background on its own initiative, following up and reaching out first with what needs your attention; 100 = runs around the clock on standing goals, acting for you with minimal oversight"
       },
       "y": {
         "key": "distribution",
@@ -230,7 +230,7 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1037,6 +1037,187 @@
             "why": "Agent now works in WhatsApp as well as iMessage: several messaging apps you already use, the same evidence that gives Poke, Martin and Wajo 80."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Autonomy now has six steps, 0, 20, 40, 60, 80 and 100, instead of five, so that background work you set up (60) is told apart from work an agent takes on by its own initiative (80). The lower steps keep their meaning at new numbers. Every company was rescored on its evidence against the new anchors; none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "hark",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Errands end to end are the new 40 anchor."
+          },
+          {
+            "id": "instinct",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Following up and reaching out first on its own is the new 80 anchor."
+          },
+          {
+            "id": "town",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 60,
+            "why": "Recurring routines you set up are the new 60 anchor."
+          },
+          {
+            "id": "superhuman-go",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "The new 20 anchor, lifted as before for offering help unprompted."
+          },
+          {
+            "id": "duckbill",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 35,
+            "why": "Errands done end to end are the new 40 anchor; human staff doing much of the work hold it below."
+          },
+          {
+            "id": "littlebird",
+            "axis": "autonomy",
+            "from": 35,
+            "to": 30,
+            "why": "The new 20 anchor, lifted by scheduled Routines; no errands end to end (40)."
+          },
+          {
+            "id": "ohai",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "The new 20 anchor, lifted because its reminders go out on their own."
+          },
+          {
+            "id": "pally",
+            "axis": "autonomy",
+            "from": 35,
+            "to": 30,
+            "why": "The new 20 anchor, lifted by automations that run on their own, as for Littlebird."
+          },
+          {
+            "id": "martin",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 70,
+            "why": "Scheduled work (60), lifted by reaching out first, as for Poke."
+          },
+          {
+            "id": "comet",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 20,
+            "why": "Multi-step errands that ask before anything goes out are the new 20 anchor."
+          },
+          {
+            "id": "muse",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Longer goals in the background are the new 80 anchor, lifted as before because it pays and negotiates."
+          },
+          {
+            "id": "spark",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Background work toward longer goals is the new 80 anchor, lifted as before by 15 tasks running around the clock."
+          },
+          {
+            "id": "chatgpt",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Goals pursued in the background are the new 80 anchor, lifted as before by running continuously."
+          },
+          {
+            "id": "cowork",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 80,
+            "why": "Following up and reaching out first on its own initiative is the new 80 anchor."
+          },
+          {
+            "id": "alexa",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 35,
+            "why": "Amazon’s page says the self-directed Thumbtack booking is still to come (“will be able to”), so it is not scored; Routines and proactive alerts lift it within the new 20–40 band."
+          },
+          {
+            "id": "wajo",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 45,
+            "why": "The new 40 anchor, lifted as before for acting with its own email, phone and card."
+          },
+          {
+            "id": "grok-bot",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 60,
+            "why": "Scheduled routines are the new 60 anchor."
+          },
+          {
+            "id": "microsoft-copilot",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 20,
+            "why": "Every booking or purchase waits for confirmation: the new 20 anchor."
+          },
+          {
+            "id": "genspark",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Tasks it runs end to end once you start them are the new 40 anchor."
+          },
+          {
+            "id": "tab",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 60,
+            "why": "Price and resale watches that report back are the new 60 anchor."
+          },
+          {
+            "id": "persona",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Errands end to end are the new 40 anchor."
+          },
+          {
+            "id": "simular",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 65,
+            "why": "Schedules and triggers you set are the new 60 anchor; hours-long runs lift it."
+          },
+          {
+            "id": "yutori",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 60,
+            "why": "Watches and recurring tasks you set up are the new 60 anchor."
+          },
+          {
+            "id": "underdog",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 20,
+            "why": "Approval before booking or buying is the new 20 anchor."
+          },
+          {
+            "id": "wabi",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Errands end to end are the new 40 anchor."
+          }
+        ]
       }
     ]
   },
@@ -1064,8 +1245,8 @@
       "traction": "Hark Pro launched October 6, 2026: free to try, with $20 and $100 monthly plans, and the paid plan free for the first 100,000 sign-ups. Devices are planned for 2027. Multi-year partnership with NVIDIA announced in August 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Hark Pro (October 6, 2026) runs errands such as buying groceries and booking rides end to end: the 50 anchor. It is pitched as proactive, but background work that reaches out first is not yet shown, so it is not lifted toward 75."
+          "score": 40,
+          "rationale": "Hark Pro (October 6, 2026) runs errands such as buying groceries and booking rides end to end: the 40 anchor. It is pitched as proactive, but background work is not yet shown, so short of 60."
         },
         "breadth": {
           "score": 75,
@@ -1202,8 +1383,8 @@
       "traction": "Invite-only since August 2026. Group chats reached early-access users on October 5, 2026: the agent can join a thread with friends who have no account, to plan trips, buy tickets or coordinate carpools.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Works across connected apps and real-world errands, joins group chats to plan and buy, and follows up on its own: background work that reaches out first. Invite-only, and untested outside early access."
+          "score": 80,
+          "rationale": "Instinct works across connected apps and real-world errands, joins group chats to plan and buy, and follows up on its own, reaching out first: the 80 anchor. Invite-only, and untested outside early access."
         },
         "breadth": {
           "score": 75,
@@ -1344,8 +1525,8 @@
       "traction": "Public product. With the Series B (October 19, 2026), Townies can ask each other questions and hand off work across a team, each still working for its own person and sharing only what that person would share; they can also deal with customers, partners and candidates outside the company over email and text.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Runs recurring routines and cross-tool tasks in the background, across email, Slack, the browser and phone, within the permissions you set."
+          "score": 60,
+          "rationale": "Town runs recurring routines and cross-tool tasks in the background, across email, Slack, the browser and phone, within the permissions you set: the 60 anchor."
         },
         "breadth": {
           "score": 50,
@@ -1499,8 +1680,8 @@
       "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack. More than 1 million monthly active users (November 2026). A personal assistant inside Go was announced on November 19, 2026; it has not shipped and is not scored.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Superhuman Go drafts, sorts, schedules and updates across connected apps, stopping for your approval before anything goes out: the 25 anchor, lifted because it looks for chances to help without being prompted. Every action waits for you (“Go suggests, you decide”), so it does not run errands on its own (50)."
+          "score": 25,
+          "rationale": "Superhuman Go drafts, sorts, schedules and updates across connected apps, stopping for your approval before anything goes out: the 20 anchor, lifted because it looks for chances to help without being prompted. Every action waits for you (“Go suggests, you decide”), so it does not run errands on its own (40)."
         },
         "breadth": {
           "score": 45,
@@ -1602,8 +1783,8 @@
       "traction": "Direct app signup is available; execution infrastructure is also offered to other AI products.",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "You hand Duckbill an errand, such as a return, an appointment or a gift, and it is done end to end without step-by-step approvals, which lifts it above 25. Duckbill’s human staff carry out much of the work, so the software alone is held below the 50 anchor."
+          "score": 35,
+          "rationale": "You hand Duckbill an errand, such as a return, an appointment or a gift, and it is done end to end without step-by-step approvals, as the 40 anchor describes. Duckbill’s human staff carry out much of the work, so the software alone is held below 40."
         },
         "breadth": {
           "score": 55,
@@ -1716,8 +1897,8 @@
       "traction": "Free download and mobile companions are advertised; users can pause capture, exclude sources and delete stored context.",
       "axes": {
         "autonomy": {
-          "score": 35,
-          "rationale": "Reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start (25); its scheduled Routines also run on their own to produce briefs and updates, which lifts it above 25. It does not run errands end to end on its own judgement, so it stays below 50."
+          "score": 30,
+          "rationale": "Littlebird reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start (20); its scheduled Routines also run on their own to produce briefs and updates, part of the 60 anchor, which lifts it above 20. It does not run errands end to end on its own, so it stays below 40."
         },
         "breadth": {
           "score": 30,
@@ -1830,8 +2011,8 @@
       "traction": "Consumer household product remains available with a trial.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Ohai turns forwarded emails, texts and voice requests into schedules, reminders and plans: multi-step tasks you start, the 25 anchor, lifted because it coordinates calendars, chores and meals across the family. It does not run errands end to end on its own, so short of 50."
+          "score": 25,
+          "rationale": "Ohai turns forwarded emails, texts and voice requests into schedules, reminders and plans for the family: multi-step tasks you start, the 20 anchor, lifted because the reminders it sets up go out on their own. It does not run errands end to end on its own, so short of 40."
         },
         "breadth": {
           "score": 50,
@@ -1955,8 +2136,8 @@
       "traction": "Free plan; Pro $25/month; Max $100/month. Calling allowances and connected-app limits vary by plan.",
       "axes": {
         "autonomy": {
-          "score": 35,
-          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 25 anchor, lifted because its briefs, reminders and automations run on their own. Those approvals hold it below 50."
+          "score": 30,
+          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 20 anchor, lifted because its briefs, reminders and automations run on their own, as Littlebird’s Routines do. Those approvals hold it below 40."
         },
         "breadth": {
           "score": 75,
@@ -2089,8 +2270,8 @@
       "traction": "Basic $35/month or $21/month billed annually; Pro $49/month or $30/month billed annually. Seven-day trial advertised.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Martin sends daily summaries of what needs attention and reminders on its own, and acts for you by sending messages and making phone calls: background routines that reach out first, the 75 anchor. Standing goals with minimal oversight are not described."
+          "score": 70,
+          "rationale": "Martin runs scheduled work such as wake-up calls, calendar scheduling and inbox drafts and labels (60), and reaches out first with what it found or what needs your attention, as Poke does, which lifts it toward 80. Working toward longer goals on its own is not described, so short of 80."
         },
         "breadth": {
           "score": 50,
@@ -2168,32 +2349,26 @@
           "date": "2026-09-26"
         },
         {
-          "title": "Martin site; no round since February 2025 found",
-          "url": "https://www.trymartin.com",
-          "publisher": "Martin",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Martin docs: reachable by phone, SMS, WhatsApp, email and Slack",
           "url": "https://docs.trymartin.com/introduction",
           "publisher": "Martin",
           "date": "2026-11-07"
         },
         {
-          "title": "Assistant reached by call, text or email; calendar, inbox, SMS, WhatsApp, Slack",
-          "url": "https://www.trymartin.com",
-          "publisher": "Martin",
-          "date": "2026-12-05"
-        },
-        {
           "title": "Seed round: $2M announced January 30, 2025; investors named, no lead",
           "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
           "publisher": "VentureBeat",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Martin site: Cc to Schedule, wake-up calls, auto drafts and labels, reaches out first",
+          "url": "https://www.trymartin.com",
+          "publisher": "Martin",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "comet",
@@ -2214,8 +2389,8 @@
       "traction": "$200M raised for Comet in June 2026; total funding ~$1.7B",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Carries out multi-step errands across every site you are signed into, but writes such as booking and paying ask before they fire: the 25 anchor exactly."
+          "score": 20,
+          "rationale": "Comet carries out multi-step errands across every site you are signed into, but writes such as booking and paying ask before they fire: the 20 anchor exactly."
         },
         "breadth": {
           "score": 75,
@@ -2290,8 +2465,8 @@
       "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026; voice and expressive avatars arrived in the Muse app on November 5. Spaces, custom views you build by describing them, arrived on November 6. Muse Charm, a $299 pocket device for Muse, went on sale in the US in the first week of December 2026.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Muse works in the background in its own virtual computer and keeps making progress on longer goals after you close the app, the 75 anchor, lifted because it books, fills forms, negotiates and pays. It asks when it needs approval, so short of 100’s minimal oversight."
+          "score": 85,
+          "rationale": "Muse works in the background in its own virtual computer and keeps making progress on longer goals after you close the app, the 80 anchor, lifted because it books, fills forms, negotiates and pays. It asks when it needs approval, so short of 100’s minimal oversight."
         },
         "breadth": {
           "score": 80,
@@ -2452,8 +2627,8 @@
       "traction": "Free since November 17, 2026 in the US, Japan, Korea, Canada, Australia and India on the Gemini 4 Hydrogen model, and from December 2, 2026 in 190 countries and territories, not including Europe. Up to 15 tasks can run at once. Computer use in the Gemini app for Mac began rolling out on November 19, 2026, in English in the US.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) works in the background in its own cloud machine, runs scheduled tasks you can pause and resume, and notifies you as updates come in: the 75 anchor, lifted because up to 15 tasks run around the clock, toward the 100 anchor’s standing goals. It still pauses before critical steps such as clicking “Buy” unless you set “Always allow”, and some sites hand the last click back to you, so short of 100."
+          "score": 85,
+          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) works in the background in its own cloud machine, runs scheduled tasks you can pause and resume, and notifies you as updates come in: the 80 anchor, lifted because up to 15 tasks run around the clock, toward the 100 anchor’s standing goals. It still pauses before critical steps such as clicking “Buy” unless you set “Always allow”, and some sites hand the last click back to you, so short of 100."
         },
         "breadth": {
           "score": 80,
@@ -2565,8 +2740,8 @@
       "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers in eligible markets, with the first dot included in the plan. Since late October 2026, US Pro users can text their dot over iMessage or RCS in beta, and the dot can text them first. Tools and access vary by plan, region and workspace settings. ChatGPT Wallet, which lets dots pay with a security check for every purchase, launched on November 13, 2026 for US Pro subscribers; on November 19 OpenAI began testing dots with a small number of Plus subscribers.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Dots, in beta, pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 75 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
+          "score": 85,
+          "rationale": "ChatGPT’s dots, in beta, pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 80 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
         },
         "breadth": {
           "score": 80,
@@ -2699,8 +2874,8 @@
       "traction": "Rolling out to Pro and Max plans on web, desktop and mobile from September 16, 2026; Team and Free plans next, with 30 days notice for Enterprise. Claude Duet opened as a research preview by waitlist on October 21, 2026, for US Pro, Max and Ultra subscribers; its background checks count against normal Claude usage limits. Personal Finance, read-only access to connected bank and card accounts, began rolling out in beta to US Pro, Max and Ultra users on November 5, 2026. Shop Pay in Claude Duet, for US Pro, Max and Ultra plans, from November 4, 2026.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Claude Duet watches your connected apps, follows up, reaches out first and keeps working while you are away: background work, the 75 anchor, held just below it because it checks with you before acting on your behalf."
+          "score": 80,
+          "rationale": "Claude Duet (October 21, 2026) watches your connected apps, follows up, reaches out first and keeps working while you are away: the 80 anchor. It checks with you before acting on your behalf, so short of 100."
         },
         "breadth": {
           "score": 65,
@@ -2827,8 +3002,8 @@
       "traction": "US Prime members get full Alexa+ at no extra charge; non-Prime full access costs $19.99/month, with a limited free text-chat tier. Amazon says Alexa+ Update 12 is rolling out, first in English on its newest devices (November 2026).",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "Carries out multi-step tasks you start, chaining services in one request, such as an OpenTable booking, an Uber for a friend and a text with the plan (25). Amazon also describes it booking a repair through Thumbtack and reporting back without supervision, which approaches the 50 anchor; those are Amazon’s own descriptions, untested, and no background work that reaches out first is described."
+          "score": 35,
+          "rationale": "Alexa+ carries out multi-step tasks you start, chaining services in one request, such as an OpenTable booking, an Uber for a friend and a text with the plan (20). Custom Routines run on their own, and it reaches out first when it matters, such as a gift you wanted going on sale, which lifts it above Littlebird. Amazon says Alexa+ “will be able to” book a repair through Thumbtack without supervision; that is announced, not scored, so short of 40."
         },
         "breadth": {
           "score": 65,
@@ -2873,7 +3048,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07",
+      "lastVerified": "2026-12-06",
       "checks": [
         {
           "title": "Alexa+ page: Update 12 rolling out",
@@ -2882,10 +3057,10 @@
           "date": "2026-11-06"
         },
         {
-          "title": "Amazon: Alexa+ chains OpenTable, Uber and Thumbtack tasks in one request",
+          "title": "Amazon: Alexa+ Routines and proactive alerts; Thumbtack booking announced as “will be able to” (updated July 21, 2026)",
           "url": "https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence",
           "publisher": "Amazon",
-          "date": "2026-11-07"
+          "date": "2026-12-06"
         }
       ]
     },
@@ -2911,7 +3086,7 @@
       "axes": {
         "autonomy": {
           "score": 5,
-          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor, lifted slightly because it chains a lookup to an action. It does not carry out multi-step tasks you start, so short of 25."
+          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor, lifted slightly because it chains a lookup to an action. It does not carry out multi-step tasks you start, so short of 20."
         },
         "breadth": {
           "score": 50,
@@ -3010,8 +3185,8 @@
       "traction": "Opened to the public on September 28, 2026 after a month of invite-only alpha: a free Fo Mini plan with a daily task limit, invite-only OG Fo with unlimited tasks, and a Pro plan priced on request. Fo acts with its own phone number, email address and single-use payment cards, and hands a task to a human operator when a business will not deal with AI. Company-wide financing figures are user-provided, not publicly verified.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Editorial estimate: Fo runs real-world errands end to end within permission boundaries, the 50 anchor, lifted because it acts and pays with its own email address, phone number and payment card, handing off to a human assistant when stuck. No background routines or watchers are described, so short of 75."
+          "score": 45,
+          "rationale": "Editorial estimate: Fo runs real-world errands end to end within permission boundaries, the 40 anchor, lifted because it acts and pays with its own email address, phone number and payment card, handing off to a human assistant when stuck. No background routines or watchers are described, so short of 60."
         },
         "breadth": {
           "score": 80,
@@ -3122,7 +3297,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Editorial estimate: Poke runs recurring recipes and reminders in the background across connected services and messages you first: the 75 anchor, held just below it because what it can do varies with each integration and the approvals you set."
+          "rationale": "Poke runs reminders and recipe automations on your schedule in the background (60), and proactively keeps you in the loop, using your connected services and its memory to message you first, which lifts it toward 80. How far it acts on its own varies with each integration and the approvals you set, so short of 80."
         },
         "breadth": {
           "score": 75,
@@ -3199,20 +3374,14 @@
           "date": "2026-09-26"
         },
         {
-          "title": "Poke site: joining Cognition, plans unchanged",
-          "url": "https://poke.com",
-          "publisher": "The Interaction Company",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Poke site: service live, Free, Pro and Ultra plans",
+          "title": "Poke site: tasks on your schedule, proactively keeps you in the loop; Free, Pro and Ultra plans",
           "url": "https://poke.com",
           "publisher": "Poke",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "grok-bot",
@@ -3235,8 +3404,8 @@
       "traction": "Beta launched August 11, 2026; access expanded August 26 to SuperGrok and Cursor Pro and Teams plans. Online purchases through Stripe Link for US users from August 28, 2026; each purchase needs your approval. Since October 12, 2026 it is included in the Premium ($30 a month), Super and Ultra tiers of the X Subscription, which bundles Grok, Grok Bot, Cursor and X Premium. Grok Bot 1.0 (November 11, 2026) lets you share Bots with a team in Slack, Microsoft Teams and video calls and has them offer to take on work unprompted; on December 2 small-business connectors such as QuickBooks, Gusto, HubSpot and Shopify followed. You can still create a Bot just for yourself.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Editorial estimate: Grok Bot runs scheduled routines on persistent cloud computers and connected apps, the 75 anchor, held just below it because each purchase waits for your approval and access depends on setup and permission review."
+          "score": 60,
+          "rationale": "Editorial estimate: Grok Bot runs scheduled routines on persistent cloud computers and connected apps: the 60 anchor. Each purchase waits for your approval, and work on its own initiative is not described, so short of 80."
         },
         "breadth": {
           "score": 65,
@@ -3381,8 +3550,8 @@
       "traction": "Connectors, memory and proactive suggestions arrived in the fall 2025 release. On September 25, 2026 Microsoft merged its consumer and work Copilot apps and announced Autopilot, an always-on agent, in private preview.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Books and buys on your behalf through partner sites and acts across Edge tabs, but every booking or purchase waits for your confirmation, and the always-on Autopilot is still a private preview."
+          "score": 20,
+          "rationale": "Copilot books and buys on your behalf through partner sites and acts across Edge tabs, but every booking or purchase waits for your confirmation: the 20 anchor. The always-on Autopilot is still a private preview, so it is not scored."
         },
         "breadth": {
           "score": 75,
@@ -3480,8 +3649,8 @@
       "traction": "Grew to about $250M in annualized revenue within a year of its April 2025 relaunch as an agent, per reports. Call For Me places calls in more than 40 countries, through Twilio.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Runs multi-step tasks on its own, including outbound phone calls to businesses and people, and sends or schedules email; you start each task."
+          "score": 40,
+          "rationale": "Genspark’s Super Agent runs multi-step tasks on its own, including outbound phone calls to businesses and people (Call For Me), and sends or schedules email; you start each task: the 40 anchor."
         },
         "breadth": {
           "score": 55,
@@ -3579,8 +3748,8 @@
       "traction": "Came out of stealth on October 6, 2026. Private beta behind a waitlist, growing mostly by word of mouth; user numbers and revenue not disclosed.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Runs errands end to end with its own phone number, computer and wallet (50), and watches prices and ticket resales, then asks before it buys: background watchers, the kind of work the 75 anchor describes, held below it because every purchase waits for your approval."
+          "score": 60,
+          "rationale": "Tab runs errands end to end with its own phone number, computer and wallet (40), and watches prices and ticket resales, then asks before it buys: watches that report back, the 60 anchor."
         },
         "breadth": {
           "score": 75,
@@ -3690,8 +3859,8 @@
       "traction": "The Agent app is on iOS and Android. The $179 Agent Band ships in early January 2027, after an earlier December target. In October 2026 the free iMessage beta had \"a few thousand\" users and band preorders had reached five figures in revenue.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Editorial estimate: Agent runs errands such as calls, bookings and cancellations end to end and waits for your yes before anything that spends money or speaks in your name: the 50 anchor. It says it has things ready before you ask, but routines that reach out first are not yet shown, so short of 75."
+          "score": 40,
+          "rationale": "Editorial estimate: Agent runs errands such as calls, bookings and cancellations end to end and waits for your yes before anything that spends money or speaks in your name: the 40 anchor. It says it has things ready before you ask, but background work is not yet shown, so short of 60."
         },
         "breadth": {
           "score": 75,
@@ -3811,7 +3980,7 @@
       "axes": {
         "autonomy": {
           "score": 50,
-          "rationale": "Plans and checks in on its own to keep goals and streaks on track, and handles reminders, calendar and shopping when asked; fewer end-to-end errands than the leading agents."
+          "rationale": "Tomo buys things for you, each purchase approved with a tap through Stripe’s Link (September 2026), and handles reminders, calendar and shopping when asked: the 40 anchor. It also plans, checks in on its own and keeps your streaks going, which lifts it above 40; it runs no tasks in the background beyond those check-ins, so short of 60."
         },
         "breadth": {
           "score": 65,
@@ -3920,26 +4089,26 @@
           "date": "2026-12-05"
         },
         {
-          "title": "Purchases approved through Stripe’s Link",
-          "url": "https://www.tomo.ai/blog/tomo-x-link",
-          "publisher": "Tomo",
-          "date": "2026-12-05"
-        },
-        {
           "title": "Fae acquisition and user count",
           "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
           "publisher": "Tomo",
           "date": "2026-12-05"
         },
         {
-          "title": "Product and features",
+          "title": "Tomo site: plans, checks in and keeps your streak alive; reminders, calendar and shopping when asked",
           "url": "https://www.tomo.ai",
           "publisher": "Tomo",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Purchases approved through Stripe’s Link",
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "publisher": "Tomo",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "simular",
@@ -3972,8 +4141,8 @@
       "traction": "Generally available since September 2026; Simular says Sai can run for hours and across 100 machines at once.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Sai runs on schedules, daily, weekly or on a custom cadence, and on event triggers and webhooks such as a new email or an opened pull request, working for hours on its own computer: routines that follow up in the background, the 75 anchor."
+          "score": 65,
+          "rationale": "Sai runs on schedules, daily, weekly or on a custom cadence, and on event triggers and webhooks such as a new email or an opened pull request: the 60 anchor, lifted because it works for hours on its own computer and spawns helper agents. It acts on the schedules and triggers you set rather than on its own initiative, so short of 80."
         },
         "distribution": {
           "score": 60,
@@ -4108,8 +4277,8 @@
       "traction": null,
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Scouts watch the web on their own and report back, and Delegate runs recurring tasks: background watchers that reach out first, the 75 anchor."
+          "score": 60,
+          "rationale": "Yutori’s Scouts watch the web for what you ask about and report back, and Delegate runs recurring tasks: the 60 anchor. Working toward longer goals on its own initiative is not described, so short of 80."
         },
         "distribution": {
           "score": 35,
@@ -4202,8 +4371,8 @@
       "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; renamed Loyal (loyal.ai) by December 2026. On November 6 it demonstrated a 32MB on-device speech model.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Loyal carries out multi-step errands, but asks for your approval before booking, buying or other sensitive tasks: the 25 anchor."
+          "score": 20,
+          "rationale": "Loyal carries out multi-step errands, but asks for your approval before booking, buying or other sensitive tasks: the 20 anchor."
         },
         "distribution": {
           "score": 25,
@@ -4300,8 +4469,8 @@
       "traction": "Began as a prompt-to-app builder and relaunched as a personal agent, Wabi 2.0, in September 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Wabi 2.0 carries out errands you hand it, such as booking a stay or readying a grocery basket for your approval: the 50 anchor. Its site says it takes care of things before you ask, but it documents no background routines, so it is held at 50."
+          "score": 40,
+          "rationale": "Wabi 2.0 carries out errands you hand it, such as booking a stay or readying a grocery basket for your approval: the 40 anchor. Its site says it takes care of things before you ask, but it documents no background routines, so it is held at 40."
         },
         "breadth": {
           "score": 75,

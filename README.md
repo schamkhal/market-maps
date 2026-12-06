@@ -62,7 +62,9 @@ rubric, and `low`/`high` phrases printed at the ends of the axis. A rubric is
 anchored to its market: 0 is the least a company must do to be on the map and
 100 the frontier, so the scores use the whole chart (the agents map's autonomy
 and breadth, and World Models' interactivity, were re-anchored this way on
-October 6, 2026, and AI Scientists' autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100);
+October 6, 2026, and AI Scientists' autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
+or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
+gridlines follow each axis's own steps. Personal AI Agents' autonomy moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -381,6 +383,8 @@ Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman 
 Added in November 2026: **Simular**, whose agent Sai works a computer (its own in the cloud, or your Mac or PC) through browsers, apps, files and terminals; **Yutori**, web agents that browse, fill in forms and run recurring tasks, with Scouts that watch the web and report back; **Pine**, which phones companies, waits on hold and negotiates bills within limits you set; and **Underdog**, a private assistant that runs on your own computer and books, cancels and buys, asking first on sensitive tasks. Underdog had been on the judged list and moved onto the map.
 
 Changed in December 2026: **Wabi**, Eugenia Kuyda's personal agent that plans, books and coordinates family, group and work life in one app, joined the map. Three rows left it. **Lindy** now sells itself as an AI employee for the whole team and **Pine** sells its assistant to owner-led businesses, so both fail "on behalf of an individual"; **folk** is now a feed of AI characters, companionship AI that is out of scope. Three rows were renamed after their products: Gemini Spark is now **Tasks in Gemini**, Persona is now **Agent** and Underdog is now **Loyal**. The map has 28 entries.
+
+Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
 ## Scope of map 02
 

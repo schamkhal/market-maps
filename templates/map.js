@@ -312,10 +312,20 @@ function renderMap(rows) {
     dot: bubbleRadius(company, state.size, max, maxRadius),
   }));
   separateTies(nodes, { shareCircles: compact });
-  const ticks = compact ? [0, 50, 100] : [0, 25, 50, 75, 100];
+  // Gridlines sit on each axis's own rubric steps: 0, 25 … 100 on a five-step
+  // axis, 0, 20 … 100 on a six-step one. Phones thin a five-step axis to 0, 50
+  // and 100; six steps still fit there, and a reader needs them to place a mark.
+  const ticksFor = def => {
+    const steps = rubricSteps(def.rubric).map(step => step.score);
+    const all = steps.length > 1 ? steps : [0, 25, 50, 75, 100];
+    return compact && all.length === 5 ? all.filter((_, i) => i % 2 === 0) : all;
+  };
   let grid = '';
-  for (const value of ticks) {
-    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${x(value)}" y1="${m.t}" x2="${x(value)}" y2="${H - m.b}"/><line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${m.l}" y1="${y(value)}" x2="${W - m.r}" y2="${y(value)}"/><text class="tick" x="${x(value)}" y="${H - m.b + 16}" text-anchor="middle">${value}</text><text class="tick" x="${m.l - (compact ? 8 : 13)}" y="${y(value) + 3}" text-anchor="end">${value}</text>`;
+  for (const value of ticksFor(xDef)) {
+    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${x(value)}" y1="${m.t}" x2="${x(value)}" y2="${H - m.b}"/><text class="tick" x="${x(value)}" y="${H - m.b + 16}" text-anchor="middle">${value}</text>`;
+  }
+  for (const value of ticksFor(yDef)) {
+    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${m.l}" y1="${y(value)}" x2="${W - m.r}" y2="${y(value)}"/><text class="tick" x="${m.l - (compact ? 8 : 13)}" y="${y(value) + 3}" text-anchor="end">${value}</text>`;
   }
   const endY = compact ? H - m.b + 32 : H - 20;
   grid += `<text class="axis-title" x="${(m.l + W - m.r) / 2}" y="${compact ? H - 8 : H - 20}" text-anchor="middle">${esc(AXIS_NAMES[xKey].toUpperCase())} →</text>`;

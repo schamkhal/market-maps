@@ -232,11 +232,15 @@ test('a rubric splits into its anchored steps, one row each', () => {
     { score: 100, text: 'Whole life' },
   ]);
   assert.deepEqual(rubricSteps('Scored by hand'), [], 'a rubric without anchors stays a sentence');
-  // Every axis on every map is spelled out in five steps.
+  // Every axis on every map is spelled out in five steps, or in six where five
+  // left too many companies on the same step.
+  const five = '0,25,50,75,100', six = '0,20,40,60,80,100';
   const worldModels = JSON.parse(fs.readFileSync(new URL('../data/markets/world-models.json', import.meta.url), 'utf8'));
   for (const doc of [dataset, worldModels]) for (const axis of [doc.market.axes.x, doc.market.axes.y, doc.market.axes.yAlt]) {
-    assert.deepEqual(rubricSteps(axis.rubric).map(step => step.score), [0, 25, 50, 75, 100], `${doc.market.id} ${axis.key}`);
+    const steps = rubricSteps(axis.rubric).map(step => step.score).join();
+    assert.ok(steps === five || steps === six, `${doc.market.id} ${axis.key}: ${steps}`);
   }
+  assert.equal(rubricSteps(dataset.market.axes.x.rubric).length, 6, 'Personal AI Agents autonomy has six steps');
 });
 test('only an estimate or a rumour earns a word beside a figure', () => {
   assert.deepEqual(['reported', 'estimated', 'rumored', 'manual', 'undisclosed', null].map(isCaveat), [false, true, true, false, false, false]);
