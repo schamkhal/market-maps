@@ -185,11 +185,11 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   };
   // The far pass also looks between the eight compass directions: sixteen
   // bearings, each box turned so its nearest edge faces the mark.
-  const bearingsFor = (node, w, h, steps) => {
+  const bearingsFor = (node, w, h, steps, count = 16) => {
     const gap = Math.max(node.r, 6) + (compact ? 4 : 2), list = [];
-    for (const extra of steps) for (let i = 0; i < 16; i++) {
-      if (i % 2 === 0) continue;   // the compass directions are already covered
-      const angle = i * Math.PI / 8, d = gap + extra, px = node.x + d * Math.cos(angle), py = node.y + d * Math.sin(angle);
+    for (const extra of steps) for (let i = 0; i < count; i++) {
+      if ((i * 8) % count === 0) continue;   // the compass directions are already covered
+      const angle = i * 2 * Math.PI / count, d = gap + extra, px = node.x + d * Math.cos(angle), py = node.y + d * Math.sin(angle);
       const box = { x: Math.cos(angle) > .38 ? px : Math.cos(angle) < -.38 ? px - w : px - w / 2, y: Math.sin(angle) > .38 ? py : Math.sin(angle) < -.38 ? py - h : py - h / 2, w, h };
       const clamped = { x: clamp(box.x, area.left, area.right - w), y: clamp(box.y, area.top, area.bottom - h) };
       const placed = { ...box, ...clamped };
@@ -384,7 +384,11 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // would cross its own. It takes a spot that one to three labels block, and
   // those labels find new spots, in any order; one that finds none may in turn
   // move up to two labels in its own way. Same rule: every label fits, by name
-  // at least, or nothing moves.
+  // at least, or nothing moves. Each spot may slide a few pixels. On wide
+  // charts, where a mark deep in a cluster may have only a narrow way out
+  // between its neighbours' marks, it also looks between the usual bearings
+  // (every 7.5°), and a crossing leader is no obstacle, since wide charts
+  // allow crossings in the last resort.
   const blockersOf = (box, node) => {
     const ids = [], end = leaderEnd(node, box), long = Math.hypot(end.x - node.x, end.y - node.y) > node.r + 9;
     for (const [id, prior] of placed) {
@@ -392,7 +396,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
       const other = nodeById.get(id), otherEnd = leaderEnd(other, prior);
       const otherLong = Math.hypot(otherEnd.x - other.x, otherEnd.y - other.y) > other.r + 9;
       if (overlapArea(box, prior) > 0 || (long && segmentHitsBox(node, end, prior)) || (otherLong && segmentHitsBox(other, otherEnd, box))
-        || (long && otherLong && segmentsCross(node, end, other, otherEnd))) ids.push(id);
+        || (compact && long && otherLong && segmentsCross(node, end, other, otherEnd))) ids.push(id);
     }
     return ids;
   };
@@ -401,7 +405,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   const rescue = (node, depth, held) => {
     const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
     const most = depth ? 3 : 2, options = [];
-    for (const base of [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]) for (const [dx, dy] of compact ? SLIDES : [[0, 0]]) {
+    for (const base of [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps, compact ? 16 : 48)]) for (const [dx, dy] of SLIDES) {
       const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h) };
       const ids = blockersOf(box, node);
       if (!ids.length || ids.length > most || ids.some(id => held.has(id))) continue;

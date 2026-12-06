@@ -1,4 +1,10 @@
 {
+  "aemon": {
+    "page": "https://aemon.ai",
+    "light": "https://aemon.ai/favicon.png",
+    "file": "aemon.png",
+    "fetched": "2026-11-08"
+  },
   "altrove": {
     "page": "https://www.altrove.ai",
     "light": "https://framerusercontent.com/images/Pt8yaVcpkMy49VN4B9w0IcLDU0.png",
@@ -16,6 +22,12 @@
     "light": "https://www.autolab.ai/apple-touch-icon.png",
     "file": "autolab.png",
     "fetched": "2026-11-06"
+  },
+  "autopoiesis": {
+    "page": "https://autopoiesis.science",
+    "light": "https://autopoiesis.science/assets/favicon/favicon-512.png",
+    "file": "autopoiesis.png",
+    "fetched": "2026-11-08"
   },
   "autoscience": {
     "page": "https://www.autoscience.ai",
@@ -41,11 +53,23 @@
     "file": "chemlex.ico",
     "fetched": "2026-11-08"
   },
+  "chempilot": {
+    "page": "https://chempilot.ai",
+    "light": "https://chempilot.ai/apple-touch-icon.png",
+    "file": "chempilot.png",
+    "fetched": "2026-11-08"
+  },
   "computational-discovery": {
     "page": "https://labs.google/science",
     "light": "https://labs.google/assets/icons/apple-touch-icon.png",
     "file": "computational-discovery.png",
     "fetched": "2026-11-07"
+  },
+  "dp-technology": {
+    "page": "https://www.dp.tech/en",
+    "light": "https://www.dp.tech/dp-favicon.png",
+    "file": "dp-technology.png",
+    "fetched": "2026-11-08"
   },
   "drylab": {
     "page": "https://thedrylab.com",
@@ -70,6 +94,12 @@
     "light": "https://iktos.ai/favicon-512.png",
     "file": "iktos.png",
     "fetched": "2026-11-07"
+  },
+  "insilico-labclaw": {
+    "page": "https://insilico.com",
+    "light": "https://insilico.com/images/tild3632-3636-4465-a664-613633633330__logo_badge-18.png",
+    "file": "insilico-labclaw.png",
+    "fetched": "2026-11-08"
   },
   "intology": {
     "page": "https://intology.ai",
@@ -146,6 +176,12 @@
     "light": "https://synfini.com/wp-content/uploads/2025/07/2x-translucent-back.png",
     "file": "synfini.png",
     "fetched": "2026-11-07"
+  },
+  "synthetic-sciences": {
+    "page": "https://syntheticsciences.ai",
+    "light": "https://syntheticsciences.ai/apple-touch-icon.png",
+    "file": "synthetic-sciences.png",
+    "fetched": "2026-11-08"
   },
   "xtalpi-science": {
     "page": "https://en.xtalpi.com",

@@ -543,20 +543,36 @@ programmes on its own, in software or in a lab), **scientific range** (one assay
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
-24 entries, 13 US-based; the edition also covers Chemify, LabGenius and Orbital
+29 entries, 16 US-based; the edition also covers Chemify, LabGenius and Orbital
 Industries (UK), ChemLex and Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
-and Owkin (France) and XtalPi (China). Added in November 2026: Atinary, Chemix,
-Orbital Industries, Altrove, Owkin, XtalPi, Google's Computational Discovery, Iktos,
-Synfini, LabGenius and ChemLex. Judged and excluded: CuspAI, Harmonic and Tetsuwan
-Scientific (runs research steps itself), Google's AI co-scientist (runs research
+and Owkin (France) and XtalPi, DP Technology and Insilico Medicine's LabClaw (China).
+Added in November 2026: Atinary, Chemix, Orbital Industries, Altrove, Owkin, XtalPi,
+Google's Computational Discovery, Iktos, Synfini, LabGenius, ChemLex, Insilico's
+LabClaw, Synthetic Sciences, ChemPilot, Autopoiesis, Aemon and DP Technology.
+Judged and excluded: CuspAI, Harmonic, Tetsuwan Scientific, Arctoris, Entalpic,
+Helical, Warp Sciences and Leash Biosciences (runs research steps itself), Google's AI co-scientist (runs research
 steps itself: it proposes hypotheses but runs no experiments), FutureHouse (a company: a non-profit lab
-whose AI scientist work moved to Edison Scientific), Elicit and NeoCognition (aimed
-at discovery).
+whose AI scientist work moved to Edison Scientific), Kebotix (a company: its newest
+news is from 2022), Chemix (a company: its site is parked and its team now points to
+a data-center software company), Elicit and NeoCognition (aimed at discovery).
+
+Changed in December 2026: **Chemix** left the map, since chemix.ai now redirects to a
+parked page and its team's profiles point to Teserac, which sells data-center
+software. Autoscience's Mira, introduced in January and missed in November, runs
+research agents for weeks on a company's own models, so its autonomy rose from 50 to
+75 and its access from 25 to 50 (an email sign-up). Phylo's Biomni Swarm (beta,
+November 24) runs rounds of parallel experiments, each building on the best result
+so far, so its autonomy rose from 35 to 75. Autolab now starts with a call and works
+alongside each customer's engineers instead of offering an early-access sign-up, so
+its access fell from 50 to 25; Orbital Industries opened a waitlist for CurieOS, so
+its access rose from 25 to 50. Sakana's scores now rest on The Agentic Scientist
+(AI Scientist-v3), released under the Apache 2.0 licence in October. The map has 29
+entries.
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
-updated on December 5.
+As of the November 8, 2026 pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
+updated on December 5 and AI Scientists on December 6.
 
 - **Figures entered by hand.** Nine valuations across four maps have no public source
   (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -577,23 +593,31 @@ updated on December 5.
   review added companies from China, Singapore, France, Switzerland, the UK, the
   Netherlands and Australia to the other worldwide maps; they may still miss
   non-US players.
-- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, Chemix,
-  ChemLex, Orbital Industries, Iktos and RayNeo, earlier rounds are not itemised, so
-  total funding shows what is public and is drawn as a lower bound ("$50M+"). Hub's
-  and Radical AI's totals are the "more than" figures the companies state, RayNeo's
-  latest round is the "more than 1 billion yuan" it announced, and Genspark's total
-  is Dealroom's "more than $645M".
+- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, ChemLex,
+  Orbital Industries, Iktos, Autopoiesis, DP Technology and RayNeo, earlier
+  rounds are not itemised, so total funding shows what is public and is drawn as a
+  lower bound ("$50M+"). Hub's and Radical AI's totals are the "more than" figures
+  the companies state, RayNeo's latest round is the "more than 1 billion yuan" it
+  announced, and Genspark's total is Dealroom's "more than $645M".
   Midcentury's round and total are the $8.9M of equity its January 2026 Form D
   reports sold; the $15M seed that Dealroom reports is not confirmed by the company
   or a tier-1 outlet. Owkin's total is left
   blank: trackers put it at about $300M to $325M, which no primary source confirms.
 - **Details not public.** Hub's total is the more than $20M the company states on
   its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
-  (among them Sponge, Locus, Asimov, Praxis, Axonnic and 6thSense) have no public
-  round size, so they are drawn hollow.
+  (among them Sponge, Locus, Synthetic Sciences, ChemPilot, Aemon, Asimov, Praxis,
+  Axonnic and 6thSense) have no public round size, so they are drawn hollow.
   Memoket's Pre-A was reported only as tens of millions of yuan, so it is drawn
-  hollow too. Looktech, from Hong Kong, is filed under China in the
-  region filter.
+  hollow too.
+  Insilico Medicine names no headquarters: its site lists offices in Cambridge
+  (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed under
+  China, where Insilico is listed in Hong Kong. Looktech, from Hong Kong, is also
+  filed under China in the region filter.
+- **Founders and LinkedIn links are incomplete.** Five independent companies
+  (Henry Labs, Autolab, Halliday, Looktech, GenRobot) list no founders, because
+  their own pages and funding releases name none. 52 of 184 founders have no
+  LinkedIn link: a link is added only where the profile names the same person,
+  company and role.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.
