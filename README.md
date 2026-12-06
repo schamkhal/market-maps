@@ -615,11 +615,15 @@ Scientist at 70, and Kosmos, Zochi and Columbus-1 at 80.
 As of the November 8, 2026 pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
 updated on December 5 and AI Scientists on December 6.
 
-- **Figures entered by hand.** Nine valuations across four maps have no public source
-  (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
-  World Models). They are marked `manual` and locked, and each profile says so.
+- **Figures entered by hand.** Eleven valuations across four maps have no public source
+  (five on AI Scientists, four on Personal AI Agents, one each on AI Wearables and
+  World Models), and neither does Midcentury's round on Robot Training Data: the $6M
+  first tranche of its seed, the only one received so far, where its January 2026
+  Form D reports $8.9M of equity sold and Dealroom a $15M seed. They are marked
+  `manual` and locked, and each profile says so.
 - **Old figures still size some bubbles.** Duckbill's and Rye's latest public
-  rounds are from 2023 and 2022.
+  rounds are from 2023 and 2022, and Owkin is drawn at its 2022 valuation of $1.65B;
+  its December 2024 round has no known figures.
   Bootstrapped companies such as Plaud have no figure and are drawn hollow.
   World Labs is drawn at the $8.2B value of AMD's all-stock purchase, which closed
   on November 16, 2026, beside companies drawn at round valuations.
@@ -637,13 +641,9 @@ updated on December 5 and AI Scientists on December 6.
 - **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, ChemLex,
   Orbital Industries, Iktos, Autopoiesis, DP Technology and RayNeo, earlier
   rounds are not itemised, so total funding shows what is public and is drawn as a
-  lower bound ("$50M+"). Hub's and Radical AI's totals are the "more than" figures
-  the companies state, RayNeo's latest round is the "more than 1 billion yuan" it
-  announced, and Genspark's total is Dealroom's "more than $645M".
-  Midcentury's round and total are the $8.9M of equity its January 2026 Form D
-  reports sold; the $15M seed that Dealroom reports is not confirmed by the company
-  or a tier-1 outlet. Owkin's total is left
-  blank: trackers put it at about $300M to $325M, which no primary source confirms.
+  lower bound ("$50M+"). Hub's total is the "more than" figure the company
+  states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
+  Genspark's total is Dealroom's "more than $645M".
 - **Details not public.** Hub's total is the more than $20M the company states on
   its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
   (among them Sponge, Locus, Synthetic Sciences, ChemPilot, Aemon, Asimov, Praxis,

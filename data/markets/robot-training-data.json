@@ -3020,14 +3020,14 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 8895293,
+        "amountUsd": 6000000,
         "postMoneyUsd": null,
         "date": "2026-01-07",
         "leads": [],
         "otherInvestors": [],
-        "confidence": "minimum",
+        "confidence": "manual",
         "postMoneyConfidence": "undisclosed",
-        "note": "Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Dealroom and Ventureburn report a $15M seed when Midcentury came out of stealth on September 23, 2026; neither the company nor a tier-1 outlet confirms that figure, so the map shows the filed amount as a lower bound. Investors and valuation not disclosed.",
+        "note": "The $6M is the seed’s first tranche, the only one received so far, entered manually from a source that is not public; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025, and Dealroom and Ventureburn report a $15M seed when Midcentury came out of stealth on September 23, 2026. Investors and valuation not disclosed.",
         "source": {
           "url": "https://www.sec.gov/Archives/edgar/data/2101602/000210160226000001/xslFormDX01/primary_doc.xml",
           "publisher": "SEC EDGAR",
@@ -3035,13 +3035,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 8895293,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://www.sec.gov/Archives/edgar/data/2101602/000210160226000001/xslFormDX01/primary_doc.xml",
-          "publisher": "SEC EDGAR",
-          "date": "2026-01-07"
-        }
+        "totalRaisedUsd": 6000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -3095,7 +3090,10 @@
           "date": "2026-12-05"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.amountUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-05"
     },
     {

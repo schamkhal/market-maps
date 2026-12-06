@@ -1255,7 +1255,7 @@
       "lastRound": {
         "series": "Seed+",
         "amountUsd": 55000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 152000000,
         "date": "2025-07-18",
         "leads": [
           "RTX Ventures"
@@ -1268,8 +1268,8 @@
           "AlleyCorp"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Radical says it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported but not confirmed. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "The $152M post-money valuation and the $65M total funding were entered manually from a source that is not public. Radical has said it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported but not confirmed.",
         "source": {
           "url": "https://www.radical-ai.com/news/series-seed",
           "publisher": "Radical AI",
@@ -1278,12 +1278,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 65000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://thebulletin.org/2026/09/video-inside-an-ai-powered-lab-trying-to-replace-scientists/",
-          "publisher": "Bulletin of the Atomic Scientists",
-          "date": "2026-09-09"
-        }
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1331,7 +1326,10 @@
           "date": "2026-12-05"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-05"
     },
     {
@@ -2747,15 +2745,15 @@
       "lastRound": {
         "series": "Strategic investment",
         "amountUsd": 180000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 1650000000,
         "date": "2021-11-18",
         "leads": [
           "Sanofi"
         ],
         "otherInvestors": [],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Sanofi’s investment made Owkin a unicorn; the exact valuation was not disclosed. Trackers put total funding at about $300M to $325M, which no primary source confirms, so total funding is left blank.",
+        "postMoneyConfidence": "manual",
+        "note": "The $1.65B post-money valuation, which dates from 2022, and the $334M total funding were entered manually from a source that is not public. Sanofi’s $180M investment, announced November 18, 2021, made Owkin a unicorn; the valuation was not disclosed at the time. A December 2024 round is known, but not its size or valuation, so the Sanofi investment remains the last round shown.",
         "source": {
           "url": "https://tech.eu/2021/11/18/pharmaceutical-giant-sanofi-invests-180-million-in-french-medical-research-platform-owkin/",
           "publisher": "Tech.eu",
@@ -2763,7 +2761,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 334000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -2811,7 +2810,10 @@
           "date": "2026-12-06"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-06"
     },
     {
