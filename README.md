@@ -64,7 +64,7 @@ anchored to its market: 0 is the least a company must do to be on the map and
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
 or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding and World Models' interactivity moved to six steps on December 6, 2026;
+gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding, World Models' interactivity and AI Wearables' always-on capture moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -540,6 +540,14 @@ the judged list. Plaud's agency rose from 30 to 75: Plaud Agent, relaunched in
 November, posts to Slack, Notion, Linear and Google Calendar after you confirm.
 Persona's wristband is now the **Agent Band**, shipping in early January 2027. The
 map has 20 entries.
+
+Also on December 6, **always-on capture moved to six steps**: 0 listens or sees only while you press or
+hold it; 20 wakes on a word, tap or gesture for short exchanges; 40 watches or listens continuously through a
+live session you start, without recording it; 60 records whole conversations or meetings when you switch it
+on; 80 listens all day by default; 100 is unchanged. Meta's and Samsung's glasses, whose live AI sessions you
+start, are at 40. Five glasses that record and transcribe meetings when you start them (Even G2, Rokid,
+Xiaomi, Qwen and Xiaodu) had been scored only on their wake words; they are now at 60 with Plaud, Halliday
+and Memoket. RayNeo iO is at 70 for Lifelog, which captures audio all day once you turn it on.
 
 ## Scope of map 06: AI Scientists
 

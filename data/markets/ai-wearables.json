@@ -107,7 +107,7 @@
         "short": "Capture",
         "low": "Only when pressed",
         "high": "Always sensing",
-        "rubric": "0 = listens or sees only while you press or hold it; 25 = wakes on a word, tap or gesture for short exchanges; 50 = records whole conversations or meetings when you switch it on; 75 = listens all day by default, with filtering or pausing; 100 = always-on audio and camera throughout the day"
+        "rubric": "0 = listens or sees only while you press or hold it; 20 = wakes on a word, tap or gesture for short exchanges; 40 = watches or listens continuously through a live session you start, such as live AI help or translation, without recording it; 60 = records whole conversations or meetings when you switch it on; 80 = listens all day by default, with filtering or pausing; 100 = always-on audio and camera throughout the day"
       },
       "y": {
         "key": "agency",
@@ -141,7 +141,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -318,6 +318,124 @@
             "why": "Plaud Intelligence, relaunched November 17, 2026, lets Plaud Agent post to Slack, Notion, Linear, Google Calendar and Zapier after you confirm: actions in connected apps with approval, the 75 anchor. The earlier score left these features out because they were announced, not shipped."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Always-on capture now has six steps, 0, 20, 40, 60, 80 and 100, instead of five. The new 40 is a live session you start that watches or listens continuously without recording it; the other steps keep their meaning at new numbers. Every device was rescored on its evidence against the new anchors; none moved to tidy the chart. Five glasses that record and transcribe meetings when you start them (Even G2, Rokid, Xiaomi, Qwen and Xiaodu) had been scored only on their wake words; they join Plaud, Halliday and Memoket at the 60 anchor.",
+        "changes": [
+          {
+            "id": "persona",
+            "axis": "capture",
+            "from": 25,
+            "to": 20,
+            "why": "Waking on a word, tap or gesture keeps its meaning at the new 20 anchor."
+          },
+          {
+            "id": "plaud",
+            "axis": "capture",
+            "from": 50,
+            "to": 60,
+            "why": "Recording whole conversations when switched on keeps its meaning at the new 60 anchor."
+          },
+          {
+            "id": "omi",
+            "axis": "capture",
+            "from": 75,
+            "to": 80,
+            "why": "Listening all day by default keeps its meaning at the new 80 anchor."
+          },
+          {
+            "id": "friend",
+            "axis": "capture",
+            "from": 75,
+            "to": 80,
+            "why": "Listening all day by default keeps its meaning at the new 80 anchor."
+          },
+          {
+            "id": "even-realities",
+            "axis": "capture",
+            "from": 30,
+            "to": 60,
+            "why": "Even Realities' G2 page says Conversate captures and transcribes every word of a conversation and summarizes it when it ends; the rationale had said G2 did not record whole conversations. Recording whole conversations when switched on is the new 60 anchor."
+          },
+          {
+            "id": "rokid",
+            "axis": "capture",
+            "from": 25,
+            "to": 60,
+            "why": "Rokid's product page says the glasses transcribe meeting audio with speaker identification and summaries, which the rationale had left out. Recording whole meetings when switched on is the new 60 anchor."
+          },
+          {
+            "id": "bee",
+            "axis": "capture",
+            "from": 75,
+            "to": 80,
+            "why": "Listening all day by default keeps its meaning at the new 80 anchor."
+          },
+          {
+            "id": "xiaomi-ai-glasses",
+            "axis": "capture",
+            "from": 25,
+            "to": 60,
+            "why": "36Kr's launch review names recording meetings and interviews as one of the glasses' two core AI features, which the rationale had left out. Recording whole conversations when switched on is the new 60 anchor."
+          },
+          {
+            "id": "qwen-glasses",
+            "axis": "capture",
+            "from": 25,
+            "to": 60,
+            "why": "Alibaba lists meeting transcription among the glasses' features, which the rationale had left out. Recording whole meetings when switched on is the new 60 anchor."
+          },
+          {
+            "id": "brilliant-labs",
+            "axis": "capture",
+            "from": 25,
+            "to": 20,
+            "why": "Waking on a word, tap or gesture keeps its meaning at the new 20 anchor."
+          },
+          {
+            "id": "halliday",
+            "axis": "capture",
+            "from": 50,
+            "to": 60,
+            "why": "Recording whole conversations when switched on keeps its meaning at the new 60 anchor."
+          },
+          {
+            "id": "xiaodu-ai-glasses",
+            "axis": "capture",
+            "from": 25,
+            "to": 60,
+            "why": "Yicai and 36Kr report recording and AI meeting minutes on the glasses on sale, which the rationale had left out. Recording whole meetings when switched on is the new 60 anchor."
+          },
+          {
+            "id": "rayneo-io",
+            "axis": "capture",
+            "from": 50,
+            "to": 70,
+            "why": "Recording whole conversations when switched on is the new 60 anchor. Lifelog, all-day audio capture once you turn it on, lifts it toward 80, which needs listening by default; the five-step scale had held it at its 50 anchor."
+          },
+          {
+            "id": "looktech",
+            "axis": "capture",
+            "from": 25,
+            "to": 20,
+            "why": "Waking on a word, tap or gesture keeps its meaning at the new 20 anchor."
+          },
+          {
+            "id": "memoket",
+            "axis": "capture",
+            "from": 50,
+            "to": 60,
+            "why": "Recording whole conversations when switched on keeps its meaning at the new 60 anchor."
+          },
+          {
+            "id": "neosapien",
+            "axis": "capture",
+            "from": 75,
+            "to": 80,
+            "why": "Listening all day by default keeps its meaning at the new 80 anchor."
+          }
+        ]
       }
     ]
   },
@@ -350,8 +468,8 @@
       "traction": "The Agent Band is on preorder at $179 with free US shipping and ships in early January 2027, after an earlier December target. In October 2026 the free iMessage beta had \"a few thousand\" users and band preorders had reached five figures in revenue. Also on the Personal AI Agents map, as Agent.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "The Agent Band wakes when you flick your wrist or press its button, a gesture or tap: the 25 anchor. Its microphone is off otherwise."
+          "score": 20,
+          "rationale": "The Agent Band wakes when you flick your wrist or press its button, a gesture or tap: the 20 anchor. Its microphone is off otherwise."
         },
         "agency": {
           "score": 80,
@@ -460,8 +578,8 @@
       "traction": "More than 3 million users (company); Bloomberg reported in June 2026 that it had passed $250M in annual recurring revenue and is targeting $500M in 2026 sales. TIME named the NotePin S one of its Best Inventions of 2026. Offices from San Francisco to Shenzhen and Tokyo.",
       "axes": {
         "capture": {
-          "score": 50,
-          "rationale": "Records whole meetings and conversations when you switch it on."
+          "score": 60,
+          "rationale": "Plaud Note, Note Pro, NotePin and NotePin S record whole meetings, calls and conversations when you switch them on: the 60 anchor."
         },
         "agency": {
           "score": 75,
@@ -694,7 +812,7 @@
       "axes": {
         "capture": {
           "score": 5,
-          "rationale": "TAYA records only between two presses of its button, near the 0 anchor, lifted slightly because one press starts a recording that runs until the next. The company says there is no passive mode, and it is built for passing thoughts, not whole conversations, so well short of 25."
+          "rationale": "TAYA records only between two presses of its button, near the 0 anchor, lifted slightly because one press starts a recording that runs until the next. The company says there is no passive mode, and it is built for passing thoughts, not whole conversations, so well short of 20."
         },
         "agency": {
           "score": 25,
@@ -785,8 +903,8 @@
       "traction": "Sold online at $129 with a free plan of five recording hours a month; all-day wear needs Pro ($29.99 a month). Omi says more than 300,000 professionals use it.",
       "axes": {
         "capture": {
-          "score": 75,
-          "rationale": "Listens all day by default."
+          "score": 80,
+          "rationale": "The Omi pendant listens all day by default: the 80 anchor. It has no camera (100)."
         },
         "agency": {
           "score": 50,
@@ -874,8 +992,8 @@
       "traction": "On sale in the US; the original $129 pendant was retired for the talking version in 2026. The company paid $1.8M for the friend.com domain.",
       "axes": {
         "capture": {
-          "score": 75,
-          "rationale": "Listens all day by default."
+          "score": 80,
+          "rationale": "The 2026 Friend pendant listens all day by default: the 80 anchor. It has no camera (100)."
         },
         "agency": {
           "score": 10,
@@ -957,7 +1075,7 @@
       "region": "China",
       "hq": "Shenzhen, China",
       "website": "https://www.evenrealities.com",
-      "description": "Maker of the Even G2, camera-free smart glasses with a small display: an AI assistant answers questions, translates, prompts you during talks and shows navigation and notifications, controlled with a companion ring.",
+      "description": "Maker of the Even G2, camera-free smart glasses with a small display: Conversate transcribes and summarizes conversations you start it for, and an AI assistant answers questions, translates, prompts you during talks and shows navigation and notifications, controlled with a companion ring.",
       "founded": null,
       "founders": [
         {
@@ -970,8 +1088,8 @@
       "traction": "G2 launched in November 2025 at $599 and is sold internationally.",
       "axes": {
         "capture": {
-          "score": 30,
-          "rationale": "Even G2 has no camera; its microphones wake on demand for short exchanges, the 25 anchor, lifted because translation and teleprompting listen for the length of a conversation or talk. It does not record whole meetings for you to keep, so short of 50."
+          "score": 60,
+          "rationale": "Even G2 records a whole conversation once you start Conversate: it captures and transcribes every word and leaves a summary in the Even Realities app when the conversation ends, the 60 anchor, as for Halliday. It has no camera and does not listen by default, so not above it."
         },
         "agency": {
           "score": 35,
@@ -1026,10 +1144,16 @@
           "url": "https://www.evenrealities.com",
           "publisher": "Even Realities",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Even G2 page: Conversate captures and transcribes every word and leaves an AI summary when the conversation ends; real-time translation and teleprompter; camera-free",
+          "url": "https://www.evenrealities.com/smart-glasses",
+          "publisher": "Even Realities",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "rokid",
@@ -1043,7 +1167,7 @@
       "region": "China",
       "hq": "Hangzhou, China",
       "website": "https://global.rokid.com",
-      "description": "Hangzhou maker of Rokid Glasses, lightweight AI and AR glasses with a camera and display: an assistant answers what you see and hear, translates, records and prompts.",
+      "description": "Hangzhou maker of Rokid Glasses, lightweight AI and AR glasses with a camera and display: an assistant answers what you see and hear, translates, transcribes and summarizes meetings, records video and prompts.",
       "founded": 2014,
       "founders": [
         {
@@ -1056,8 +1180,8 @@
       "traction": "Sold in China and internationally after a Kickstarter that raised more than $4M; partnered with optician chain Krys in France in June 2026. Reported to be preparing a Hong Kong listing.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Wakes on voice or a touch for short exchanges, with the camera and microphones on demand: the 25 anchor, as for the Xiaomi and Qwen glasses."
+          "score": 60,
+          "rationale": "Rokid Glasses (with display) transcribe meeting audio, with speaker identification and summaries, and wake on “Hi Rokid” for short exchanges: records whole meetings when you switch it on, the 60 anchor. They do not listen by default, so not above it."
         },
         "agency": {
           "score": 40,
@@ -1103,10 +1227,16 @@
           "url": "https://global.rokid.com",
           "publisher": "Rokid",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Rokid Glasses page: transcribes meeting audio with speaker identification and summaries; “Hi Rokid” assistant; real-time translation",
+          "url": "https://global.rokid.com/products/b-h-rokid-glasses-with-display",
+          "publisher": "Rokid",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "bee",
@@ -1131,8 +1261,8 @@
       "traction": "Bee Frontier sells for $74.99 on Amazon and Bee Eclipse is on preorder. Bee Pro ($11.99 a month) connects it to Alexa+, Amazon shopping, Gmail, Google Calendar, Outlook and Apple Health, so Echo devices can answer questions about past conversations.",
       "axes": {
         "capture": {
-          "score": 75,
-          "rationale": "Listens all day by default, with conversations processed into summaries."
+          "score": 80,
+          "rationale": "Bee Frontier listens all day by default, with conversations processed into summaries: the 80 anchor. It has no camera (100)."
         },
         "agency": {
           "score": 50,
@@ -1207,7 +1337,7 @@
       "axes": {
         "capture": {
           "score": 40,
-          "rationale": "Ray-Ban Meta and Oakley Meta glasses wake on “Hey Meta” with the camera on request, the 25 anchor, lifted because Meta AI’s live sessions watch and listen continuously once you start one. They are not for recording whole conversations or meetings, so short of 50."
+          "rationale": "Ray-Ban Meta and Oakley Meta glasses wake on “Hey Meta” with the camera on request, and Meta AI’s live sessions watch and listen continuously once you start one: the 40 anchor. Meta does not describe them recording whole conversations or meetings, so short of 60."
         },
         "agency": {
           "score": 75,
@@ -1247,20 +1377,20 @@
       ],
       "checks": [
         {
-          "title": "Meta: Connect 2026 announcements",
-          "url": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
-          "publisher": "Meta",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Meta store: Ray-Ban Meta, Oakley Meta and Meta Ray-Ban Display on sale",
           "url": "https://www.meta.com/ai-glasses/",
           "publisher": "Meta",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Meta: Connect 2026 announcements: Muse works in the background during a conversation; hearing enhancement; no conversation recording described",
+          "url": "https://about.fb.com/news/2026/09/the-biggest-news-from-connect-2026/",
+          "publisher": "Meta",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "xiaomi-ai-glasses",
@@ -1277,15 +1407,15 @@
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://www.mi.com/prod/xiaomi-ai-glasses",
-      "description": "Xiaomi’s camera glasses, sold in mainland China since June 2025. The Hyper XiaoAi assistant answers questions about what you see, translates speech and text, takes photos and video, and pays Alipay QR codes once you confirm the amount aloud.",
+      "description": "Xiaomi’s camera glasses, sold in mainland China since June 2025. The Hyper XiaoAi assistant answers questions about what you see, translates speech and text, records meetings through the phone’s recorder app, takes photos and video, and pays Alipay QR codes once you confirm the amount aloud.",
       "founded": null,
       "founders": [],
       "parent": "Xiaomi Corporation — public (HKEX: 1810). The parent’s market capitalization is not a standalone product valuation.",
       "traction": "Xiaomi says the glasses ranked third worldwide and first in mainland China by 2025 shipments, citing Omdia. Sold only in mainland China, from ¥1,999 at launch.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Wakes on “Xiao Ai” or a touch; the camera records on request."
+          "score": 60,
+          "rationale": "Xiaomi AI Glasses record meetings and interviews through the phone’s recorder app, one of the two core AI features 36Kr found at launch, and wake on “Xiao Ai” or a touch for short exchanges: records whole conversations when you switch it on, the 60 anchor. They do not listen by default, so not above it."
         },
         "agency": {
           "score": 55,
@@ -1341,10 +1471,16 @@
           "url": "https://www.mi.com/prod/xiaomi-ai-glasses",
           "publisher": "Xiaomi",
           "date": "2026-12-05"
+        },
+        {
+          "title": "36Kr launch review: real-time translation and recording are the two core AI features; records meetings and interviews with the phone’s recorder app",
+          "url": "https://www.36kr.com/p/3354242106929799",
+          "publisher": "36Kr",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "qwen-glasses",
@@ -1369,8 +1505,8 @@
       "traction": "Sold in mainland China on Tmall, JD.com and Douyin and through more than 600 optical stores. The N1 and N1 Pro went on sale October 13, 2026 from RMB 2,899; Alibaba plans an international version within 2026.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Wakes on “Hello Qwen” or a touch; the camera records on request. Proactive reminders draw on location, weather and calendar, not continuous capture."
+          "score": 60,
+          "rationale": "Qwen Glasses transcribe meetings, among the features Alibaba lists for the glasses on sale since March 8, and wake on “Hello Qwen” or a touch for short exchanges: records whole meetings when you switch it on, the 60 anchor. Proactive reminders draw on location, weather and calendar, not continuous capture, so not above it."
         },
         "agency": {
           "score": 80,
@@ -1434,14 +1570,14 @@
           "date": "2026-11-06"
         },
         {
-          "title": "Alibaba Cloud: Qwen Glasses at MWC Barcelona, international version planned within 2026",
+          "title": "Alibaba Cloud: Qwen Glasses at MWC Barcelona with real-time translation and meeting transcription, sales in China from March 8, international version planned within 2026",
           "url": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen-glasses-at-mwc-barcelona-accelerating-ai-hardware-ambitions_602920",
           "publisher": "Alibaba Cloud",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "brilliant-labs",
@@ -1481,8 +1617,8 @@
       "traction": "Halo launched on October 27, 2026 at $399, after delays through 2026, and ships in batches. Brilliant Labs earlier sold the Monocle (2023) and Frame (2024).",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Answers when you speak to Noa or tap; continuous recording is not described, so the 25 anchor."
+          "score": 20,
+          "rationale": "Halo wakes at a click, and Noa runs the assistant conversations and notes you start by clicking or speaking to it: the 20 anchor. Brilliant Labs advertises all-day memory that carries every conversation forward, but does not describe Halo capturing a conversation you have not started or recording a whole one, so not above 20."
         },
         "agency": {
           "score": 40,
@@ -1547,14 +1683,26 @@
           "date": "2026-11-07"
         },
         {
-          "title": "Brilliant Labs home page: Halo on sale, Noa with all-day memory",
+          "title": "Brilliant Labs home page: Halo on sale, Noa with all-day memory; two microphones with audio activity detection",
           "url": "https://brilliant.xyz/",
           "publisher": "Brilliant Labs",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Halo page: $399; persistent memory that carries every conversation forward, “Remember everything. Record nothing.”",
+          "url": "https://brilliant.xyz/products/halo",
+          "publisher": "Brilliant Labs",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Using Halo: a click wakes Halo; Brilliant Noa uses clicks to control assistant conversations and note taking",
+          "url": "https://docs.brilliant.xyz/halo/using-halo/",
+          "publisher": "Brilliant Labs",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "halliday",
@@ -1577,8 +1725,8 @@
       "traction": "Its first-generation glasses raised more than $3.3M from 8,000+ Kickstarter backers. G2 orders opened July 21, 2026 at $599; non-prescription orders ship within three days, prescription lenses were out of stock in December, and the G2 was $399 in a winter sale.",
       "axes": {
         "capture": {
-          "score": 50,
-          "rationale": "Follows whole meetings and conversations through a four-microphone array once you start Meeting Flow: the 50 anchor."
+          "score": 60,
+          "rationale": "Halliday G2 follows whole meetings and conversations through a four-microphone array once you start Meeting Flow, with transcripts after the meeting: the 60 anchor."
         },
         "agency": {
           "score": 50,
@@ -1657,15 +1805,15 @@
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://www.xiaodu.com",
-      "description": "AI-first camera glasses from Xiaodu, Baidu’s smart-device brand: a 39-gram frame that records first-person photos and video and answers questions through Baidu’s assistant, with prescription lenses available.",
+      "description": "AI-first camera glasses from Xiaodu, Baidu’s smart-device brand: a 39-gram frame that records first-person photos and video, records and summarizes meetings, and answers questions through Baidu’s assistant, with prescription lenses available.",
       "founded": null,
       "founders": [],
       "parent": "Baidu — public (Nasdaq: BIDU; HKEX: 9888). Xiaodu is its smart-device brand; the parent’s market capitalization is not a standalone product valuation.",
       "traction": "On sale since November 10, 2025 at ¥2,299 on JD.com and Tmall.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Wakes on a word or a touch for short exchanges, and the camera records when asked: the 25 anchor, as for the Xiaomi glasses."
+          "score": 60,
+          "rationale": "Xiaodu AI Glasses Pro went on sale with recording among its AI features (Yicai), and its AI Meeting Minutes transcribe and summarize a meeting (36Kr); it also wakes on a word or a touch for short exchanges: records whole meetings when you switch it on, the 60 anchor. It does not listen by default, so not above it."
         },
         "agency": {
           "score": 25,
@@ -1708,11 +1856,29 @@
           "title": "Xiaodu AI Glasses Pro on sale: price, weight, prescription lenses",
           "url": "https://pandaily.com/baidu-s-xiaodu-ai-glasses-pro-now-available-priced-at-2-299-yuan",
           "publisher": "Pandaily",
-          "date": "2026-11-07"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Yicai: Xiaodu Pro on sale on JD.com and Tmall at CNY2,299 with translation, object recognition, reminders and recording",
+          "url": "https://www.yicaiglobal.com/news/baidu-launches-its-first-ai-smart-glasses-xiaodu-pro",
+          "publisher": "Yicai Global",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "IT之家: Xiaodu AI Glasses Pro on sale with AI translation, object recognition, memos and AI recording",
+          "url": "https://www.ithome.com/0/896/371.htm",
+          "publisher": "IT Home (IT之家)",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "36Kr: the glasses’ AI Meeting Minutes transcribe and summarize meetings and add photos of slides and whiteboards",
+          "url": "https://eu.36kr.com/en/p/3557012676623235",
+          "publisher": "36Kr",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "rayneo-io",
@@ -1741,8 +1907,8 @@
       "traction": "On sale since September 4, 2026 through RayNeo’s store and Amazon, from $499.",
       "axes": {
         "capture": {
-          "score": 50,
-          "rationale": "RayNeo iO records meetings at a tap and logs audio all day once Lifelog is switched on: records whole conversations when you switch it on, the 50 anchor. It does not listen by default, so short of 75."
+          "score": 70,
+          "rationale": "RayNeo iO records meetings at a tap with automatic minutes (60), lifted because Lifelog, once you turn it on, captures audio all day and turns it into to-dos and summaries. It does not listen by default, so short of 80."
         },
         "agency": {
           "score": 50,
@@ -1810,14 +1976,14 @@
           "date": "2026-11-08"
         },
         {
-          "title": "RayNeo iO store: $499, in stock",
+          "title": "RayNeo iO store: $499, in stock; one tap to record with automatic meeting minutes; Lifelog all-day audio capture",
           "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
           "publisher": "RayNeo",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "looktech",
@@ -1836,8 +2002,8 @@
       "traction": "4,774 Kickstarter backers pledged HK$9.27M, about $1.2M; backer shipments began in November 2025 and continued through mid-2026. Sold from its own site for $299, shipping in the contiguous US.",
       "axes": {
         "capture": {
-          "score": 25,
-          "rationale": "Wakes on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 25 anchor, as for the Rokid and Xiaomi glasses."
+          "score": 20,
+          "rationale": "Looktech AI Glasses wake Memo on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 20 anchor. Memo remembers your past conversations with it, but the glasses are not described recording meetings or listening continuously, so not above 20."
         },
         "agency": {
           "score": 40,
@@ -1876,14 +2042,20 @@
           "date": "2026-11-08"
         },
         {
-          "title": "Looktech store: $299; Memo assistant powered by Gemini, “Hey Memo” or the AI button",
+          "title": "Looktech store: $299; Memo powered by Gemini, on “Hey Memo” or the AI button, with memory of routines, preferences and past conversations; no display",
           "url": "https://www.looktech.ai/products/ai-glasses-v2",
           "publisher": "Looktech",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Looktech home page: Gemini, 13MP camera, open-ear audio; no recording features described",
+          "url": "https://www.looktech.ai/",
+          "publisher": "Looktech",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "samsung-intelligent-eyewear",
@@ -1909,7 +2081,7 @@
       "axes": {
         "capture": {
           "score": 40,
-          "rationale": "Samsung Intelligent Eyewear wakes Gemini on request, with the camera on only when you turn it on, the 25 anchor, lifted because Gemini Live sessions watch and listen continuously once you start one, as for Meta's glasses at 40. It is not for recording whole conversations or meetings, so short of 50."
+          "rationale": "Samsung Intelligent Eyewear wakes Gemini on request, with the camera on only when you turn it on, and Gemini Live sessions watch and listen continuously once you start one: the 40 anchor, as for Meta's glasses. It saves notes such as a summarized whiteboard but is not described recording whole conversations or meetings, so short of 60."
         },
         "agency": {
           "score": 75,
@@ -1990,8 +2162,8 @@
       "traction": "$199 with a free starter plan, from its own store and Amazon in the US since September 2026, shipping to the US, UK, Canada, the EU, Japan, Australia, Singapore and elsewhere; it entered Japan in October. 36Kr reported that hardware sales and subscription revenue doubled after the Japan launch.",
       "axes": {
         "capture": {
-          "score": 50,
-          "rationale": "Memoket Gem records a whole conversation once you hold its button, until you hold it again: records whole conversations when you switch it on, the 50 anchor, as for Plaud. It is not always listening (75)."
+          "score": 60,
+          "rationale": "Memoket Gem records a whole conversation once you hold its button, until you hold it again: records whole conversations when you switch it on, the 60 anchor, as for Plaud. It is not always listening (80)."
         },
         "agency": {
           "score": 50,
@@ -2100,8 +2272,8 @@
       "traction": "₹12,999 (list ₹15,999) with no subscription, dispatched across India in two to three days and sold in the US on Amazon. Backed on Shark Tank India by Namita Thapar.",
       "axes": {
         "capture": {
-          "score": 75,
-          "rationale": "NeoSapien Neo 1 captures conversations automatically with no start or stop buttons: listens all day by default, the 75 anchor, as for Omi. It has no camera (100)."
+          "score": 80,
+          "rationale": "NeoSapien Neo 1 captures conversations automatically with no start or stop buttons: listens all day by default, the 80 anchor, as for Omi. It has no camera (100)."
         },
         "agency": {
           "score": 50,
