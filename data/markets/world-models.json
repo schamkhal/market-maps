@@ -116,7 +116,7 @@
         "label": "Interactivity",
         "low": "Renders ahead of time",
         "high": "Responds live to actions",
-        "rubric": "0 = predicts or renders the result of actions ahead of time, such as video of what a robot’s move will do or a scripted camera path; 25 = a persistent world you can move through and edit that does not react to you, or a planner in a robot’s loop too slow to keep up with it; 50 = reacts to actions step by step, but below real time or only inside a simulator; 75 = reacts in real time (about 20 frames or control steps a second) for a minute or two, whether the actions come from a player or a robot controller; 100 = reacts to any action in real time and stays consistent for many minutes"
+        "rubric": "0 = predicts or renders the result of actions ahead of time, such as video of what a robot’s move will do or a scripted camera path; 20 = a persistent world you can move through and edit that does not react to you, or a planner in a robot’s loop too slow to keep up with it; 40 = reacts to actions step by step, but below real time or only inside a simulator; 60 = reacts in real time (about 20 frames or control steps a second) for a minute or two, whether the actions come from a player or a robot controller; 80 = reacts in real time through sessions of several minutes (three or more), keeping the world consistent; 100 = reacts to any action in real time and stays consistent for many minutes"
       },
       "y": {
         "key": "generality",
@@ -147,7 +147,7 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -659,6 +659,124 @@
             "why": "GigaWorld-1's Nano and Pro weights went up on Hugging Face under Apache 2.0 in July 2026, and GigaWorld-0's video models were already there under the same licence; the November rationale read GigaWorld-0 as an open framework only. Open weights anyone can run and build on are the 100 anchor, the same evidence as Matrix-Game and Overworld."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Interactivity now has six steps, 0, 20, 40, 60, 80 and 100, instead of five. The new 80 is real time through sessions of several minutes (three or more); the other steps keep their meaning at new numbers. Every model was rescored on its evidence against the new anchors; none moved to tidy the chart. Genie 4’s rationale is corrected: Google DeepMind says it supports around a minute of continuous interaction.",
+        "changes": [
+          {
+            "id": "world-labs",
+            "axis": "interactivity",
+            "from": 55,
+            "to": 45,
+            "why": "The new 40 anchor, lifted as before by live generation."
+          },
+          {
+            "id": "odyssey",
+            "axis": "interactivity",
+            "from": 75,
+            "to": 60,
+            "why": "Real time for a minute or two is the new 60 anchor; session lengths are not published."
+          },
+          {
+            "id": "decart",
+            "axis": "interactivity",
+            "from": 80,
+            "to": 65,
+            "why": "Real time for a minute or two is the new 60 anchor, lifted as before by sub-30 ms latency; several-minute sessions are not published."
+          },
+          {
+            "id": "runway",
+            "axis": "interactivity",
+            "from": 80,
+            "to": 65,
+            "why": "Real time for a minute or two is the new 60 anchor, lifted as before by open-ended, multiplayer sessions; consistency over several minutes is not published."
+          },
+          {
+            "id": "moonlake",
+            "axis": "interactivity",
+            "from": 50,
+            "to": 40,
+            "why": "Step-by-step reaction below real time is the new 40 anchor."
+          },
+          {
+            "id": "overworld",
+            "axis": "interactivity",
+            "from": 80,
+            "to": 65,
+            "why": "Real time for a minute or two is the new 60 anchor, lifted as before by its frame rate; how long it stays consistent is not published."
+          },
+          {
+            "id": "genie",
+            "axis": "interactivity",
+            "from": 85,
+            "to": 65,
+            "why": "Google DeepMind’s Genie 4 page says it supports around a minute of continuous interaction; the rationale’s “a few minutes” was wrong. Real time for a minute or two is the new 60 anchor, lifted by typed live events."
+          },
+          {
+            "id": "cosmos",
+            "axis": "interactivity",
+            "from": 70,
+            "to": 55,
+            "why": "Real-time control is the new 60 anchor; 15 steps a second still holds it just below."
+          },
+          {
+            "id": "microsoft-muse",
+            "axis": "interactivity",
+            "from": 50,
+            "to": 40,
+            "why": "Step-by-step reaction below real time is the new 40 anchor."
+          },
+          {
+            "id": "v-jepa",
+            "axis": "interactivity",
+            "from": 25,
+            "to": 20,
+            "why": "A planner too slow for the robot keeps its meaning at the new 20 anchor."
+          },
+          {
+            "id": "spaitial",
+            "axis": "interactivity",
+            "from": 25,
+            "to": 20,
+            "why": "A persistent world that does not react keeps its meaning at the new 20 anchor."
+          },
+          {
+            "id": "black-forest-labs",
+            "axis": "interactivity",
+            "from": 50,
+            "to": 40,
+            "why": "Step-by-step reaction below real time is the new 40 anchor."
+          },
+          {
+            "id": "hy-world",
+            "axis": "interactivity",
+            "from": 80,
+            "to": 70,
+            "why": "Real time for a minute or two is the new 60 anchor, lifted by the long-term consistency Tencent claims; how many minutes it holds is not published."
+          },
+          {
+            "id": "matrix-game",
+            "axis": "interactivity",
+            "from": 80,
+            "to": 65,
+            "why": "Real time for a minute or two is the new 60 anchor, lifted as before by its frame rate; its memory is shown over minute-long sessions."
+          },
+          {
+            "id": "pixverse",
+            "axis": "interactivity",
+            "from": 75,
+            "to": 60,
+            "why": "Real time for a minute or two is the new 60 anchor; sessions of several minutes are not shown."
+          },
+          {
+            "id": "manifold-ai",
+            "axis": "interactivity",
+            "from": 50,
+            "to": 40,
+            "why": "Step-by-step reaction below real time is the new 40 anchor."
+          }
+        ]
       }
     ]
   },
@@ -704,8 +822,8 @@
       "traction": "AMD completed its all-stock acquisition on November 16, 2026, valued at about $8.2B when it was agreed on September 28; Fei-Fei Li is now AMD's executive vice president and chief scientist. Atlas launched with Viewfinder, Chisel, Splats to Mesh, Relight and a Blender integration; Frameboy, a research preview of real-time exploration with Atlas, opened on November 5.",
       "axes": {
         "interactivity": {
-          "score": 55,
-          "rationale": "Frameboy (November 2026) generates new Atlas frames live in your browser at up to 15 fps as you steer the camera through a generated or real scene: step by step but below real time, the 50 anchor, lifted by live generation. Only the camera responds; the world itself does not react."
+          "score": 45,
+          "rationale": "Frameboy (November 2026) generates new Atlas frames live in your browser at up to 15 fps as you steer the camera through a generated or real scene: step by step but below real time, the 40 anchor, lifted by live generation. Only the camera responds; the world itself does not react."
         },
         "generality": {
           "score": 80,
@@ -872,8 +990,8 @@
       "traction": "Odyssey-3 opened as a free research preview on October 8, 2026, with developer access by request. Series B investors include Amazon, GV, AMD Ventures and IQT. Its early models were trained on real-world footage captured with its own backpack camera rigs.",
       "axes": {
         "interactivity": {
-          "score": 75,
-          "rationale": "Odyssey-3 (October 8, 2026) builds worlds from a prompt and predicts how they change as you act or introduce events; its distilled Flash variant runs in real time, and Pro generates at 1280×720. Agora-2 adds real-time interaction between several agents. Session limits are not published, so it sits below Genie 3."
+          "score": 60,
+          "rationale": "Odyssey-3 (October 8, 2026) builds worlds from a prompt and predicts how they change as you act or introduce events; its distilled Flash variant runs in real time, and Agora-2 adds real-time interaction between several agents: the 60 anchor. Session lengths are not published, so not above it."
         },
         "generality": {
           "score": 75,
@@ -1003,8 +1121,8 @@
       "traction": "Amazon runs Lucy on its Trainium chips. On November 23, 2026 Amazon agreed to buy the technology behind the Decart Optimization Stack and hire co-founders Dean Leitersdorf, Moshe Shalev and Orian Leitersdorf with their team, subject to regulatory clearance; Bloomberg reported a price of about $7.5B and that Lucy and Oasis are not part of the deal, and Decart still offers both. Anthropic held talks in August 2026 to buy Decart for about $6B and walked away on September 8.",
       "axes": {
         "interactivity": {
-          "score": 80,
-          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream, and Lucy responds to input in under 30 ms: real time (75), lifted by that latency. Long-session consistency is not published, so short of 100."
+          "score": 65,
+          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream, and Lucy responds to input in under 30 ms: real time (60), lifted by that latency. Sessions of several minutes kept consistent are not published, so short of 80."
         },
         "generality": {
           "score": 55,
@@ -1187,7 +1305,7 @@
       "axes": {
         "interactivity": {
           "score": 85,
-          "rationale": "MIRA generates Rocket League footage at 20 fps in response to players’ actions on a single B200 GPU: real time for a minute or two, the 75 anchor, lifted because the company says it runs indefinitely without diverging. That claim is not independently shown, so short of 100."
+          "rationale": "MIRA generates Rocket League footage at 20 fps in response to players’ actions on a single B200 GPU, and General Intuition says it runs indefinitely without diverging: past the 80 anchor’s several minutes, toward 100. That claim is not independently shown, so short of 100."
         },
         "generality": {
           "score": 0,
@@ -1310,8 +1428,8 @@
       "traction": "Raised its Series E to pre-train the next generation of world models; a member of NVIDIA's Cosmos Coalition since June 2026. GWM Worlds 2 and Solaris are research previews. Praxis-1, a 27B world action model, has been open to everyone since November 11, 2026, with weights and fine-tuning code under Apache 2.0 and hosted inference on Reactor.",
       "axes": {
         "interactivity": {
-          "score": 80,
-          "rationale": "GWM Worlds 2 generates 720p video with audio at 24 fps in real time, steered by camera moves and typed actions, the 75 anchor, lifted by sessions with no fixed length and several players at once. Long-session consistency is not published, so short of 100."
+          "score": 65,
+          "rationale": "GWM Worlds 2 generates 720p video with audio at 24 fps in real time, steered by camera moves and typed actions, the 60 anchor, lifted by sessions with no fixed length and several players at once. Consistency over several minutes is not published, so short of 80."
         },
         "generality": {
           "score": 85,
@@ -1474,8 +1592,8 @@
       "traction": "Named to CB Insights' 2026 AI 100. Recent work covers robot policy evaluation in its world-model simulator and simulation-ready 3D assets for robotics.",
       "axes": {
         "interactivity": {
-          "score": 50,
-          "rationale": "Moonlake's simulation platform produces scenes a robot can act in, where objects respond under physics step by step, but only inside a simulator and in a scene built ahead of time: the 50 anchor."
+          "score": 40,
+          "rationale": "Moonlake's simulation platform produces scenes a robot can act in, where objects respond under physics step by step, but only inside a simulator and in a scene built ahead of time: the 40 anchor."
         },
         "generality": {
           "score": 55,
@@ -1596,8 +1714,8 @@
       "traction": "Waypoint 2 runs locally on a PC or by streaming; Terraformer, built on it, turns a single prompt into a first-person game.",
       "axes": {
         "interactivity": {
-          "score": 80,
-          "rationale": "Waypoint-1.5 responds to keyboard and mouse input frame by frame, at 56 fps at 720p on an RTX 5090 and 30 fps on an RTX 3090 per its model card: real time, the 75 anchor, lifted by frame rates well above 20. How long it stays consistent is not published, so short of 100."
+          "score": 65,
+          "rationale": "Waypoint-1.5 responds to keyboard and mouse input frame by frame, at 56 fps at 720p on an RTX 5090 and 30 fps on an RTX 3090 per its model card: real time, the 60 anchor, lifted by frame rates well above 20. How long it stays consistent is not published, so short of 80."
         },
         "generality": {
           "score": 40,
@@ -1705,15 +1823,15 @@
       "region": "US",
       "hq": "Mountain View, CA",
       "website": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
-      "description": "Google DeepMind's general-purpose world model. Genie 4 (October 2026) turns a text prompt or an image into a world you explore in real time and reshape live in plain language, adding characters, events or weather, with native sound and dialogue, for a few minutes per session. Since November 18, 2026 it runs in Project Genie, Google's experimental web app for AI Ultra subscribers, alongside Genie 3, and since November 19 developers can use it in the Gemini API.",
+      "description": "Google DeepMind's general-purpose world model. Genie 4 (October 2026) turns a text prompt or an image into a world you explore in real time and reshape live in plain language, adding characters, events or weather, with native sound and dialogue, for around a minute of continuous interaction. Since November 18, 2026 it runs in Project Genie, Google's experimental web app for AI Ultra subscribers, alongside Genie 3, and since November 19 developers can use it in the Gemini API.",
       "founded": 1998,
       "founders": [],
       "parent": "Alphabet — public (NASDAQ: GOOGL). Genie is a Google DeepMind model; the parent's market capitalization is not a standalone product valuation.",
       "traction": "Project Genie opened to Google AI Ultra subscribers in the US on January 29, 2026 and has rolled out to eligible subscribers worldwide (18+) since May 19, 2026; on November 18 it added Genie 4, an agent that helps build worlds, and a community gallery. Genie 4 is generally available on the Gemini API's paid tier at about $0.10 a second of 24 fps video, stereo audio included.",
       "axes": {
         "interactivity": {
-          "score": 85,
-          "rationale": "Genie 4 generates the world ahead in real time as you move and responds mid-session to typed events, new characters and weather changes, for a few minutes of continuous interaction rather than Genie 3’s 60 seconds: real time (75), lifted by those live changes; details can drift over longer sessions, so short of 100."
+          "score": 65,
+          "rationale": "Genie 4 generates the world ahead in real time as you move, and Google DeepMind’s model page says it currently supports around a minute of continuous interaction rather than extended sessions: the 60 anchor. It is lifted because it responds mid-session to typed events, new characters and weather changes. Genie 3, which runs up to 3 minutes in Project Genie, is not what this row scores."
         },
         "generality": {
           "score": 90,
@@ -1783,18 +1901,6 @@
       ],
       "checks": [
         {
-          "title": "Google DeepMind Genie page: Genie 4",
-          "url": "https://deepmind.google/models/genie/",
-          "publisher": "Google DeepMind",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Introducing Genie 4: limited trusted testers; native audio; live changes in plain language",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
-          "publisher": "Google",
-          "date": "2026-11-07"
-        },
-        {
           "title": "Project Genie: a prototype web app powered by Genie 3, for Google AI Ultra subscribers",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
           "publisher": "Google",
@@ -1807,14 +1913,26 @@
           "date": "2026-12-05"
         },
         {
-          "title": "Genie 4 now in Project Genie for AI Ultra subscribers; Genie 3 runs up to 3 minutes",
+          "title": "Google DeepMind Genie page: Genie 4 supports around a minute of continuous interaction",
+          "url": "https://deepmind.google/models/genie/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Genie 4 now in Project Genie; Genie 3 runs up to 3 minutes per generation, the pick for longer runs",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
           "publisher": "Google",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Introducing Genie 4: limited trusted testers; native audio; live changes in plain language",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+          "publisher": "Google",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "cosmos",
@@ -1837,8 +1955,8 @@
       "traction": "Cosmos 3 Super, Nano and Edge are open on Hugging Face and GitHub; Edge runs on RTX, DGX and Jetson hardware. Cosmos Coalition members include Runway, Skild AI and Black Forest Labs. GR00T 2 (November 2026), NVIDIA's world action model built on Cosmos, predicts video and robot actions together; its code is due in December.",
       "axes": {
         "interactivity": {
-          "score": 70,
-          "rationale": "Cosmos 3 Edge (July 2026) runs inside a robot’s control loop at 15 Hz on Jetson Thor, reacting to each control step: real-time robot control is the 75 anchor, held just below it because 15 steps a second is under the 20 the anchor sets. Cosmos 3 itself predicts world states ahead of time for training and evaluation."
+          "score": 55,
+          "rationale": "Cosmos 3 Edge (July 2026) runs inside a robot’s control loop at 15 Hz on Jetson Thor, reacting to each control step: real-time robot control is the 60 anchor, held just below it because 15 steps a second is under the 20 the anchor sets. Cosmos 3 itself predicts world states ahead of time for training and evaluation."
         },
         "generality": {
           "score": 65,
@@ -1935,8 +2053,8 @@
       "traction": "Weights for the 200M and 1.6B-parameter WHAM models are on Hugging Face and Azure AI Foundry under the Microsoft Research License (February 2025); the Quake II demo followed in April 2025. On September 23, 2026 the team and technology moved from Microsoft Research into the Microsoft AI product group.",
       "axes": {
         "interactivity": {
-          "score": 50,
-          "rationale": "Responds to controller input frame by frame, but slowly: WHAM 1.6B ran at about one frame per second, and WHAM-RT's Quake II demo at a little over 10 fps."
+          "score": 40,
+          "rationale": "Muse responds to controller input frame by frame, but slowly: WHAM 1.6B ran at about one frame per second, and WHAM-RT's Quake II demo at a little over 10 fps. Step by step below real time, the 40 anchor."
         },
         "generality": {
           "score": 0,
@@ -2031,8 +2149,8 @@
       "traction": "Code and weights on GitHub and Hugging Face since June 2025. Yann LeCun, who led the JEPA research, has since left Meta and founded AMI Labs.",
       "axes": {
         "interactivity": {
-          "score": 25,
-          "rationale": "The action-conditioned V-JEPA 2-AC plans a robot arm’s moves toward a goal image inside the robot’s loop, but planning each move takes seconds, too slow to keep up with the robot: the 25 anchor."
+          "score": 20,
+          "rationale": "The action-conditioned V-JEPA 2-AC plans a robot arm’s moves toward a goal image inside the robot’s loop, but planning each move takes seconds, too slow to keep up with the robot: the 20 anchor."
         },
         "generality": {
           "score": 55,
@@ -2148,8 +2266,8 @@
       "traction": "Echo-2 is available in the web app and through an API; Echo-3 ships in a subscription iPhone app with the first month free. Creative partners and startups can apply for credits. SpAItial says later versions will add change over time and physics.",
       "axes": {
         "interactivity": {
-          "score": 25,
-          "rationale": "Echo-2 builds a persistent 3D scene you can explore in real time and edit object by object, but the world does not yet move or react; SpAItial plans change over time and physics for later versions."
+          "score": 20,
+          "rationale": "Echo-2 builds a persistent 3D scene you can explore in real time and edit object by object, but the world does not yet move or react: the 20 anchor. SpAItial plans change over time and physics for later versions, which are not scored."
         },
         "generality": {
           "score": 75,
@@ -2272,7 +2390,7 @@
       "axes": {
         "interactivity": {
           "score": 10,
-          "rationale": "GigaWorld-1 renders 33-second videos at 10 fps of what a robot's actions will do, to score its policy, and GigaWorld-0 makes training scenes under control of camera, action and appearance: rendered ahead of time, the 0 anchor, lifted slightly because the video follows the actions it is given. Neither reacts live, so well short of 25."
+          "rationale": "GigaWorld-1 renders 33-second videos at 10 fps of what a robot's actions will do, to score its policy, and GigaWorld-0 makes training scenes under control of camera, action and appearance: rendered ahead of time, the 0 anchor, lifted slightly because the video follows the actions it is given. Neither reacts live, so short of 20."
         },
         "generality": {
           "score": 60,
@@ -2419,8 +2537,8 @@
       "traction": "FLUX image models power image generation for partners including Mistral's Le Chat, Adobe and Meta. FLUX 3 Action tops NVIDIA's RoboLab-120 simulation benchmark, per the company.",
       "axes": {
         "interactivity": {
-          "score": 50,
-          "rationale": "FLUX 3 Action (September 2026) predicts each next chunk of motor commands, with video of what they will do, inside a robot’s control loop on a Franka arm and the SO-101: step by step, and not published as real time, so the 50 anchor."
+          "score": 40,
+          "rationale": "FLUX 3 Action (September 2026) predicts each next chunk of motor commands, with video of what they will do, inside a robot’s control loop on a Franka arm and the SO-101: step by step, and not published as real time, so the 40 anchor."
         },
         "generality": {
           "score": 30,
@@ -2540,8 +2658,8 @@
       "traction": "Code and weights on GitHub and Hugging Face: HY-World 1.5 under a Tencent community licence that excludes the EU, UK and South Korea, HY-World 2.0 under a Tencent community licence, Hy-Nomas under Apache 2.0. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark; Hy-Nomas, an 8B model, makes 100-second 1280×704 clips at 24 fps on one RTX 4090.",
       "axes": {
         "interactivity": {
-          "score": 80,
-          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps and keeps its geometry consistent over long sessions: real time (75), lifted by that long-range consistency; how many minutes it holds is not published, so short of 100."
+          "score": 70,
+          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps (60), lifted because Tencent built it for long-term geometric consistency over long-horizon streams. How many minutes it holds is not published, so short of 80."
         },
         "generality": {
           "score": 80,
@@ -2611,26 +2729,20 @@
           "date": "2026-11-07"
         },
         {
-          "title": "HY-World 1.5 (HY-WorldPlay) repository: December 17, 2025 release, text or image input, 24 fps",
-          "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
-          "publisher": "GitHub",
-          "date": "2026-11-07"
-        },
-        {
           "title": "HY-WorldPlay model card: community licence",
           "url": "https://huggingface.co/tencent/HY-WorldPlay",
           "publisher": "Hugging Face",
           "date": "2026-11-07"
         },
         {
-          "title": "HY-WorldPlay repo: HY-World 1.5 code and weights; no release since HY-World 2.0",
+          "title": "HY-WorldPlay repo: HY-World 1.5 real time at 24 fps with long-term geometric consistency; no minutes stated",
           "url": "https://github.com/Tencent-Hunyuan/HY-WorldPlay",
           "publisher": "Tencent / GitHub",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "matrix-game",
@@ -2655,8 +2767,8 @@
       "traction": "Apache 2.0 code and weights on GitHub and Hugging Face; trained on Unreal Engine scenes, game recordings and real-world video.",
       "axes": {
         "interactivity": {
-          "score": 80,
-          "rationale": "Matrix-Game 3.0 responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sessions: the 75 anchor, lifted by its frame rate. Matrix-Game 4.0 hands gameplay to a conventional engine and is not what this row scores."
+          "score": 65,
+          "rationale": "Matrix-Game 3.0 responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sessions: the 60 anchor, lifted by its frame rate. Sessions of several minutes are not shown, so short of 80. Matrix-Game 4.0 hands gameplay to a conventional engine and is not what this row scores."
         },
         "generality": {
           "score": 50,
@@ -2740,7 +2852,7 @@
       "axes": {
         "interactivity": {
           "score": 80,
-          "rationale": "HappyOyster 1.0 generates while you steer, adding elements, redirecting characters or moving the camera mid-scene: real time for a minute or two, the 75 anchor, lifted because Directing sessions run to three minutes. They do not run for many minutes, so short of 100."
+          "rationale": "HappyOyster 1.0 generates while you steer, adding elements, redirecting characters or moving the camera mid-scene, and its Directing Mode runs sessions up to three minutes long that you can steer at any point: the 80 anchor. Sessions do not run for many minutes, so not above it."
         },
         "generality": {
           "score": 80,
@@ -2804,20 +2916,20 @@
           "date": "2026-11-06"
         },
         {
-          "title": "HappyOyster 1.0: Adventure and Directing modes, at happyoyster.com since June 18",
-          "url": "https://www.alibabacloud.com/blog/alibaba-upgrades-happyoyster-1-0-with-enhanced-interactivity-for-content-creation_603270",
-          "publisher": "Alibaba Cloud",
-          "date": "2026-12-05"
-        },
-        {
           "title": "HappyOyster 1.0 SDKs and Open APIs in gray testing; Reactor partnership",
           "url": "https://www.alibabacloud.com/blog/happyoyster-1-0-is-here_603380",
           "publisher": "Alibaba Cloud",
           "date": "2026-12-05"
+        },
+        {
+          "title": "HappyOyster 1.0 upgrade: Adventure Mode actions; Directing Mode sessions up to three minutes, steered at any point",
+          "url": "https://www.alibabacloud.com/blog/alibaba-upgrades-happyoyster-1-0-with-enhanced-interactivity-for-content-creation_603270",
+          "publisher": "Alibaba Cloud",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "pixverse",
@@ -2851,8 +2963,8 @@
       "traction": "R2 (September 22, 2026) follows R1, released in January 2026. The Series C made PixVerse a unicorn.",
       "axes": {
         "interactivity": {
-          "score": 75,
-          "rationale": "PixVerse R2 runs real-time worlds you move through with WASD keys and change with prompts while they generate: the 75 anchor. Consistency over many minutes is not yet shown, so not above it."
+          "score": 60,
+          "rationale": "PixVerse R2 runs real-time worlds you move through with WASD keys and change with prompts while they generate: the 60 anchor. Sessions of several minutes are not shown, so not above it."
         },
         "generality": {
           "score": 80,
@@ -2972,7 +3084,7 @@
       "axes": {
         "interactivity": {
           "score": 85,
-          "rationale": "LingBot-World 2.0's real-time variant drives 720p video at 60 fps while characters take a broad set of actions and typed events change the scene: real time (75), lifted by its frame rate and mid-session events. Robbyant says the interaction horizon is unbounded, but that is its own measurement, so short of 100."
+          "rationale": "LingBot-World 2.0's real-time variant drives 720p video at 60 fps while characters take a broad set of actions and typed events change the scene, and Robbyant says the interaction horizon is unbounded: past the 80 anchor’s several minutes, toward 100. The horizon is Robbyant’s own measurement, so short of 100."
         },
         "generality": {
           "score": 80,
@@ -3064,7 +3176,7 @@
       "axes": {
         "interactivity": {
           "score": 75,
-          "rationale": "Responds to actions as it plays at up to 16 frames a second on one desktop GPU, a little under the 75 anchor’s pace, with sessions Amap says have run for 24 hours: the 75 anchor overall. The long-run figure is Amap’s own measurement, so not above it."
+          "rationale": "ABot-World responds to actions as it plays at up to 16 frames a second on one desktop GPU, a little under the real-time pace of the 60 anchor, and Amap says sessions have run for 24 hours, far beyond the 80 anchor’s several minutes. The pace, and a long-run figure that is Amap’s own measurement, hold it below 80."
         },
         "generality": {
           "score": 75,
@@ -3152,8 +3264,8 @@
       "traction": "Raised nearly 1 billion yuan ($148M) in six rounds within about a year of its founding in May 2025, the latest in June 2026. It says its models rank first on robot benchmarks such as RoboTwin 2.0 and RoboDojo, and it has open-sourced the WorldScape-MoE training framework.",
       "axes": {
         "interactivity": {
-          "score": 50,
-          "rationale": "WorldScape Policy 2.0 predicts a robot's next actions together with what it will see, step by step inside the robot's control loop, in simulation and on real arms; it is not published as real time: the 50 anchor, as for FLUX 3 Action."
+          "score": 40,
+          "rationale": "WorldScape Policy 2.0 predicts a robot's next actions together with what it will see, step by step inside the robot's control loop, in simulation and on real arms; it is not published as real time: the 40 anchor, as for FLUX 3 Action."
         },
         "generality": {
           "score": 50,

@@ -64,7 +64,7 @@ anchored to its market: 0 is the least a company must do to be on the map and
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
 or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy and Robot Training Data's grounding moved to six steps on December 6, 2026;
+gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding and World Models' interactivity moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -429,6 +429,8 @@ LingBot-World row now scores version 2.0, whose weights bar commercial use. AMD
 completed its purchase of World Labs on November 16, 2026, and on November 23 Amazon
 agreed to buy the technology behind Decart's chip-optimization software and hire its
 founders; Decart still offers Lucy and Oasis. The map has 21 entries.
+
+Also on December 6, **interactivity moved to six steps**: 0 renders ahead of time; 20 is a persistent world that does not react, or a planner too slow for the robot; 40 reacts step by step below real time; 60 reacts in real time for a minute or two; 80 does so through sessions of several minutes (three or more); 100 is unchanged. Happy Oyster, whose Directing Mode runs up to three minutes, is at 80. Genie 4 is at 65: Google DeepMind says it supports around a minute of continuous interaction, not the few minutes the map had said.
 
 ## Scope of map 03: Agentic Commerce
 
