@@ -130,7 +130,7 @@
         "short": "Autonomy",
         "low": "Human pays each time",
         "high": "Agent spends on its own",
-        "rubric": "0 = the agent hands off to a person to pay, through a payment link or checkout page; 25 = the agent completes checkout, but a person approves each payment, for example with a passkey or a one-time credential; 50 = the agent spends within limits a person set in advance, such as budgets, mandates or scoped tokens, without approving each purchase; 75 = the agent holds its own balance or wallet and pays per call or per transaction under policy; 100 = agents earn, hold and move money among themselves with no person in the loop"
+        "rubric": "0 = the agent completes checkout, but a person approves each payment, for example with a passkey or a one-time credential; 20 = the agent can pay without a person approving each payment, but only at one merchant or for one product a person approved a budget for, or with any limits left to the app built on it; 40 = the agent spends within limits a person set in advance, such as budgets, mandates or scoped tokens, without approving each purchase; 60 = the agent also pays per call or per request as it uses a service, or from cards or a balance funded in advance, within those limits; 80 = the agent holds its own funded balance or wallet and pays from it per call or per transaction under policy; 100 = agents earn, hold and move money among themselves with no person in the loop"
       },
       "y": {
         "key": "reach",
@@ -164,7 +164,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -503,6 +503,208 @@
             "why": "AgentCard's site now says it is live with no waitlist and no approval queue and no longer calls it a beta; sign-up is self-serve from the CLI. Generally available and self-serve, the 75 anchor, the same evidence as Sponge."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Spending autonomy now has six steps, 0, 20, 40, 60, 80 and 100, instead of five. The new 0 is the old 25, checkout with each payment approved, because no company on the map only hands off to a person to pay. The new 20 is a budget approved for one merchant or product, and the new 60 is per-call payments or a balance funded in advance; the other steps keep their meaning at new numbers. Every company was rescored on its evidence against the new anchors; none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "natural",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "sapiom",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 60,
+            "why": "Per-call payments within preset limits are the new 60 anchor."
+          },
+          {
+            "id": "monid",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "kite",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "The new 80 anchor, lifted as before because agents are also paid to their own wallets."
+          },
+          {
+            "id": "prava",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 20,
+            "why": "A budget approved for one merchant or product is the new 20 anchor."
+          },
+          {
+            "id": "rye",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 20,
+            "why": "No approval of its own, with any limits left to the app built on it: the new 20 anchor."
+          },
+          {
+            "id": "firmly",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "henry-labs",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "solvapay",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 60,
+            "why": "Per-call payments within preset limits are the new 60 anchor."
+          },
+          {
+            "id": "visa",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Limits set in advance are the new 40 anchor."
+          },
+          {
+            "id": "mastercard",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 60,
+            "why": "Per-call payments within preset limits are the new 60 anchor."
+          },
+          {
+            "id": "stripe",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 60,
+            "why": "Per-call payments within preset limits are the new 60 anchor."
+          },
+          {
+            "id": "paypal",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "coinbase-x402",
+            "axis": "autonomy",
+            "from": 85,
+            "to": 90,
+            "why": "The new 80 anchor, lifted as before by agent-to-agent payments and by needing no account, limit or approval from a person."
+          },
+          {
+            "id": "google-ucp",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Limits set in advance are the new 40 anchor."
+          },
+          {
+            "id": "shopify",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "alipay-ai-pay",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "adyen-agentic",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          },
+          {
+            "id": "razorpay-agentic",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 20,
+            "why": "Razorpay’s newsroom says the user approves a single spending limit for a merchant: the same evidence as Prava’s one-merchant budgets, which the new 20 anchor describes. The five-step scale had no step for it and placed it with the general limits at 50."
+          },
+          {
+            "id": "moonpay-agents",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "agentcore-payments",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "amex-ace",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Limits set in advance are the new 40 anchor."
+          },
+          {
+            "id": "cloudflare-pay-per-use",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 60,
+            "why": "Paying per request or per use within a set price is the new 60 anchor, the same evidence that lifted Sapiom to 55; the five-step score had left Cloudflare at the limits anchor."
+          },
+          {
+            "id": "antom-agentic",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 40,
+            "why": "Limits set in advance are the new 40 anchor."
+          },
+          {
+            "id": "t54-labs",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "sponge",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "The new 80 anchor, lifted as before because agents are also paid by other agents."
+          },
+          {
+            "id": "locus",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 80,
+            "why": "Paying from its own funded balance or wallet under policy is the new 80 anchor."
+          },
+          {
+            "id": "alchemy-agentcard",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 0,
+            "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
+          }
+        ]
       }
     ]
   },
@@ -540,8 +742,8 @@
       "traction": "Six products live at the Series A (July 2026), with agent-issued cards, per-call billing and credit lines on the roadmap; 17 employees at the time.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Agents hold their own insured balances and send, request and transfer money through the API under owner rules, rather than approving each payment."
+          "score": 80,
+          "rationale": "Natural’s agents hold their own insured balances and send, request and transfer money through the API under owner rules, rather than approving each payment: the 80 anchor."
         },
         "reach": {
           "score": 60,
@@ -635,7 +837,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Catena's agents pay from accounts their organization opens and funds, under policies on amounts, counterparties and approvals, per call over x402 and MPP or by ACH and wire, with no person approving payments the policy allows: the 50 anchor, lifted toward 75 by funded accounts and per-call payments, as for Skyfire. The accounts belong to the organization, which grants each agent access by policy, so short of 75."
+          "rationale": "Catena’s agents pay from accounts their organization opens and funds, under policies on amounts, counterparties and approvals, per call over x402 and MPP or by ACH and wire, with no person approving payments the policy allows: the 60 anchor, lifted toward 80 because each agent pays from a funded account by policy, as for Skyfire. The accounts belong to the organization, which grants each agent access, so short of 80."
         },
         "reach": {
           "score": 60,
@@ -796,8 +998,8 @@
       "traction": "Acquired Fewsats in June 2026. Company-reported: more than 270 million transactions processed and over 100,000 agent runs a day.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Agents spend on the owner’s connected card within rules and approval thresholds, without approving each purchase: the 50 anchor, lifted by per-call payments for APIs and compute. It holds no balance of its own, so it is short of 75."
+          "score": 60,
+          "rationale": "Sapiom agents spend on the owner’s connected card within rules and approval thresholds, without approving each purchase, and pay per call for APIs and compute: the 60 anchor. They hold no balance of their own."
         },
         "reach": {
           "score": 75,
@@ -892,8 +1094,8 @@
       "traction": "Its site lists more than 4,300 tools from over 110 providers (December 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Agents pay per call from a funded account as they use tools, with no person approving each payment: the 75 anchor word for word."
+          "score": 80,
+          "rationale": "Monid agents pay per call from a funded account as they use tools, with no person approving each payment: the 80 anchor word for word."
         },
         "reach": {
           "score": 25,
@@ -988,8 +1190,8 @@
       "traction": "Mainnet and Agent Passport launched on April 30, 2026, integrated with more than 90 service providers, with pilot integrations with PayPal and Shopify under way.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Kite Agent Passport gives each agent its own identity and wallet, paying per call within the budget a user approves for a spending session (75), lifted because services, agents among them, are paid straight to their own wallets over x402 or MPP, part of the 100 anchor, as for Sponge."
+          "score": 85,
+          "rationale": "Kite Agent Passport gives each agent its own identity and wallet, paying per call within the budget a user approves for a spending session (80), lifted because services, agents among them, are paid straight to their own wallets over x402 or MPP, part of the 100 anchor, as for Sponge."
         },
         "reach": {
           "score": 30,
@@ -1106,7 +1308,7 @@
       "axes": {
         "autonomy": {
           "score": 60,
-          "rationale": "Crossmint’s stablecoin wallets let an agent pay on its own under programmable limits, the 50 anchor, lifted by per-call x402 payments from those wallets. Agent cards on a person’s own card add per-purchase approvals, so the product as a whole is short of 75."
+          "rationale": "Crossmint’s stablecoin wallets let an agent pay on its own under programmable limits, per call over x402: the 60 anchor. Its agent cards on a person’s own card add per-purchase approvals, so the product as a whole is not lifted toward 80 as Skyfire’s funded wallets are."
         },
         "reach": {
           "score": 75,
@@ -1221,7 +1423,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Agents pay from wallets the owner funds by card, bank transfer or USDC, with per-agent spending limits, using KYAPay tokens and no person approving each purchase: the 50 anchor, lifted toward 75 by funded wallets. The balance is the owner’s, issued to agents as tokens."
+          "rationale": "Skyfire agents pay from wallets the owner funds by card, bank transfer or USDC, with per-agent spending limits, using KYAPay tokens and no person approving each purchase: the 60 anchor, lifted toward 80 by the funded wallets each agent spends from. The balance is the owner’s, issued to agents as tokens, so short of 80."
         },
         "reach": {
           "score": 35,
@@ -1312,8 +1514,8 @@
       "traction": "Visa and Mastercard are live. Prava works on stores that use Google's Universal Commerce Protocol and on those that do not, with any merchant checkout (Stripe, Braintree, Adyen or custom). PCI DSS Level 2 certified.",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "Prava asks for a passkey before it issues each one-time credential, the 25 anchor, lifted because since October 2026 a person can approve a spending budget, with weekly, monthly or yearly limits, for repeat purchases of one product or at one merchant. A new merchant still needs a passkey, so short of 50."
+          "score": 20,
+          "rationale": "Prava asks for a passkey before it issues each one-time credential (0), but since October 2026 a person can approve a spending budget, with weekly, monthly or yearly limits, for repeat purchases of one product or at one merchant: the 20 anchor. A new merchant still needs a passkey, so short of 40."
         },
         "reach": {
           "score": 75,
@@ -1416,8 +1618,8 @@
       "traction": "Member of the Agentic Commerce Consortium; used for transaction execution in Visa's Intelligent Commerce pilot with Nekuda.",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "Rye’s Universal Checkout completes the purchase for the agent with a tokenized payment method and asks for no approval itself, which lifts it above the 25 anchor. How much the agent may spend without asking is left to the app using it, so it does not set the preset limits of the 50 anchor."
+          "score": 20,
+          "rationale": "Rye’s Universal Checkout completes the purchase for the agent with a tokenized payment method and asks for no approval itself; how much the agent may spend without asking is left to the app built on it: the 20 anchor. Rye sets no limits of its own, so short of 40."
         },
         "reach": {
           "score": 75,
@@ -1535,8 +1737,8 @@
       "traction": "Founded by former Samsung executives; in stealth for five years before its Perplexity partnership.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "The agent completes checkout inside the AI app and the shopper confirms each purchase; firmly carries the order to the merchant: the 25 anchor."
+          "score": 0,
+          "rationale": "The agent completes checkout inside the AI app and the shopper confirms each purchase; firmly carries the order to the merchant: the 0 anchor."
         },
         "reach": {
           "score": 40,
@@ -1628,8 +1830,8 @@
       "traction": "Used by consumer apps such as Aesthetic and Price.com; a founding member of the Agentic Commerce Consortium.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "One-click checkout inside the app, with the shopper confirming each order: the 25 anchor."
+          "score": 0,
+          "rationale": "Henry Labs’ one-click checkout inside the app, with the shopper confirming each order: the 0 anchor."
         },
         "reach": {
           "score": 70,
@@ -1698,7 +1900,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Nevermined agents pay per call over x402 within a delegation the user sets (an amount, an expiry and a number of purchases), the 50 anchor, lifted because each account gets its own stablecoin smart-account wallet that the agent pays from. A person still creates the API key and enrolls any card, so it is held just below 75."
+          "rationale": "Nevermined agents pay per call over x402 within a delegation the user sets (an amount, an expiry and a number of purchases), the 60 anchor, lifted because each account gets its own stablecoin smart-account wallet that the agent pays from. A person still creates the API key and enrolls any card, so short of 80."
         },
         "reach": {
           "score": 35,
@@ -1807,8 +2009,8 @@
       "traction": "Selling side live and self-serve at 1% of payment volume on top of Stripe’s fee; buying side in early access. Selected for Mastercard’s first Start Path agentic commerce cohort in September 2026.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "A business’s own agents buy within a spending ceiling through SolvaPay, without approving each purchase: the 50 anchor, lifted by per-call payments, as for Sapiom. They hold no balance of their own, so it is short of 75."
+          "score": 60,
+          "rationale": "A business’s own agents buy within a spending ceiling through SolvaPay, without approving each purchase, and pay per call: the 60 anchor, as for Sapiom. They hold no balance of their own."
         },
         "reach": {
           "score": 35,
@@ -1898,8 +2100,8 @@
       "traction": "Hundreds of live agent transactions with partners in December 2025; live agentic transactions across Europe with more than 30 issuers and merchants in July 2026; a live B2B pilot with BILL and Billtrust from October 2026 lets agents complete approved invoice payments. On November 17, 2026 Visa opened Agentic Ready to merchants, payment providers and acquirers, with more than 140 initial participants including Adyen, Checkout.com, Fiserv, PayPal and Stripe, joining 175+ issuers in 45 markets.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Agents spend with tokenized credentials under limits the cardholder sets, authenticated with payment passkeys."
+          "score": 40,
+          "rationale": "Visa Intelligent Commerce: agents spend with tokenized credentials under limits the cardholder sets, authenticated with payment passkeys: the 40 anchor."
         },
         "reach": {
           "score": 55,
@@ -2015,8 +2217,8 @@
       "traction": "Agent Pay reached all US cardholders by the 2025 holiday season, then Singapore and Malaysia. Agent Pay for Machines opened early access to developers on October 20, 2026, after pilots with Cloudflare, Ant International, Coinbase, Base and BVNK. On November 19, 2026 Mastercard and Ant International reported a live consumer transaction through Antom on Agent Pay with Verifiable Intent and a completed Agent Pay for Machines pilot in Singapore.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Mastercard Agentic Tokens carry controls the cardholder sets, so agents spend within preset limits, the 50 anchor, lifted because Agent Pay for Machines (June 2026) lets machines pay continuously without per-payment checkout. Agents hold no balance of their own, so short of 75."
+          "score": 60,
+          "rationale": "Mastercard Agentic Tokens carry controls the cardholder sets, so agents spend within preset limits, and Agent Pay for Machines (June 2026) lets machines pay continuously without per-payment checkout: the 60 anchor. Agents hold no balance of their own."
         },
         "reach": {
           "score": 85,
@@ -2108,8 +2310,8 @@
       "traction": "Launched with brands including URBN, Etsy, Coach and Revolve. At Sessions in April 2026 Stripe let any merchant sell through agents from its Dashboard, added Meta checkout inside Facebook ads and Google partnerships, and gave Link an agent wallet; tokens support Visa and Mastercard agent tokens plus Affirm and Klarna.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Stripe’s Shared Payment Tokens let an agent pay one seller up to one amount within limits set in advance, the 50 anchor, lifted by per-request payments over the Machine Payments Protocol. The Link wallet asks the user to approve spend requests, which holds it below 75."
+          "score": 60,
+          "rationale": "Stripe’s Shared Payment Tokens let an agent pay one seller up to one amount within limits set in advance, and the Machine Payments Protocol adds per-request payments: the 60 anchor. The Link wallet asks the user to approve spend requests, and agents hold no balance of their own."
         },
         "reach": {
           "score": 75,
@@ -2197,8 +2399,8 @@
       "traction": "Agent Ready arrived in early 2026; Store Sync is live for merchants on Microsoft Copilot and Perplexity. PayPal agreed to buy Cymbio, the catalog-syndication partner behind Store Sync, in January 2026, and adopted OpenAI’s Agentic Commerce Protocol.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Agents complete purchases that the buyer pays for through PayPal, approving each one, with buyer protection: the 25 anchor."
+          "score": 0,
+          "rationale": "With PayPal Agent Ready, agents complete purchases that the buyer pays for through PayPal, approving each one, with buyer protection: the 0 anchor."
         },
         "reach": {
           "score": 60,
@@ -2286,8 +2488,8 @@
       "traction": "Coinbase reported more than 165 million x402 transactions and over $50M in volume across about 480,000 transacting agents by April 2026; most payments are fractions of a cent to ten cents.",
       "axes": {
         "autonomy": {
-          "score": 85,
-          "rationale": "Under x402, agents pay per request from their own stablecoin wallets (75) and services, other agents among them, are paid straight to theirs, part of the 100 anchor, as for Kite and Sponge. Lifted a step further because the protocol needs no account, limit or approval from a person; agents do not yet earn and move money among themselves at large, so short of 100."
+          "score": 90,
+          "rationale": "Under x402, agents pay per request from their own stablecoin wallets (80) and services, other agents among them, are paid straight to theirs, part of the 100 anchor, as for Kite and Sponge. Lifted a step further because the protocol needs no account, limit or approval from a person; agents do not yet earn and move money among themselves at large, so short of 100."
         },
         "reach": {
           "score": 50,
@@ -2377,8 +2579,8 @@
       "traction": "Universal Cart announced May 19, 2026, starting in the US with Walmart, Target, Wayfair, Sephora and many Shopify merchants. UCP checkout reached Canada on November 4, 2026 with lululemon, Shoppers Drug Mart and Simons; simplified UCP setup in Merchant Center is due in 2027. Google moved AP2 to the FIDO Alliance in April 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "With AP2, users set guardrails and the agent buys within them, leaving a signed record of the mandate."
+          "score": 40,
+          "rationale": "With AP2, users set guardrails and the agent buys within them, leaving a signed record of the mandate: the 40 anchor."
         },
         "reach": {
           "score": 60,
@@ -2461,8 +2663,8 @@
       "traction": "Agentic Storefronts began rolling out on March 24, 2026, on by default for Shopify merchants; direct checkout with Shop Pay is live in Microsoft Copilot. Since September 28, 2026 browser-based agents can read, update and submit checkouts on eligible stores with the buyer’s authorization.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Buyers pay with Shop Pay inside AI chats and approve each order: the 25 anchor."
+          "score": 0,
+          "rationale": "With Shopify Agentic Storefronts, buyers pay with Shop Pay inside AI chats and approve each order: the 0 anchor."
         },
         "reach": {
           "score": 60,
@@ -2550,8 +2752,8 @@
       "traction": "More than 100 million users and over 120 million agent transactions in the week of February 5–11, 2026, company-reported. Ah Bao connects to five smartphone brands with over 70% of China’s market and 16 automakers. Ah Bao, Alipay's AI agent launched in June 2026, can run scheduled purchases such as a daily Starbucks order and asks the user to confirm each payment (September 2026).",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "The agent completes the order, but every payment needs the user’s explicit authorization."
+          "score": 0,
+          "rationale": "Alipay AI Pay completes the order, but every payment needs the user’s explicit authorization: the 0 anchor."
         },
         "reach": {
           "score": 75,
@@ -2667,8 +2869,8 @@
       "traction": "Launched June 16, 2026 with American Express, Mastercard, Salesforce and Visa as partners and ESW, Scheels, Sézane and SharkNinja as early retailers; works with Meta’s AI checkout.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Agents complete checkout on AI platforms, with the shopper approving each purchase there."
+          "score": 0,
+          "rationale": "With Adyen Agentic, agents complete checkout on AI platforms, with the shopper approving each purchase there: the 0 anchor."
         },
         "reach": {
           "score": 50,
@@ -2727,7 +2929,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-06",
       "id": "razorpay-agentic",
       "name": "Razorpay Agentic Payments",
       "shortName": "Agentic Payments",
@@ -2742,8 +2944,8 @@
       "traction": "Pilots with a small group of users: Zomato, Swiggy and Zepto orders in Claude, and an earlier ChatGPT pilot through Axis Bank and Airtel Payments Bank.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Pays within a spending limit the user sets per merchant, without approving each purchase."
+          "score": 20,
+          "rationale": "With UPI Reserve Pay, a user approves a single spending limit for a merchant, and the assistant then orders and pays there without a PIN each time: the 20 anchor, as for Prava’s budgets. The limit covers that one merchant, so short of 40."
         },
         "reach": {
           "score": 25,
@@ -2780,16 +2982,16 @@
       ],
       "checks": [
         {
-          "title": "Razorpay newsroom: Agentic Payments on Claude",
+          "title": "Razorpay newsroom: Agentic Payments on Claude; one spending limit approved for a merchant with UPI Reserve Pay",
           "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/",
           "publisher": "Razorpay",
-          "date": "2026-11-06"
+          "date": "2026-12-06"
         },
         {
-          "title": "Razorpay agentic payments: UPI Reserve Pay live in beta, UPI Circle coming soon",
+          "title": "Razorpay agentic payments: UPI Reserve Pay live within approved spending limits, payments on LLMs live in beta, UPI Circle coming soon",
           "url": "https://razorpay.com/agentic-payments/",
           "publisher": "Razorpay",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ]
     },
@@ -2815,8 +3017,8 @@
       "traction": "Launched February 24, 2026 with 54 tools across Solana, Ethereum, Base, Bitcoin and other chains; MoonPay has since published the open-source Open Wallet Standard, built on the same wallet infrastructure.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Agents hold their own non-custodial wallets and send transactions themselves, within the rules a user sets: the 75 anchor. Adding a Ledger brings back approval of each payment."
+          "score": 80,
+          "rationale": "MoonPay Agents hold their own non-custodial wallets and send transactions themselves, within the rules a user sets: the 80 anchor. Adding a Ledger brings back approval of each payment."
         },
         "reach": {
           "score": 50,
@@ -2899,8 +3101,8 @@
       "traction": "In preview from May 2026; generally available since August 18, 2026.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Agents pay per call from their own wallets under limits the platform enforces, with no approval for each payment: the 75 anchor."
+          "score": 80,
+          "rationale": "AgentCore Payments agents pay per call from their own wallets under limits the platform enforces, with no approval for each payment: the 80 anchor."
         },
         "reach": {
           "score": 50,
@@ -2978,8 +3180,8 @@
       "traction": "Announced April 14, 2026. Access to the kit requires an application and a confidentiality agreement; merchants need no changes to accept it.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Registered agents get payment credentials tied to the purchase intent the cardmember set: spending within limits set in advance, the 50 anchor, as for the Visa row."
+          "score": 40,
+          "rationale": "Under the ACE kit, the cardmember approves a purchase intent in advance and a registered agent buys once its criteria are met, with spend controls in the Amex app: spending within limits set in advance, the 40 anchor, as for the Visa row."
         },
         "reach": {
           "score": 65,
@@ -3025,20 +3227,20 @@
       ],
       "checks": [
         {
-          "title": "ACE developer portal: specifications available and in development, access terms",
-          "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
-          "publisher": "American Express",
-          "date": "2026-11-07"
-        },
-        {
           "title": "Amex Intent Intelligence framework, available through the ACE kit",
           "url": "https://www.nasdaq.com/press-release/american-express-publishes-intent-intelligence-framework-trusted-agentic-commerce",
           "publisher": "American Express (Business Wire)",
           "date": "2026-12-05"
+        },
+        {
+          "title": "ACE developer portal: intent approved in advance for autonomous purchases, spend controls, access by application",
+          "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+          "publisher": "American Express",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "cloudflare-pay-per-use",
@@ -3063,8 +3265,8 @@
       "traction": "Pay per crawl opened as a private beta in July 2025 and remains a closed beta; Pay Per Use entered beta on September 30, 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Crawlers and agents pay per request automatically, up to a maximum price their operator sets, and Cloudflare bills them: spending within limits set in advance, the 50 anchor."
+          "score": 60,
+          "rationale": "Under Pay per crawl, crawlers pay per request up to a maximum price their operator sets; under Pay Per Use, the buyer reports each use at a price it offered. Cloudflare bills them either way, with no approval of each payment: paying per request within limits set in advance, the 60 anchor, as for Sapiom."
         },
         "reach": {
           "score": 40,
@@ -3116,20 +3318,26 @@
           "date": "2026-11-07"
         },
         {
-          "title": "Cloudflare blog, payments tag: nothing new since Pay Per Use; Cloudflare Wallets agent spending still coming",
-          "url": "https://blog.cloudflare.com/tag/payments/",
-          "publisher": "Cloudflare",
-          "date": "2026-12-05"
-        },
-        {
           "title": "Cloudflare blog, x402 tag",
           "url": "https://blog.cloudflare.com/tag/x402/",
           "publisher": "Cloudflare",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Pay Per Use: buyers report each use and Cloudflare bills them; Monetization Gateway charges agents per request",
+          "url": "https://blog.cloudflare.com/pay-per-use/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Cloudflare blog, payments tag: Monetization Gateway beta (September 30); Cloudflare Wallets announced, agent spending still coming",
+          "url": "https://blog.cloudflare.com/tag/payments/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "antom-agentic",
@@ -3155,8 +3363,8 @@
       "traction": "Antom’s agentic payment solution launched September 4, 2025; Antom Agentic Payments, Account for Agent and AgentSafePay followed on September 18, 2026. Ten Alipay+ wallets and seven acquirers support its Agentic Mobile Protocol. It is separate from mainland China’s Alipay, whose AI Pay has its own row.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Account for Agent lets a business give its agents an account to pay from, within terms set in advance: the 50 anchor. Checkout in conversation still asks the shopper to confirm."
+          "score": 40,
+          "rationale": "Account for Agent lets a business give its agents an account to pay from, within terms set in advance: the 40 anchor. Checkout in conversation still asks the shopper to confirm."
         },
         "reach": {
           "score": 50,
@@ -3250,8 +3458,8 @@
       "traction": "t54 lists Amazon Bedrock AgentCore as a Trustline customer and Mastercard Agent Pay for Machines as a partner.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Agents pay x402 endpoints themselves from a credit line, under guardrails set by t54’s risk engine: paying per call under policy, the 75 anchor."
+          "score": 80,
+          "rationale": "t54 agents pay x402 endpoints themselves from a credit line, under guardrails set by t54’s risk engine: paying per call under policy, the 80 anchor."
         },
         "reach": {
           "score": 50,
@@ -3362,8 +3570,8 @@
       "traction": "Wallet and Gateway open from its site; works with OpenClaw, Claude Code and Codex through a TypeScript SDK and MCP. No customers, volumes or pricing disclosed.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Sponge wallets give each agent its own account to pay from under budgets, per-transaction limits and allowed merchants (75), lifted because Sponge Gateway lets agents also be paid by other agents, part of the 100 anchor."
+          "score": 85,
+          "rationale": "Sponge wallets give each agent its own account to pay from under budgets, per-transaction limits and allowed merchants (80), lifted because Sponge Gateway lets agents also be paid by other agents, part of the 100 anchor."
         },
         "reach": {
           "score": 75,
@@ -3442,8 +3650,8 @@
       "traction": "Free plan, with Enterprise tiers from $200 a month; usage billing across its tool catalog launched on August 20, 2026. No customer counts disclosed.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Pay With Locus agents pay per call from a funded balance, with a cap per call, a run budget and a monthly hard limit and no approval for each payment: the 75 anchor, as for Monid."
+          "score": 80,
+          "rationale": "Pay With Locus agents pay per call from a funded balance, with a cap per call, a run budget and a monthly hard limit and no approval for each payment: the 80 anchor, as for Monid."
         },
         "reach": {
           "score": 25,
@@ -3549,7 +3757,7 @@
       "axes": {
         "autonomy": {
           "score": 60,
-          "rationale": "Agentcard Vault lets users auto-approve purchases within limits they set, and Issuing cards spend from a prefunded balance under purchase limits: the 50 anchor, lifted by the prefunded cards, as for Crossmint. Vault's default asks for a passkey, Face ID or voice approval for each purchase, so the product as a whole is short of 75."
+          "rationale": "Agentcard Vault lets users auto-approve purchases within limits they set, and Issuing cards spend from a prefunded balance under purchase limits: the 60 anchor, as for Crossmint. Vault’s default asks for a passkey, Face ID or voice approval for each purchase, so the product as a whole is not lifted toward 80."
         },
         "reach": {
           "score": 75,
@@ -3665,8 +3873,8 @@
       "traction": "75,000 sign-ups in the private alpha before the May 2026 public beta, per Alchemy (May 20, 2026). Its site now says Mastercard Agent Pay is live with AgentCard. Free to start; you pay only for what the agent buys.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "With Mastercard Agent Pay, AgentCard issues a one-time-use card for each purchase and you approve each payment with a passkey: the 25 anchor, with spending limits on top."
+          "score": 0,
+          "rationale": "With Mastercard Agent Pay, AgentCard issues a one-time-use card for each purchase and you approve each payment with a passkey: the 0 anchor, with spending limits on top."
         },
         "reach": {
           "score": 75,
@@ -3756,7 +3964,7 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Snaplii A2M spends from the user's prefunded Snaplii Cash balance through API keys, each with a daily limit of $100 to $1,000 and a scope, and asks for no confirmation of each purchase: the 50 anchor, lifted toward 75 by the funded, hard-capped balance, as for Skyfire. The balance is the user's, shared by every key, so short of 75."
+          "rationale": "Snaplii A2M spends from the user’s prefunded Snaplii Cash balance through API keys, each with a daily limit of $100 to $1,000 and a scope, and asks for no confirmation of each purchase: the 60 anchor, lifted toward 80 because each key spends on its own, as for Skyfire. The balance is the user’s, shared by every key, so short of 80."
         },
         "reach": {
           "score": 40,

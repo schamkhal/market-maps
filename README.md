@@ -62,9 +62,9 @@ rubric, and `low`/`high` phrases printed at the ends of the axis. A rubric is
 anchored to its market: 0 is the least a company must do to be on the map and
 100 the frontier, so the scores use the whole chart (the agents map's autonomy
 and breadth, and World Models' interactivity, were re-anchored this way on
-October 6, 2026, and AI Scientists' autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
+October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
 or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy moved to six steps on December 6, 2026;
+gridlines follow each axis's own steps. Personal AI Agents' autonomy and Agentic Commerce's spending autonomy moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -437,7 +437,7 @@ Infrastructure built for AI agents to pay and buy. A company is included if it
 for an agent), is *built for agents* (the product exists because software, not a
 person, is the buyer), and is *offered to others*.
 
-Axes: **spending autonomy** (hands off to a person to pay → agents pay one another
+Axes: **spending autonomy** (completes checkout with each payment approved → agents pay one another
 with no person in the loop), **reach** (one merchant → any merchant on any payment
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
@@ -468,6 +468,8 @@ conditionally approved its trust bank on September 18. Prava added Mastercard an
 spending budgets for repeat purchases and works with any merchant checkout, though
 going live still needs Prava's help. Alchemy's AgentCard dropped its beta label and
 is live with no waitlist. The map has 34 entries.
+
+Also on December 6, **spending autonomy moved to six steps** and its 0 was re-anchored. No company on the map only hands off to a person to pay, so 0 is now checkout with each payment approved; 20 pays without approval at one merchant or for one product a person budgeted for, or with any limits left to the app built on it; 40 spends within limits set in advance; 60 also pays per call or from cards or a balance funded in advance; 80 holds its own funded balance or wallet; 100 is unchanged. Razorpay moved from the limits step to 20 alongside Prava, because its UPI Reserve Pay limit is approved for one merchant, and Cloudflare Pay Per Use moved up to 60 with the other per-request payments.
 
 ## Scope of map 04: Robot Training Data
 
