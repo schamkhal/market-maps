@@ -36,6 +36,14 @@ function segmentHitsBox(p, q, box) {
   for (let t = .05; t < 1; t += .1) if (inside(t)) return true;
   return false;
 }
+// The same test, answered at once when the line stays clear of the box's
+// span: every point the test samples lies within the line's own span.
+// (The margin covers rounding, so the answer never differs.)
+function hitsBox(p, q, box) {
+  if (Math.max(p.x, q.x) < box.x + 1 - 1e-6 || Math.min(p.x, q.x) > box.x + box.w - 1 + 1e-6
+    || Math.max(p.y, q.y) < box.y + 1 - 1e-6 || Math.min(p.y, q.y) > box.y + box.h - 1 + 1e-6) return false;
+  return segmentHitsBox(p, q, box);
+}
 const gapTo = (point, box) => { const end = leaderEnd(point, box); return Math.hypot(end.x - point.x, end.y - point.y) - point.r; };
 // A small mark can sit inside a bigger company's bubble (two near-identical
 // scores). Its leader has to cross that bubble to reach any label, so that one
@@ -91,7 +99,9 @@ export function placeLabels(args) {
   // it give up their value line (it stays in the tooltip and profile) and the
   // layout runs again, until every name fits or nothing more can be freed.
   const nameOnly = new Set();
-  let result = attempt(args, nameOnly);
+  // What each attempt works out about spots alone holds for every attempt.
+  const memory = { known: new WeakMap(), lists: new Map(), indexes: new Map() };
+  let result = attempt(args, nameOnly, memory);
   for (let round = 0; round < 4 && result.hidden; round++) {
     const missing = args.nodes.filter(node => !result.labels.get(node.id));
     const before = nameOnly.size;
@@ -99,51 +109,121 @@ export function placeLabels(args) {
       if (Math.hypot(other.x - miss.x, other.y - miss.y) < 120 + 60 * round) nameOnly.add(other.id);
     }
     if (nameOnly.size === before) break;
-    const next = attempt(args, nameOnly);
+    // On phones every label shows its name only, whatever `nameOnly` holds,
+    // so another attempt would only repeat this one.
+    const next = args.compact ? result : attempt(args, nameOnly, memory);
     if (next.hidden <= result.hidden) result = next;
   }
   return { ...result, nameOnly };
 }
 
-function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
+function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, memory) {
   // Where a label may sit: the plot, plus the empty margin above it and to its
   // right. The left and bottom margins hold ticks and axis titles.
   const area = { left: m.l + 2, right: W - 4, top: 4, bottom: H - m.b - 2 };
   const outsidePlot = box => box.y < m.t || box.x + box.w > W - m.r;
   const marks = nodes.map(point => ({ x: point.x - point.r - 3, y: point.y - point.r - 3, w: 2 * point.r + 6, h: 2 * point.r + 6 }));
-  const placed = new Map();
+  const bareMarks = nodes.map(point => ({ x: point.x - point.r, y: point.y - point.r, w: 2 * point.r, h: 2 * point.r }));
   const nodeById = new Map(nodes.map(node => [node.id, node]));
-  const cost = (box, node, exclude) => {
+  // Speed: the same spots are scored and checked many thousands of times while
+  // other labels come and go. Much of that work depends only on the spot and
+  // its own mark (its leader, the marks and quadrant names it overlaps,
+  // whether it sits nearer another mark), so it is worked out once per spot
+  // and kept. Only the part that depends on the other labels is redone.
+  // Spot boxes are never changed once made, so each is known by identity.
+  // (It is all kept in `memory`, shared by every attempt.)
+  const { known, lists, indexes } = memory;
+  const leaderOf = (node, box) => {
+    let info = known.get(box);
+    if (info && info.node === node) return info;
+    const end = leaderEnd(node, box), length = Math.hypot(end.x - node.x, end.y - node.y), long = length > node.r + 9;
+    // The span of the label and its leader (when long enough to count).
+    const span = long
+      ? { left: Math.min(box.x, node.x), right: Math.max(box.x + box.w, node.x), top: Math.min(box.y, node.y), bottom: Math.max(box.y + box.h, node.y) }
+      : { left: box.x, right: box.x + box.w, top: box.y, bottom: box.y + box.h };
+    // (Every field is declared here, so all of them share one shape.)
+    info = { node, box, end, length, long, span, covers: undefined, ambiguous: undefined, shown: undefined, throughMarks: undefined, costs: undefined };
+    known.set(box, info);
+    return info;
+  };
+  // Two labels whose spans are clearly apart cannot overlap, and neither
+  // leader can run through the other label. (Whether two leaders cross is
+  // still checked: that test reads only the lines' turns.)
+  const apart = (a, b) => a.right < b.left - 1e-6 || b.right < a.left - 1e-6 || a.bottom < b.top - 1e-6 || b.bottom < a.top - 1e-6;
+  // The labels placed so far, by company, each with its leader. The order
+  // matters (sums run in it, and so do lists of labels in the way); `turn`
+  // records it: a label keeps its turn while it stays placed.
+  const placed = new Map();
+  let turns = 0;
+  const place = (id, box) => {
+    const node = nodeById.get(id), before = placed.get(id);
+    placed.set(id, { id, box, node, info: leaderOf(node, box), turn: before ? before.turn : ++turns });
+  };
+  // The rest of what a spot comes to among the marks and quadrant names,
+  // each worked out the first time it is asked for.
+  const covers = info => info.covers ??= coversMark(info.box, info.node);
+  const nearer = info => info.ambiguous ??= ambiguous(info.node, info.box);
+  const shown = info => info.shown ??= leaderShown(info.node, info.box, compact);
+  // Its leader through other companies' marks.
+  const throughMarks = info => {
+    if (info.throughMarks === undefined) {
+      const { node, end, long } = info;
+      let count = 0;
+      if (long) marks.forEach((mark, index) => { if (nodes[index] !== node && !insideBubble(node, nodes[index]) && hitsBox(node, end, mark)) count++; });
+      info.throughMarks = count;
+    }
+    return info.throughMarks;
+  };
+  // Cost terms are kept one by one, nonzero only, so the running sum in
+  // `cost` adds them in the same order as ever and comes to exactly the same
+  // number.
+  const costs = info => {
+    if (!info.costs) {
+      const { node, box } = info, quadrantCosts = [], markCosts = [];
+      for (const other of fixed) { const term = overlapArea(box, other) * 20; if (term) quadrantCosts.push(term); }
+      // Other companies' marks keep a 3px clearance; a label may sit right
+      // against its own (2px away on desktop), so its own mark is measured bare.
+      marks.forEach((mark, index) => {
+        const term = nodes[index] !== node ? overlapArea(box, mark) * 12 : !box.onMark ? overlapArea(box, bareMarks[index]) * 12 : 0;
+        if (term) markCosts.push(term);
+      });
+      info.costs = { quadrantCosts, markCosts, length: Math.max(0, info.length - node.r - 7) * .35 };
+    }
+    return info.costs;
+  };
+  // `near` and `longs`, here and below, say which placed labels to look at:
+  // when left out, all of them. A caller that knows which labels sit near a
+  // spot may pass just those, in placed order (any other is clearly apart
+  // and adds nothing), and, for leaders crossing, the labels whose leaders
+  // are long enough to count.
+  const cost = (box, node, exclude, near = null, longs = null) => {
+    const info = leaderOf(node, box), part = costs(info);
     let value = 0;
-    for (const [id, prior] of placed) if (id !== exclude) value += overlapArea(box, prior) * 20;
-    for (const other of fixed) value += overlapArea(box, other) * 20;
-    // Other companies' marks keep a 3px clearance; a label may sit right
-    // against its own (2px away on desktop), so its own mark is measured bare.
-    marks.forEach((mark, index) => {
-      if (nodes[index] !== node) value += overlapArea(box, mark) * 12;
-      else if (!box.onMark) value += overlapArea(box, { x: node.x - node.r, y: node.y - node.r, w: 2 * node.r, h: 2 * node.r }) * 12;
-    });
-    const end = leaderEnd(node, box);
-    const length = Math.hypot(end.x - node.x, end.y - node.y);
-    value += Math.max(0, length - node.r - 7) * .35;
+    // (A label clearly apart adds nothing: skipping it leaves the sum as it was.)
+    for (const prior of near ?? placed.values()) if (prior.id !== exclude && !apart(info.span, prior.info.span)) value += overlapArea(box, prior.box) * 20;
+    for (const term of part.quadrantCosts) value += term;
+    for (const term of part.markCosts) value += term;
+    value += part.length;
     // A leader drawn through another label or mark reads as pointing at the wrong one.
-    value += leaderConflicts(box, node, exclude) * 150;
-    if (ambiguous(node, box)) value += 60;
+    value += (throughMarks(info) + labelConflicts(box, node, info, exclude, true, false, near, longs)) * 150;
+    if (nearer(info)) value += 60;
     return value;
   };
   // Leaders that cross a mark, a label or another leader: this label's own
-  // leader through others, and others' leaders through this label.
-  function leaderConflicts(box, node, exclude, crossings = true) {
-    const end = leaderEnd(node, box), long = Math.hypot(end.x - node.x, end.y - node.y) > node.r + 9;
+  // leader through other companies' marks (`throughMarks`), and, here,
+  // its leader through other labels, theirs through it, and (with
+  // `crossings`) leaders crossing. With `any`, it stops at the first one.
+  function labelConflicts(box, node, { end, long, span }, exclude, crossings, any = false, near = null, longs = null) {
     let count = 0;
-    if (long) marks.forEach((mark, index) => { if (nodes[index] !== node && !insideBubble(node, nodes[index]) && segmentHitsBox(node, end, mark)) count++; });
-    for (const [id, prior] of placed) {
-      if (id === exclude) continue;
-      if (long && segmentHitsBox(node, end, prior)) count++;
-      const other = nodeById.get(id), otherEnd = leaderEnd(other, prior);
-      const otherLong = Math.hypot(otherEnd.x - other.x, otherEnd.y - other.y) > other.r + 9;
-      if (otherLong && segmentHitsBox(other, otherEnd, box)) count++;
-      if (crossings && long && otherLong && segmentsCross(node, end, other, otherEnd)) count++;
+    for (const prior of near ?? placed.values()) {
+      if (prior.id === exclude || apart(span, prior.info.span)) continue;
+      if (long && hitsBox(node, end, prior.box)) count++;
+      if (prior.info.long && hitsBox(prior.node, prior.info.end, box)) count++;
+      if (any && count) return count;
+    }
+    if (crossings && long) for (const prior of longs ?? placed.values()) {
+      if (prior.id !== exclude && prior.info.long && segmentsCross(node, end, prior.node, prior.info.end)) count++;
+      if (any && count) return count;
     }
     return count;
   }
@@ -158,7 +238,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // may sit over empty chart, never over each other.
   const collision = (box, exclude) => {
     let area = 0;
-    for (const [id, prior] of placed) if (id !== exclude) area += overlapArea(box, prior);
+    for (const prior of placed.values()) if (prior.id !== exclude) area += overlapArea(box, prior.box);
     for (const other of fixed) area += overlapArea(box, other);
     return area;
   };
@@ -197,8 +277,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
     }
     return list;
   };
-  const tooFar = (node, box, limit = nearLimit) => { const end = leaderEnd(node, box); return Math.hypot(end.x - node.x, end.y - node.y) > node.r + limit; };
-  const coversMark = (box, node) => nodes.some(other => other !== node && overlapArea(box, { x: other.x - other.r, y: other.y - other.r, w: 2 * other.r, h: 2 * other.r }) > 4);
+  const coversMark = (box, node) => nodes.some((other, index) => other !== node && overlapArea(box, bareMarks[index]) > 4);
   // A usable spot: no label overlap, no leader through a mark, label or
   // another leader, not over another company's mark, not nearer another
   // company's mark than its own, not far from its own. A wide chart may relax
@@ -206,10 +285,58 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // `crossings`: leaders may not cross. `nearness`: the label must sit nearest
   // its own mark — always (true), never (false), or only when no leader is
   // drawn ('unlessLeader'), since a leader already shows which mark it names.
-  const valid = (box, node, { crossings = true, nearness = true } = {}, limit = nearLimit) => collision(box, node.id) <= 12
-    && !coversMark(box, node) && !tooFar(node, box, limit)
-    && leaderConflicts(box, node, node.id, crossings) === 0
-    && (nearness === false || (nearness === 'unlessLeader' && leaderShown(node, box, compact)) || !ambiguous(node, box));
+  // (Speed: the checks that need no other label come first, since they are
+  // known for each spot; the rest stop at the first problem.)
+  const valid = (box, node, { crossings = true, nearness = true } = {}, limit = nearLimit, near = null, longs = null) => {
+    const info = leaderOf(node, box);
+    return usable(info, limit)
+      && (nearness === false || (nearness === 'unlessLeader' && shown(info)) || !nearer(info))
+      && !clashes(box, node.id, near) && !labelConflicts(box, node, info, node.id, crossings, true, near, longs);
+  };
+  // Whether collision(box, exclude) > 12. It stops once the sum passes 12,
+  // since what is left to add is never negative.
+  const clashes = (box, exclude, near = null) => {
+    let area = 0;
+    for (const prior of near ?? placed.values()) if (prior.id !== exclude && (area += overlapArea(box, prior.box)) > 12) return true;
+    for (const other of fixed) area += overlapArea(box, other);
+    return area > 12;
+  };
+  // A spot that fails a check needing no other label can never be used, so
+  // the lists of spots below leave it out from the start.
+  const usable = (info, limit) => info.length <= info.node.r + limit && !covers(info) && !throughMarks(info);
+  // Lists of spots, made once per label and kept.
+  const listed = (node, key, make) => {
+    if (!lists.has(node)) lists.set(node, new Map());
+    const own = lists.get(node);
+    if (!own.has(key)) own.set(key, make());
+    return own.get(key);
+  };
+  // (Speed: which spots of a list a placed label comes near, or stands in
+  // the way of, depends on nothing else, so it is worked out once for each
+  // spot that label is placed in, and kept: by list, `kind` of test, and the
+  // placed label's box.)
+  const indexed = (list, kind, prior, test) => {
+    if (!indexes.has(list)) indexes.set(list, { near: new WeakMap(), blocks: new WeakMap() });
+    const byBox = indexes.get(list)[kind];
+    let found = byBox.get(prior.box);
+    if (!found || found.node !== prior.node) {
+      found = { node: prior.node, spots: [] };
+      list.forEach(({ info }, index) => { if (test(info)) found.spots.push(index); });
+      byBox.set(prior.box, found);
+    }
+    return found.spots;
+  };
+  // For each spot of a list, the placed labels not clearly apart from it, in
+  // placed order; and every placed label with a long leader.
+  const around = (node, list) => {
+    const near = [], longs = [];
+    for (const prior of placed.values()) {
+      if (prior.id === node.id) continue;
+      if (prior.info.long) longs.push(prior);
+      for (const index of indexed(list, 'near', prior, info => !apart(info.span, prior.info.span))) (near[index] ??= []).push(prior);
+    }
+    return { near, longs };
+  };
   const STRICT = { crossings: true, nearness: true }, RELAXED = { crossings: false, nearness: false };
   // Phones keep leaders from crossing even in the last resort.
   const PHONE_LAST_RESORT = { crossings: true, nearness: 'unlessLeader' };
@@ -218,17 +345,33 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // crossings and nearness (on phones, nearness only).
   // `shortLeader`: only spots within SHORT_LEADER of the mark, in all sixteen
   // directions, so a boxed-in label can reach a gap between its neighbours.
+  // The best spot is the lowest-scoring valid one (the first in list order
+  // on a tie). A spot's score is its preference plus a cost that is never
+  // negative, so spots are looked at in order of preference, and the search
+  // stops once no spot left could score lower than the best valid one found.
+  // Spots are only scored once they pass. (When none passes, the label is
+  // left off and no spot is needed.)
   const best = (node, w, h, far = false, shortLeader = false) => {
-    const steps = far ? [...reach, ...farReach] : reach;
-    const scored = [...candidatesFor(node, w, h, steps), ...(far || shortLeader ? bearingsFor(node, w, h, steps) : [])]
+    const steps = far ? [...reach, ...farReach] : reach, limit = far ? farLimit : nearLimit;
+    const list = listed(node, `best|${w}|${h}|${far}|${shortLeader}`, () => [...candidatesFor(node, w, h, steps), ...(far || shortLeader ? bearingsFor(node, w, h, steps) : [])]
       .filter(box => !shortLeader || gapTo(node, box) <= SHORT_LEADER)
-      .map(box => ({ box, score: box.preference + cost(box, node, node.id) })).sort((a, b) => a.score - b.score);
+      .map((box, order) => ({ box, order })).filter(({ box }) => usable(leaderOf(node, box), limit))
+      .sort((a, b) => a.box.preference - b.box.preference || a.order - b.order));
     const passes = far ? [STRICT, compact ? PHONE_LAST_RESORT : RELAXED] : (W >= 1000 ? [STRICT, RELAXED] : [STRICT]);
+    const scores = new Map();
     for (const rules of passes) {
-      const hit = scored.find(({ box }) => valid(box, node, rules, far ? farLimit : nearLimit));
-      if (hit) return { ...hit, collides: false };
+      let hit = null;
+      for (const spot of list) {
+        const { box, order } = spot;
+        if (hit && (box.preference > hit.score || (box.preference === hit.score && order > hit.order))) break;
+        if (!valid(box, node, rules, limit)) continue;
+        if (!scores.has(spot)) scores.set(spot, box.preference + cost(box, node, node.id));
+        const score = scores.get(spot);
+        if (!hit || score < hit.score || (score === hit.score && order < hit.order)) hit = { box, score, order };
+      }
+      if (hit) return { box: hit.box, score: hit.score, collides: false };
     }
-    return { ...scored[0], collides: true };
+    return { collides: true };
   };
 
   // Desktop places crowded marks first; phones place the biggest first, since
@@ -264,7 +407,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   for (const node of ordered) {
     const label = choose(node);
     labels.set(node.id, label);
-    if (label) placed.set(node.id, label.box);
+    if (label) place(node.id, label.box);
   }
   // Refine: with every other label now known, re-place each one in turn.
   // Early choices were made blind to later ones; this lets them move, and lets
@@ -278,12 +421,12 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
       const next = choose(node);
       if (next && next.score + 1 < currentScore) { labels.set(id, next); moved = true; }
       const kept = labels.get(id);
-      if (kept) placed.set(id, kept.box);
+      if (kept) place(id, kept.box);
     }
     if (!moved) break;
   }
   // Far pass: every label still missing tries farther positions before it is dropped.
-  const put = (id, label) => { labels.set(id, label); if (label) placed.set(id, label.box); else placed.delete(id); };
+  const put = (id, label) => { labels.set(id, label); if (label) place(id, label.box); else placed.delete(id); };
   for (const node of ordered) {
     if (!labels.get(node.id)) put(node.id, choose(node, true));
   }
@@ -339,15 +482,26 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // moves. Same rule: every label fits, by name at least, or nothing moves.
   // On phones, where marks sit closest, it looks among more neighbours and
   // more spots, each also slid a few pixels, since the gap can be a pixel off.
-  const spots =(node, limit, slides = [[0, 0]]) => {
-    const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
-    const scored = [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]
-      .flatMap(base => slides.map(([dx, dy]) => ({ ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 })))
-      .map(box => ({ box, score: box.preference + cost(box, node, node.id) })).sort((a, b) => a.score - b.score);
-    const found = [];
-    for (const rules of [STRICT, compact ? PHONE_LAST_RESORT : RELAXED]) for (const spot of scored) {
-      if (found.length < limit && !found.includes(spot) && valid(spot.box, node, rules, farLimit)) found.push(spot);
-    }
+  // The spots are the best ones that pass the strict rules, in score order
+  // (list order on a tie), then, if too few do, the best of those that pass
+  // only the last-resort rules. Only spots that pass are scored.
+  const spots = (node, limit, slides = [[0, 0]]) => {
+    const list = listed(node, `spots|${JSON.stringify(slides)}`, () => {
+      const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
+      return [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps)]
+        .flatMap(base => slides.map(([dx, dy]) => ({ ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 })))
+        .map((box, order) => ({ box, order, info: leaderOf(node, box) })).filter(({ info }) => usable(info, farLimit));
+    });
+    // (A spot that passes the strict rules passes the last-resort ones too,
+    // so a spot that fails those is done with.)
+    const { near, longs } = around(node, list), strict = [], lastResort = [];
+    list.forEach(({ box, order }, index) => {
+      const close = near[index] ?? [];
+      if (!valid(box, node, compact ? PHONE_LAST_RESORT : RELAXED, farLimit, close, longs)) return;
+      (valid(box, node, STRICT, farLimit, close, longs) ? strict : lastResort).push({ box, order, score: box.preference + cost(box, node, node.id, close, longs) });
+    });
+    const byScore = (a, b) => a.score - b.score || a.order - b.order;
+    const found = [...strict.sort(byScore).slice(0, limit), ...lastResort.sort(byScore).slice(0, Math.max(0, limit - strict.length))];
     return found.map(({ box, score }) => ({ box, full: false, inline: false, score, name: node.name, value: node.value }));
   };
   for (const node of ordered) {
@@ -389,30 +543,39 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // between its neighbours' marks, it also looks between the usual bearings
   // (every 7.5°), and a crossing leader is no obstacle, since wide charts
   // allow crossings in the last resort.
-  const blockersOf = (box, node) => {
-    const ids = [], end = leaderEnd(node, box), long = Math.hypot(end.x - node.x, end.y - node.y) > node.r + 9;
-    for (const [id, prior] of placed) {
-      if (id === node.id) continue;
-      const other = nodeById.get(id), otherEnd = leaderEnd(other, prior);
-      const otherLong = Math.hypot(otherEnd.x - other.x, otherEnd.y - other.y) > other.r + 9;
-      if (overlapArea(box, prior) > 0 || (long && segmentHitsBox(node, end, prior)) || (otherLong && segmentHitsBox(other, otherEnd, box))
-        || (compact && long && otherLong && segmentsCross(node, end, other, otherEnd))) ids.push(id);
-    }
-    return ids;
+  // A placed label stands in a spot's way when it overlaps the spot, when
+  // either leader runs through the other label or, on phones, when the two
+  // leaders cross.
+  const blocks = ({ box, end, long, span }, node, prior) => {
+    const other = prior.node, theirs = prior.info;
+    return (!apart(span, theirs.span) && (overlapArea(box, prior.box) > 0 || (long && hitsBox(node, end, prior.box)) || (theirs.long && hitsBox(other, theirs.end, box))))
+      || (compact && long && theirs.long && segmentsCross(node, end, other, theirs.end));
   };
+  const blockedBy = (node, list, prior) => indexed(list, 'blocks', prior, info => blocks(info, node, prior));
   const orders = list => list.length < 2 ? [list] : list.flatMap((first, i) => orders([...list.slice(0, i), ...list.slice(i + 1)]).map(rest => [first, ...rest]));
   const restore = saved => { for (const [id, label] of saved) put(id, label); };
   const rescue = (node, depth, held) => {
-    const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
     const most = depth ? 3 : 2, options = [];
-    for (const base of [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps, compact ? 16 : 48)]) for (const [dx, dy] of SLIDES) {
-      const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h) };
-      const ids = blockersOf(box, node);
-      if (!ids.length || ids.length > most || ids.some(id => held.has(id))) continue;
+    const list = listed(node, 'rescue', () => {
+      const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
+      return [...candidatesFor(node, w, h, steps), ...bearingsFor(node, w, h, steps, compact ? 16 : 48)].flatMap(base => SLIDES.map(([dx, dy]) => {
+        const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h) };
+        return { box, dx, dy, info: leaderOf(node, box) };
+      }));
+    });
+    // The labels in each spot's way. The spot is weighed with those labels
+    // lifted and then put back, which moves them to the end of the placed
+    // order, so each spot lists them in the order of the moment.
+    const inWay = [];
+    for (const prior of placed.values()) if (prior.id !== node.id) for (const index of blockedBy(node, list, prior)) (inWay[index] ??= []).push(prior.id);
+    for (let index = 0; index < list.length; index++) {
+      const { box, dx, dy } = list[index], ids = inWay[index];
+      if (!ids || ids.length > most || ids.some(id => held.has(id))) continue;
+      if (ids.length > 1) ids.sort((a, b) => placed.get(a).turn - placed.get(b).turn);
       const theirs = ids.map(id => labels.get(id).box);
       ids.forEach(id => placed.delete(id));
       const fits = [STRICT, compact ? PHONE_LAST_RESORT : RELAXED].some(rules => valid(box, node, rules, farLimit));
-      ids.forEach((id, i) => placed.set(id, theirs[i]));
+      ids.forEach((id, i) => place(id, theirs[i]));
       if (fits) options.push({ box, ids, score: ids.length * 100 + box.preference + Math.abs(dx) + Math.abs(dy) });
     }
     options.sort((a, b) => a.score - b.score);
@@ -497,14 +660,22 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   // every label keeps what it had, plus this one's figure, or nothing moves.
   // A moved neighbour keeps its figure and gains no leader beyond a short one.
   const figureSpots = (node, limit) => {
-    const nameWidth = measure(node.name, 'map-label'), valueWidth = measure(node.value, 'value-label'), found = [];
-    for (const [w, h, valueDx] of [[Math.max(nameWidth, valueWidth) + 6, 36], [nameWidth + INLINE_GAP + valueWidth + 6, 20, 3 + nameWidth + INLINE_GAP]]) {
-      // Each spot may also slide a few pixels: in a crowd the gap can be a pixel off the usual spots.
-      for (const base of [...candidatesFor(node, w, h, reach), ...bearingsFor(node, w, h, reach)]) for (const [dx, dy] of SLIDES) {
-        const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 };
-        if (gapTo(node, box) <= SHORT_LEADER && valid(box, node, RELAXED)) found.push({ box, full: true, inline: valueDx != null, valueDx, score: box.preference + cost(box, node, node.id), name: node.name, value: node.value });
+    const list = listed(node, 'figure', () => {
+      const nameWidth = measure(node.name, 'map-label'), valueWidth = measure(node.value, 'value-label'), all = [];
+      for (const [w, h, valueDx] of [[Math.max(nameWidth, valueWidth) + 6, 36], [nameWidth + INLINE_GAP + valueWidth + 6, 20, 3 + nameWidth + INLINE_GAP]]) {
+        // Each spot may also slide a few pixels: in a crowd the gap can be a pixel off the usual spots.
+        for (const base of [...candidatesFor(node, w, h, reach), ...bearingsFor(node, w, h, reach)]) for (const [dx, dy] of SLIDES) {
+          const box = { ...base, x: clamp(base.x + dx, area.left, area.right - w), y: clamp(base.y + dy, area.top, area.bottom - h), preference: base.preference + (Math.abs(dx) + Math.abs(dy)) * .2 };
+          if (gapTo(node, box) <= SHORT_LEADER && usable(leaderOf(node, box), nearLimit)) all.push({ box, valueDx, info: leaderOf(node, box) });
+        }
       }
-    }
+      return all;
+    });
+    const { near, longs } = around(node, list), found = [];
+    list.forEach(({ box, valueDx }, index) => {
+      const close = near[index] ?? [];
+      if (valid(box, node, RELAXED, nearLimit, close, longs)) found.push({ box, full: true, inline: valueDx != null, valueDx, score: box.preference + cost(box, node, node.id, close, longs), name: node.name, value: node.value });
+    });
     return found.sort((a, b) => a.score - b.score).slice(0, limit);
   };
   const keeps = (other, before, after) => !!after && (after.full || !before.full)
@@ -552,7 +723,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
   const labelled = nodes.filter(node => labels.get(node.id));
   const total = () => {
     let sum = 0;
-    for (const [id, box] of placed) sum += cost(box, nodeById.get(id), id) + collision(box, id) * 20;
+    for (const { id, box } of placed.values()) sum += cost(box, nodeById.get(id), id) + collision(box, id) * 20;
     return sum;
   };
   const moveTo = (box, target, node) => ({ ...box, x: clamp(target.x + target.w / 2 < node.x ? target.x + target.w - box.w : target.x, area.left, area.right - box.w), y: clamp(target.y + (target.h - box.h) / 2, area.top, area.bottom - box.h) });
@@ -563,10 +734,10 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly) {
       if (!segmentsCross(a, leaderEnd(a, la.box), b, leaderEnd(b, lb.box))) continue;
       const before = total();
       const nextA = moveTo(la.box, lb.box, b), nextB = moveTo(lb.box, la.box, a);
-      placed.set(a.id, nextA); placed.set(b.id, nextB);
+      place(a.id, nextA); place(b.id, nextB);
       if (!ambiguous(a, nextA) && !ambiguous(b, nextB) && valid(nextA, a, RELAXED) && valid(nextB, b, RELAXED) && total() < before) {
         la.box = nextA; lb.box = nextB; swapped = true;
-      } else { placed.set(a.id, la.box); placed.set(b.id, lb.box); }
+      } else { place(a.id, la.box); place(b.id, lb.box); }
     }
     if (!swapped) break;
   }
