@@ -107,9 +107,9 @@
         "key": "autonomy",
         "label": "Research autonomy",
         "short": "Autonomy",
-        "low": "Helps with one step",
-        "high": "Runs research end to end",
-        "rubric": "0 = helps a person with one research step, such as searching the literature or analysing data; 25 = runs several steps, such as reviewing literature, proposing hypotheses and analysing results, that a scientist directs; 50 = runs one full research cycle, from hypothesis through experiments to a written report, in software or in a lab, for people to review; 75 = runs many cycles in a row, choosing each next experiment from the last results, in software or in a lab, while people set the goals; 100 = runs open-ended research programs on its own, choosing problems, running experiments and reporting validated discoveries"
+        "low": "Runs one cycle",
+        "high": "Runs open-ended research",
+        "rubric": "0 = runs one full research cycle, from a hypothesis through an experiment in software or a lab to results, for people to review and decide what comes next; 25 = runs cycle after cycle, using each round’s results to propose the next, while people approve or direct each round; 50 = runs a closed loop on its own, choosing each next experiment from the last results without a person approving each round, toward a target or evaluation people set; 75 = runs investigations on its own within a question or area people set: it forms and revises its own hypotheses, chooses which kinds of experiment or analysis to run, and reports what it found and why; 100 = runs open-ended research programs on its own, choosing problems, running experiments and reporting validated discoveries"
       },
       "y": {
         "key": "range",
@@ -495,6 +495,201 @@
             "why": "CurieOS opens through a waitlist on Orbital’s site, beside its licences: the 50 anchor, as for Synthetic Sciences."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Re-anchored the autonomy rubric so that 0 is the least a company must do to be on the map, one full research cycle, as the handbook asks and as the agents map and World Models were on October 6. The old 0 and 25 steps described tools the inclusion rule leaves off, so no company could score below 50. Every company was rescored on its evidence against the new anchors; none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "lila-sciences",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Closed-loop campaigns toward targets people set are the new 50 anchor."
+          },
+          {
+            "id": "periodic-labs",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 25,
+            "why": "Its September 2026 post says training its AI to choose which experiments to run is still ahead; its labs run cycles that people direct, the new 25 anchor."
+          },
+          {
+            "id": "medra",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "A continuous closed loop toward goals scientists set is the new 50 anchor."
+          },
+          {
+            "id": "radical-ai",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "A closed loop until a material meets set goals is the new 50 anchor."
+          },
+          {
+            "id": "chemify",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "A closed loop toward goals people set is the new 50 anchor."
+          },
+          {
+            "id": "potato",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 25,
+            "why": "It proposes each next round and scientists approve each step: the new 25 anchor exactly."
+          },
+          {
+            "id": "edison-scientific",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 75,
+            "why": "Investigations in which Kosmos forms, branches and steers its own hypotheses are the new 75 anchor; ending in a report no longer holds it back."
+          },
+          {
+            "id": "autoscience",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Weeks of experiments toward the company’s own evaluations are a closed loop, the new 50 anchor."
+          },
+          {
+            "id": "drylab",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One full computational cycle for people to review is the new 0 anchor."
+          },
+          {
+            "id": "phylo",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 55,
+            "why": "Model-improvement rounds are the new 50 anchor; hypothesis tournaments that are argued rather than tested lift it a step."
+          },
+          {
+            "id": "autolab",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Experiments toward the customer’s quality bar are a closed loop, the new 50 anchor."
+          },
+          {
+            "id": "sakana-ai-scientist",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 65,
+            "why": "Hypothesis tests against a scripted evaluator (50), lifted by choosing its own ablations and analyses; people chose the directions in its published paper."
+          },
+          {
+            "id": "atinary",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Closed-loop campaigns toward set goals are the new 50 anchor."
+          },
+          {
+            "id": "orbital-industries",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One full cycle, from CurieOS’s hypotheses to Orbital’s lab, is the new 0 anchor."
+          },
+          {
+            "id": "altrove",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One full cycle from prediction to lab test is the new 0 anchor."
+          },
+          {
+            "id": "owkin",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "K Pro runs one computational cycle for researchers to review: the new 0 anchor."
+          },
+          {
+            "id": "xtalpi-science",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One full cycle, from plan to robotic experiment, is the new 0 anchor."
+          },
+          {
+            "id": "computational-discovery",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Scoring code variants against a set problem is a closed loop, the new 50 anchor."
+          },
+          {
+            "id": "iktos",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 25,
+            "why": "Makya designs each round from earlier results while chemists direct the campaign: the new 25 anchor."
+          },
+          {
+            "id": "synfini",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One design-make-test cycle for customers to review is the new 0 anchor."
+          },
+          {
+            "id": "labgenius",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Design-build-test-learn cycles toward chosen targets are the new 50 anchor."
+          },
+          {
+            "id": "chemlex",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "A closed loop toward compounds clients set is the new 50 anchor."
+          },
+          {
+            "id": "insilico-labclaw",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 0,
+            "why": "One full cycle with a scientist confirming critical steps is the new 0 anchor."
+          },
+          {
+            "id": "synthetic-sciences",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Hill-climbing against a fixed evaluation is the new 50 anchor."
+          },
+          {
+            "id": "chempilot",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 25,
+            "why": "Rounds in which results train the next designs, with scientists choosing the experiments: the new 25 anchor."
+          },
+          {
+            "id": "aemon",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Evolving approaches against a locked evaluation is the new 50 anchor."
+          },
+          {
+            "id": "dp-technology",
+            "axis": "autonomy",
+            "from": 75,
+            "to": 50,
+            "why": "Closed-loop formulation work toward set targets is the new 50 anchor."
+          }
+        ]
       }
     ]
   },
@@ -529,8 +724,8 @@
       "traction": "Offers enterprise access to its platform and co-creation partnerships across therapeutics, advanced materials, chemicals, energy and other industries. In December 2026 Amazon launched Amazon Discovery Labs on Lila’s platform and autonomous labs, with nine research programs and a commitment of up to $100M.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Lila’s AI agents propose experiments that run in its robotic labs, and each result feeds back into the models that choose the next: many cycles in a row, the 75 anchor, as for Periodic Labs. Open-ended research programs it chooses itself are not shown."
+          "score": 50,
+          "rationale": "Lila’s platform designs and runs physical experiments in its AI Science Factory labs against targets people set, and each result, failures included, decides what to test next, as in its green-hydrogen catalyst campaign (September 2026) and Amazon Discovery Labs (December 2026): a closed loop toward a set target, the 50 anchor. The AI forming and revising its own hypotheses is claimed but not shown."
         },
         "range": {
           "score": 75,
@@ -605,17 +800,23 @@
           "title": "Lila site: AI Science Factory, solutions by industry",
           "url": "https://www.lila.ai/",
           "publisher": "Lila Sciences",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         },
         {
-          "title": "Amazon Discovery Labs on Lila’s platform, up to $100M (December 1, 2026)",
+          "title": "Amazon Discovery Labs on Lila’s platform: Amazon sets the targets, each result decides the next test (December 1, 2026)",
           "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
           "publisher": "Lila Sciences",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "How an AI-run lab cracked open green hydrogen’s catalyst problem: closed-loop search toward a clear win condition (September 25, 2026)",
+          "url": "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "periodic-labs",
@@ -645,8 +846,8 @@
       "traction": "Its $300M seed was reported as the largest of 2025.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Autonomous labs run and measure experiments whose results train its models."
+          "score": 25,
+          "rationale": "Periodic Labs’ high-throughput labs run a loop of predicting targets, synthesizing them and characterizing the results around the clock, and Periodic Neon (September 2026) interprets the measurements: cycle after cycle, with its scientists directing the campaigns, the 25 anchor. Training its AI to direct campaigns and choose which experiments to run is announced, not shown."
         },
         "range": {
           "score": 50,
@@ -734,14 +935,14 @@
           "date": "2026-12-05"
         },
         {
-          "title": "Periodic Neon, a 1T-parameter model trained on its lab data (September 15, 2026)",
+          "title": "Periodic Neon, a 1T-parameter model trained on its lab data; AI that directs campaigns is still being trained (September 15, 2026)",
           "url": "https://periodic.com/news/building-labs-that-learn",
           "publisher": "Periodic Labs",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "medra",
@@ -766,8 +967,8 @@
       "traction": "Medra Lab 001, its autonomous lab in San Francisco, is running, and Medra has launched AI Experimentalist, the reasoning layer of its platform, with a DARPA-funded collaboration.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Runs a lab’s own protocols on its own instruments and optimizes them in a closed loop, recovering from errors with computer vision, while scientists choose the questions: the 75 anchor."
+          "score": 50,
+          "rationale": "AI Experimentalist (June 2026) designs, runs, interprets and revises experiments in Medra’s Physical AI Lab in a continuous loop toward goals scientists set, with minimal hand-off: the 50 anchor. Its published case optimizes a screening workflow rather than investigating a scientific question."
         },
         "range": {
           "score": 50,
@@ -841,14 +1042,20 @@
           "title": "Medra news: Medra Lab 001; AI Experimentalist and DARPA collaboration",
           "url": "https://www.medra.ai/blog",
           "publisher": "Medra",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
+        },
+        {
+          "title": "AI Experimentalist: a closed loop toward goals scientists set (June 24, 2026)",
+          "url": "https://www.medra.ai/ai-experimentalist",
+          "publisher": "Medra",
+          "date": "2026-12-06"
         }
       ],
       "locked": [
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "radical-ai",
@@ -873,8 +1080,8 @@
       "traction": "Opened New York's first fully autonomous materials science lab at the Brooklyn Navy Yard in January 2026.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "AI-generated experiments run in its self-driving lab and iterate until goals are met."
+          "score": 50,
+          "rationale": "Scientists enter performance goals, its AI generates experiments for Radical AI’s self-driving lab, and the results feed back until a material meets the goals: a closed loop toward a set target, the 50 anchor."
         },
         "range": {
           "score": 30,
@@ -990,8 +1197,8 @@
       "traction": "Secured £22M (about $30M) in Scottish Enterprise and UK government grants in September 2026 for a second-generation Chemifarm, tripling its Glasgow workforce to about 450.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Robotic synthesis driven by code and machine learning makes molecules and tests them in a closed loop, choosing what to make next from the results while people set the goals: the 75 anchor."
+          "score": 50,
+          "rationale": "Chemify Genesis, its agentic chemputation engine, makes molecules by robotic synthesis and tests them in a closed loop, choosing what to make next from the results while people set the goals: the 50 anchor."
         },
         "range": {
           "score": 50,
@@ -1102,8 +1309,8 @@
       "traction": "Free Open Access tier; Potato+ ($1,500 a month) and PotatoPro ($10,000 a month, closed-loop optimization with automation) are offered through early access, with enterprise robot and instrument integrations.",
       "axes": {
         "autonomy": {
-          "score": 55,
-          "rationale": "Designs experiments, prepares robot-ready runs and, in closed-loop mode, recommends each next round from the results by Bayesian optimization: past one cycle (50). Scientists approve each step and the experiments run on the customer’s own equipment, so it stays well below 75."
+          "score": 25,
+          "rationale": "In closed-loop mode, Potato recommends each next round of plate experiments from the results by Bayesian optimization, and scientists approve each step and run it on their own equipment: the 25 anchor."
         },
         "range": {
           "score": 25,
@@ -1216,8 +1423,8 @@
       "traction": "Agreements with Pfizer (October 2026) and Incyte, and Springer Nature content inside Kosmos from September 2026; customers include biopharma companies and academic institutions. Kosmos can be tried on its platform.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Kosmos runs full computational investigations, from literature and data analysis to hypotheses and reports (50), and branches hypotheses and steers the investigation mid-run across hundreds of parallel tasks, which goes beyond one cycle. Its runs end in a report for scientists to review rather than a continuing program of cycles, so it is short of 75."
+          "score": 75,
+          "rationale": "Kosmos reads literature, analyses data, generates and branches hypotheses and steers each investigation mid-run on questions scientists set, then surfaces what it found: the 75 anchor."
         },
         "range": {
           "score": 60,
@@ -1274,14 +1481,14 @@
       ],
       "checks": [
         {
-          "title": "Edison Scientific site: Kosmos",
+          "title": "Edison Scientific site: Kosmos generates and branches hypotheses and steers investigations mid-run",
           "url": "https://edisonscientific.com",
           "publisher": "Edison Scientific",
-          "date": "2026-12-05"
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "autoscience",
@@ -1308,8 +1515,8 @@
       "traction": "Says its agent Carl authored the first largely AI-written paper accepted through academic peer review, at an ICLR 2025 workshop, and that Mira won a silver medal in a public machine-learning competition.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Mira (introduced January 2026) runs research agents for weeks on a company’s stack, each building on verified earlier results and choosing the next experiments from them, while the company sets the evaluations: many cycles in a row, the 75 anchor, as for Autolab."
+          "score": 50,
+          "rationale": "Mira runs up to 1,000 research agents for weeks on a company’s stack, each building on verified earlier results, and ships changes that beat the company’s baseline on its own evaluations: a closed loop toward an evaluation people set, the 50 anchor."
         },
         "range": {
           "score": 25,
@@ -1386,12 +1593,6 @@
           "date": "2026-11-07"
         },
         {
-          "title": "Autoscience site: Mira, “we give companies access to our models”",
-          "url": "https://www.autoscience.ai/",
-          "publisher": "Autoscience",
-          "date": "2026-12-05"
-        },
-        {
           "title": "Autoscience blog",
           "url": "https://www.autoscience.ai/blog",
           "publisher": "Autoscience",
@@ -1414,10 +1615,16 @@
           "url": "https://www.autoscience.ai/blog/introducing-mira",
           "publisher": "Autoscience",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Autoscience site: Mira ships PRs that beat a company’s baseline on its own evals",
+          "url": "https://www.autoscience.ai/",
+          "publisher": "Autoscience",
+          "date": "2026-12-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "drylab",
@@ -1444,8 +1651,8 @@
       "traction": "Operates in Singapore and San Francisco. PatSnap joined the seed and will support its life sciences work.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Runs computational research from start to finish for pharma teams to review."
+          "score": 0,
+          "rationale": "Drylab’s research agents carry out a computational analysis from start to finish for biomedical scientists to review, and keep each lab’s workflows so later analyses improve: one full research cycle for people to review, the 0 anchor. Proposing each next round from the last results is not shown."
         },
         "range": {
           "score": 50,
@@ -1559,8 +1766,8 @@
       "traction": "Biomni Lab launched in research preview in February 2026 and now has free, Pro ($100 a month), Team and Enterprise plans and an API (November 2026). Bayer, Chugai and Ono Pharmaceutical deploy it.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Biomni Swarm (beta, November 24, 2026) has a lead agent divide a project among many agents that run rounds of parallel experiments, each round building on the best model so far, while the biologist steers: many cycles in a row, the 75 anchor, as for Autolab. Biomni Lab on its own runs analyses a biologist directs."
+          "score": 55,
+          "rationale": "Biomni Swarm (beta, November 24, 2026) improves a model through rounds of parallel experiments, each building on the best result so far: the 50 anchor. Its hypothesis tournaments, which propose, refine and rank explanations for an open question and report them, lift it above 50; they are ranked by argument rather than tested by experiment, so short of 75."
         },
         "range": {
           "score": 50,
@@ -1656,14 +1863,14 @@
           "date": "2026-12-06"
         },
         {
-          "title": "Biomni Swarm beta: five rounds of ten parallel experiments, each on the best model so far",
-          "url": "https://phylo.bio/blog/biomni-agent-swarm",
+          "title": "Bayer deploys Biomni Lab (October 22, 2026)",
+          "url": "https://phylo.bio/blog/bayer-partnership",
           "publisher": "Phylo",
           "date": "2026-12-06"
         },
         {
-          "title": "Bayer deploys Biomni Lab (October 22, 2026)",
-          "url": "https://phylo.bio/blog/bayer-partnership",
+          "title": "Biomni Swarm beta: rounds of parallel experiments on the best model so far, and a hypothesis tournament",
+          "url": "https://phylo.bio/blog/biomni-agent-swarm",
           "publisher": "Phylo",
           "date": "2026-12-06"
         }
@@ -1701,7 +1908,7 @@
       "axes": {
         "autonomy": {
           "score": 75,
-          "rationale": "Locus runs thousands of experiments in parallel over days, forming hypotheses, stopping weak runs and building each round on the last results while people set the goal: many cycles chosen from results, the 75 anchor. Zochi took a paper through peer review. It runs no physical experiments, which the revised rubric no longer requires."
+          "rationale": "Zochi took a paper through ACL 2025 main-conference peer review from only a research area people supplied, choosing the direction, designing the method, its experiments and ablations, and writing it up: the 75 anchor. Locus, Intology’s newer system, runs closed loops against set benchmarks (50)."
         },
         "range": {
           "score": 35,
@@ -1759,6 +1966,12 @@
           "url": "https://intology.ai",
           "publisher": "Intology",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Zochi’s ACL 2025 main-conference paper, from a research area people supplied (May 27, 2025)",
+          "url": "https://intology.ai/blog/zochi-acl",
+          "publisher": "Intology",
+          "date": "2026-12-06"
         }
       ],
       "locked": [
@@ -1788,8 +2001,8 @@
       "traction": "Publishes research on autoresearch, including running comparisons of frontier models on fixed research tasks. Engagements start with a call.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Autolab’s research agents run experiments, track the evidence and prepare candidate models, each experiment building on the last results, in a loop that keeps running as the product changes, while the customer’s team sets the tasks and quality bar: many cycles, the 75 anchor, as for Intology."
+          "score": 50,
+          "rationale": "Autolab’s research agents run experiment after experiment, each building on the last results, to train models that meet the customer’s tasks and quality bar: a closed loop toward an evaluation people set, the 50 anchor."
         },
         "range": {
           "score": 15,
@@ -1880,8 +2093,8 @@
       "traction": "Code released openly on GitHub. A paper written by its second version passed peer review at an ICLR 2025 workshop, the system was described in Nature in March 2026, and a paper co-discovered with The Agentic Scientist was accepted as an ALIFE 2026 oral presentation.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "The Agentic Scientist (AI Scientist-v3) runs parallel coding agents that test hypotheses through a shared memory, then uses the winning program to choose the baselines, ablations and analyses to run next, over 20 idea iterations a campaign; people set the question and constraints: many cycles, the 75 anchor."
+          "score": 65,
+          "rationale": "The Agentic Scientist (AI Scientist-v3, October 2026) has coding agents propose and test hypotheses against a scripted evaluator (50), then chooses the baselines, ablations and analyses to run and writes up the evidence, which lifts it toward 75. Each task needs a scripted evaluator, and in its published paper people chose the directions between rounds, so short of 75."
         },
         "range": {
           "score": 25,
@@ -2009,8 +2222,8 @@
       "traction": "Bruker took a minority stake in August 2026, pairing Chemspeed robotics and Bruker NMR with SDLabs in a closed-loop lab near Basel.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "SDLabs runs closed-loop campaigns, choosing each next experiment from the last results on robotic hardware, while scientists set the goals: the 75 anchor."
+          "score": 50,
+          "rationale": "SDLabs runs closed-loop campaigns on robotic hardware, choosing each next experiment from the last results toward goals scientists set: the 50 anchor."
         },
         "range": {
           "score": 60,
@@ -2111,8 +2324,8 @@
       "traction": "About 50 people. BASF ECMS licensed CurieOS for catalyst research in August 2026; Orb-v4, its atomic simulation model, followed in December 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "CurieOS runs research steps from literature to simulation and hypotheses, with Orbital’s own lab testing the results: one full research cycle, the 50 anchor. Repeated self-directed cycles are not described, so short of 75."
+          "score": 0,
+          "rationale": "CurieOS reviews literature, analyses data, runs simulations and proposes hypotheses, and Orbital’s own lab makes and tests the results: one full research cycle, the 0 anchor. Proposing each next round from the results is not described."
         },
         "range": {
           "score": 50,
@@ -2246,8 +2459,8 @@
       "traction": null,
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "AI proposes materials and its automated synthesis and characterisation labs test them: one full cycle from hypothesis to experiment, the 50 anchor. Repeated self-directed cycles are not described."
+          "score": 0,
+          "rationale": "Altrove’s AI models propose materials and its automated synthesis and characterisation labs test them: one full cycle from hypothesis to experiment, the 0 anchor. Proposing each next round from the results is not described."
         },
         "range": {
           "score": 25,
@@ -2359,8 +2572,8 @@
       "traction": "K Pro launched October 16, 2025 and is listed in AWS Marketplace; AstraZeneca, Sanofi, Boehringer Ingelheim and Servier have signed K Pro agreements.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Runs computational research cycles, from hypothesis through analysis to a report, for scientists to review: the 50 anchor."
+          "score": 0,
+          "rationale": "K Pro’s agents run computational experiments on targets and biomarkers and report findings for researchers to review, with Owkin’s wet lab validating results: one full research cycle, the 0 anchor."
         },
         "range": {
           "score": 50,
@@ -2462,8 +2675,8 @@
       "traction": "Released July 29, 2026; invitation-based testing with pharmaceutical and materials companies expanded on September 21, 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Plans molecules and routes and hands experiments to robotic labs that run and record them: one full cycle, the 50 anchor. Repeated self-directed cycles for customers are not yet shown."
+          "score": 0,
+          "rationale": "XtalPi Science (released July 29, 2026) plans molecules and synthesis routes and hands the experiments to robotic workstations that run and record them: one full cycle, the 0 anchor. Proposing each next round from the results is not yet shown for customers."
         },
         "range": {
           "score": 60,
@@ -2550,8 +2763,8 @@
       "traction": "Announced in May 2026 with Gemini for Science; open to trusted testers, with access widening in waves.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Generates, runs and scores thousands of code variants, choosing what to try next from the scores, while the scientist sets the problem: many cycles in a row, the 75 anchor."
+          "score": 50,
+          "rationale": "Computational Discovery generates, runs and scores thousands of variants of a scientist’s modelling code, choosing what to try next from the scores, on the problem the scientist sets: a closed loop toward an evaluation, the 50 anchor."
         },
         "range": {
           "score": 75,
@@ -2639,8 +2852,8 @@
       "traction": null,
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Its AI designs molecules, plans routes and drives robotic synthesis and testing in the design-make-test loop (50), lifted by running that loop as a service; people still direct each campaign, so short of 75."
+          "score": 25,
+          "rationale": "Iktos Robotics runs design-make-test-analyse cycles in which Makya 2.0 designs each round’s molecules from the data of earlier rounds, while medicinal chemists prioritize the compounds and direct each campaign: the 25 anchor."
         },
         "range": {
           "score": 25,
@@ -2747,8 +2960,8 @@
       "traction": null,
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "AI designs and plans, and robots make and test the molecules, completing a design-make-test cycle for customers to review: the 50 anchor."
+          "score": 0,
+          "rationale": "Synfini’s AI dry lab designs molecules and plans their synthesis, and its robotic wet lab makes and tests them, completing a design-make-test cycle for customers to review: the 0 anchor. Proposing the next cycle from the results is not described."
         },
         "range": {
           "score": 25,
@@ -2888,8 +3101,8 @@
       "traction": "Partners include Sanofi, for Nanobody optimisation, and LG Chem, which signed a research collaboration, option and licence agreement for an oncology antibody in June 2026. Its own lead candidate, LGTX-101, came out of EVA.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "EVA designs each antibody panel from what its models learned in earlier cycles, using multi-objective Bayesian optimisation, and its automated lab builds and tests them, cycle after cycle; scientists choose the targets: many cycles, each chosen from the last results, the 75 anchor."
+          "score": 50,
+          "rationale": "EVA designs each antibody panel from what its models learned in earlier cycles, and its automated lab builds and tests them, cycle after cycle, toward targets scientists choose: a closed loop, the 50 anchor."
         },
         "range": {
           "score": 25,
@@ -3012,8 +3225,8 @@
       "traction": "Says it serves more than 70 customers worldwide, including six of the world’s ten largest pharmaceutical companies (December 2025).",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "ChemLex’s robots run thousands of reactions and its dry-lab AI “autonomously makes further data collecting plans” from the results, around the clock in its self-driving lab, while clients set the compounds they want: many cycles, each planned from the last results, the 75 anchor."
+          "score": 50,
+          "rationale": "ChemLex’s dry-lab AI plans what data to collect next from the results of the reactions its robots run around the clock, toward compounds its clients set: a closed loop, the 50 anchor."
         },
         "range": {
           "score": 25,
@@ -3120,8 +3333,8 @@
       "traction": "Announced May 6, 2026. In an anti-aging target study it ranked targets, ran a seven-step cell experiment and updated the target rankings, with researchers confirming three decisions.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "LabClaw takes a research question from target selection through robotic experiments and analysis to updated target rankings, with a scientist confirming three critical steps: one full research cycle for people to review, the 50 anchor. Choosing round after round of experiments on its own is not shown."
+          "score": 0,
+          "rationale": "LabClaw (May 2026) takes a research question from target selection through robotic experiments and analysis to updated target rankings, with a scientist confirming three critical steps: one full research cycle for people to review, the 0 anchor. Running round after round is not shown."
         },
         "range": {
           "score": 50,
@@ -3198,8 +3411,8 @@
       "traction": "Backed by Y Combinator (Winter 2026), Z Fellows, scout funds from Sequoia and a16z, and angel investors. Ascent opens through a waitlist; no customers or usage are disclosed.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Ascent’s agents run experiment after experiment against a locked evaluation, keeping or discarding each change from the last result, while people set the goal and the compute budget: many cycles in a row, the 75 anchor, as for Autolab."
+          "score": 50,
+          "rationale": "Ascent’s agents survey the literature, plan experiments and run experiment after experiment against a fixed evaluation for hours or days, keeping or discarding each change: a closed loop toward an evaluation people set, the 50 anchor."
         },
         "range": {
           "score": 25,
@@ -3288,8 +3501,8 @@
       "traction": "Spun out of Prof. Alon Grinberg Dana’s Technion lab, now its chief scientist; Y Combinator Fall 2026. Its first lab runs experiments with robots alongside scientists; energetic-materials work is done with partners.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "ChemPilot’s agents design candidates and protocols, its lab makes and tests them, and the results train the models for the next round: one full research cycle, the 50 anchor. The AI choosing each next experiment on its own is still being automated, so short of 75."
+          "score": 25,
+          "rationale": "ChemPilot’s agents design candidates and protocols, its lab makes and tests them, and each round’s results train the models that design the next, while its scientists choose the experiments: the 25 anchor. The AI choosing each next experiment on its own is still being automated."
         },
         "range": {
           "score": 25,
@@ -3374,7 +3587,7 @@
       "axes": {
         "autonomy": {
           "score": 75,
-          "rationale": "Columbus-1 runs weeks-long investigations, forming hypotheses, testing them with code and simulation and reopening abandoned paths from the results, on problems people set: many cycles in a row, the 75 anchor."
+          "rationale": "Columbus-1 runs weeks-long investigations on problems people set, exploring, executing and challenging its own ideas with search, code, simulation and CAD, and reopening abandoned paths from the results: the 75 anchor."
         },
         "range": {
           "score": 75,
@@ -3470,8 +3683,8 @@
       "traction": "Y Combinator Winter 2026. Reports beating Google DeepMind’s 2025 AlphaEvolve result on circle packing with under $10 of compute; works with R&D teams it does not name.",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "Aemon generates hypotheses, runs experiments and builds each round on every earlier win and failure, against an evaluation the customer’s team signs off: many cycles in a row, the 75 anchor, as for Autolab."
+          "score": 50,
+          "rationale": "Aemon turns a goal into a locked evaluation, then generates, tests and evolves thousands of approaches, building each round on every earlier result: a closed loop toward an evaluation the customer signs off, the 50 anchor."
         },
         "range": {
           "score": 25,
@@ -3551,8 +3764,8 @@
       "traction": "Its tools are used by more than 1,000 universities and research organizations and 150 corporate clients, including PetroChina and BYD, per its co-founder (December 2025).",
       "axes": {
         "autonomy": {
-          "score": 75,
-          "rationale": "SciMaster’s MatMaster agent runs closed-loop formulation optimization in production, choosing each next round from computation and lab results, with people signing off higher-risk lab steps: many cycles in a row, the 75 anchor."
+          "score": 50,
+          "rationale": "MatMaster, SciMaster’s materials agent, runs closed-loop electrolyte formulation work in production, choosing each next round from computation and lab results, with people signing off higher-risk lab steps: the 50 anchor."
         },
         "range": {
           "score": 75,

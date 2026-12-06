@@ -62,7 +62,7 @@ rubric, and `low`/`high` phrases printed at the ends of the axis. A rubric is
 anchored to its market: 0 is the least a company must do to be on the map and
 100 the frontier, so the scores use the whole chart (the agents map's autonomy
 and breadth, and World Models' interactivity, were re-anchored this way on
-October 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100);
+October 6, 2026, and AI Scientists' autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100);
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -538,8 +538,8 @@ system *runs research steps itself* (proposes, runs and learns from experiments,
 computational or physical), is *aimed at discovery*, and is a company or product
 line rather than a one-off paper.
 
-Axes: **research autonomy** (helps with one step → runs open-ended research
-programmes on its own, in software or in a lab), **scientific range** (one assay → any science) and
+Axes: **research autonomy** (runs one cycle for people to review → runs
+open-ended research programmes on its own, in software or in a lab), **scientific range** (one assay → any science) and
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
@@ -558,16 +558,26 @@ a data-center software company), Elicit and NeoCognition (aimed at discovery).
 
 Changed in December 2026: **Chemix** left the map, since chemix.ai now redirects to a
 parked page and its team's profiles point to Teserac, which sells data-center
-software. Autoscience's Mira, introduced in January and missed in November, runs
-research agents for weeks on a company's own models, so its autonomy rose from 50 to
-75 and its access from 25 to 50 (an email sign-up). Phylo's Biomni Swarm (beta,
-November 24) runs rounds of parallel experiments, each building on the best result
-so far, so its autonomy rose from 35 to 75. Autolab now starts with a call and works
-alongside each customer's engineers instead of offering an early-access sign-up, so
-its access fell from 50 to 25; Orbital Industries opened a waitlist for CurieOS, so
-its access rose from 25 to 50. Sakana's scores now rest on The Agentic Scientist
-(AI Scientist-v3), released under the Apache 2.0 licence in October. The map has 29
-entries.
+software. Autoscience's Mira, introduced in January and missed in November, opens
+through an email sign-up, so its access rose from 25 to 50. Autolab now starts with a
+call and works alongside each customer's engineers instead of offering an early-access
+sign-up, so its access fell from 50 to 25; Orbital Industries opened a waitlist for
+CurieOS, so its access rose from 25 to 50. Sakana's scores now rest on The Agentic
+Scientist (AI Scientist-v3), released under the Apache 2.0 licence in October.
+
+Also on December 6 the **autonomy scale was re-anchored**. Its old 0 and 25 steps
+described tools that help with research steps, which the inclusion rule leaves off,
+so no company could score below 50 and 18 of 29 sat at 75. Now 0 is one full research
+cycle for people to review; 25 is cycle after cycle with people directing each round;
+50 is a closed loop toward a target or evaluation people set; 75 is an investigation in
+which the AI forms and revises its own hypotheses, chooses its experiments and reports
+what it found; 100 is unchanged. Every company was rescored on its evidence. Edison's
+Kosmos, Intology's Zochi and Autopoiesis' Columbus-1 run investigations (75). Sakana's
+Agentic Scientist (65) and Phylo's Biomni Swarm (55) sit between. Most self-driving
+labs and machine-learning research agents, Lila, Mira and Medra among them, run closed
+loops (50). Periodic Labs, whose AI does not yet choose its experiments, Iktos, Potato
+and ChemPilot run cycles that people direct (25), and seven companies run one cycle at
+a time (0). The map has 29 entries.
 
 ## Known gaps
 
