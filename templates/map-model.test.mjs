@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
+import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
 const dataset = JSON.parse(fs.readFileSync(new URL('../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
@@ -164,6 +164,22 @@ test('research merges shared URLs and selects recent unique-company coverage', (
   assert.equal(articles.length, 2);
   assert.deepEqual(articles[0].companies.map(c => c.id), ['a', 'b']);
   assert.equal(articles[0].d, '2026-09-12');
+});
+test('the news section opens on six articles and expands to the four weeks before the snapshot', () => {
+  const story = (u, d) => ({ u, d, t: u, p: 'Source' });
+  const companies = [
+    { id: 'a', name: 'A', news: [story('https://example.org/a-new', '2026-12-05'), story('https://example.org/a-later', '2026-12-01')] },
+    { id: 'b', name: 'B', news: [story('https://example.org/b', '2026-11-20')] },
+    { id: 'c', name: 'C', news: [story('https://example.org/c-old', '2026-10-01')] },
+    { id: 'd', name: 'D', news: [story('https://example.org/d-edge', '2026-11-08'), story('https://example.org/d-out', '2026-11-07')] },
+  ];
+  const feed = researchFeed(companies, { asOf: '2026-12-06', limit: 2 });
+  assert.deepEqual(feed.top.map(a => a.u), ['https://example.org/a-new', 'https://example.org/b'], 'one company per article first');
+  assert.deepEqual(feed.more.map(a => a.u), ['https://example.org/a-later', 'https://example.org/d-edge'], 'the rest of the four weeks, newest first');
+  assert.equal(feed.since, '2026-11-08');
+  assert.deepEqual(feed.expanded.map(a => a.u), ['https://example.org/a-new', 'https://example.org/a-later', 'https://example.org/b', 'https://example.org/d-edge'], 'expanded, all read newest first');
+  assert.deepEqual(researchFeed(companies, { limit: 2 }).more, [], 'no snapshot date, nothing to expand');
+  assert.deepEqual(researchArticles(companies, 2), feed.top, 'the opening articles are unchanged');
 });
 test('verification checks never reach the research feed', () => {
   const companies = [{ id: 'a', name: 'A', news: [{ u: 'https://example.org/story', d: '2026-09-01', t: 'Story', p: 'Source' }], checks: [{ u: 'https://a.example/', d: '2026-09-26', t: 'Product availability', p: 'A' }] }];

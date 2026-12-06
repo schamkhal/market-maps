@@ -360,6 +360,32 @@ export function sortCompanies(companies, sort) {
 }
 // Only `news` feeds the news section. Verification visits live in `checks` and never appear here.
 export function researchArticles(companies, limit = 6) {
+  return researchFeed(companies, { limit }).top;
+}
+// The news section opens on `limit` articles, newest first, each naming a company
+// the newer ones did not. It can expand to every other article dated within `days`
+// before the map's snapshot date (`asOf`).
+export function researchFeed(companies, { limit = 6, asOf = null, days = 28 } = {}) {
+  const sorted = groupedArticles(companies);
+  const covered = new Set();
+  const top = sorted.filter(article => {
+    if (article.companies.every(c => covered.has(c.id))) return false;
+    article.companies.forEach(c => covered.add(c.id));
+    return true;
+  }).slice(0, limit);
+  let since = null;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(asOf || '')) {
+    const start = new Date(asOf + 'T00:00:00Z');
+    start.setUTCDate(start.getUTCDate() - days);
+    since = start.toISOString().slice(0, 10);
+  }
+  const more = since ? sorted.filter(article => !top.includes(article) && (article.d || '') >= since) : [];
+  // Expanded, the opening articles and the rest of the four weeks read newest first together.
+  const expanded = sorted.filter(article => top.includes(article) || more.includes(article));
+  return { top, more, expanded, since };
+}
+// Articles merged by URL across companies, newest first.
+function groupedArticles(companies) {
   const grouped = new Map();
   for (const company of companies) for (const article of company.news || []) {
     let key;
@@ -369,12 +395,5 @@ export function researchArticles(companies, limit = 6) {
     const item = grouped.get(key);
     if (!item.companies.some(c => c.id === company.id)) item.companies.push({ id: company.id, name: company.name, shortName: company.shortName });
   }
-  const sorted = [...grouped.values()].sort((a, b) => (b.d || '').localeCompare(a.d || '') || a.t.localeCompare(b.t));
-  const covered = new Set();
-  const varied = sorted.filter(article => {
-    if (article.companies.every(c => covered.has(c.id))) return false;
-    article.companies.forEach(c => covered.add(c.id));
-    return true;
-  });
-  return varied.slice(0, limit);
+  return [...grouped.values()].sort((a, b) => (b.d || '').localeCompare(a.d || '') || a.t.localeCompare(b.t));
 }

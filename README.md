@@ -157,7 +157,10 @@ you are viewing them. Opening a profile adds one history entry, so the Back butt
 or a phone's back gesture closes it instead of leaving the site. The news feed
 groups duplicate article URLs, follows the current filters, and draws only on
 `news`; a roundup names its first two companies and counts the rest ("Instinct,
-Town +7"). View settings persist in the URL, including an explicit map/list choice
+Town +7"). It opens on six articles, newest first, each naming a company the newer ones
+do not; a button under them adds every other article dated in the four weeks to the
+map's snapshot date and lists them all newest first, and the choice holds while
+filters change. View settings persist in the URL, including an explicit map/list choice
 across devices.
 
 Company logos appear in the list and in profiles, in place of the letter tiles,

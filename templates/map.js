@@ -111,6 +111,7 @@ function initialize() {
     if (button) { state.sort = button.dataset.sort; render(); }
   });
   document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => { state.view = button.dataset.view; render(); }));
+  $('#researchMore').addEventListener('click', () => { researchExpanded = !researchExpanded; renderResearch(currentRows); });
   for (const id of ['resetFilters', 'clearFilters']) $('#' + id).addEventListener('click', () => { state.category = 'all'; state.ownership = 'all'; state.query = ''; render(); });
 
   $('#closeDialog').addEventListener('click', () => dialog.close());
@@ -438,10 +439,18 @@ function renderList(rows) {
   $('#mobileRows').innerHTML = rows.map(c => `<button class="company-card" data-company="${esc(c.id)}"><div class="card-top">${avatar(c)}<div><h3>${esc(c.name)}</h3><p>${esc(CATEGORIES[c.cat].name)} · ${OWNERSHIP[c.cls]}</p></div><span aria-hidden="true">↗</span></div><dl class="card-metrics">${cardAxes.map(axis => `<div><dt>${esc(AXIS_NAMES[axis])}</dt><dd><span class="card-score">${esc(c[axis])}</span><span class="mini-track" aria-hidden="true"><i style="width:${Number(c[axis]) || 0}%"></i></span></dd></div>`).join('')}<div><dt>Valuation</dt><dd>${c.cls === 'platform' ? '<span class="cell-muted">Platform</span>' : `<span class="card-value">${figure(c, 'valuation')}</span>`}${c.cls !== 'platform' && c.valuation != null && isCaveat(valueConfidence(c)) ? confidenceChip(c) : ''}${isDealPrice(c) ? '<span class="card-note">Acquisition price</span>' : ''}</dd></div></dl></button>`).join('');
 }
 
+// Six articles show; the button under them adds every other article from the
+// four weeks to the map's snapshot date. The choice holds while filters change.
+let researchExpanded = false;
 function renderResearch(rows) {
-  const articles = researchArticles(rows);
+  const { top, more, expanded } = researchFeed(rows, { asOf: SITE.asOf });
+  const articles = researchExpanded ? expanded : top;
   const byId = new Map(DATA.map(c => [c.id, c]));
   $('#researchSummary').textContent = rows.length === DATA.length ? 'Recent coverage across the landscape, grouped by article.' : `Recent coverage for the ${rows.length} products in this view.`;
+  const toggle = $('#researchMore');
+  toggle.hidden = !more.length;
+  toggle.setAttribute('aria-expanded', String(researchExpanded));
+  toggle.textContent = researchExpanded ? 'Show fewer' : `Show ${more.length} more from the four weeks to ${date(SITE.asOf)}`;
   $('#researchItems').innerHTML = articles.map(article => {
     const lead = byId.get(article.companies[0]?.id);
     const names = article.companies.map(labelFor);
