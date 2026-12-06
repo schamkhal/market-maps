@@ -554,7 +554,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   const blockedBy = (node, list, prior) => indexed(list, 'blocks', prior, info => blocks(info, node, prior));
   const orders = list => list.length < 2 ? [list] : list.flatMap((first, i) => orders([...list.slice(0, i), ...list.slice(i + 1)]).map(rest => [first, ...rest]));
   const restore = saved => { for (const [id, label] of saved) put(id, label); };
-  const rescue = (node, depth, held) => {
+  const rescue = (node, depth, held, grid = 6) => {
     const most = depth ? 3 : 2, options = [];
     const list = listed(node, 'rescue', () => {
       const w = measure(node.name, 'map-label') + (compact ? 8 : 4), h = compact ? 17 : 20, steps = [...reach, ...farReach];
@@ -581,7 +581,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     options.sort((a, b) => a.score - b.score);
     const tried = new Set();
     for (const { box, ids } of options) {
-      const key = ids.join(',') + ':' + Math.round(box.x / 6) + ',' + Math.round(box.y / 6);
+      const key = ids.join(',') + ':' + Math.round(box.x / grid) + ',' + Math.round(box.y / grid);
       if (tried.has(key)) continue;
       if (tried.size >= (depth ? 12 : 4)) break;
       tried.add(key);
@@ -594,7 +594,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
         const fitted = order.every(other => {
           const spot = choose(other, true) ?? spots(other, 1, compact ? SLIDES : undefined)[0];
           if (spot) { put(other.id, spot); return true; }
-          return depth > 0 && rescue(other, depth - 1, hold);
+          return depth > 0 && rescue(other, depth - 1, hold, grid);
         });
         if (fitted) return true;
         restore(before);
@@ -604,6 +604,11 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     return false;
   };
   for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set());
+  // A label still left off tries once more, counting spots within about 24px
+  // of each other as one. Its tries are limited, and slides of one spot can
+  // use them all up before it reaches a different spot whose labels in the
+  // way can move. Labels that already fit are not touched by this pass.
+  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set(), 24);
   // Figures: a label showing only its name may borrow a neighbour's spot for
   // its value, as long as the neighbour finds another spot that costs it
   // neither its own value nor a leader it did not need. Either both labels

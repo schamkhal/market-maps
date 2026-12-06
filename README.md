@@ -64,7 +64,7 @@ anchored to its market: 0 is the least a company must do to be on the map and
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
 or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy and Agentic Commerce's spending autonomy moved to six steps on December 6, 2026;
+gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy and Robot Training Data's grounding moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
@@ -504,6 +504,8 @@ Lightwheel's EgoSuite-Open100K, egocentric video with 3D hand pose under a licen
 that allows commercial training, lifted its grounding from 30 to 40 and its
 openness from 50 to 70. DoorDash now sells custom data collection to outside
 buyers, so its openness rose from 10 to 25. The map has 29 entries.
+
+Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
 ## Scope of map 05: AI Wearables
 
