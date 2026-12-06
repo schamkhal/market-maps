@@ -40,7 +40,7 @@
       {
         "name": "Payman",
         "fails": "offered to others",
-        "why": "Now sells AI banking agents to financial institutions, which run payments for bank customers rather than rails for other agents"
+        "why": "Sells AI banking agents to banks and credit unions. Payman Gateway (November 4, 2026) lets customers’ outside AI agents send requests that the bank’s own agent decides on and carries out; it is not a rail that other agents pay through."
       },
       {
         "name": "ShopAgentic",
@@ -81,6 +81,46 @@
         "name": "Channel3",
         "fails": "lets AI agents pay or buy",
         "why": "New York product graph for agents ($6M seed, December 2025) that searches more than 100 million products; checkout is still listed as coming soon, so it does not yet complete a purchase. It comes back when checkout ships"
+      },
+      {
+        "name": "Nekuda",
+        "fails": "lets AI agents pay or buy",
+        "why": "Its site and docs now offer only WebMCP tools that help merchants expose their sites’ actions to agents, with no wallet or payment product (checked November 8, 2026). It began with an agent wallet, raised a $5M seed led by Madrona in May 2025, and was on this map until this edition."
+      },
+      {
+        "name": "Tempo and the Machine Payments Protocol",
+        "fails": "built for agents",
+        "why": "Tempo is a general-purpose stablecoin blockchain incubated by Stripe. The Machine Payments Protocol it wrote with Stripe is covered on Stripe’s row, and Kite and Sponge accept it."
+      },
+      {
+        "name": "Microsoft Copilot Checkout and ChatGPT Instant Checkout",
+        "fails": "offered to others",
+        "why": "Checkout inside one company’s own assistant: Copilot Checkout (January 2026) runs on PayPal, Stripe and Shopify, and ChatGPT’s Instant Checkout on the Agentic Commerce Protocol it built with Stripe, all on this map. Other agents cannot use them."
+      },
+      {
+        "name": "PayOS",
+        "fails": "built for agents",
+        "why": "A payments-data API for any business: card, bank and business data, screening and retry signals. Paying with Mastercard agent tokens is one use. Outside funding is not yet shown."
+      },
+      {
+        "name": "Pliant",
+        "fails": "built for agents",
+        "why": "A Berlin provider of commercial cards and spend management for businesses, which opened its cards to AI agents over MCP. Agents are one more channel for cards built for people."
+      },
+      {
+        "name": "AIsa",
+        "fails": "lets AI agents pay or buy",
+        "why": "Its site sells agents a resource layer of premium data and more than 6,000 APIs, billed per result: agents pay AIsa for what it resells rather than paying others through it."
+      },
+      {
+        "name": "Nava",
+        "fails": "lets AI agents pay or buy",
+        "why": "An escrow and verification layer that checks AI agents' onchain trades and treasury actions before they settle, offered by demo request. It checks agents' transactions rather than letting them pay."
+      },
+      {
+        "name": "Lava",
+        "fails": "lets AI agents pay or buy",
+        "why": "Formerly Lava Payments, an agent-payments startup; its site, lava.so, now sells an AI teammate for office work."
       }
     ],
     "axes": {
@@ -124,7 +164,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-11-07",
+    "asOf": "2026-12-05",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -415,6 +455,54 @@
             "why": "The rationale already described the 100 anchor, live at scale inside widely used agents."
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "note": "December 5, 2026 refresh: Catena opened self-serve accounts that pay any US bank account, Prava added Mastercard and spending budgets and works with any merchant checkout, and Alchemy's AgentCard dropped its beta label. Agentcard and Snaplii A2M joined the map.",
+        "changes": [
+          {
+            "id": "catena-labs",
+            "axis": "reach",
+            "from": 40,
+            "to": 60,
+            "why": "Catena's agents now pay x402 and MPP services and any US bank account by ACH and wire, after verification: an opted-in protocol (50), lifted by bank transfers that reach any payee, the same evidence as Natural at 60."
+          },
+          {
+            "id": "catena-labs",
+            "axis": "availability",
+            "from": 45,
+            "to": 75,
+            "why": "Sign-up is self-serve, with a sandbox and live dollar accounts after verification; the November rationale held it below 50 for the pending charter, which the accounts do not depend on. Generally available and self-serve, the 75 anchor, as for Natural."
+          },
+          {
+            "id": "prava",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 40,
+            "why": "Since October 5, 2026 a person can approve a spending budget for repeat purchases of one product or at one merchant, with recurring limits since October 19, so not every payment needs a passkey."
+          },
+          {
+            "id": "prava",
+            "axis": "reach",
+            "from": 55,
+            "to": 75,
+            "why": "Prava now runs on Visa and Mastercard and its one-time credentials work with any merchant checkout, with no merchant integration: the 75 anchor, the same evidence as Alchemy's AgentCard. The November rationale read it as Visa Intelligent Commerce merchants only."
+          },
+          {
+            "id": "prava",
+            "axis": "availability",
+            "from": 60,
+            "to": 50,
+            "why": "Going live needs Prava's help by email and may need verification of the developer's company, the same evidence as t54 Labs at 50. The November rationale held it at 60 for payment methods not yet live; Mastercard has since gone live."
+          },
+          {
+            "id": "alchemy-agentcard",
+            "axis": "availability",
+            "from": 50,
+            "to": 75,
+            "why": "AgentCard's site now says it is live with no waitlist and no approval queue and no longer calls it a beta; sign-up is self-serve from the CLI. Generally available and self-serve, the 75 anchor, the same evidence as Sponge."
+          }
+        ]
       }
     ]
   },
@@ -433,19 +521,19 @@
       "founded": 2025,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/bykahlil/",
           "name": "Kahlil Lalji",
           "role": "Co-founder & CEO"
         },
         {
           "name": "Eric Wang",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ericww2/"
         },
         {
           "name": "Walt Leung",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/waltleung/"
         }
       ],
       "parent": null,
@@ -457,7 +545,7 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "Bank transfers and payments to people and businesses through its own rails and partner bank; agent cards for merchant checkout are still on the roadmap."
+          "rationale": "Natural’s API pays people and businesses by bank transfer through its partner bank: beyond one opted-in network (50), lifted because a bank transfer reaches any account without the payee joining. Agent cards for merchant checkout are still on the roadmap, so it does not reach most online merchants as the 75 anchor describes."
         },
         "availability": {
           "score": 75,
@@ -512,26 +600,28 @@
       ],
       "checks": [
         {
-          "title": "Natural site: $30M Series A of July 20, 2026",
+          "title": "Natural site: products and flows",
           "url": "https://www.natural.com",
           "publisher": "Natural",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "catena-labs",
       "name": "Catena Labs",
       "company": "Catena Labs",
-      "aliases": [],
+      "aliases": [
+        "Catena"
+      ],
       "class": "independent",
       "category": "payments",
       "region": "US",
       "hq": "Boston, MA",
       "website": "https://catena.com",
-      "description": "Governance and banking platform for AI agents from Circle co-founder Sean Neville. Each agent gets a verifiable identity, owners set deterministic policies on what it may spend and with whom, and every transaction is logged; agents can pay contractors, buy data per query and settle in stablecoins or fiat.",
+      "description": "Banking and governance platform for AI agents from Circle co-founder Sean Neville, now branded Catena. Businesses open dollar accounts for their agents, or connect accounts at their own bank, and set policies on how each agent may move money, to whom and how much; agents pay by ACH, wire, stablecoins, x402 or the Machine Payments Protocol, and every payment keeps a record of who asked, which rule applied and who approved it.",
       "founded": 2025,
       "founders": [
         {
@@ -541,19 +631,19 @@
         }
       ],
       "parent": null,
-      "traction": "Filed with the OCC for a national trust bank charter alongside its May 2026 Series A, to hold customer funds and process agent payments.",
+      "traction": "The OCC granted preliminary conditional approval for Catena Trust Bank, N.A. on September 18, 2026; the bank is not yet open. Catena Assure (November 2026) reimburses the full amount if Catena fails to enforce a control and an agent moves money that should have been blocked, up to the program's limits. Accounts hold dollars, USDC and OUSD and move between them at par.",
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Agents transact on their own within owner-set policies on amounts and counterparties, with an audit trail, rather than asking for approval each time."
+          "rationale": "Catena's agents pay from accounts their organization opens and funds, under policies on amounts, counterparties and approvals, per call over x402 and MPP or by ACH and wire, with no person approving payments the policy allows: the 50 anchor, lifted toward 75 by funded accounts and per-call payments, as for Skyfire. The accounts belong to the organization, which grants each agent access by policy, so short of 75."
         },
         "reach": {
-          "score": 40,
-          "rationale": "Payments to people and services in stablecoins or fiat; it is not a route into merchant checkout."
+          "score": 60,
+          "rationale": "Catena's agents pay x402 and MPP services, an opted-in protocol network (50), lifted because ACH and wires reach any US bank account without the payee joining, as for Natural at 60. There is no route into card checkout, so short of 75."
         },
         "availability": {
-          "score": 45,
-          "rationale": "Developers can sign up, but the banking layer depends on a charter that is still pending."
+          "score": 75,
+          "rationale": "Anyone can sign up for Catena, test in a sandbox and, after verifying as a business or an individual, send and receive dollars: generally available and self-serve, the 75 anchor, as for Natural. Its own trust bank, conditionally approved, does not gate sign-up."
         }
       },
       "lastRound": {
@@ -568,7 +658,11 @@
         "otherInvestors": [
           "Breyer Capital",
           "General Catalyst",
-          "QED"
+          "QED",
+          "Oak HC/FT",
+          "Fin Capital",
+          "Coinbase Ventures",
+          "IDG Capital"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
@@ -590,6 +684,18 @@
       },
       "news": [
         {
+          "title": "Introducing Catena Assure",
+          "url": "https://catena.com/blog/introducing-catena-assure",
+          "publisher": "Catena",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Catena Receives Conditional OCC Approval for a National Trust Bank Built for AI Agents",
+          "url": "https://catena.com/blog/catena-receives-conditional-occ-approval-for-a-national-trust-bank-built-for-ai-agents",
+          "publisher": "Catena",
+          "date": "2026-09-20"
+        },
+        {
           "title": "Catena Labs lands $30 million Series A, files for national trust bank charter to underpin agentic finance",
           "url": "https://www.theblock.co/news/deals/2026-05-20-catena-labs-lands-30-million-series-a-files-for-national-trust-bank-charter-to-underpin-agentic-finance-402029",
           "publisher": "The Block",
@@ -604,14 +710,68 @@
       ],
       "checks": [
         {
-          "title": "Catena site: governance and banking platform for agents",
+          "title": "Catena site: agent accounts, policies, Assure, dollars and stablecoins at par",
           "url": "https://catena.com",
-          "publisher": "Catena Labs",
-          "date": "2026-11-06"
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Catena blog: posts and dates",
+          "url": "https://catena.com/blog",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Catena platform opens: sign-up and sandbox",
+          "url": "https://catena.com/blog/banking-governance-platform-for-ai-agents-open",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "x402 on Catena: paying from dollar accounts under policy",
+          "url": "https://catena.com/blog/x402-on-catena-dollar-accounts-controls-and-evidence",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Introducing Catena Assure",
+          "url": "https://catena.com/blog/introducing-catena-assure",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Conditional OCC approval for Catena Trust Bank, N.A. (September 18, 2026)",
+          "url": "https://catena.com/blog/catena-receives-conditional-occ-approval-for-a-national-trust-bank-built-for-ai-agents",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Catena docs: accounts, policies, USD access, x402 and MPP, wires and ACH",
+          "url": "https://docs.catena.com/",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Catena docs index",
+          "url": "https://docs.catena.com/llms.txt",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Catena docs release notes, through December 2, 2026",
+          "url": "https://docs.catena.com/changelog.md",
+          "publisher": "Catena",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "The Block on the Series A and investors",
+          "url": "https://www.theblock.co/news/deals/2026-05-20-catena-labs-lands-30-million-series-a-files-for-national-trust-bank-charter-to-underpin-agentic-finance-402029",
+          "publisher": "The Block",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sapiom",
@@ -695,14 +855,14 @@
       ],
       "checks": [
         {
-          "title": "Sapiom site: payments, card vault and issuing for agents; $50M raise",
+          "title": "Sapiom site: consumer checkout; Issuing in early access",
           "url": "https://www.sapiom.ai",
           "publisher": "Sapiom",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "monid",
@@ -720,16 +880,16 @@
         {
           "name": "Shengkun Ye",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/shengkun-ye/"
         },
         {
           "name": "Feiyou Guo",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/feiyouguo/"
         }
       ],
       "parent": null,
-      "traction": "More than 1,400 tools listed (sources give 1,400 to 1,800) and over 4 million agent transactions, company-reported.",
+      "traction": "Its site lists more than 4,300 tools from over 110 providers (December 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
       "axes": {
         "autonomy": {
           "score": 75,
@@ -792,14 +952,14 @@
       ],
       "checks": [
         {
-          "title": "Monid site: tool marketplace and per-call payments",
+          "title": "Monid site: 4,300+ tools across 110+ providers",
           "url": "https://monid.ai",
           "publisher": "Monid",
-          "date": "2026-11-06"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "kite",
@@ -821,7 +981,7 @@
         {
           "name": "Chi Zhang",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/chizhangucb/"
         }
       ],
       "parent": null,
@@ -829,11 +989,11 @@
       "axes": {
         "autonomy": {
           "score": 80,
-          "rationale": "Agents carry their own identity and budget and settle payments on chain without a person approving each one."
+          "rationale": "Kite Agent Passport gives each agent its own identity and wallet, paying per call within the budget a user approves for a spending session (75), lifted because services, agents among them, are paid straight to their own wallets over x402 or MPP, part of the 100 anchor, as for Sponge."
         },
         "reach": {
           "score": 30,
-          "rationale": "More than 90 integrated service providers, with PayPal and Shopify still at the pilot stage."
+          "rationale": "Kite Agent Passport reaches more than 90 integrated service providers: a partner set, the 25 anchor, lifted by their number. PayPal and Shopify are still at the pilot stage, so it is well short of an opted-in network in the thousands (50)."
         },
         "availability": {
           "score": 75,
@@ -890,12 +1050,6 @@
       ],
       "checks": [
         {
-          "title": "Kite site: Agent Passport; no round since the 2025 Series A found",
-          "url": "https://gokite.ai",
-          "publisher": "Kite",
-          "date": "2026-11-06"
-        },
-        {
           "title": "PayPal newsroom: Kite Series A release names its co-founder and CEO",
           "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
           "publisher": "PayPal",
@@ -906,10 +1060,22 @@
           "url": "https://www.theblock.co/press-releases/399534/kite-launches-kite-chain-and-kite-agent-passport-enabling-autonomous-ai-agent-payments",
           "publisher": "The Block (Chainwire)",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Kite docs: service provider guide, accepting Passport payments over x402 or MPP",
+          "url": "https://docs.gokite.ai/kite-agent-passport/service-provider-guide",
+          "publisher": "Kite",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Kite site",
+          "url": "https://gokite.ai",
+          "publisher": "Kite",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "crossmint",
@@ -927,7 +1093,7 @@
         {
           "name": "Rodrigo Fernández Touza",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/rodrifernandez/"
         },
         {
           "name": "Alfonso Gómez-Jordana",
@@ -940,7 +1106,7 @@
       "axes": {
         "autonomy": {
           "score": 60,
-          "rationale": "Wallets can pay autonomously under programmable limits, while agent cards on a person's own card add per-purchase approvals."
+          "rationale": "Crossmint’s stablecoin wallets let an agent pay on its own under programmable limits, the 50 anchor, lifted by per-call x402 payments from those wallets. Agent cards on a person’s own card add per-purchase approvals, so the product as a whole is short of 75."
         },
         "reach": {
           "score": 75,
@@ -1005,12 +1171,6 @@
       ],
       "checks": [
         {
-          "title": "Crossmint agent payments page; no round since March 2025 found",
-          "url": "https://www.crossmint.com/solutions/ai-agents",
-          "publisher": "Crossmint",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Crossmint team page: the founders",
           "url": "https://www.crossmint.com/team",
           "publisher": "Crossmint",
@@ -1021,10 +1181,16 @@
           "url": "https://fortune.com/crypto/2025/03/18/crossmint-24-million-ribbit-capital-franklin-templeton-developer-platform-fundraise/",
           "publisher": "Fortune",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Crossmint for AI agents",
+          "url": "https://www.crossmint.com/solutions/ai-agents",
+          "publisher": "Crossmint",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "skyfire",
@@ -1047,7 +1213,7 @@
         {
           "name": "Craig DeWitt",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/craigdewitt/"
         }
       ],
       "parent": null,
@@ -1059,11 +1225,11 @@
         },
         "reach": {
           "score": 35,
-          "rationale": "Merchants and services that accept KYAPay, extended through Forter's and F5's merchant networks."
+          "rationale": "Merchants and services that accept Skyfire’s KYAPay: a partner set (25), lifted by Forter’s and F5’s merchant networks. Acceptance by thousands of opted-in merchants is not shown, so short of 50."
         },
         "availability": {
           "score": 60,
-          "rationale": "Live with a public protocol and merchant pilots."
+          "rationale": "Skyfire’s network and the KYAPay protocol are live and public, past a public beta (50), but merchant acceptance is still in pilots, so short of generally available (75)."
         }
       },
       "lastRound": {
@@ -1103,20 +1269,20 @@
       ],
       "checks": [
         {
-          "title": "Skyfire site: identity, payment credentials and checkout for agents",
-          "url": "https://skyfire.xyz",
-          "publisher": "Skyfire",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Skyfire docs: agent wallets funded by card, ACH or USDC, with per-agent limits",
           "url": "https://docs.skyfire.xyz/docs/wallet-funding",
           "publisher": "Skyfire",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Skyfire site",
+          "url": "https://skyfire.xyz",
+          "publisher": "Skyfire",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "prava",
@@ -1128,34 +1294,34 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.prava.space",
-      "description": "Payments API for AI apps. The agent asks to spend, the person approves with a passkey such as Face ID, and Prava issues a one-time credential scoped to that merchant and amount, so the agent never sees card details; it runs on Visa Intelligent Commerce.",
+      "description": "Payments API for AI apps. A person saves their own Visa or Mastercard once and approves with a passkey such as Face ID, and Prava issues a one-time credential scoped to that merchant and amount, so the agent never sees card details. A person can also approve a spending budget for repeat purchases.",
       "founded": 2024,
       "founders": [
         {
           "name": "Sushant Pandey",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/sushantpandeycv/"
         },
         {
-          "name": "Subham Kukreti",
+          "name": "Shubham Kukreti",
           "role": null,
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/shubhamkukreti/"
         }
       ],
       "parent": null,
-      "traction": "Visa is live in the US, Southeast Asia and Australia; Mastercard and other methods are listed as coming. PCI DSS Level 2 certified.",
+      "traction": "Visa and Mastercard are live. Prava works on stores that use Google's Universal Commerce Protocol and on those that do not, with any merchant checkout (Stripe, Braintree, Adyen or custom). PCI DSS Level 2 certified.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "A person approves every purchase with a passkey before a one-time credential is issued."
+          "score": 40,
+          "rationale": "Prava asks for a passkey before it issues each one-time credential, the 25 anchor, lifted because since October 2026 a person can approve a spending budget, with weekly, monthly or yearly limits, for repeat purchases of one product or at one merchant. A new merchant still needs a passkey, so short of 50."
         },
         "reach": {
-          "score": 55,
-          "rationale": "Card purchases through Visa Intelligent Commerce at participating merchants in the US, Southeast Asia and Australia: the same opted-in reach as Visa, the 50 anchor, lifted by three regions."
+          "score": 75,
+          "rationale": "Prava's one-time credentials run on a person's own Visa or Mastercard and work with any merchant checkout, whether Stripe, Braintree, Adyen or a custom processor, with no merchant integration: the 75 anchor, as for Alchemy's AgentCard."
         },
         "availability": {
-          "score": 60,
-          "rationale": "API available to AI app developers; some payment methods not yet live."
+          "score": 50,
+          "rationale": "Prava's sandbox and integration are self-serve, but going live needs Prava's help by email and may need verification of the developer's company: a limited release, the 50 anchor, as for t54 Labs."
         }
       },
       "lastRound": {
@@ -1173,103 +1339,54 @@
       "metrics": {
         "totalRaisedUsd": null
       },
-      "news": [],
-      "checks": [
-        {
-          "title": "Product and payment-method coverage",
-          "url": "https://www.prava.space/",
-          "publisher": "Prava",
-          "date": "2026-11-05"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-11-05"
-    },
-    {
-      "id": "nekuda",
-      "name": "Nekuda",
-      "company": "Nekuda",
-      "aliases": [
-        "nekuda"
-      ],
-      "class": "independent",
-      "category": "checkout",
-      "region": "US",
-      "hq": "United States",
-      "website": "https://nekuda.ai",
-      "description": "Tools that help merchants serve AI agents through WebMCP, the standard for exposing a site's actions to agents: a directory, a protocol tracker, an SDK and a benchmark showing whether agents can complete tasks such as checkout on a site. It began with an agent wallet and mandates SDK and was a launch partner of Visa Intelligent Commerce.",
-      "founded": null,
-      "founders": [],
-      "parent": null,
-      "traction": "Its wallet infrastructure powers Henry Labs' checkout; now focused on WebMCP tooling for merchants.",
-      "axes": {
-        "autonomy": {
-          "score": 30,
-          "rationale": "Helps agents act on merchant sites; spending authority stays with the site's own checkout and the shopper."
-        },
-        "reach": {
-          "score": 30,
-          "rationale": "Sites that adopt WebMCP tools."
-        },
-        "availability": {
-          "score": 55,
-          "rationale": "Free tools and SDK available; tool management is marked coming soon."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 5000000,
-        "postMoneyUsd": null,
-        "date": "2025-05-14",
-        "leads": [
-          "Madrona"
-        ],
-        "otherInvestors": [
-          "Amex Ventures",
-          "Visa Ventures"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Some trackers label the round a Series A. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.businesswire.com/news/home/20250514808097/en/Nekuda-Raises-$5M-Led-by-Madrona-Together-with-Amex-Ventures-and-Visa-Ventures-to-Power-Agentic-Payments",
-          "publisher": "Nekuda / Business Wire",
-          "date": "2025-05-14"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 5000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.businesswire.com/news/home/20250514808097/en/Nekuda-Raises-$5M-Led-by-Madrona-Together-with-Amex-Ventures-and-Visa-Ventures-to-Power-Agentic-Payments",
-          "publisher": "Nekuda / Business Wire",
-          "date": "2025-05-14"
-        }
-      },
       "news": [
         {
-          "title": "The Agentic Commerce Landscape: Who's Building What in 2026",
-          "url": "https://rye.com/blog/agentic-commerce-startups",
-          "publisher": "Rye",
-          "date": "2026-03-12"
+          "title": "Prava release notes: approve a spending budget for repeat purchases",
+          "url": "https://docs.prava.space/changelog.md",
+          "publisher": "Prava",
+          "date": "2026-10-05"
         }
       ],
       "checks": [
         {
-          "title": "Current product: WebMCP tools for merchants",
-          "url": "https://nekuda.ai/",
-          "publisher": "Nekuda",
-          "date": "2026-11-05"
+          "title": "Prava site: Visa and Mastercard, UCP and non-UCP stores",
+          "url": "https://www.prava.space/",
+          "publisher": "Prava",
+          "date": "2026-12-05"
         },
         {
-          "title": "Nekuda site leads with WebMCP tools; the agentic-wallet page now opens the homepage",
-          "url": "https://nekuda.ai",
-          "publisher": "Nekuda",
-          "date": "2026-11-07"
+          "title": "Prava blog",
+          "url": "https://www.prava.space/blog",
+          "publisher": "Prava",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Prava docs: one-time merchant-scoped credentials, any merchant checkout",
+          "url": "https://docs.prava.space/",
+          "publisher": "Prava",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Prava docs index",
+          "url": "https://docs.prava.space/llms.txt",
+          "publisher": "Prava",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Prava release notes: spending budgets (October 5) and recurring limits (October 19)",
+          "url": "https://docs.prava.space/changelog.md",
+          "publisher": "Prava",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Prava go-live checklist: production needs Prava's help",
+          "url": "https://docs.prava.space/guides/go-live-checklist.md",
+          "publisher": "Prava",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "rye",
@@ -1285,12 +1402,12 @@
       "founded": 2021,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/arjunbhargava/",
           "name": "Arjun Bhargava",
           "role": "Co-founder & CEO"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/justinkan/",
           "name": "Justin Kan",
           "role": "Co-founder; co-founded Twitch"
         }
@@ -1300,7 +1417,7 @@
       "axes": {
         "autonomy": {
           "score": 40,
-          "rationale": "Completes checkout for the agent; how much the agent may spend without asking is left to the app using it."
+          "rationale": "Rye’s Universal Checkout completes the purchase for the agent with a tokenized payment method and asks for no approval itself, which lifts it above the 25 anchor. How much the agent may spend without asking is left to the app using it, so it does not set the preset limits of the 50 anchor."
         },
         "reach": {
           "score": 75,
@@ -1358,20 +1475,32 @@
       ],
       "checks": [
         {
-          "title": "Rye site: universal checkout API, ChatGPT and OpenClaw integrations; no round since 2022 found",
-          "url": "https://rye.com",
-          "publisher": "Rye",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Jolly newsroom: Jolly to acquire Rye, September 14, 2026",
           "url": "https://www.jolly.com/newsroom/jolly-to-acquire-rye",
           "publisher": "Jolly",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Rye site",
+          "url": "https://rye.com",
+          "publisher": "Rye",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Rye blog",
+          "url": "https://rye.com/blog",
+          "publisher": "Rye",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Jolly newsroom: the Rye deal has not closed",
+          "url": "https://www.jolly.com/newsroom",
+          "publisher": "Jolly",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "firmly",
@@ -1389,12 +1518,12 @@
         {
           "name": "Kumar N Senthil",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/kumarnsenthil/"
         },
         {
           "name": "Damien Balsan",
           "role": "Co-founder & President",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/damienbalsan/"
         },
         {
           "name": "Murali Krishnamurthy",
@@ -1411,7 +1540,7 @@
         },
         "reach": {
           "score": 40,
-          "rationale": "Merchants that connect through firmly, distributed across AI apps, publishers and other channels."
+          "rationale": "Merchants that connect through firmly, distributed across AI apps such as Perplexity, publishers and other channels: more than a partner set (25), but the number of connected merchants is not shown in the thousands (50)."
         },
         "availability": {
           "score": 75,
@@ -1465,20 +1594,20 @@
       ],
       "checks": [
         {
-          "title": "firmly site: firmly Connect live for merchants",
-          "url": "https://www.firmly.ai",
-          "publisher": "firmly",
-          "date": "2026-11-06"
-        },
-        {
           "title": "firmly About: executive team",
           "url": "https://www.firmly.ai/about",
           "publisher": "firmly",
           "date": "2026-11-06"
+        },
+        {
+          "title": "firmly site",
+          "url": "https://www.firmly.ai",
+          "publisher": "firmly",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "henry-labs",
@@ -1561,7 +1690,7 @@
         {
           "name": "Don Gossen",
           "role": "CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/donald-gossen-40ab96/"
         }
       ],
       "parent": null,
@@ -1569,11 +1698,11 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Agents pay per call inside a spend mandate, with no person approving each payment."
+          "rationale": "Nevermined agents pay per call over x402 within a delegation the user sets (an amount, an expiry and a number of purchases), the 50 anchor, lifted because each account gets its own stablecoin smart-account wallet that the agent pays from. A person still creates the API key and enrolls any card, so it is held just below 75."
         },
         "reach": {
           "score": 35,
-          "rationale": "Services in its own catalog and merchants that list with it; bank rails not yet live."
+          "rationale": "Services in Nevermined’s own catalog and merchants that list with it: a partner set (25), lifted by payment by card or stablecoin. Its catalog is not counted in the thousands and bank rails are not yet live, so short of 50."
         },
         "availability": {
           "score": 75,
@@ -1624,20 +1753,26 @@
       ],
       "checks": [
         {
-          "title": "Nevermined site",
-          "url": "https://nevermined.ai",
-          "publisher": "Nevermined",
-          "date": "2026-11-06"
-        },
-        {
           "title": "Finovate: $4M round",
           "url": "https://finovate.com/nevermined-raises-4-million-for-decentralized-ai-payments-protocol/",
           "publisher": "Finovate",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Nevermined docs: buying as an agent, smart-account wallet, delegations and x402",
+          "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
+          "publisher": "Nevermined",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Nevermined site",
+          "url": "https://nevermined.ai",
+          "publisher": "Nevermined",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "solvapay",
@@ -1660,12 +1795,12 @@
         {
           "name": "Ingemar Svensson",
           "role": "Co-founder and CTO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ingemarsvensson2/"
         },
         {
           "name": "Tommy Berglind",
           "role": "Co-founder and CPO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/tommyberglind/"
         }
       ],
       "parent": null,
@@ -1673,15 +1808,15 @@
       "axes": {
         "autonomy": {
           "score": 55,
-          "rationale": "Agents pay per call within a spending ceiling, without approving each purchase."
+          "rationale": "A business’s own agents buy within a spending ceiling through SolvaPay, without approving each purchase: the 50 anchor, lifted by per-call payments, as for Sapiom. They hold no balance of their own, so it is short of 75."
         },
         "reach": {
           "score": 35,
-          "rationale": "Services that integrate SolvaPay, payable from the main AI assistants."
+          "rationale": "Services that integrate SolvaPay, payable by agents inside Claude, ChatGPT and Cursor: a partner set (25), lifted because the main AI assistants can pay them. They are not shown to number in the thousands (50)."
         },
         "availability": {
           "score": 65,
-          "rationale": "Live for sellers; agent buying in early access."
+          "rationale": "SolvaPay is live and self-serve for sellers, the 75 anchor for that side, held below it because agent buying is still in early access, a limited release (50)."
         }
       },
       "lastRound": {
@@ -1725,20 +1860,20 @@
       ],
       "checks": [
         {
-          "title": "SolvaPay site",
-          "url": "https://www.solvapay.com",
-          "publisher": "SolvaPay",
-          "date": "2026-11-06"
-        },
-        {
           "title": "FinTech Global: pre-seed round",
           "url": "https://fintech.global/2026/04/15/solvapay-raises-e2-4m-for-agentic-payment-layer/",
           "publisher": "FinTech Global",
           "date": "2026-11-06"
+        },
+        {
+          "title": "SolvaPay site",
+          "url": "https://www.solvapay.com",
+          "publisher": "SolvaPay",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "visa",
@@ -1760,7 +1895,7 @@
       "founded": null,
       "founders": [],
       "parent": "Visa — public (NYSE: V). Intelligent Commerce is one of its payment products; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Hundreds of live agent transactions with partners in December 2025; live agentic transactions across Europe with more than 30 issuers and merchants in July 2026; a live B2B pilot with BILL and Billtrust from October 2026 lets agents complete approved invoice payments.",
+      "traction": "Hundreds of live agent transactions with partners in December 2025; live agentic transactions across Europe with more than 30 issuers and merchants in July 2026; a live B2B pilot with BILL and Billtrust from October 2026 lets agents complete approved invoice payments. On November 17, 2026 Visa opened Agentic Ready to merchants, payment providers and acquirers, with more than 140 initial participants including Adyen, Checkout.com, Fiserv, PayPal and Stripe, joining 175+ issuers in 45 markets.",
       "axes": {
         "autonomy": {
           "score": 50,
@@ -1795,6 +1930,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+          "publisher": "Visa",
+          "date": "2026-11-17"
+        },
         {
           "title": "Visa Announces Enhanced Capabilities That Can Bring Trust and Control to the Future of Business Payments",
           "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html",
@@ -1844,10 +1985,16 @@
           "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
           "publisher": "Visa",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Visa: Agentic Ready opened to the acceptance ecosystem",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+          "publisher": "Visa",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "mastercard",
@@ -1865,11 +2012,11 @@
       "founded": null,
       "founders": [],
       "parent": "Mastercard — public (NYSE: MA). Agent Pay is one of its payment products; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Agent Pay reached all US cardholders by the 2025 holiday season, then Singapore and Malaysia. Agent Pay for Machines opened early access to developers on October 20, 2026, after pilots with Cloudflare, Ant International, Coinbase, Base and BVNK.",
+      "traction": "Agent Pay reached all US cardholders by the 2025 holiday season, then Singapore and Malaysia. Agent Pay for Machines opened early access to developers on October 20, 2026, after pilots with Cloudflare, Ant International, Coinbase, Base and BVNK. On November 19, 2026 Mastercard and Ant International reported a live consumer transaction through Antom on Agent Pay with Verifiable Intent and a completed Agent Pay for Machines pilot in Singapore.",
       "axes": {
         "autonomy": {
           "score": 55,
-          "rationale": "Agentic Tokens carry cardholder-set controls, and Agent Pay for Machines lets machines pay continuously without per-payment checkout."
+          "rationale": "Mastercard Agentic Tokens carry controls the cardholder sets, so agents spend within preset limits, the 50 anchor, lifted because Agent Pay for Machines (June 2026) lets machines pay continuously without per-payment checkout. Agents hold no balance of their own, so short of 75."
         },
         "reach": {
           "score": 85,
@@ -1877,7 +2024,7 @@
         },
         "availability": {
           "score": 70,
-          "rationale": "Live for US cardholders and expanding by region."
+          "rationale": "Mastercard Agent Pay is live for US cardholders, past a limited release (50), and held below the 75 anchor because cardholders elsewhere are still being added region by region."
         }
       },
       "lastRound": {
@@ -1900,6 +2047,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific",
+          "url": "https://kyodonewsprwire.jp/release/202611190548",
+          "publisher": "Mastercard and Ant International (PR Newswire)",
+          "date": "2026-11-19"
+        },
         {
           "title": "Watch Mastercard Agent Pay for Machines in action",
           "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
@@ -1925,10 +2078,16 @@
           "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html",
           "publisher": "Mastercard",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Mastercard and Ant International: live Agent Pay transaction through Antom, machine pilot in Singapore",
+          "url": "https://kyodonewsprwire.jp/release/202611190548",
+          "publisher": "Mastercard and Ant International (PR Newswire)",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "stripe",
@@ -1942,7 +2101,7 @@
       "region": "US",
       "hq": "South San Francisco, CA",
       "website": "https://stripe.com",
-      "description": "Stripe's agent stack: Shared Payment Tokens that let an agent pay one seller, up to one amount, until one time; the Link agent wallet; the Agentic Commerce Protocol it built with OpenAI; machine payments over HTTP 402 with stablecoins; and agent-aware fraud screening.",
+      "description": "Stripe's agent stack: Shared Payment Tokens that let an agent pay one seller, up to one amount, until one time; the Link agent wallet; the Agentic Commerce Protocol it built with OpenAI; the Machine Payments Protocol (MPP), an open standard it wrote with Tempo, through which agents pay per request or within pre-funded sessions in stablecoins or by card; and agent-aware fraud screening.",
       "founded": null,
       "founders": [],
       "parent": "Stripe — private. The Agentic Commerce Suite is one product line; Stripe's company valuation is not a standalone product valuation.",
@@ -1950,7 +2109,7 @@
       "axes": {
         "autonomy": {
           "score": 55,
-          "rationale": "Scoped tokens let agents pay without exposing cards, Link asks the user to approve spend requests, and machine payments run per request."
+          "rationale": "Stripe’s Shared Payment Tokens let an agent pay one seller up to one amount within limits set in advance, the 50 anchor, lifted by per-request payments over the Machine Payments Protocol. The Link wallet asks the user to approve spend requests, which holds it below 75."
         },
         "reach": {
           "score": 75,
@@ -1958,7 +2117,7 @@
         },
         "availability": {
           "score": 60,
-          "rationale": "Suite live with launch brands; Shared Payment Tokens are in public preview."
+          "rationale": "Stripe’s Agentic Commerce Suite is live with launch brands and MPP is live, past a limited release (50); Shared Payment Tokens are still in public preview, so short of generally available (75)."
         }
       },
       "lastRound": {
@@ -2000,10 +2159,22 @@
           "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026",
           "publisher": "Stripe",
           "date": "2026-11-06"
+        },
+        {
+          "title": "MPP docs: Stripe payment methods, stablecoins and Shared Payment Tokens from one MPP server",
+          "url": "https://mpp.dev/payment-methods/stripe",
+          "publisher": "MPP",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Stripe docs: Shared Payment Tokens still in public preview",
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "publisher": "Stripe",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "paypal",
@@ -2035,7 +2206,7 @@
         },
         "availability": {
           "score": 55,
-          "rationale": "Available since early 2026 and expanding by merchant platform."
+          "rationale": "PayPal Agent Ready has been available to existing PayPal merchants since early 2026, past a limited release (50), and is still being extended merchant platform by merchant platform, so short of generally available to all (75)."
         }
       },
       "lastRound": {
@@ -2083,10 +2254,16 @@
           "url": "https://newsroom.paypal-corp.com/2026-06-02-Hey-Savi-and-PayPal-Launch-UKs-First-Agentic-Commerce-Platform-with-In-App-Checkout-Debenhams-Group-Joins-as-First-Retail-Adopter",
           "publisher": "PayPal",
           "date": "2026-11-06"
+        },
+        {
+          "title": "PayPal newsroom: no agentic news since August",
+          "url": "https://newsroom.paypal-corp.com/news",
+          "publisher": "PayPal",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "coinbase-x402",
@@ -2110,7 +2287,7 @@
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "Agents pay per request from their own stablecoin wallets, with no person in the loop."
+          "rationale": "Under x402, agents pay per request from their own stablecoin wallets (75) and services, other agents among them, are paid straight to theirs, part of the 100 anchor, as for Kite and Sponge. Lifted a step further because the protocol needs no account, limit or approval from a person; agents do not yet earn and move money among themselves at large, so short of 100."
         },
         "reach": {
           "score": 50,
@@ -2118,7 +2295,7 @@
         },
         "availability": {
           "score": 85,
-          "rationale": "Open protocol live at scale."
+          "rationale": "x402 is an open protocol anyone can implement, generally available and self-serve (75), lifted because it runs at scale on AWS AgentCore and Coinbase Business. Payments are concentrated on one blockchain and it is not yet inside widely used consumer agents and stores, so short of 100."
         }
       },
       "lastRound": {
@@ -2166,10 +2343,16 @@
           "url": "https://www.coinbase.com/blog/coinbase-and-aws-let-publishers-accept-agents-as-customers-via-x402",
           "publisher": "Coinbase",
           "date": "2026-11-07"
+        },
+        {
+          "title": "x402 site: the x402 Foundation",
+          "url": "https://www.x402.org/",
+          "publisher": "x402 Foundation",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "google-ucp",
@@ -2199,11 +2382,11 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "Merchants that join UCP, including major US retailers and Shopify stores."
+          "rationale": "Merchants that join Google’s UCP, including major US retailers and Shopify stores: an opted-in protocol (50), lifted by the Shopify merchants it reaches, as for PayPal at 60. It does not reach merchants that have not opted in, so short of 75."
         },
         "availability": {
           "score": 45,
-          "rationale": "Rolling out in the US; AP2 reaches Google's own agents in the coming months."
+          "rationale": "Universal Cart and UCP checkout are rolling out in the US, close to a limited release (50), held just below because AP2 reaches Google’s own agents only in the coming months."
         }
       },
       "lastRound": {
@@ -2245,10 +2428,16 @@
           "url": "https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada",
           "publisher": "Google",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Google UCP for merchants: onboarding by waitlist",
+          "url": "https://developers.google.com/merchant/ucp",
+          "publisher": "Google",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "shopify",
@@ -2277,11 +2466,11 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "Millions of Shopify merchants by default, plus brands that join the Agentic plan."
+          "rationale": "Shopify Agentic Storefronts reach millions of Shopify merchants by default: one platform (50), lifted by its size and by brands outside Shopify that join the Agentic plan. Merchants off Shopify are reached only if they opt in, so short of 75."
         },
         "availability": {
           "score": 85,
-          "rationale": "On by default for Shopify merchants since March 2026."
+          "rationale": "Agentic Storefronts have been on by default for Shopify merchants since March 2026, generally available (75), lifted because they are live inside ChatGPT, Copilot, Google AI Mode and Gemini. How much buying runs through them is not disclosed, so “at scale” (100) is not shown."
         }
       },
       "lastRound": {
@@ -2323,10 +2512,16 @@
           "url": "https://techcrunch.com/2026/09/28/shopify-opens-checkout-to-browser-based-ai-agents/",
           "publisher": "TechCrunch",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Shopify Agentic Storefronts",
+          "url": "https://www.shopify.com/agentic",
+          "publisher": "Shopify",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-05"
     },
     {
       "aliases": [
@@ -2340,7 +2535,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "id": "alipay-ai-pay",
       "name": "Alipay AI Pay",
       "shortName": "AI Pay",
@@ -2352,7 +2547,7 @@
       "website": "https://www.alipay.com",
       "description": "Alipay’s payment layer for AI agents: users connect AI Pay to an agent, such as Qwen, Rokid glasses, a merchant’s mini-program or Claude Code, and authorize each purchase by voice. Alipay also offers a payment MCP server and agent subscription billing, and since August 2026 a merchant platform that turns services into agent-callable skills for its Ah Bao agent.",
       "parent": "Ant Group — private (Hangzhou). Ant Group’s company valuation is not a standalone product valuation.",
-      "traction": "More than 100 million users and over 120 million agent transactions in the week of February 5–11, 2026, company-reported. Ah Bao connects to five smartphone brands with over 70% of China’s market and 16 automakers.",
+      "traction": "More than 100 million users and over 120 million agent transactions in the week of February 5–11, 2026, company-reported. Ah Bao connects to five smartphone brands with over 70% of China’s market and 16 automakers. Ah Bao, Alipay's AI agent launched in June 2026, can run scheduled purchases such as a daily Starbucks order and asks the user to confirm each payment (September 2026).",
       "axes": {
         "autonomy": {
           "score": 25,
@@ -2385,6 +2580,18 @@
       },
       "news": [
         {
+          "title": "Alipay to launch an AI wallet agent for trusted AI payments",
+          "url": "https://technode.com/2026/09/11/alipay-to-launch-an-ai-wallet-agent-for-trusted-ai-payments/",
+          "publisher": "TechNode",
+          "date": "2026-09-11"
+        },
+        {
+          "title": "Starbucks Partners with Alipay Ah Bao to Launch New AI Service “Coffee Alarm Clock”",
+          "url": "https://www.antgroup.com/en/news-media/press-releases/1789025400000",
+          "publisher": "Ant Group",
+          "date": "2026-09-10"
+        },
+        {
           "title": "Alipay Launches China’s First Full-Stack Agentic Commerce Platform for Merchants",
           "url": "https://www.antgroup.com/en/news-media/press-releases/1786946400000",
           "publisher": "Ant Group",
@@ -2415,6 +2622,24 @@
           "url": "https://fintech.global/2026/04/23/alipay-expands-ai-pay-to-openclaw-type-agents/",
           "publisher": "FinTech Global",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Ant Group press releases since September 2026",
+          "url": "https://www.antgroup.com/en/news-media/press-releases",
+          "publisher": "Ant Group",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Ah Bao Coffee Alarm Clock: the user confirms each payment",
+          "url": "https://www.antgroup.com/en/news-media/press-releases/1789025400000",
+          "publisher": "Ant Group",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "TechNode: Alipay plans an AI wallet agent (announced, not scored)",
+          "url": "https://technode.com/2026/09/11/alipay-to-launch-an-ai-wallet-agent-for-trusted-ai-payments/",
+          "publisher": "TechNode",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2427,7 +2652,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "id": "adyen-agentic",
       "name": "Adyen Agentic",
       "shortName": "Agentic",
@@ -2484,6 +2709,12 @@
           "url": "https://www.adyen.com/press-and-media/adyen-agentic",
           "publisher": "Adyen",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Adyen press page",
+          "url": "https://www.adyen.com/press-and-media",
+          "publisher": "Adyen",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2496,7 +2727,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-05",
       "id": "razorpay-agentic",
       "name": "Razorpay Agentic Payments",
       "shortName": "Agentic Payments",
@@ -2553,6 +2784,12 @@
           "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/",
           "publisher": "Razorpay",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Razorpay agentic payments: UPI Reserve Pay live in beta, UPI Circle coming soon",
+          "url": "https://razorpay.com/agentic-payments/",
+          "publisher": "Razorpay",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -2629,10 +2866,16 @@
           "url": "https://support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents",
           "publisher": "MoonPay",
           "date": "2026-11-07"
+        },
+        {
+          "title": "MoonPay newsroom",
+          "url": "https://www.moonpay.com/newsroom",
+          "publisher": "MoonPay",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "agentcore-payments",
@@ -2768,6 +3011,12 @@
       },
       "news": [
         {
+          "title": "American Express Publishes Intent Intelligence Framework for Trusted Agentic Commerce",
+          "url": "https://www.nasdaq.com/press-release/american-express-publishes-intent-intelligence-framework-trusted-agentic-commerce",
+          "publisher": "American Express (Business Wire)",
+          "date": "2026-10-13"
+        },
+        {
           "title": "American Express debuts Agentic Commerce Experiences (ACE) developer kit",
           "url": "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html",
           "publisher": "American Express",
@@ -2780,10 +3029,16 @@
           "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
           "publisher": "American Express",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Amex Intent Intelligence framework, available through the ACE kit",
+          "url": "https://www.nasdaq.com/press-release/american-express-publishes-intent-intelligence-framework-trusted-agentic-commerce",
+          "publisher": "American Express (Business Wire)",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "cloudflare-pay-per-use",
@@ -2859,10 +3114,22 @@
           "url": "https://blog.cloudflare.com/monetization-gateway/",
           "publisher": "Cloudflare",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Cloudflare blog, payments tag: nothing new since Pay Per Use; Cloudflare Wallets agent spending still coming",
+          "url": "https://blog.cloudflare.com/tag/payments/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Cloudflare blog, x402 tag",
+          "url": "https://blog.cloudflare.com/tag/x402/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "antom-agentic",
@@ -2921,6 +3188,12 @@
       },
       "news": [
         {
+          "title": "Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific",
+          "url": "https://kyodonewsprwire.jp/release/202611190548",
+          "publisher": "Mastercard and Ant International (PR Newswire)",
+          "date": "2026-11-19"
+        },
+        {
           "title": "Ant International launches full-stack AI-native solutions for payment, account, FX, treasury and growth operations for global businesses",
           "url": "https://www.ant-intl.com/en/news/detail/?id=ant-international-launches-full-stack-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations-for-global-businesses&tag=VOYAGE&hideNext=1",
           "publisher": "Ant International",
@@ -2939,10 +3212,16 @@
           "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
           "publisher": "Antom",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Mastercard and Ant International: live Agent Pay transaction through Antom",
+          "url": "https://kyodonewsprwire.jp/release/202611190548",
+          "publisher": "Mastercard and Ant International (PR Newswire)",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "t54-labs",
@@ -3037,10 +3316,16 @@
           "url": "https://www.t54.ai/docs/products/claw-credit/payments",
           "publisher": "t54 Labs",
           "date": "2026-11-07"
+        },
+        {
+          "title": "t54 site",
+          "url": "https://www.t54.ai",
+          "publisher": "t54 Labs",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "sponge",
@@ -3055,8 +3340,24 @@
       "hq": "San Francisco, CA",
       "website": "https://paysponge.com",
       "description": "Financial accounts for AI agents: a Sponge wallet lets an agent pay, invest and earn with cards, bank accounts and crypto on Base, Solana and Tempo, under budgets, per-transaction limits and allowed merchants, and its Visa card, issued by Rain, works wherever Visa is accepted. Sponge Gateway lets a business accept payments from agents over x402 and MPP with no code changes.",
-      "founded": null,
-      "founders": [],
+      "founded": 2026,
+      "founders": [
+        {
+          "name": "Eric Zhang",
+          "role": "Co-founder; formerly Stripe Crypto",
+          "linkedin": "https://www.linkedin.com/in/ericzhang98"
+        },
+        {
+          "name": "Jae Choi",
+          "role": "Co-founder; formerly Stripe Crypto",
+          "linkedin": "https://www.linkedin.com/in/jaekyongchoi/"
+        },
+        {
+          "name": "Rishab Luthra",
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/rishabluthra"
+        }
+      ],
       "parent": null,
       "traction": "Wallet and Gateway open from its site; works with OpenClaw, Claude Code and Codex through a TypeScript SDK and MCP. No customers, volumes or pricing disclosed.",
       "axes": {
@@ -3082,11 +3383,11 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Sponge’s site names Y Combinator as its backer; startup directories place it in the Winter 2026 batch, which Y Combinator’s own page did not show when read. Round size, date and other investors are not public. Valuation not disclosed.",
+        "note": "Y Combinator's company page lists Sponge in its Winter 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
         "source": {
-          "url": "https://paysponge.com/",
-          "publisher": "Sponge",
-          "date": "2026-11-07"
+          "url": "https://www.ycombinator.com/companies/sponge",
+          "publisher": "Y Combinator",
+          "date": "2026-11-08"
         }
       },
       "metrics": {
@@ -3095,26 +3396,20 @@
       "news": [],
       "checks": [
         {
-          "title": "Sponge site: agent wallets, Rain-issued Visa card, Sponge Gateway, backed by Y Combinator",
-          "url": "https://paysponge.com/",
-          "publisher": "Sponge",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Y Combinator company page (title only): financial infrastructure for the agent economy",
+          "title": "Y Combinator company page: Winter 2026, San Francisco, founded 2026, three founders from Stripe Crypto",
           "url": "https://www.ycombinator.com/companies/sponge",
           "publisher": "Y Combinator",
-          "date": "2026-11-07"
+          "date": "2026-11-08"
         },
         {
-          "title": "Directory listing: San Francisco, Winter 2026 batch (third-party)",
-          "url": "https://yctierlist.pages.dev/w26/sponge/",
-          "publisher": "YC Tier List",
-          "date": "2026-11-07"
+          "title": "Sponge site",
+          "url": "https://paysponge.com/",
+          "publisher": "Sponge",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "locus",
@@ -3130,17 +3425,17 @@
       "hq": "San Francisco, CA",
       "website": "https://paywithlocus.com",
       "description": "Payment infrastructure for AI agents: Pay With Locus gives an agent a funded balance, in credits or USDC on Base, to pay per call for tools from a catalog of more than 17,900 across 75 reviewed providers, under per-call caps, run budgets and monthly limits its owner sets. Locus Pro lets businesses resell those tools to their own customers’ agents at a markup.",
-      "founded": null,
+      "founded": 2025,
       "founders": [
         {
           "name": "Cole Dermott",
-          "role": null,
-          "linkedin": null
+          "role": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/coledermott/"
         },
         {
           "name": "Eliot Lee",
-          "role": null,
-          "linkedin": null
+          "role": "Co-founder; not listed among active founders on YC's page; now at Listen Labs",
+          "linkedin": "https://www.linkedin.com/in/eliotlee3/"
         }
       ],
       "parent": null,
@@ -3168,11 +3463,11 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Locus’s site names Y Combinator as its backer; startup directories place it in the Fall 2025 batch. Round size, date and other investors are not public. Valuation not disclosed.",
+        "note": "Y Combinator's company page lists Locus in its Fall 2025 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
         "source": {
-          "url": "https://paywithlocus.com/",
-          "publisher": "Locus",
-          "date": "2026-11-07"
+          "url": "https://www.ycombinator.com/companies/locus",
+          "publisher": "Y Combinator",
+          "date": "2026-11-08"
         }
       },
       "metrics": {
@@ -3188,21 +3483,9 @@
       ],
       "checks": [
         {
-          "title": "Locus site: Locus Pro, 17,900+ tools from 75 providers, plans, backed by Y Combinator",
-          "url": "https://paywithlocus.com/",
-          "publisher": "Locus",
-          "date": "2026-11-07"
-        },
-        {
           "title": "Locus docs: Pay With Locus balance, per-call payments, limits the owner sets",
           "url": "https://docs.paywithlocus.com/",
           "publisher": "Locus",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Y Combinator launch: payment infrastructure for AI agents, founders Cole and Eliot",
-          "url": "https://www.ycombinator.com/launches/Oj6-locus-payment-infrastructure-for-ai-agents",
-          "publisher": "Y Combinator",
           "date": "2026-11-07"
         },
         {
@@ -3216,15 +3499,155 @@
           "url": "https://altss.com/companies/yc/locus",
           "publisher": "Altss",
           "date": "2026-11-07"
+        },
+        {
+          "title": "Y Combinator company page: Fall 2025, San Francisco, founded 2025, Cole Dermott as founder and CEO",
+          "url": "https://www.ycombinator.com/companies/locus",
+          "publisher": "Y Combinator",
+          "date": "2026-11-08"
+        },
+        {
+          "title": "Locus site",
+          "url": "https://paywithlocus.com/",
+          "publisher": "Locus",
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "agentcard",
+      "name": "Agentcard",
+      "company": "Agentcard",
+      "aliases": [
+        "Agentcard Vault",
+        "Agentcard Issuing",
+        "opencommerce"
+      ],
+      "class": "independent",
+      "category": "payments",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://agentcard.com",
+      "description": "Payments for companies that build AI agents. Vault stores their users' own cards so an agent can pay without seeing the number, with each purchase approved by passkey, Face ID or voice, or automatically within limits; Issuing creates one-time and multi-use cards for agents; opencommerce gives agents one tool to search, buy and track orders across thousands of online stores.",
+      "founded": 2026,
+      "founders": [
+        {
+          "name": "Karen Serfaty",
+          "role": "Co-founder & CEO; previously CEO of Atlas, acquired by Remote",
+          "linkedin": null
+        },
+        {
+          "name": "Felipe Abello",
+          "role": "Co-founder & CTO; employee #1 at Rappi",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Customers named on its site include Orchid, which buys on Amazon for its users, Almanac, Laso Finance, Pally, Endstack and Pickle. Sign-ups are by invitation for now; Voice is in early access. Y Combinator Summer 2026.",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Agentcard Vault lets users auto-approve purchases within limits they set, and Issuing cards spend from a prefunded balance under purchase limits: the 50 anchor, lifted by the prefunded cards, as for Crossmint. Vault's default asks for a passkey, Face ID or voice approval for each purchase, so the product as a whole is short of 75."
+        },
+        "reach": {
+          "score": 75,
+          "rationale": "Agentcard's cards, the user's own in Vault or ones Issuing creates, pay at online merchants that take cards, with no merchant integration: the 75 anchor, as for Crossmint and Alchemy's AgentCard."
+        },
+        "availability": {
+          "score": 50,
+          "rationale": "Agentcard Vault and Issuing are live with paying customers, but sign-ups are by invitation for now: a limited release, the 50 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 8000000,
+        "postMoneyUsd": null,
+        "date": "2026-11-12",
+        "leads": [],
+        "otherInvestors": [
+          "Peak XV",
+          "Fin Capital",
+          "Y Combinator"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "No lead was named. Angels include Paul Graham, Adam D'Angelo, Tobi Lütke, Guillermo Rauch, Michael Grinich, Dharmesh Shah, Simón Borrero and Darragh Buckley. Valuation not disclosed.",
+        "source": {
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "publisher": "Agentcard",
+          "date": "2026-11-12"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 8000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "publisher": "Agentcard",
+          "date": "2026-11-12"
+        }
+      },
+      "news": [
+        {
+          "title": "We raised $8M to let agents buy anything online",
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "publisher": "Agentcard",
+          "date": "2026-11-12"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Agentcard seed announcement: $8M from Peak XV, Fin Capital and Y Combinator; four products",
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard site: Vault, Issuing, Voice and opencommerce; customers",
+          "url": "https://agentcard.com",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard pricing",
+          "url": "https://agentcard.com/pricing",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard about: founders",
+          "url": "https://agentcard.com/about",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard get started: sign-ups by invitation",
+          "url": "https://agentcard.com/get-started",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard docs: approvals, auto-approve limits and Issuing",
+          "url": "https://docs.agentcard.com/",
+          "publisher": "Agentcard",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard on Y Combinator: Summer 2026 batch, team and founders",
+          "url": "https://www.ycombinator.com/companies/agentcard",
+          "publisher": "Y Combinator",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
     },
     {
       "id": "alchemy-agentcard",
       "name": "AgentCard (Alchemy)",
-      "shortName": "AgentCard",
+      "shortName": "Alchemy AgentCard",
       "company": "Alchemy",
       "aliases": [
         "Alchemy AgentCard"
@@ -3239,7 +3662,7 @@
       "founded": null,
       "founders": [],
       "parent": "Alchemy — private blockchain developer platform. AgentCard is one Alchemy product; the company’s valuation is not a standalone figure for it.",
-      "traction": "75,000 sign-ups in the private alpha before the public beta, per Alchemy (May 20, 2026). Free to start; you pay only for what the agent buys.",
+      "traction": "75,000 sign-ups in the private alpha before the May 2026 public beta, per Alchemy (May 20, 2026). Its site now says Mastercard Agent Pay is live with AgentCard. Free to start; you pay only for what the agent buys.",
       "axes": {
         "autonomy": {
           "score": 25,
@@ -3247,11 +3670,11 @@
         },
         "reach": {
           "score": 75,
-          "rationale": "AgentCard’s one-time-use cards run on a Mastercard you already have, at online merchants that take cards, with no merchant integration; its own page says “supported merchants”, while Alchemy says anywhere cards are accepted: the 75 anchor, as for Crossmint and Sapiom."
+          "rationale": "AgentCard's one-time-use cards run on a Mastercard you already have through Mastercard Agent Pay, and any other card works too, at online merchants that take cards, with no merchant integration: the 75 anchor, as for Crossmint and Sapiom."
         },
         "availability": {
-          "score": 50,
-          "rationale": "AgentCard is in public beta (Alchemy, May 2026), open to sign-up with no waitlist: the 50 anchor. General availability has not been announced."
+          "score": 75,
+          "rationale": "AgentCard's site now says it is live with no waitlist and no approval queue: install the CLI, sign in and pass one identity check, and the agent can pay. It no longer calls itself a beta: generally available and self-serve, the 75 anchor, as for Sponge."
         }
       },
       "lastRound": {
@@ -3289,20 +3712,140 @@
           "date": "2026-11-07"
         },
         {
-          "title": "AgentCard site: Mastercard Agent Pay, one-time-use cards, passkey approval, no waitlist",
+          "title": "AgentCard site: live, no waitlist, no approval queue; Mastercard Agent Pay live",
           "url": "https://agentcard.ai/",
           "publisher": "Alchemy",
-          "date": "2026-11-07"
+          "date": "2026-12-05"
         },
         {
-          "title": "Alchemy agents page: a card that lets your agent spend anywhere cards are accepted",
+          "title": "AgentCard blog: no general-availability post",
+          "url": "https://agentcard.ai/blog",
+          "publisher": "Alchemy",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Alchemy for agents: AgentCard listed",
           "url": "https://agents.alchemy.com/",
           "publisher": "Alchemy",
-          "date": "2026-11-07"
+          "date": "2026-12-05"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "snaplii-a2m",
+      "name": "Snaplii A2M",
+      "company": "Snaplii",
+      "aliases": [
+        "Agent-to-Merchants",
+        "A2M",
+        "snaplii-a2m-mcp"
+      ],
+      "class": "platform",
+      "category": "payments",
+      "brand": "Snaplii",
+      "region": "Canada",
+      "hq": "Toronto, ON",
+      "website": "https://www.snaplii.com/a2m",
+      "description": "Agent payments from Snaplii, a cashback gift-card app for Canada and the US. A user funds a Snaplii Cash balance and gives an agent an API key with a daily limit and a scope; for each purchase Snaplii issues a one-time gift card the merchant already accepts, so the agent never sees a card or bank account. It runs through an open-source MCP server and a skill for Claude and OpenClaw.",
+      "founded": null,
+      "founders": [],
+      "parent": "Snaplii — private. Its main business is a cashback gift-card app with more than 350,000 users and 500+ brands; A2M is one of its products, and the company's funding is not a product figure.",
+      "traction": "Launched May 6, 2026. Snaplii says A2M works at more than 500,000 North American locations, including Amazon, Walmart, Home Depot and DoorDash, online and in store. In September 2026 it described an integration that pays for purchases made by the Muse agent.",
+      "axes": {
+        "autonomy": {
+          "score": 70,
+          "rationale": "Snaplii A2M spends from the user's prefunded Snaplii Cash balance through API keys, each with a daily limit of $100 to $1,000 and a scope, and asks for no confirmation of each purchase: the 50 anchor, lifted toward 75 by the funded, hard-capped balance, as for Skyfire. The balance is the user's, shared by every key, so short of 75."
+        },
+        "reach": {
+          "score": 40,
+          "rationale": "Snaplii A2M pays with gift cards from Snaplii's 500+ partner brands, which work at more than 500,000 North American locations, including Amazon, Walmart, Home Depot and DoorDash, online and in store: a partner set (25), lifted by the largest US retailers and in-store use. It reaches only brands that sell gift cards through Snaplii, not an opted-in network counted in the thousands (50)."
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "Snaplii A2M is live in the Snaplii app for users in Canada and the US, with an open-source MCP server on GitHub: generally available and self-serve, the 75 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-05-06",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/snaplii-launches-feature-that-bridges-ai-agents-and-retailers-for-1164077",
+          "publisher": "Snaplii (ACCESS Newswire)",
+          "date": "2026-05-06"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Snaplii Puts AI Agent Spending in a Separate Wallet",
+          "url": "https://ncfacanada.org/snaplii-puts-ai-agent-spending-in-a-separate-wallet/",
+          "publisher": "NCFA Canada",
+          "date": "2026-10-05"
+        },
+        {
+          "title": "Why AI Agents Need Their Own Payment Layer",
+          "url": "https://www.snaplii.com/blog/why-ai-agents-need-their-own-payment-layer",
+          "publisher": "Snaplii",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "Snaplii Launches Feature That Bridges AI Agents and Retailers for Safe Real-World Payments",
+          "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/snaplii-launches-feature-that-bridges-ai-agents-and-retailers-for-1164077",
+          "publisher": "Snaplii (ACCESS Newswire)",
+          "date": "2026-05-06"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Snaplii site: cashback gift cards, users, brands",
+          "url": "https://www.snaplii.com",
+          "publisher": "Snaplii",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Snaplii A2M page and FAQ: prefunded balance, API keys with daily limits, no per-purchase confirmation, 500K+ locations",
+          "url": "https://www.snaplii.com/a2m",
+          "publisher": "Snaplii",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "A2M announcement post: the Muse integration",
+          "url": "https://www.snaplii.com/blog/why-ai-agents-need-their-own-payment-layer",
+          "publisher": "Snaplii",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "A2M launch release, May 6, 2026",
+          "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/snaplii-launches-feature-that-bridges-ai-agents-and-retailers-for-1164077",
+          "publisher": "Snaplii (ACCESS Newswire)",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "NCFA Canada on A2M's separate wallet",
+          "url": "https://ncfacanada.org/snaplii-puts-ai-agent-spending-in-a-separate-wallet/",
+          "publisher": "NCFA Canada",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Snaplii blog: no funding announcement",
+          "url": "https://www.snaplii.com/blog",
+          "publisher": "Snaplii",
+          "date": "2026-12-05"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-05"
     }
   ]
 }

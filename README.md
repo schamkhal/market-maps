@@ -132,7 +132,9 @@ charts, about 333px wide, or one in eight on a map of thirty); their marks keep 
 tooltip, accessible name and profile, and the note under the chart says how many
 were hidden. On phones, leaders never cross, and a label without a leader always
 sits nearest its own mark. On phones labels are name-only and the chart options
-fold into one row.
+fold into one row. Below 700px, a map of more than 30 companies is drawn taller
+(1.8 times its width, up to 760px, rather than 1.4 times, up to 600px), whatever
+the filter, so its crowded rows keep room for their names.
 
 Labels carry a halo in the page colour rather than a box. Hovering or focusing a
 company brings its mark, label and leader forward and dims the rest; a mark keeps
@@ -436,14 +438,32 @@ with no person in the loop), **reach** (one merchant → any merchant on any pay
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-33 entries, 26 of them US-based. The edition also covers Shopify (Canada), Alipay
-(China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden)
-and Nevermined (Switzerland). Added in November 2026: MoonPay Agents, Amazon's
-AgentCore Payments, American Express ACE, Cloudflare Pay Per Use, Antom Agentic
-Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Judged and excluded: Basis Theory, Lithic, Marqeta, Highnote,
-Forter, Checkout.com and Paymove (built for agents), Payman (offered to others),
-ShopAgentic, Azoma, Klarna and Channel3 (lets agents pay or buy: Channel3's
-checkout is still coming soon).
+34 entries, 26 of them US-based. The edition also covers Shopify and Snaplii A2M
+(Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore),
+SolvaPay (Sweden) and Nevermined (Switzerland). Added in November 2026: MoonPay
+Agents, Amazon's AgentCore Payments, American Express ACE, Cloudflare Pay Per Use,
+Antom Agentic Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Nekuda left
+the map on November 8, 2026: its site and docs now offer only WebMCP tools for
+merchants, with no wallet or payment product. Judged and excluded: Basis Theory,
+Lithic, Marqeta, Highnote, Forter, Checkout.com, Paymove, Tempo and the Machine
+Payments Protocol (covered on Stripe's row), PayOS and Pliant (built for agents:
+Pliant's business cards are open to agents as one more channel), Payman, and
+Microsoft's Copilot Checkout and ChatGPT's Instant Checkout (offered to others),
+ShopAgentic, Azoma, Klarna, Channel3, Nekuda, AIsa, Nava and Lava (lets agents pay
+or buy: Channel3's checkout is still coming soon, AIsa resells data and APIs to
+agents, Nava checks agents' onchain trades, and Lava now sells an AI assistant for
+office work).
+
+Changed in December 2026: **Agentcard**, a Y Combinator company that lets agents pay
+with their users' own cards or cards it issues (not Alchemy's AgentCard, which the
+map now labels Alchemy AgentCard), and **Snaplii A2M**, the agent payments of a
+Toronto gift-card app, which lets agents spend a prefunded balance at more than
+500,000 North American locations, joined the map. Catena Labs, now branded Catena,
+opened self-serve accounts that pay any US bank account by ACH and wire; the OCC
+conditionally approved its trust bank on September 18. Prava added Mastercard and
+spending budgets for repeat purchases and works with any merchant checkout, though
+going live still needs Prava's help. Alchemy's AgentCard dropped its beta label and
+is live with no waitlist. The map has 34 entries.
 
 ## Scope of map 04: Robot Training Data
 
@@ -509,7 +529,7 @@ at discovery).
 
 ## Known gaps
 
-As of the November 7, 2026 audit pass, with Personal AI Agents and World Models updated on December 5.
+As of the November 7, 2026 audit pass, with Personal AI Agents, World Models and Agentic Commerce updated on December 5.
 
 - **Figures entered by hand.** Nine valuations across four maps have no public source
   (four on Personal AI Agents, three on AI Scientists, one each on AI Wearables and
@@ -524,9 +544,6 @@ As of the November 7, 2026 audit pass, with Personal AI Agents and World Models 
   seed may be a non-dilutive grant. Both are left as entered.
 - **Genspark** was last verified on October 6, 2026: its site refused connections
   during the November refresh.
-- **Nekuda's wallet** could not be confirmed on November 7, 2026: its site now
-  leads with WebMCP tools for merchants and its agent-wallet page opens the
-  homepage. The wallet is what qualifies it for Agentic Commerce.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
   Xiaomi's and Alibaba's glasses joined AI Wearables then. The November candidate
   review added companies from China, Singapore, France, Switzerland, the UK, the
@@ -539,11 +556,9 @@ As of the November 7, 2026 audit pass, with Personal AI Agents and World Models 
   Genspark's is Dealroom's "more than $645M". Owkin's total is left
   blank: trackers put it at about $300M to $325M, which no primary source confirms.
 - **Details not public.** Hub's total is the more than $20M the company states on
-  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Sponge's headquarters and Y Combinator
-  batch come from startup directories and Locus's headquarters from trade press;
-  neither company's funding amount is public, so both are drawn hollow.
-  6thSense, a Y Combinator company, has no public round size either and is drawn
-  hollow too.
+  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
+  (among them Sponge, Locus and 6thSense) have no public round size, so they are
+  drawn hollow.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.

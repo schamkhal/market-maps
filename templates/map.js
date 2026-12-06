@@ -298,7 +298,7 @@ function showTooltip(id, left, top) {
 function renderMap(rows) {
   const frame = $('#plotFrame');
   layoutWidth = Math.round(frame.clientWidth) || 1160;
-  const { compact, W, H, m, maxRadius } = chartFrame(layoutWidth, MAX_RADIUS);
+  const { compact, W, H, m, maxRadius } = chartFrame(layoutWidth, MAX_RADIUS, DATA.length);
   const signature = `${state.axis}|${state.size}|${W}|${rows.map(c => c.id).sort().join(',')}`;
   if (signature === mapSignature) return;
   mapSignature = signature;

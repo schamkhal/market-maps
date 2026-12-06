@@ -54,10 +54,15 @@ const SLIDES = [[0, 0], [0, -2], [0, 2], [0, -5], [0, 5], [-4, 0], [4, 0], [-10,
 
 // Chart frame for a given pixel width: the map is drawn at the frame's real
 // width, so it re-lays out rather than scrolling sideways.
-export function chartFrame(width, baseRadius = 40) {
-  const compact = width < 700;
+// `count` is the number of companies on the map (not the filtered view, so a
+// filter never changes the frame). On a narrow chart, a map of more than
+// CROWDED companies is drawn taller: its marks spread over more height, and a
+// crowded row has room above and below for every name.
+export const CROWDED = 30;
+export function chartFrame(width, baseRadius = 40, count = 0) {
+  const compact = width < 700, tall = compact && count > CROWDED;
   const W = Math.max(300, Math.round(width));
-  const H = compact ? Math.round(clamp(W * 1.4, 440, 600)) : Math.round(clamp(W * .46, 460, 560));
+  const H = compact ? Math.round(clamp(W * (tall ? 1.8 : 1.4), 440, tall ? 760 : 600)) : Math.round(clamp(W * .46, 460, 560));
   const m = compact ? { l: 40, r: 14, t: 30, b: 62 } : { l: 74, r: 62, t: 39, b: 74 };
   const maxRadius = baseRadius * clamp(W / 1160, .55, 1.1);
   return { compact, W, H, m, maxRadius };

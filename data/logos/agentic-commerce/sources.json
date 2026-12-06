@@ -5,6 +5,12 @@
     "file": "adyen-agentic.svg",
     "fetched": "2026-11-06"
   },
+  "agentcard": {
+    "page": "https://agentcard.com",
+    "light": "https://agentcard.com/android-chrome-512x512.png",
+    "file": "agentcard.png",
+    "fetched": "2026-12-05"
+  },
   "agentcore-payments": {
     "page": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
     "light": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
@@ -175,6 +181,12 @@
     "file": "skyfire.svg",
     "fetched": "2026-11-05",
     "via": "Symbol from Skyfire's own header logo; the site blocks automated icon reads"
+  },
+  "snaplii-a2m": {
+    "page": "https://www.snaplii.com/a2m",
+    "light": "https://www.snaplii.com/favicon.svg",
+    "file": "snaplii-a2m.svg",
+    "fetched": "2026-12-05"
   },
   "solvapay": {
     "page": "https://www.solvapay.com",

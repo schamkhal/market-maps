@@ -24,7 +24,7 @@ const verticalAxes = doc => [doc.market.axes.y.key, doc.market.axes.yAlt?.key].f
 function layout(doc, width, axis, size) {
   configureCategories(doc.market.categories, doc.market.allDescription);
   const rows = rowsOf(doc), xKey = doc.market.axes.x.key;
-  const frame = chartFrame(width, MAX_RADIUS);
+  const frame = chartFrame(width, MAX_RADIUS, doc.companies.length);   // as the page does: the whole map's count
   const { W, H, m, compact, maxRadius } = frame;
   const max = Math.max(0, ...rows.filter(c => c.cls !== 'platform').map(c => c[size] || 0)) || 1;
   const nodes = rows.map(c => ({
