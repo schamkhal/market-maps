@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { configureCategories, markRadius, labelFor, valueLabel, MAX_RADIUS, separateTies } from './map-model.mjs';
 import { placeLabels, chartFrame, quadrantLabels, leaderEnd, leaderShown, geometry } from './label-layout.mjs';
 
-const { overlapArea, segmentsCross, segmentHitsBox, gapTo, insideBubble } = geometry;
+const { overlapArea, segmentsCross, segmentHitsBox, gapTo, insideBubble, hidesOwn } = geometry;
 // Every published map keeps the same promises, so each data file is checked.
 const MARKETS = new URL('../data/markets/', import.meta.url);
 const markets = fs.readdirSync(MARKETS).filter(f => f.endsWith('.json')).sort()
@@ -49,6 +49,8 @@ function invariants({ frame, nodes, fixed, result }) {
   for (const a of placed) {
     const { end, long } = leader(a);
     for (const f of fixed) if (overlapArea(a.box, f) > 12) problems.push(`${a.node.id} overlaps a quadrant name`);
+    // Its own mark may be grazed but never hidden, except by the spot on a big bubble.
+    if (!a.box.onMark && hidesOwn(a.box, a.node)) problems.push(`${a.node.id}'s label hides its own mark`);
     for (const o of nodes) {
       if (o === a.node) continue;
       if (overlapArea(a.box, { x: o.x - o.r, y: o.y - o.r, w: 2 * o.r, h: 2 * o.r }) > 4) problems.push(`${a.node.id}'s label covers ${o.id}'s mark`);

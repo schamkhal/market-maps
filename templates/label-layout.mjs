@@ -10,7 +10,8 @@
 //
 // Guarantees, checked by label-layout.test.mjs:
 //  - a placed label never overlaps another label or a quadrant name (≤ 12px²);
-//  - a placed label never covers another company's mark;
+//  - a placed label never covers another company's mark, nor the centre of
+//    its own (except the last-resort spot on a big bubble);
 //  - a leader line never runs through another mark or label (a mark inside a
 //    bigger bubble may cross that bubble on its way out);
 //  - a label stays within reach of its own mark (a leader shows the way);
@@ -49,7 +50,9 @@ const gapTo = (point, box) => { const end = leaderEnd(point, box); return Math.h
 // scores). Its leader has to cross that bubble to reach any label, so that one
 // crossing is allowed: the leader starts inside it rather than passing through.
 const insideBubble = (point, other) => Math.hypot(point.x - other.x, point.y - other.y) < other.r;
-export const geometry = { overlapArea, segmentsCross, segmentHitsBox, gapTo, insideBubble };
+// A label hides its own mark when it covers the mark's centre.
+const hidesOwn = (box, point) => point.x > box.x + 1 && point.x < box.x + box.w - 1 && point.y > box.y + 1 && point.y < box.y + box.h - 1;
+export const geometry = { overlapArea, segmentsCross, segmentHitsBox, gapTo, insideBubble, hidesOwn };
 // A leader is drawn once the label sits clearly away from its mark.
 export const leaderShown = (node, box, compact) => gapTo(node, box) > (compact ? 9 : 17);
 // Space between a name and its value when both share one line.
@@ -277,7 +280,11 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     }
     return list;
   };
-  const coversMark = (box, node) => nodes.some((other, index) => other !== node && overlapArea(box, bareMarks[index]) > 4);
+  // A label covers no other company's mark, and never hides its own: a spot
+  // pushed back from the chart's edge onto its own mark may graze it but not
+  // cover its centre. Only the last-resort spot on a big bubble sits on its own
+  // mark by design.
+  const coversMark = (box, node) => (!box.onMark && hidesOwn(box, node)) || nodes.some((other, index) => other !== node && overlapArea(box, bareMarks[index]) > 4);
   // A usable spot: no label overlap, no leader through a mark, label or
   // another leader, not over another company's mark, not nearer another
   // company's mark than its own, not far from its own. A wide chart may relax
