@@ -149,6 +149,12 @@
     "file": "prava.png",
     "fetched": "2026-11-05"
   },
+  "ralio": {
+    "page": "https://ralio.substack.com",
+    "light": "https://substack-post-media.s3.amazonaws.com/public/images/540d3450-cdea-4d16-bf4d-fbc4334399cb_579x579.png",
+    "file": "ralio.png",
+    "fetched": "2026-12-06"
+  },
   "razorpay-agentic": {
     "page": "https://razorpay.com",
     "light": "https://razorpay.com/apple-touch-icon.png",

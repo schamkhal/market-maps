@@ -17,9 +17,10 @@
       "Netherlands",
       "Sweden",
       "Switzerland",
-      "Singapore"
+      "Singapore",
+      "UK"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Shopify (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden) and Nevermined (Switzerland). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Shopify (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Each profile gives the headquarters.",
     "inclusion": [
       "Lets AI agents pay or buy: moves money, issues credentials, or completes checkout for an agent",
       "Built for agents: the product exists because software, not a person, is the buyer",
@@ -705,6 +706,11 @@
             "why": "Checkout with each payment approved is the new 0 anchor. The old 0, handing off to a person to pay, described no company on the map."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Ralio, a London company whose agents pay suppliers, invoices and payroll from a business’s own accounts under rules set for each agent, joined the map at spending autonomy 60, reach 50 and availability 25. No other score changed.",
+        "changes": []
       }
     ]
   },
@@ -4288,6 +4294,132 @@
       ],
       "locked": [],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "ralio",
+      "name": "Ralio",
+      "company": "Ralio",
+      "aliases": [],
+      "class": "independent",
+      "category": "payments",
+      "region": "UK",
+      "hq": "London, UK",
+      "website": "https://ralio.ai",
+      "description": "A trust layer for business payments made by AI agents: paying suppliers and invoices, payroll and moving cash. A company connects its agents and its payment providers to Ralio and sets rules for each agent; when an agent starts a payment, through Ralio’s MCP server or command-line tool, Ralio checks its intent against those rules, sends anything outside them to a person, keeps an audit trail, and passes the payment to the company’s own provider to carry out.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Ghali Bennani Laafiret",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Leonardo Rosales",
+          "role": "Co-founder; built payment infrastructure with major banks",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Ralio says it launched in April 2026, with its first partner integrations closed within three months of founding. In May 2026 it was working mainly on account-to-account transfers through banking-as-a-service and business-banking providers it had integrated, with cards still in development, and was “moving toward the first live agentic transactions”. Agents run read-only, supervised (within limits, with a person asked beyond them) or autonomous in defined cases.",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Ralio’s autonomous agents pay invoices, suppliers and payroll from the company’s own connected accounts within rules and limits set for each agent, with no person approving payments inside them; supervised agents ask a person only beyond their limits: paying from a balance funded in advance, within limits, the 60 anchor, as for Sapiom. The accounts are the company’s, not a balance the agent holds, so short of 80."
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "Ralio’s agents pay by account-to-account transfer through the banking-as-a-service and business-banking providers integrated with it, which can pay any supplier’s bank account: one payment network that has opted in, the 50 anchor. Ralio does not name its providers or the rails and countries they cover, and cards are still in development, so short of Natural and Catena at 60."
+        },
+        "availability": {
+          "score": 25,
+          "rationale": "Ralio says it launched in April 2026 and works with integration partners on production rails, “moving toward the first live agentic transactions”; no public sign-up or live customer is shown, and its own site could not be read: pilots with design partners, the 25 anchor."
+        }
+      },
+      "lastRound": {
+        "series": "Pre-seed",
+        "amountUsd": 2500000,
+        "postMoneyUsd": null,
+        "date": "2026-04-14",
+        "leads": [
+          "Sure Valley Ventures"
+        ],
+        "otherInvestors": [
+          "Seed X",
+          "Love Ventures",
+          "Plug and Play",
+          "rule30",
+          "Adeline Arts and Science",
+          "Endurance Ventures",
+          "Campus Fund",
+          "Alan Morgan",
+          "Antler"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Ralio announced the $2.5M pre-seed on April 14, 2026; UKTN reported it as £1.8m. Antler, which backed Ralio from the start, invested again; its first investment was not disclosed, so total funding shows this round as a lower bound. Valuation not disclosed.",
+        "source": {
+          "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
+          "publisher": "Ralio",
+          "date": "2026-04-14"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 2500000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
+          "publisher": "Ralio",
+          "date": "2026-04-14"
+        }
+      },
+      "news": [
+        {
+          "title": "Ghali Bennani Laafiret (Ralio): “We’re putting AI agents back on rails”",
+          "url": "https://ralio.substack.com/p/ghali-bennani-laafiret-ralio-were",
+          "publisher": "Ralio",
+          "date": "2026-05-13"
+        },
+        {
+          "title": "Ralio raises $2.5M in Europe’s largest agentic payments round",
+          "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
+          "publisher": "Ralio",
+          "date": "2026-04-14"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Ralio announcement: $2.5M pre-seed led by Sure Valley Ventures, investors, partner integrations",
+          "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
+          "publisher": "Ralio",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Paiement.fr interview (translated): console, MCP and CLI; read-only, supervised and autonomous agents; account-to-account transfers, cards in development; April launch",
+          "url": "https://ralio.substack.com/p/ghali-bennani-laafiret-ralio-were",
+          "publisher": "Ralio",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Griffin Uncut podcast notes: business payments focus, co-founder Leo, guardrails",
+          "url": "https://ralio.substack.com/p/building-the-trust-layer-for-agentic",
+          "publisher": "Ralio",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Ralio posts: dates and topics",
+          "url": "https://ralio.substack.com/archive",
+          "publisher": "Ralio",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Ralio raises £1.8m for its agentic business payments platform",
+          "url": "https://www.uktech.news/ai/ralio-raises-1-8m-for-its-agentic-business-payments-platform-20260414",
+          "publisher": "UKTN",
+          "date": "2026-12-06"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-06"
     }
   ]
 }

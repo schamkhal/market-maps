@@ -874,9 +874,9 @@
       },
       "news": [
         {
-          "title": "AMD completes acquisition of World Labs",
-          "url": "https://www.hpcwire.com/aiwire/2026/11/16/amd-completes-acquisition-of-world-labs/",
-          "publisher": "HPCwire",
+          "title": "AMD Completes Acquisition of World Labs",
+          "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+          "publisher": "AMD",
           "date": "2026-11-16"
         },
         {
@@ -1187,12 +1187,6 @@
           "title": "Amazon to purchase Decart's AI optimization technology",
           "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
           "publisher": "Amazon",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Amazon Is Said to Pay $7.5 Billion for AI Startup Decart's Tech",
-          "url": "https://news.bgov.com/artificial-intelligence/amazon-is-said-to-pay-7-5-billion-for-ai-startup-decarts-tech",
-          "publisher": "Bloomberg",
           "date": "2026-11-23"
         },
         {

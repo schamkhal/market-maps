@@ -447,9 +447,9 @@ with no person in the loop), **reach** (one merchant → any merchant on any pay
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-34 entries, 26 of them US-based. The edition also covers Shopify and Snaplii A2M
+35 entries, 26 of them US-based. The edition also covers Shopify and Snaplii A2M
 (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore),
-SolvaPay (Sweden) and Nevermined (Switzerland). Added in November 2026: MoonPay
+SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Added in November 2026: MoonPay
 Agents, Amazon's AgentCore Payments, American Express ACE, Cloudflare Pay Per Use,
 Antom Agentic Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Nekuda left
 the map on November 8, 2026: its site and docs now offer only WebMCP tools for
@@ -472,7 +472,11 @@ opened self-serve accounts that pay any US bank account by ACH and wire; the OCC
 conditionally approved its trust bank on September 18. Prava added Mastercard and
 spending budgets for repeat purchases and works with any merchant checkout, though
 going live still needs Prava's help. Alchemy's AgentCard dropped its beta label and
-is live with no waitlist. The map has 34 entries.
+is live with no waitlist. **Ralio**, a London company whose agents pay suppliers,
+invoices and payroll from a business's own accounts under rules set for each agent,
+joined on December 6 after its $2.5M pre-seed (April 2026); it is drawn at
+availability 25, pilots with partners, until it shows public sign-up. The map has 35
+entries.
 
 Also on December 6, **spending autonomy moved to six steps** and its 0 was re-anchored. No company on the map only hands off to a person to pay, so 0 is now checkout with each payment approved; 20 pays without approval at one merchant or for one product a person budgeted for, or with any limits left to the app built on it; 40 spends within limits set in advance; 60 also pays per call or from cards or a balance funded in advance; 80 holds its own funded balance or wallet; 100 is unchanged. Razorpay moved from the limits step to 20 alongside Prava, because its UPI Reserve Pay limit is approved for one merchant, and Cloudflare Pay Per Use moved up to 60 with the other per-request payments.
 
@@ -639,7 +643,7 @@ updated on December 5 and AI Scientists on December 6.
   Netherlands and Australia to the other worldwide maps; they may still miss
   non-US players.
 - **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, ChemLex,
-  Orbital Industries, Iktos, Autopoiesis, DP Technology and RayNeo, earlier
+  Orbital Industries, Iktos, Autopoiesis, DP Technology, RayNeo and Ralio, earlier
   rounds are not itemised, so total funding shows what is public and is drawn as a
   lower bound ("$50M+"). Hub's total is the "more than" figure the company
   states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and

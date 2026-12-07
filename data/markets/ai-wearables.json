@@ -72,7 +72,7 @@
       {
         "name": "Nirva",
         "fails": "on sale or open for preorder",
-        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer. Reports said orders would open in November 2026 at $249, but Nirva's own site could not be read to confirm it; it comes back when its preorders are confirmed"
+        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer. Reports said orders would open in November 2026 at $249, but Nirva's own site is empty and no report confirms that orders opened; it comes back when its preorders are confirmed"
       },
       {
         "name": "RayNeo X3 Pro",
@@ -627,12 +627,6 @@
         {
           "title": "Meet the new Plaud Intelligence",
           "url": "https://www.plaud.ai/blogs/news/meet-new-plaud-intelligence",
-          "publisher": "Plaud",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Your meeting notes are now finished work (Artifacts and Connectors)",
-          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
           "publisher": "Plaud",
           "date": "2026-11-17"
         },
