@@ -54,8 +54,3 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   - Each rationale names the product and version it scores (Genie 4, not "Genie").
   - What counts: shipped features, including invite-only betas and research
     previews. Announced features are mentioned but not scored.
-
-## History
-
-The sibling `../market-maps-archived-2026-09/` is the original copy this folder was
-split from. It is archived; do not edit it.
