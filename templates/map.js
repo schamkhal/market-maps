@@ -450,7 +450,7 @@ function renderResearch(rows) {
   const toggle = $('#researchMore');
   toggle.hidden = !more.length;
   toggle.setAttribute('aria-expanded', String(researchExpanded));
-  toggle.textContent = researchExpanded ? 'Show fewer' : `Show ${more.length} more from the four weeks to ${date(SITE.asOf)}`;
+  toggle.textContent = researchExpanded ? 'Show fewer' : 'More recent news';
   $('#researchItems').innerHTML = articles.map(article => {
     const lead = byId.get(article.companies[0]?.id);
     const names = article.companies.map(labelFor);
