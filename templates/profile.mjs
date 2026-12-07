@@ -92,11 +92,6 @@ export function renderProfile(c) {
   const coverage = section('Coverage &amp; sources', `<div class="profile-news">${news.slice(0, 4).map(story).join('') || '<p class="cell-secondary">No linked coverage in the dataset.</p>'}</div>`
     + (rest.length ? `<details class="more-news"><summary>${rest.length} older ${rest.length === 1 ? 'source' : 'sources'}</summary><div class="profile-news">${rest.map(story).join('')}</div></details>` : ''));
 
-  const checks = [...(c.checks || [])].sort((a, b) => (b.d || '').localeCompare(a.d || ''));
-  const log = checks.length
-    ? `<details class="check-log"><summary>Verification log · ${checks.length} ${checks.length === 1 ? 'check' : 'checks'}</summary><p>Pages an editor visited to confirm facts on this profile. These are evidence, not news.</p><ul>${checks.map(check => `<li>${externalLink(check.u, esc(check.t) + ' ↗')}<small>${esc(check.p)} · checked ${date(check.d)}</small></li>`).join('')}</ul></details>`
-    : '';
-
   return `<div class="profile" style="--category:${esc(categoryColor(c))}">`
     + `<div class="profile-heading">${avatar(c)}<div><h2 id="companyTitle">${esc(c.name)}</h2><p>${esc(meta)}</p></div></div>`
     + `<span class="profile-category"><i class="category-dot" aria-hidden="true"></i>${esc(CATEGORIES[c.cat]?.name ?? '')}</span>`
@@ -104,5 +99,5 @@ export function renderProfile(c) {
     + (links ? `<div class="profile-links">${links}</div>` : '')
     + valuationBlock(c)
     + section('Capability scores · out of 100', scores)
-    + context + coverage + log + '</div>';
+    + context + coverage + '</div>';
 }

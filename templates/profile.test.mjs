@@ -35,7 +35,8 @@ test('the drawer is the whole profile: every source, no second page to open', ()
   assert.equal((html.match(/news\.example/g) || []).length, 5);
   assert.match(html, /<details class="more-news"><summary>1 older source<\/summary><div class="profile-news"><a href="https:\/\/news\.example\/1"/);
   assert.doesNotMatch(renderProfile({ ...base, news: base.news.slice(0, 4) }), /more-news/);
-  assert.match(html, /<details class="check-log"><summary>Verification log · 1 check/);
+  // Verification checks stay in the data; the site does not show them.
+  assert.doesNotMatch(html, /check-log|Verification log|Product availability and features/);
   assert.match(html, /Why this figure\?/);
   assert.doesNotMatch(html, /Full research profile|full profile|See it on the map|Last checked in dataset/);
 });

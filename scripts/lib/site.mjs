@@ -88,7 +88,6 @@ export function toPagePayload(m, { logo = () => null } = {}) {
       ...Object.fromEntries(axes.map(k => [k, c.axes[k]?.score ?? null])),
       ...(Object.keys(rationales).length ? { rationales } : {}),
       news: (c.news ?? []).map(article),
-      checks: (c.checks ?? []).map(article),
       ...logo(c.id),
     };
   });

@@ -143,6 +143,13 @@ test('the page payload never collides with an axis name', () => {
   }
 });
 
+test('verification checks stay in the data and never reach the page', () => {
+  for (const doc of published) {
+    assert.ok(doc.companies.some(c => c.checks?.length), 'the fixture data should carry checks');
+    for (const row of toPagePayload(doc)) assert.equal(row.checks, undefined, `${row.id} ships its checks to the browser`);
+  }
+});
+
 test('every inlined module shares one scope without redeclaring a name', () => {
   const { files } = buildSite(published, { templates, relative: true });
   for (const doc of published) {
