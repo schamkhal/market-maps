@@ -230,7 +230,7 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1216,6 +1216,19 @@
             "from": 50,
             "to": 40,
             "why": "Errands end to end are the new 40 anchor."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "The Claude entry is now Claude Duet and scores Claude Duet alone, Anthropic's personal agent, instead of mixing it with the main Claude app. Autonomy stays 80. Breadth stays 65 on Claude Duet's purchases with your approval; Personal Finance, which is not available in Claude Duet, no longer counts.",
+        "changes": [
+          {
+            "id": "cowork",
+            "axis": "distribution",
+            "from": 60,
+            "to": 25,
+            "why": "Claude Duet lives in its own app on iOS, Android and claude.ai, the 25 anchor; the Chrome extension, Excel add-in and Slack that set 60 belong to the main Claude app, not Claude Duet."
           }
         ]
       }
@@ -2990,38 +3003,38 @@
     },
     {
       "id": "cowork",
-      "name": "Claude",
+      "name": "Claude Duet",
       "company": "Anthropic",
       "aliases": [
+        "Duet",
+        "Claude",
         "Cowork",
-        "Claude (Cowork)",
         "Claude Cowork",
-        "Claude Duet",
-        "Duet"
+        "Claude (Cowork)"
       ],
       "class": "platform",
       "category": "workflow",
       "brand": "Anthropic",
       "region": "US",
       "hq": "San Francisco, CA",
-      "website": "https://claude.ai",
-      "description": "Anthropic's assistant. Since September 16, 2026, Cowork's delegated, multi-step work runs inside ordinary Claude conversations, with files, connectors, skills and the new Docs, Slides and Design, and cloud work can continue after the laptop closes. It is built for work rather than personal life. Claude Duet (October 21, 2026) is a separate proactive app on iOS, Android and claude.ai: it sends a morning brief, watches your connected apps through the day, messages you when something needs attention and checks with you before it acts. Since November 2026 Claude Duet can also pay with Shop Pay for purchases you approve.",
+      "website": "https://claude.com/product/claude-duet",
+      "description": "Anthropic's proactive agent, a separate app from the main Claude app on iOS, Android and claude.ai (October 21, 2026). It sends a morning brief, checks your connected apps every few hours, follows up on threads that have gone quiet and messages you when something needs you. It works on its own cloud computer and browser, so tasks continue after you close the app, and it asks before it sends a message, pays, signs a document or deletes anything. It pays for purchases you approve with Link or Shop Pay. Anthropic built it for professionals and small business owners.",
       "founded": 2021,
       "founders": [],
-      "parent": "Anthropic — private, and valued as a frontier-model company. Cowork is a mode within Claude, scoped deliberately at work rather than personal life.",
-      "traction": "Rolling out to Pro and Max plans on web, desktop and mobile from September 16, 2026; Team and Free plans next, with 30 days notice for Enterprise. Claude Duet opened as a research preview by waitlist on October 21, 2026, for US Pro, Max and Ultra subscribers; its background checks count against normal Claude usage limits. Personal Finance, read-only access to connected bank and card accounts, began rolling out in beta to US Pro, Max and Ultra users on November 5, 2026. Shop Pay in Claude Duet, for US Pro, Max and Ultra plans, from November 4, 2026.",
+      "parent": "Anthropic — private, and valued as a frontier-model company. Claude Duet runs on your Claude account's memory, skills and connectors but lives in its own app; Claude's Cowork mode, merged into ordinary Claude conversations on September 16, 2026, is built for work rather than personal life.",
+      "traction": "Research preview by waitlist since October 21, 2026, starting with US Pro, Max and Ultra subscribers; by December 2026 open to those plans in the US, India, Indonesia, Brazil and Japan, not yet Team or Enterprise. Included in those plans at no extra cost; its background checks count against normal Claude usage limits.",
       "axes": {
         "autonomy": {
           "score": 80,
-          "rationale": "Claude Duet (October 21, 2026) watches your connected apps, follows up, reaches out first and keeps working while you are away: the 80 anchor. It checks with you before acting on your behalf, so short of 100."
+          "rationale": "Claude Duet (research preview, on Opus 5.5) sends a morning brief, checks your connected apps every few hours, follows up on threads that have gone quiet and messages you first when something needs you, working on its own cloud computer while you are away: the 80 anchor. It asks before it sends, pays, signs or deletes anything, so short of 100."
         },
         "breadth": {
           "score": 65,
-          "rationale": "Claude reaches work and business life through 6,000+ connectors: email, Slack, calendar, documents and finance tools such as QuickBooks and Stripe, all of work (50). It is lifted because Personal Finance (November 2026) adds read-only access to your own bank and card accounts, and because Claude Duet, the research preview for US Pro, Max and Ultra plans, pays with Shop Pay for purchases you approve, each on a one-time card (November 2026). No bookings, home or health, so short of 75."
+          "rationale": "Claude Duet (research preview) works across the apps connected to your Claude account, such as Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot and Docusign, and uses its own cloud browser elsewhere: all of work (50). It is lifted because it pays for purchases you approve with Link or Shop Pay, each on a one-time card, the same evidence that gives Grok Bot 65. Anthropic says personal errands such as booking tickets are weaker, and Personal Finance is not available in Claude Duet, so short of 75."
         },
         "distribution": {
-          "score": 60,
-          "rationale": "The Claude apps on the web, desktop and phone (25), and Claude also works inside tools people already use: the Chrome extension and the Excel add-in are generally available on paid plans, and Claude in Slack is offered to Team and Enterprise workspaces. That is the 50 anchor, lifted by working inside those tools; Claude Duet still messages you only in its own app."
+          "score": 25,
+          "rationale": "Claude Duet (research preview) is its own app on iOS and Android, opened on a computer at claude.ai: the 25 anchor, the same as Hark. It messages you first, but only inside that app; it does not send texts or make calls, and Anthropic says it lives apart from the main Claude app for now."
         }
       },
       "lastRound": {
@@ -3035,57 +3048,15 @@
         "postMoneyConfidence": null,
         "note": null,
         "source": {
-          "url": "https://claude.com/blog/cowork-is-now-claude",
+          "url": "https://claude.com/resources/articles/claude-duet",
           "publisher": "Anthropic",
-          "date": "2026-09-16"
+          "date": "2026-10-21"
         }
       },
       "metrics": {
         "totalRaisedUsd": null
       },
       "news": [
-        {
-          "title": "Cisco and Anthropic secure Claude Cowork with AI Defense",
-          "url": "https://blogs.cisco.com/ai/cisco-and-anthropic-secure-claude-cowork-with-ai-defense",
-          "publisher": "Cisco",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "You can now use Claude by talking to your Apple Watch",
-          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-          "publisher": "TechCrunch",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Anthropic prepares new memory controls for Claude",
-          "url": "https://www.testingcatalog.com/anthropic-prepares-new-memory-controls-for-claude/",
-          "publisher": "TestingCatalog",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Claude projects are now in beta on Team and Enterprise plans",
-          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-          "publisher": "Anthropic",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Turn artifacts into Mac and Windows apps",
-          "url": "https://claude.com/resources/articles/install-as-app",
-          "publisher": "Anthropic",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-          "publisher": "Anthropic",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Introducing Personal Finance in Claude",
-          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-          "publisher": "Anthropic",
-          "date": "2026-11-05"
-        },
         {
           "title": "How to use Shop Pay with Claude Duet",
           "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
@@ -3103,22 +3074,10 @@
           "url": "https://claude.com/blog/claude-duet",
           "publisher": "Anthropic",
           "date": "2026-10-21"
-        },
-        {
-          "title": "Claude Cowork and chat merge into one Claude",
-          "url": "https://claude.com/blog/cowork-is-now-claude",
-          "publisher": "Anthropic",
-          "date": "2026-09-16"
-        },
-        {
-          "title": "Meta debuts its Muse AI agent — Cowork named among rivals",
-          "url": "https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it/",
-          "publisher": "TechCrunch",
-          "date": "2026-09-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "checks": [
         {
           "title": "Anthropic announcement: Cowork merged into Claude",
@@ -3155,6 +3114,30 @@
           "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
           "publisher": "Anthropic",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Claude Duet product page: proactive agent, own app on iOS and Android, claude.ai on a computer; Pro, Max and Ultra in five countries",
+          "url": "https://claude.com/product/claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Introducing Claude Duet: morning brief, cloud computer, approval before acting, Link and Shop Pay, lives apart from the main Claude app",
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Get started with Claude Duet: Personal Finance not available in Claude Duet; no texts or calls; US, India, Indonesia, Brazil and Japan",
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "publisher": "Anthropic",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Claude changelog: Claude Duet research preview, October 21, 2026",
+          "url": "https://claude.com/changelog/claude-duet-research-preview",
+          "publisher": "Anthropic",
+          "date": "2026-12-07"
         }
       ]
     },
