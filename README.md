@@ -99,13 +99,27 @@ product a parent launched after an acquisition, such as Superhuman Go, is a plat
 product, because it never had a price of its own. Map labels show
 the plain figure. Every figure rounds to one decimal place ($53.6M, $1.4B), in
 labels, tooltips, the list and profiles alike; notes follow the same rule, while
-quoted headlines and subscription prices stay as published. An estimate, a rumored figure or an acquisition price says what
+quoted headlines and subscription prices stay as published. The one exception is the
+money figure at the top of each map (see below). An estimate, a rumored figure or an acquisition price says what
 it is in its tooltip, list row and profile, and a figure entered manually says so
 on its profile; a reported figure is shown plain everywhere but its profile. Funding
 labels likewise show just the figure, and tooltips say "raised". The key under the
 chart names each focus colour as well as each shape. The methodology section
 publishes the scoring rubrics, one row per anchored score, and the scope from the
 canonical dataset.
+
+The figures at the top of each map are the products tracked, the money raised in the
+last 12 months, the rounds announced in the last 90 days and the big-platform
+products. **Raised in the last 12 months** adds up every funding round announced in
+the year to `asOf` by a company on the map, not only each company's latest round,
+and it includes companies that shut down or were acquired in that year and have
+since moved to the judged-and-excluded list. Platform products, acquisition prices
+and rounds whose size was not disclosed are left out, so the note under the figures
+says the true number is higher. `scripts/lib/funding.mjs` works it out at build time
+from `lastRound`, `earlierRounds` and `judgedExcluded[].rounds`, so every refresh
+recalculates it. It rounds to whole millions under $1B ($386M), two decimals from
+$1B to $10B ($2.37B) and one above that ($12.4B). On desktop the masthead carries no
+Landscape / News / Methodology links; phones keep them.
 
 The chart is drawn at the width of the screen, so it never scrolls sideways.
 Labels are measured with the browser's own text engine and placed by
@@ -117,7 +131,9 @@ in the tooltip and profile). A label left with only its name may still win its
 value by moving a neighbour's label, as long as the neighbour keeps its own value
 and needs no new leader. On every chart a placed label never overlaps another label or a
 quadrant name, never covers
-another company's mark, stays within reach of its own mark, and no leader runs
+another company's mark, never hides its own (since December 7, 2026: a label pushed
+back from the chart's edge may graze its mark but not cover its centre), stays within
+reach of its own mark, and no leader runs
 through another mark or label. The one exception: when two companies score almost
 the same and the smaller mark sits inside the bigger bubble, its leader may cross
 that bubble on the way out. Labels may use the empty margin above and to the
@@ -259,6 +275,14 @@ of them), `allDescription` (the line under the map title when every company is
 shown), `featured` (the map that links from before the hub still open),
 `judgedExcluded` and `excludedNonUS` (both shown under Methodology).
 
+**Earlier rounds** exist only to add up the 12-month figure; the site does not show
+them anywhere else. `earlierRounds` lists a company's other rounds announced in the
+last year (series, amount, the day announced, confidence, source), `judgedExcluded[].rounds`
+keeps the rounds of a company that left the map in that year, and
+`lastRound.newMoneyUsd` gives the fresh money when `amountUsd` is a cumulative
+figure, such as an extension that restates the whole round (only that part counts).
+None of them is shipped to the browser; profiles and total funding are unchanged.
+
 A `manual` figure was entered by hand from a source that is not public. The map, the list and the tooltips show it like any other figure; the company profile says *"entered manually · source not public"* and the note explains it, instead of citing the round's article. Manual figures stay locked, so a refresh never replaces them.
 
 ## Validation rules
@@ -286,6 +310,7 @@ A `manual` figure was entered by hand from a source that is not public. The map,
 | 16 | An acquisition price (`postMoneyBasis: "acquisition"`) must state the figure and carry a note saying whose deal it is and whether it has closed |
 | 17 | `lastVerified` must be the date of the newest entry in `checks`, or null when there are none |
 | 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf`, name a real axis, change something, and the newest entry for each score matches the score shown |
+| 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
 | — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique |
 | — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays |
@@ -310,8 +335,12 @@ A refresh, for each company on a map:
    someone actually read. A site that cannot be reached keeps its older date, and
    `npm run validate` warns about it.
 4. Leaves locked fields alone and reports any conflict with them.
-5. Moves `market.asOf` to the refresh date and runs `npm run validate` and
-   `npm test`.
+5. Keeps every round of the last 12 months: when a new round replaces `lastRound`,
+   the old one moves into `earlierRounds`; when a company shuts down or is acquired
+   and leaves the map, its rounds go with it to its `judgedExcluded` entry. Rounds
+   older than a year can be dropped from `earlierRounds`.
+6. Moves `market.asOf` to the refresh date and runs `npm run validate` and
+   `npm test`. The 12-month figure is recalculated by the build.
 
 ## Editorial policy
 
@@ -333,10 +362,11 @@ still lands on another company's mark, the tied marks step a little further apar
 on phone-width charts they keep a wider gap, and two ties one score step apart
 share one circle, so every mark keeps a way out for its label's leader line. A score
 between two anchors says which anchor the company meets and what lifts it above, or
-holds it below, the next. Only what has shipped is scored, including invite-only
+holds it below, the next; on AI Scientists, written lift criteria set how far (see its
+scope section). Only what has shipped is scored, including invite-only
 betas and research previews; announced features are mentioned but not scored. Every change
-to a published score is logged in `market.scoreLog` with its reason (rule 18), and
-the map shows the log under Methodology.
+to a published score is logged in `market.scoreLog` with its reason (rule 18); the
+log stays in the data and is not shown on the site.
 
 **Figures entered by hand.** A figure with no public source is marked `manual`,
 locked and explained in a note. The map shows it as a plain number; only the
@@ -385,7 +415,13 @@ Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman 
 
 Added in November 2026: **Simular**, whose agent Sai works a computer (its own in the cloud, or your Mac or PC) through browsers, apps, files and terminals; **Yutori**, web agents that browse, fill in forms and run recurring tasks, with Scouts that watch the web and report back; **Pine**, which phones companies, waits on hold and negotiates bills within limits you set; and **Underdog**, a private assistant that runs on your own computer and books, cancels and buys, asking first on sensitive tasks. Underdog had been on the judged list and moved onto the map.
 
-Changed in December 2026: **Wabi**, Eugenia Kuyda's personal agent that plans, books and coordinates family, group and work life in one app, joined the map. Three rows left it. **Lindy** now sells itself as an AI employee for the whole team and **Pine** sells its assistant to owner-led businesses, so both fail "on behalf of an individual"; **folk** is now a feed of AI characters, companionship AI that is out of scope. Three rows were renamed after their products: Gemini Spark is now **Tasks in Gemini**, Persona is now **Agent** and Underdog is now **Loyal**. On December 7 the Claude entry became **Claude Duet**, Anthropic's proactive agent app, and is now scored on Claude Duet alone rather than on Claude Duet and the main Claude app together: its distribution falls from 60 to 25, because the Chrome extension, Excel add-in and Slack belong to the main app, while autonomy (80) and breadth (65) hold. The map has 28 entries.
+Changed in December 2026: **Wabi**, Eugenia Kuyda's personal agent that plans, books and coordinates family, group and work life in one app, joined the map. Three rows left it. **Lindy** now sells itself as an AI employee for the whole team and **Pine** sells its assistant to owner-led businesses, so both fail "on behalf of an individual"; **folk** is now a feed of AI characters, companionship AI that is out of scope. Three rows were renamed after their products: Gemini Spark is now **Tasks in Gemini**, Persona is now **Agent** and Underdog is now **Loyal**. On December 7 the Claude entry became **Claude Duet**, Anthropic's proactive agent app, and is now scored on Claude Duet alone rather than on Claude Duet and the main Claude app together: its distribution falls from 60 to 25, because the Chrome extension, Excel add-in and Slack belong to the main app, while autonomy (80) and breadth (65) hold. The same day **ChatGPT** came to be scored on
+dots alone: dots use the Health and Finances plugins and partner apps such as Instacart,
+so breadth holds at 80, but 1-800-CHATGPT and WhatsApp reach the general ChatGPT, not a
+dot; reached in ChatGPT, in Slack and by text in beta, its distribution moves from 55 to
+60, as for Littlebird and Simular. **Tasks in Gemini** keeps distribution 100 on a
+corrected basis: Task mode is not built into Gmail or Chrome, but it lives in the Gemini
+app, Android's built-in assistant. The map has 28 entries.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
@@ -588,7 +624,13 @@ through an email sign-up, so its access rose from 25 to 50. Autolab now starts w
 call and works alongside each customer's engineers instead of offering an early-access
 sign-up, so its access fell from 50 to 25; Orbital Industries opened a waitlist for
 CurieOS, so its access rose from 25 to 50. Sakana's scores now rest on The Agentic
-Scientist (AI Scientist-v3), released under the Apache 2.0 licence in October.
+Scientist (AI Scientist-v3), released under the Apache 2.0 licence in October; on
+December 7 the row was renamed **The Agentic Scientist (Sakana AI)** to match, with its
+scores unchanged and the old name kept as a search alias. The same day **Intology**
+came to be scored on Locus throughout, the system its site leads with, instead of Zochi
+for autonomy and Locus for range: Locus runs a loop that changes its own methods toward
+a metric people set, so its autonomy falls from 80 to 60, while range (35) and access
+(20) hold.
 
 Also on December 6 the **autonomy scale was re-anchored**. Its old 0 and 25 steps
 described tools that help with research steps, which the inclusion rule leaves off,
@@ -622,12 +664,59 @@ hypotheses and reports what it found; 100 is unchanged. The thirteen closed loop
 Chemify, Autolab, Atinary, LabGenius, ChemLex and DP Technology choose the next test toward a set target
 (40), while Medra, which revises its own protocols, and Mira, Ascent, Aemon and Computational Discovery,
 which change their own code or methods, are at 60. Phylo's Biomni Swarm is at 65, Sakana's Agentic
-Scientist at 70, and Kosmos, Zochi and Columbus-1 at 80.
+Scientist at 70, and Kosmos, Zochi and Columbus-1 at 80 (Intology moved to 60 on
+December 7, when its row came to score Locus).
+
+**Between anchors** (December 7, 2026). On this map a score between two anchors
+follows written lift criteria. A company sits on the highest anchor it fully meets in
+a shipped product and is lifted toward the next one only by evidence of that next
+anchor, never as far as reaching it. Plans, aims and uses named without results do
+not lift.
+
+- *Research autonomy* (steps of 20). Each piece of the next anchor that the product
+  shows lifts it by 5: toward 20, proposing the next round from the results; toward
+  40, rounds that run without a person approving them; toward 60, changing its own
+  methods, code or protocols; toward 80, forming and revising hypotheses that explain
+  its results, choosing which kinds of experiment or analysis to run, and reporting
+  what it found and why; toward 100, choosing its own questions, and discoveries
+  confirmed outside the company. A piece counts only inside the product's own loop,
+  not in a separate single-cycle mode. Where the next anchor is one capability, it
+  lifts by 5 when shown on part of the work and by 10 when the company states it for
+  the whole loop without describing how it works.
+- *Scientific range* (steps of 25). Fields count when the product has published
+  results or named customer work in them. A further subfield or science lifts the
+  anchor met by 5 for a single result or case and by 10 for sustained work there
+  (several results, a product line or a dedicated lab); from 0, each further problem
+  type lifts by 5.
+- *Access* (steps of 25). From own use, work with outside organizations lifts by 10,
+  a named partner by 5 more and published results from that work by 5 more. From
+  partnerships, invitation-only accounts on the product itself lift by 10. From 50, a
+  free tier open to anyone lifts by 5, and software that companies set up and run
+  themselves, sold by quote, lifts by 10.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a lift depended on them. Ten scores moved. Insilico's LabClaw rose from 0
+to 5 on autonomy, since it proposes the next round from its results; Medra from 60 to
+65, since AI Experimentalist chooses the kinds of experiment in a campaign; and
+Autopoiesis from 80 to 85, since Xchg Labs confirmed Columbus-1's Bluetooth findings.
+Autopoiesis' range fell from 75 to 30: Columbus-1 has two published results, in
+computer security and rocket design, and the interpretability work once counted as a
+third is the team's study of its own model. Edison's range fell from 60 to 55 (one case
+outside biology and medicine) and Synthetic Sciences' rose from 25 to 30 (one
+protein-binder screen). On access, Potato fell from 55 to 50, since its free tools now
+go to select users on request; Periodic Labs fell from 15 to 10 (one unnamed industry
+partner); Altrove rose from 10 to 25, since it now offers partnerships; and Hiverge rose
+from 25 to 35 for invited accounts on the Hive. Radical AI's range and the access of
+Intology, Autopoiesis, ChemPilot, Discovery Loop, XtalPi Science and Atinary hold, with
+rationales reworded to the criteria. The companies still on anchors match an anchor's
+description exactly; most self-driving labs, for instance, choose the next test toward a
+set target and nothing more, so they stay at 40. The other five maps keep their current
+practice for now.
 
 ## Known gaps
 
 As of the November 8, 2026 pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
-updated on December 5 and AI Scientists on December 6.
+updated on December 5 and AI Scientists on December 7.
 
 - **Figures entered by hand.** Twelve valuations across four maps have no public source
   (five on AI Scientists, four on Personal AI Agents, two on AI Wearables, one on

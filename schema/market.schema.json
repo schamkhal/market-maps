@@ -79,7 +79,12 @@
             "properties": {
               "name": { "type": "string", "minLength": 1 },
               "fails": { "type": "string", "minLength": 1 },
-              "why": { "type": "string", "minLength": 1 }
+              "why": { "type": "string", "minLength": 1 },
+              "rounds": {
+                "type": "array",
+                "description": "For a company that left the map because it shut down or was acquired: its funding rounds, so the 12-month total still counts them.",
+                "items": { "$ref": "#/$defs/fundingRound" }
+              }
             }
           }
         },
@@ -198,6 +203,22 @@
       }
     },
 
+    "fundingRound": {
+      "type": "object",
+      "description": "A funding round other than `lastRound`, kept so the map can add up every round announced in the 12 months to `asOf`.",
+      "required": ["series", "date", "confidence", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "series": { "type": "string", "minLength": 1 },
+        "amountUsd": { "type": ["number", "null"], "minimum": 0 },
+        "date": { "type": "string", "format": "date", "description": "The day the round was announced." },
+        "leads": { "type": "array", "items": { "type": "string" } },
+        "confidence": { "$ref": "#/$defs/confidence" },
+        "note": { "type": ["string", "null"] },
+        "source": { "$ref": "#/$defs/source" }
+      }
+    },
+
     "company": {
       "type": "object",
       "required": ["id", "name", "class", "description", "axes", "lastRound", "lastVerified"],
@@ -247,6 +268,11 @@
           "properties": {
             "series": { "type": "string" },
             "amountUsd": { "type": ["number", "null"], "minimum": 0 },
+            "newMoneyUsd": {
+              "type": ["number", "null"],
+              "minimum": 0,
+              "description": "When `amountUsd` restates a round that opened earlier (an extension), the new money announced on `date`. The 12-month total counts this instead of `amountUsd`."
+            },
             "postMoneyUsd": { "type": ["number", "null"], "minimum": 0 },
             "date": { "type": ["string", "null"], "format": "date" },
             "leads": { "type": "array", "items": { "type": "string" } },
@@ -269,6 +295,12 @@
               "description": "Citation for the valuation when it differs from the round's source. Falls back to `source` when absent, so an update to the round never silently re-cites the valuation."
             }
           }
+        },
+
+        "earlierRounds": {
+          "type": "array",
+          "description": "Funding rounds announced before `lastRound`, newest first. Every round announced in the 12 months to `asOf` must be here so the map total adds up; older rounds may be left out.",
+          "items": { "$ref": "#/$defs/fundingRound" }
         },
 
         "metrics": {

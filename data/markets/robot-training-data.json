@@ -119,7 +119,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1043,6 +1043,21 @@
           "date": "2026-09-11"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 60000000,
+          "date": "2026-06-01",
+          "leads": [],
+          "confidence": "reported",
+          "note": "A $25M Series A closed in November 2025 and a $35M follow-on, both first announced June 1, 2026.",
+          "source": {
+            "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+            "publisher": "Fortune",
+            "date": "2026-06-01"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 128000000,
         "totalRaisedConfidence": "reported",
@@ -1084,10 +1099,16 @@
           "url": "https://www.mecka.ai",
           "publisher": "Mecka",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Mecka $60M across a Series A and a follow-on",
+          "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+          "publisher": "Fortune",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "microagi",
@@ -1255,6 +1276,21 @@
           "date": "2026-07-23"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Pre-Series A",
+          "amountUsd": 8000000,
+          "date": "2026-03-16",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Reported as announced on social media on March 16, 2026; TechNode confirms the amount through the $30M total.",
+          "source": {
+            "url": "https://technode.global/2026/07/24/singapores-ai-facilitator-ropedia-raises-22m-pre-series-a-for-physical-ai-data-infrastructure-30m-in-total/",
+            "publisher": "TechNode Global",
+            "date": "2026-07-24"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 30000000,
         "totalRaisedConfidence": "reported",
@@ -1302,10 +1338,22 @@
           "url": "https://ropedia.com/",
           "publisher": "Ropedia",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Ropedia $22M pre-Series A, $30M in total",
+          "url": "https://technode.global/2026/07/24/singapores-ai-facilitator-ropedia-raises-22m-pre-series-a-for-physical-ai-data-infrastructure-30m-in-total/",
+          "publisher": "TechNode Global",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Ropedia $22M pre-Series A",
+          "url": "https://siliconangle.com/2026/07/23/ropedia-raises-22m-scale-human-centric-data-collection-embodied-ai/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "build-ai",
@@ -1536,7 +1584,7 @@
       },
       "lastRound": {
         "series": "Strategic round",
-        "amountUsd": null,
+        "amountUsd": 138000000,
         "postMoneyUsd": 2000000000,
         "date": "2026-06-23",
         "leads": [],
@@ -1559,6 +1607,21 @@
           "date": "2026-08-24"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series A++ and A+++",
+          "amountUsd": 138000000,
+          "date": "2026-03-11",
+          "leads": [],
+          "confidence": "reported",
+          "note": "RMB 1B, about $138M.",
+          "source": {
+            "url": "https://www.equalocean.com/news/2026031121786-light-wheel-intelligence-raises-rmb-1b-build-physical-ai-infrastructure",
+            "publisher": "EqualOcean",
+            "date": "2026-03-11"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 280000000,
         "totalRaisedConfidence": "reported",
@@ -1606,10 +1669,16 @@
           "url": "https://huggingface.co/datasets/LightwheelAI/EgoStandard",
           "publisher": "Hugging Face",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Light Wheel Intelligence raises RMB 1B (Series A++ and A+++)",
+          "url": "https://www.equalocean.com/news/2026031121786-light-wheel-intelligence-raises-rmb-1b-build-physical-ai-infrastructure",
+          "publisher": "EqualOcean",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "scale-physical-ai",

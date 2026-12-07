@@ -123,6 +123,8 @@ h1,h2,h3{text-wrap:balance}
    on phones there is no room for it, and the wordmark leads to every map */
 .map-switch select{font-size:12px;padding:6px 26px 6px 9px;background:var(--surface)}
 @media(max-width:700px){.map-switch{display:none}}
+/* The section links are a phone aid; on wider screens the masthead carries none. */
+@media(min-width:701px){.masthead nav{display:none}}
 
 /* map marks take their hue from --c, set on each mark, and theme-aware outlines */
 .hit{fill:transparent}
@@ -169,7 +171,6 @@ th[aria-sort=descending],th[aria-sort=ascending]{color:var(--ink)}
 .judged-list strong{display:block;font-size:13px;font-weight:600;color:var(--ink)}
 .judged-list .fails{display:inline-block;margin:6px 0 4px;font:10.5px/1.4 var(--mono);color:var(--manual-ink);background:var(--manual-bg);border:1px solid var(--manual-line);border-radius:4px;padding:2px 6px}
 .method-details .judged-list p{margin:0;font-size:12.5px;line-height:1.55}
-.score-log-entry{margin:14px 0}.score-log-entry>p{margin:0 0 6px}.score-log{list-style:none;padding:0;margin:0;display:grid;gap:6px}.score-log li{font-size:12.5px;line-height:1.5;padding:6px 0;border-top:1px solid var(--line-soft)}.score-log li span{display:block;color:var(--muted)}
 
 /* wide screens: the table fits, so its header can stay in view while scrolling */
 @media(min-width:1240px){

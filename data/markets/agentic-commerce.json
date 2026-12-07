@@ -165,7 +165,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1062,6 +1062,23 @@
           "date": "2026-08-05"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 15750000,
+          "date": "2026-02-05",
+          "leads": [
+            "Accel"
+          ],
+          "confidence": "reported",
+          "note": "Announced February 5, 2026; TechCrunch rounded it to $15M.",
+          "source": {
+            "url": "https://siliconangle.com/2026/02/06/sapiom-reels-15-75m-equip-ai-agents-payment-features/",
+            "publisher": "SiliconANGLE",
+            "date": "2026-02-06"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 50000000,
         "totalRaisedConfidence": "reported",
@@ -1091,10 +1108,22 @@
           "url": "https://www.sapiom.ai",
           "publisher": "Sapiom",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Sapiom seed led by Accel, February 5, 2026",
+          "url": "https://techcrunch.com/2026/02/05/sapiom-raises-15m-to-help-ai-agents-buy-their-own-tech-tools/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Sapiom seed of $15.75M",
+          "url": "https://siliconangle.com/2026/02/06/sapiom-reels-15-75m-equip-ai-agents-payment-features/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "monid",
@@ -1159,6 +1188,21 @@
           "date": "2026-10-06"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 2100000,
+          "date": "2026-09-01",
+          "leads": [],
+          "confidence": "reported",
+          "note": null,
+          "source": {
+            "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
+            "publisher": "Dealroom",
+            "date": "2026-09-01"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 9800000,
         "totalRaisedConfidence": "reported",
@@ -1188,10 +1232,16 @@
           "url": "https://monid.ai",
           "publisher": "Monid",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Monid $2.1M pre-seed, September 1, 2026",
+          "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
+          "publisher": "Dealroom",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "kite",

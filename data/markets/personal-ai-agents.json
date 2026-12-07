@@ -164,7 +164,24 @@
       {
         "name": "Ollie",
         "fails": "still operating",
-        "why": "San Diego family assistant reached by text; its CEO announced on October 30, 2026 that it would shut down on November 6, weeks after a $7.5M seed led by Khosla Ventures"
+        "why": "San Diego family assistant reached by text; its CEO announced on October 30, 2026 that it would shut down on November 6, weeks after a $7.5M seed led by Khosla Ventures",
+        "rounds": [
+          {
+            "series": "Seed",
+            "amountUsd": 7500000,
+            "date": "2026-09-03",
+            "leads": [
+              "Khosla Ventures"
+            ],
+            "confidence": "reported",
+            "note": null,
+            "source": {
+              "url": "https://techcrunch.com/2026/09/03/ollie-is-betting-privacy-can-win-the-ai-assistant-race/",
+              "publisher": "TechCrunch",
+              "date": "2026-09-03"
+            }
+          }
+        ]
       },
       {
         "name": "Lindy",
@@ -1231,6 +1248,19 @@
             "why": "Claude Duet lives in its own app on iOS, Android and claude.ai, the 25 anchor; the Chrome extension, Excel add-in and Slack that set 60 belong to the main Claude app, not Claude Duet."
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "ChatGPT now scores dots alone, not features and channels of the wider ChatGPT. Breadth stays 80: dots use the Health and Finances plugins, book and buy through OpenTable, Instacart and DoorDash, and pay with ChatGPT Wallet. Tasks in Gemini’s distribution stays 100 on a corrected basis: Task mode is not built into Gmail or Chrome, but it lives in the Gemini app, Android’s built-in assistant.",
+        "changes": [
+          {
+            "id": "chatgpt",
+            "axis": "distribution",
+            "from": 55,
+            "to": 60,
+            "why": "Dots are reached in ChatGPT’s own apps plus Slack and, in beta for Pro users in North America, iMessage or RCS text: the same evidence that puts Littlebird and Simular at 60. 1-800-CHATGPT and WhatsApp, which set 55, reach the general ChatGPT, not dots."
+          }
+        ]
       }
     ]
   },
@@ -1297,6 +1327,23 @@
           "date": "2026-05-21"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Founder funding",
+          "amountUsd": 100000000,
+          "date": "2026-03-24",
+          "leads": [
+            "Brett Adcock"
+          ],
+          "confidence": "reported",
+          "note": "Personal seed money from the founder, made public when Hark announced its lab on March 24, 2026.",
+          "source": {
+            "url": "https://techcrunch.com/2026/03/24/meet-the-former-apple-designer-building-a-new-ai-interface-at-hark/",
+            "publisher": "TechCrunch",
+            "date": "2026-03-24"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 800000000,
         "totalRaisedConfidence": "reported",
@@ -1368,10 +1415,16 @@
           "url": "https://hark.com",
           "publisher": "Hark",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Hark backed by $100M of Adcock’s personal seed money",
+          "url": "https://techcrunch.com/2026/03/24/meet-the-former-apple-designer-building-a-new-ai-interface-at-hark/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "instinct",
@@ -1428,6 +1481,24 @@
           "date": "2026-09-28"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 250000000,
+          "date": "2026-08-26",
+          "leads": [
+            "Index Ventures",
+            "Benchmark"
+          ],
+          "confidence": "reported",
+          "note": null,
+          "source": {
+            "url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/",
+            "publisher": "TechCrunch",
+            "date": "2026-08-26"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 1350000000,
         "totalRaisedConfidence": "reported",
@@ -1517,10 +1588,16 @@
           "url": "https://instinct.com",
           "publisher": "Instinct",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Instinct $250M Series B, August 26, 2026",
+          "url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "town",
@@ -1589,6 +1666,23 @@
           "date": "2026-10-19"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 55000000,
+          "date": "2026-06-03",
+          "leads": [
+            "Andreessen Horowitz"
+          ],
+          "confidence": "reported",
+          "note": null,
+          "source": {
+            "url": "https://www.town.com/press/series-a",
+            "publisher": "Town",
+            "date": "2026-06-03"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 181000000,
         "totalRaisedConfidence": "reported",
@@ -1684,10 +1778,16 @@
           "url": "https://www.town.com",
           "publisher": "Town",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Town $55M Series A led by a16z, June 3, 2026",
+          "url": "https://www.town.com/press/series-a",
+          "publisher": "Town",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "superhuman-go",
@@ -2769,7 +2869,7 @@
         },
         "distribution": {
           "score": 100,
-          "rationale": "Inside Gmail, Chrome and the Gemini app that most people already have, free in 190 countries and territories since December 2, 2026, and reachable in the US by RCS text and by forwarding email: the 100 anchor, which names Gmail."
+          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) lives in the Gemini app, which Android phones use as their built-in assistant in place of Google Assistant, and is also an app on iOS and the web, free in 190 countries and territories since December 2, 2026; in the US you can also text it by RCS or forward email to gemini@google.com: the 100 anchor, which names the phone’s assistant. It is not built into Gmail or Chrome: it reads Gmail and uses Chrome’s signed-in accounts as tools."
         }
       },
       "lastRound": {
@@ -2830,7 +2930,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-07",
       "checks": [
         {
           "title": "Google: Gemini Spark works in Chrome",
@@ -2849,6 +2949,24 @@
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
           "publisher": "Google",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Tasks: start with the Chat-to-Task toggle in Gemini; forward email or text by RCS",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+          "publisher": "Google",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Spark uses Chrome auto browse with signed-in accounts",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
+          "publisher": "Google",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Gemini app as the Android mobile assistant",
+          "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
+          "publisher": "Google Gemini Apps Help",
+          "date": "2026-12-07"
         }
       ]
     },
@@ -2866,23 +2984,23 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://chatgpt.com",
-      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, connect to more than 4,000 apps and bring results back for review. ChatGPT Work still covers multi-step research, files and scheduled workflows. Health connects US users’ medical records and Apple Health, and ChatGPT can also be reached by phone and text at 1-800-CHATGPT.",
+      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, draw on more than 10,000 plugins and bring results back for review. ChatGPT Work still covers multi-step research, files and scheduled workflows. You reach your dot in the ChatGPT apps, in Slack and, for Pro users in North America, by text.",
       "founded": 2015,
       "founders": [],
       "parent": "OpenAI — private. ChatGPT is a product within the broader company, not a separately valued personal-agent business.",
-      "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers in eligible markets, with the first dot included in the plan. Since late October 2026, US Pro users can text their dot over iMessage or RCS in beta, and the dot can text them first. Tools and access vary by plan, region and workspace settings. ChatGPT Wallet, which lets dots pay with a security check for every purchase, launched on November 13, 2026 for US Pro subscribers; on November 19 OpenAI began testing dots with a small number of Plus subscribers.",
+      "traction": "Dots rolled out from September 29, 2026 to Pro and Business Premium subscribers, and since December 2, 2026 are available globally on Plus, Pro, Business Standard and Business Premium plans, including the EEA, the UK and Switzerland, and on by default in Enterprise. Since late October 2026, Pro users in the US, Canada and Mexico can text their dot over iMessage or RCS in beta, and the dot can text them first. ChatGPT Wallet, which lets dots pay with a security check for every purchase, launched on November 13, 2026 for US Pro subscribers.",
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "ChatGPT’s dots, in beta, pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 80 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
+          "rationale": "ChatGPT’s dots pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 80 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
         },
         "breadth": {
           "score": 80,
-          "rationale": "More than 4,000 app connections for work and everyday tasks, checkout inside ChatGPT through apps such as Instacart, and Health (July 23, 2026), which connects US users’ medical records and Apple Health: work and personal life with purchases (75), lifted by health. Home is not covered and OpenAI is moving most shopping to merchants’ own checkouts, so it is short of 100."
+          "rationale": "Dots connect your email and calendar from Google, Microsoft or iCloud, draw on the Health and Finances plugins, and book or buy through OpenTable, Instacart, DoorDash, Walmart, Best Buy and Shop among more than 10,000 plugins, paying with ChatGPT Wallet in the US: work and personal life with purchases (75), lifted by health and finances. The home is not covered, so short of 100."
         },
         "distribution": {
-          "score": 55,
-          "rationale": "Its own apps on the web, desktop and phone (25), and also reachable through channels you already use: calls and texts to 1-800-CHATGPT from the US and Canada, WhatsApp in the European Economic Area since July 13, 2026, and iMessage or RCS for US Pro users’ dots, in beta. That is the 50 anchor, lifted by the number of channels; it is not built into them the way an operating-system assistant is."
+          "score": 60,
+          "rationale": "Dots live in ChatGPT’s own apps on the web, desktop and phone (25), and you can also reach your dot in Slack, by direct message or by mentioning it in a channel, and, for Pro users in the US, Canada and Mexico, by iMessage or RCS text in beta: the 50 anchor, lifted because those are apps you already use, as for Littlebird and Simular. You still set it up in ChatGPT, so it does not live inside them as the 75 anchor does. 1-800-CHATGPT and WhatsApp reach the general ChatGPT, not your dot."
         }
       },
       "lastRound": {
@@ -2996,10 +3114,34 @@
           "url": "https://openai.com/index/introducing-chatgpt-wallet/",
           "publisher": "OpenAI",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Dots on Plus worldwide; Health, Finances and partner plugins",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "publisher": "OpenAI",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Message your dot: ChatGPT apps, Slack, texting in beta",
+          "url": "https://learn.chatgpt.com/docs/dots/channels",
+          "publisher": "OpenAI documentation",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Text your dot: iMessage or RCS for US Pro users",
+          "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
+          "publisher": "OpenAI documentation",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "1-800-CHATGPT works without an account: the general ChatGPT",
+          "url": "https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone",
+          "publisher": "OpenAI Help Center",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cowork",
@@ -3560,6 +3702,21 @@
           "date": "2026-04-08"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Venture round",
+          "amountUsd": 10000000,
+          "date": "2026-04-08",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Backed by Spark Capital and General Catalyst; first reported April 8, 2026.",
+          "source": {
+            "url": "https://techcrunch.com/2026/04/08/poke-makes-ai-agents-as-easy-as-sending-a-text/",
+            "publisher": "TechCrunch",
+            "date": "2026-04-08"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 25000000,
         "totalRaisedConfidence": "reported",
@@ -3613,10 +3770,16 @@
           "url": "https://poke.com",
           "publisher": "Poke",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Poke added $10M at a $300M post-money valuation",
+          "url": "https://techcrunch.com/2026/04/08/poke-makes-ai-agents-as-easy-as-sending-a-text/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "grok-bot",

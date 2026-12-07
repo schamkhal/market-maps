@@ -139,3 +139,20 @@ test('every score change is logged, and the log agrees with the scores shown (ru
   // An entry dated after the snapshot fails.
   assert.match(errorsOf(doc([company()], { scoreLog: [{ date: '2026-12-01', note: 'Later', changes: [change()] }] })).join(' | '), /after market.asOf/);
 });
+test('earlier rounds are dated, sourced and older than the latest round (rule 19)', () => {
+  const earlier = over => ({ series: 'Pre-seed', amountUsd: 1e6, date: '2025-12-01', confidence: 'reported', source: { url: 'https://news.test/pre', publisher: 'Wire', date: '2025-12-01' }, ...over });
+  assert.deepEqual(errorsOf(doc([company({ earlierRounds: [earlier()] })])), []);
+  assert.match(errorsOf(doc([company({ earlierRounds: [earlier({ date: '2026-02-01' })] })])).join('\n'), /is after lastRound.date/);
+  assert.match(errorsOf(doc([company({ earlierRounds: [earlier({ source: undefined })] })])).join('\n'), /source/);
+  assert.match(errorsOf(doc([company({ earlierRounds: [earlier({ confidence: 'undisclosed' })] })])).join('\n'), /cannot be "undisclosed"/);
+});
+test('an extension names its new money within the round and explains it (rule 19)', () => {
+  assert.match(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 9e6, note: 'Extension.' }) })])).join('\n'), /must be part of lastRound.amountUsd/);
+  assert.match(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: null }) })])).join('\n'), /needs a note/);
+  assert.deepEqual(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: 'Extension of a round opened earlier.' }) })])), []);
+});
+test('a company that left the map keeps its rounds on its judged entry (rule 19)', () => {
+  const left = { name: 'Gone', fails: 'still operating', why: 'Shut down.', rounds: [{ series: 'Seed', amountUsd: 7.5e6, date: '2026-10-01', confidence: 'reported', source: { url: 'https://news.test/gone', publisher: 'Wire', date: '2026-10-01' } }] };
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [left] })).join('\n'), /after market.asOf/);
+  assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [{ ...left, rounds: [{ ...left.rounds[0], date: '2026-09-01', source: { ...left.rounds[0].source, date: '2026-09-01' } }] }] })), []);
+});

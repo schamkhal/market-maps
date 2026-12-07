@@ -1,0 +1,59 @@
+/**
+ * Money raised in the 12 months to a map's snapshot date (`market.asOf`).
+ *
+ * Every funding round announced in the window counts, not only each company's
+ * latest one: `lastRound`, the rounds in `earlierRounds`, and the rounds kept on
+ * a `judgedExcluded` entry for a company that left the map because it shut down
+ * or was acquired. The window moves with `asOf`, so the figure is recalculated
+ * at every build; a refresh only has to record each new round.
+ *
+ * Left out: platform products (their money is the parent's), acquisitions
+ * (a deal price is not money raised), and rounds whose size was not disclosed
+ * or is only rumored or estimated. The figure is therefore a floor.
+ */
+
+// Confidence levels whose amounts are added up. Manual figures are the owner's own.
+const COUNTED = new Set(['reported', 'minimum', 'manual']);
+
+// lastRound also records events that are not money raised.
+const NOT_A_ROUND = /^(acquired|public company|private — not comparable|parent product)/i;
+export const isFundingRound = round => Boolean(round?.series) && !NOT_A_ROUND.test(round.series);
+
+// The amount a round adds: for an extension that restates a round opened
+// earlier, only the new money announced on its date (`newMoneyUsd`).
+const freshAmount = round => round.newMoneyUsd ?? round.amountUsd;
+
+export function windowStart(asOf) {
+  const start = new Date(`${asOf}T00:00:00Z`);
+  start.setUTCFullYear(start.getUTCFullYear() - 1);
+  return start.toISOString().slice(0, 10);
+}
+
+export function raisedInLastYear(doc) {
+  const to = doc.market.asOf, from = windowStart(to);
+  const inWindow = date => Boolean(date) && date > from && date <= to;
+  const rounds = [];
+  const add = (name, round) => {
+    const amountUsd = freshAmount(round);
+    if (isFundingRound(round) && inWindow(round.date) && COUNTED.has(round.confidence) && amountUsd > 0) {
+      rounds.push({ name, series: round.series, date: round.date, amountUsd });
+    }
+  };
+  for (const c of doc.companies) {
+    if (c.class === 'platform') continue;
+    if (c.lastRound) add(c.name, c.lastRound);
+    for (const round of c.earlierRounds ?? []) add(c.name, round);
+  }
+  for (const item of doc.market.judgedExcluded ?? []) for (const round of item.rounds ?? []) add(item.name, round);
+  rounds.sort((a, b) => b.date.localeCompare(a.date) || b.amountUsd - a.amountUsd);
+  const since = new Date(`${from}T00:00:00Z`); since.setUTCDate(since.getUTCDate() + 1);
+  return {
+    from,
+    // The first day inside the window, for display.
+    since: since.toISOString().slice(0, 10),
+    to,
+    totalUsd: rounds.reduce((sum, r) => sum + r.amountUsd, 0),
+    rounds,
+    companies: new Set(rounds.map(r => r.name)).size,
+  };
+}

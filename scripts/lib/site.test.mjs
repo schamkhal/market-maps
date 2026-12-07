@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { buildSite, loadTemplates, loadLogos, orderMarkets, toPagePayload } from './site.mjs';
 import { loadPreviews, previewHashes } from './previews.mjs';
 import { RESERVED_AXIS_KEYS, axisKeys } from './validate-market.mjs';
+import { raisedInLastYear } from './funding.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const templates = loadTemplates(ROOT);
@@ -260,5 +261,17 @@ test('front-page previews spread tied scores apart, so no mark hides another', a
     const spots = [...svg.matchAll(/<(?:circle class="preview-mark[^"]*" cx="([\d.]+)" cy="([\d.]+)"|rect class="preview-mark square" x="([\d.]+)" y="([\d.]+)" width="([\d.]+)")/g)]
       .map(m => m[1] != null ? `${m[1]}|${m[2]}` : `${(+m[3] + +m[5] / 2).toFixed(1)}|${(+m[4] + +m[5] / 2).toFixed(1)}`);
     assert.equal(new Set(spots).size, spots.length, `${f}: two preview marks share a centre`);
+  }
+});
+
+test('each map shows money raised in the last 12 months, and no score log or reading notes', () => {
+  const { files } = buildSite(published, { templates, relative: true });
+  for (const doc of published) {
+    const page = files.get(`${doc.market.id}/index.html`), site = siteJSON(page);
+    assert.equal(site.raisedLastYear.totalUsd, raisedInLastYear(doc).totalUsd);
+    assert.ok(site.raisedLastYear.totalUsd > 0 && site.raisedLastYear.since, 'the figure and the first day of its window travel to the page');
+    assert.equal(site.scoreLog, undefined, 'the score log stays in the data');
+    assert.ok(site.judgedExcluded.every(item => item.rounds === undefined), 'departed companies\' rounds stay behind the total');
+    assert.doesNotMatch(page, /How have scores changed|scoreLogPanel|researchSummary|Positions reflect editorial judgment|latest rounds announced/);
   }
 });

@@ -22,6 +22,7 @@ import path from 'node:path';
 import { configureCategories, configureAxes, esc } from '../../templates/map-model.mjs';
 import { renderHub } from './hub.mjs';
 import { PREVIEW } from './previews.mjs';
+import { raisedInLastYear } from './funding.mjs';
 
 export const FONTS_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap';
 
@@ -248,11 +249,10 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
       inclusion: m.market.inclusion,
       exclusions: m.market.exclusions ?? [],
       excludedNonUS: m.market.excludedNonUS ?? [],
-      judgedExcluded: m.market.judgedExcluded ?? [],
-      scoreLog: (m.market.scoreLog ?? []).map(entry => ({
-        ...entry,
-        changes: entry.changes.map(ch => ({ ...ch, name: m.companies.find(c => c.id === ch.id)?.name ?? ch.id })),
-      })),
+      // The list shows each name and reason; rounds stay in the data, behind the total.
+      judgedExcluded: (m.market.judgedExcluded ?? []).map(({ rounds, ...item }) => item),
+      // The score log stays in the data as the record of every change; the site does not show it.
+      raisedLastYear: (({ since, totalUsd, companies, rounds }) => ({ since, totalUsd, companies, rounds: rounds.length }))(raisedInLastYear(m)),
       axes: m.market.axes,
       categories: m.market.categories ?? [],
       quadrants: m.market.quadrants ?? {},

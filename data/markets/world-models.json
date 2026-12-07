@@ -147,7 +147,7 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1345,6 +1345,23 @@
           "date": "2026-09-29"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 320000000,
+          "date": "2026-06-25",
+          "leads": [
+            "Khosla Ventures"
+          ],
+          "confidence": "reported",
+          "note": null,
+          "source": {
+            "url": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+            "publisher": "TechCrunch",
+            "date": "2026-06-25"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 674000000,
         "totalRaisedConfidence": "reported",
@@ -1392,10 +1409,16 @@
           "url": "https://www.generalintuition.com",
           "publisher": "General Intuition",
           "date": "2026-12-05"
+        },
+        {
+          "title": "General Intuition $320M at $2.3B, June 25, 2026",
+          "url": "https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "runway",
@@ -2439,6 +2462,34 @@
           "date": "2026-06-15"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Pre-B",
+          "amountUsd": 148000000,
+          "date": "2026-03-05",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Nearly CNY 1B, about $148M.",
+          "source": {
+            "url": "https://www.36kr.com/p/3709674264883587",
+            "publisher": "36Kr",
+            "date": "2026-03-05"
+          }
+        },
+        {
+          "series": "Series B1",
+          "amountUsd": 222000000,
+          "date": "2026-04-16",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Nearly CNY 1.5B, about $222M.",
+          "source": {
+            "url": "https://m.bjnews.com.cn/detail/1776314338129018.html",
+            "publisher": "Beijing News",
+            "date": "2026-04-16"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 518000000,
         "totalRaisedConfidence": "minimum",
@@ -2516,10 +2567,22 @@
           "url": "https://arxiv.org/abs/2607.02642",
           "publisher": "arXiv",
           "date": "2026-12-05"
+        },
+        {
+          "title": "GigaAI Pre-B of nearly CNY 1B",
+          "url": "https://www.36kr.com/p/3709674264883587",
+          "publisher": "36Kr",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "GigaAI Series B1 of nearly CNY 1.5B, April 16, 2026",
+          "url": "https://m.bjnews.com.cn/detail/1776314338129018.html",
+          "publisher": "Beijing News",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "black-forest-labs",
@@ -3008,6 +3071,7 @@
       "lastRound": {
         "series": "Series C (with extension)",
         "amountUsd": 439000000,
+        "newMoneyUsd": 139000000,
         "postMoneyUsd": null,
         "date": "2026-07-14",
         "leads": [],
@@ -3030,6 +3094,23 @@
           "date": "2026-07-14"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Series C",
+          "amountUsd": 300000000,
+          "date": "2026-03-12",
+          "leads": [
+            "CDH Investments"
+          ],
+          "confidence": "reported",
+          "note": "PixVerse did not disclose the amount; Bloomberg reported about $300M.",
+          "source": {
+            "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+            "publisher": "TechCrunch",
+            "date": "2026-07-13"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 499000000,
         "totalRaisedConfidence": "minimum",
@@ -3083,10 +3164,22 @@
           "url": "https://pixverse.ai/en/blog",
           "publisher": "PixVerse",
           "date": "2026-12-05"
+        },
+        {
+          "title": "PixVerse closes Series C led by CDH Investments, March 12, 2026",
+          "url": "https://pixverse.ai/en/blog/pixverse-joins-global-ai-unicorns-asia-largest-funding-ai-video",
+          "publisher": "PixVerse",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "PixVerse Series C extension; Bloomberg put the March close near $300M",
+          "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "lingbot-world",

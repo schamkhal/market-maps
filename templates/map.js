@@ -64,13 +64,14 @@ function initialize() {
   if (SITE.tagline) $('#tagline').textContent = SITE.tagline; else $('#tagline').remove();
   if (author) $('#byline').innerHTML = `By <strong>${esc(author)}</strong>`; else $('#byline').remove();
   const stats = heroStats(DATA, SITE.asOf);
+  const raised = SITE.raisedLastYear;
   $('#marketStats').innerHTML = [
     [stats.tracked, 'products tracked'],
-    [money(stats.raisedThisYear), `in latest rounds announced in ${stats.year}`],
+    [totalMoney(raised.totalUsd), 'raised in the last 12 months'],
     [stats.recentRounds, 'rounds in the last 90 days'],
     [stats.platforms, 'big-platform products'],
   ].map(([value, label]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('');
-  $('#statsNote').textContent = `Adds up each company's most recent round when it was announced in ${stats.year} (${stats.roundsThisYear} ${stats.roundsThisYear === 1 ? 'company' : 'companies'}). It is not all money raised this year: a company's earlier ${stats.year} rounds, and rounds whose size was not disclosed, are left out.`;
+  $('#statsNote').textContent = `Adds up every funding round announced from ${date(raised.since)} to ${date(SITE.asOf)} by companies on this map, ${raised.rounds} ${raised.rounds === 1 ? 'round' : 'rounds'} at ${raised.companies} ${raised.companies === 1 ? 'company' : 'companies'}, including companies that shut down or were acquired in that time. Rounds whose size was not disclosed, platform products and acquisition prices are left out, so the true figure is higher.`;
   document.querySelectorAll('[data-home]').forEach(link => link.href = SITE.home);
   if (SITE.maps?.length > 1) {
     $('#mapSwitch').hidden = false;
@@ -96,7 +97,6 @@ function initialize() {
   }).join('');
   $('#scopeDetails').innerHTML = `<p>${esc(SITE.scope)}</p><ul>${SITE.inclusion.map(item => `<li>${esc(item)}</li>`).join('')}</ul>${SITE.exclusions.length ? `<p>Outside the target scope: ${esc(SITE.exclusions.join('; '))}.</p>` : ''}`;
   renderExclusions();
-  renderScoreLog();
 
   $('#categoryFilters').addEventListener('click', event => {
     const button = event.target.closest('[data-category]');
@@ -229,17 +229,6 @@ function trackSections() {
   };
   addEventListener('scroll', () => { frame ||= requestAnimationFrame(update); }, { passive: true });
   update();
-}
-
-// Newest first; each change names the company, the axis and the reason.
-function renderScoreLog() {
-  const log = SITE.scoreLog || [];
-  if (!log.length) return;
-  $('#scoreLogPanel').hidden = false;
-  $('#scoreLogDetails').innerHTML = `<p>Every change to a published score is recorded here with its reason.</p>`
-    + [...log].reverse().map(entry => `<div class="score-log-entry"><p><strong>${esc(date(entry.date))}</strong> · ${esc(entry.note)}</p>`
-      + (entry.changes.length ? `<ul class="score-log">${entry.changes.map(ch => `<li><strong>${esc(ch.name)}</strong> · ${esc(AXIS_NAMES[ch.axis] || ch.axis)} ${ch.from} → ${ch.to}<span>${esc(ch.why)}</span></li>`).join('')}</ul>` : '')
-      + `</div>`).join('');
 }
 
 function renderExclusions() {
@@ -446,7 +435,6 @@ function renderResearch(rows) {
   const { top, more, expanded } = researchFeed(rows, { asOf: SITE.asOf });
   const articles = researchExpanded ? expanded : top;
   const byId = new Map(DATA.map(c => [c.id, c]));
-  $('#researchSummary').textContent = rows.length === DATA.length ? 'Recent coverage across the landscape, grouped by article.' : `Recent coverage for the ${rows.length} products in this view.`;
   const toggle = $('#researchMore');
   toggle.hidden = !more.length;
   toggle.setAttribute('aria-expanded', String(researchExpanded));

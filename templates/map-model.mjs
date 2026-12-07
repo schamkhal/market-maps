@@ -57,6 +57,15 @@ export const date = value => value ? new Date(value + 'T00:00:00').toLocaleDateS
 export const money = value => value == null ? 'Unknown' : new Intl.NumberFormat('en-US', {
   style: 'currency', currency: 'USD', notation: 'compact', minimumFractionDigits: 0, maximumFractionDigits: 1,
 }).format(value);
+// The 12-month total in the hero has its own precision, set by the owner: whole
+// millions under $1B ($386M), two decimals from $1B to $10B ($2.37B), one above ($12.4B).
+export function totalMoney(value) {
+  if (value == null) return money(value);
+  const digits = value >= 10e9 ? 1 : value >= 1e9 ? 2 : 0;
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency', currency: 'USD', notation: 'compact', minimumFractionDigits: digits, maximumFractionDigits: digits,
+  }).format(value);
+}
 
 // The label a crowded chart can afford: "Comet", not "Comet (Perplexity)".
 export const labelFor = company => company.shortName || company.name;
@@ -281,21 +290,16 @@ export function legendReferences(maximum) {
   return refs.length ? refs : [maximum];
 }
 
-// Headline numbers for the hero. Rounds are each company's latest round only,
-// so the sum is a floor on capital raised, never a double count. For an
+// Headline counts for the hero. Money raised in the last 12 months is worked
+// out at build time from every recorded round (scripts/lib/funding.mjs). For an
 // acquired company the latest event is the acquisition, not a funding round,
 // and a platform's "round" belongs to its parent — so only independents count.
 export function heroStats(companies, asOf) {
   const end = new Date(asOf + 'T00:00:00');
-  const year = end.getFullYear();
   const funded = companies.filter(c => c.cls === 'independent' && c.lastDate);
-  const thisYear = funded.filter(c => new Date(c.lastDate + 'T00:00:00').getFullYear() === year);
   const recent = funded.filter(c => { const days = (end - new Date(c.lastDate + 'T00:00:00')) / 864e5; return days >= 0 && days <= 90; });
   return {
     tracked: companies.length,
-    year,
-    raisedThisYear: thisYear.reduce((sum, c) => sum + (c.lastAmount || 0), 0),
-    roundsThisYear: thisYear.filter(c => c.lastAmount).length,
     recentRounds: recent.length,
     platforms: companies.filter(c => c.cls === 'platform').length,
   };

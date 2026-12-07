@@ -143,7 +143,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -855,6 +855,95 @@
         "date": "2026-12-06",
         "note": "Hiverge (algorithm discovery, Cambridge, UK) joined the map at research autonomy 60, scientific range 50 and access 25, and Discovery Loop (Jeff Dean’s company automating machine-learning research) at 50, 25 and 10, scored on what it has shown of its in-house system. No other score changed.",
         "changes": []
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Intology now scores Locus throughout, the system its site leads with, instead of mixing Zochi (autonomy) with Locus (range). Scientific range 35 and access 20 stay, now named for Locus. The AI Scientist row is renamed The Agentic Scientist (Sakana AI), the third generation it already scored; none of its scores changed.",
+        "changes": [
+          {
+            "id": "intology",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 60,
+            "why": "Locus formulates experiment ideas, runs them in parallel and samples new ones from evaluation feedback toward a metric people set, changing its own methods as it goes: the 60 anchor, as for Autoscience, Aemon and Hiverge. Zochi’s peer-reviewed paper had set 80, but Zochi is no longer what Intology leads with."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook. A company sits on the highest anchor it fully meets; each piece of the next anchor it also shows lifts it by 5, and on scientific range and access sustained work or a fuller step lifts it by 10, never as far as the next anchor. Plans and named uses without results do not lift. Every company was checked against the criteria on its evidence, and none moved to tidy the chart: ten scores changed, and companies whose evidence matches an anchor’s description exactly stay on it. Radical AI’s range and the access of Intology, Autopoiesis, ChemPilot, Discovery Loop, XtalPi Science and Atinary keep their scores, with rationales reworded to the criteria.",
+        "changes": [
+          {
+            "id": "insilico-labclaw",
+            "axis": "autonomy",
+            "from": 0,
+            "to": 5,
+            "why": "LabClaw proposes the next round from its results, updating the target rankings, but has not shown running it: one piece of the 20 anchor, a lift of 5."
+          },
+          {
+            "id": "medra",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 65,
+            "why": "AI Experimentalist chooses which kinds of experiment a campaign runs, building its assay cascade from the available assays: one piece of the 80 anchor, a lift of 5."
+          },
+          {
+            "id": "autopoiesis",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Columbus-1’s Bluetooth findings were reproduced and confirmed by Xchg Labs: a discovery confirmed outside the company, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "autopoiesis",
+            "axis": "range",
+            "from": 75,
+            "to": 30,
+            "why": "Columbus-1 has two published results, in computer security and rocket design; the third field once counted, interpretability, is the team’s analysis of its own model. Results in one subfield (25) plus a single result in a second field (+5)."
+          },
+          {
+            "id": "edison-scientific",
+            "axis": "range",
+            "from": 60,
+            "to": 55,
+            "why": "Edison’s site shows one case outside biology and medicine, Tonio Buonassisi’s team at MIT; a single case in a further science lifts by 5, not the 10 kept for sustained work."
+          },
+          {
+            "id": "synthetic-sciences",
+            "axis": "range",
+            "from": 25,
+            "to": 30,
+            "why": "Ascent’s one protein-binder screen is a single result in a further subfield: a lift of 5."
+          },
+          {
+            "id": "potato",
+            "axis": "access",
+            "from": 55,
+            "to": 50,
+            "why": "Potato’s pricing page now offers its free introductory tools to select users on request, not to anyone, so the free-tier lift no longer applies."
+          },
+          {
+            "id": "periodic-labs",
+            "axis": "access",
+            "from": 15,
+            "to": 10,
+            "why": "Under the written criteria, work with an outside organization lifts own use by 10, a named partner and published results by 5 each; Periodic’s one industry deployment names no partner and publishes no results."
+          },
+          {
+            "id": "altrove",
+            "axis": "access",
+            "from": 10,
+            "to": 25,
+            "why": "Altrove’s site now offers partnerships to industrial companies on their own critical materials: partnerships by arrangement, the 25 anchor. Plans to sell its own materials, which set the old score, do not count."
+          },
+          {
+            "id": "hiverge",
+            "axis": "access",
+            "from": 25,
+            "to": 35,
+            "why": "Invited users get their own accounts on the Hive, an invitation-only preview of the product: a lift of 10, as for XtalPi Science."
+          }
+        ]
       }
     ]
   },
@@ -1002,10 +1091,16 @@
           "url": "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
           "publisher": "Lila Sciences",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Lila news: green-hydrogen catalysts (September 2026), mRNA to CAR-T (August 2026), Amazon Discovery Labs (December 2026)",
+          "url": "https://www.lila.ai/news",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "periodic-labs",
@@ -1043,8 +1138,8 @@
           "rationale": "Materials science, with the chemistry and physics it needs: one science, the 50 anchor."
         },
         "access": {
-          "score": 15,
-          "rationale": "Periodic Labs uses its labs for its own research, the 0 anchor, lifted because it also works with partners by arrangement. No partner program or pilot is named, so short of 25."
+          "score": 10,
+          "rationale": "Periodic Labs uses its labs and Periodic Neon for its own research, the 0 anchor. Its site describes work with industry, training custom agents for an unnamed semiconductor manufacturer, which lifts it by 10. The partner is not named, no results are published and its AI-run labs are not offered, so short of 25."
         }
       },
       "lastRound": {
@@ -1128,10 +1223,16 @@
           "url": "https://periodic.com/news/building-labs-that-learn",
           "publisher": "Periodic Labs",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Periodic Labs site: custom agents for an unnamed semiconductor manufacturer; Get in touch",
+          "url": "https://periodic.com",
+          "publisher": "Periodic Labs",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "medra",
@@ -1156,8 +1257,8 @@
       "traction": "Medra Lab 001, its autonomous lab in San Francisco, is running, and Medra has launched AI Experimentalist, the reasoning layer of its platform, with a DARPA-funded collaboration.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "AI Experimentalist (June 2026) designs, runs, interprets and revises experiments in Medra’s Physical AI Lab toward goals scientists set, and changes its own protocols as it goes: in its EGFR campaign it dropped cloning, tested linear-template designs and protocol conditions in parallel and adapted the workflow, the 60 anchor. Its published case optimizes a screening workflow rather than investigating a scientific question, so short of 80."
+          "score": 65,
+          "rationale": "AI Experimentalist (June 2026) designs, runs, interprets and revises experiments in Medra’s Physical AI Lab toward goals scientists set, and changes its own protocols as it goes: in its EGFR campaign it dropped cloning, tested linear-template designs and protocol conditions in parallel and adapted the workflow, the 60 anchor. It also builds each campaign’s assay cascade from the available assays and analytical approaches, choosing which kinds of experiment to run, one piece of 80, which lifts it by 5. Forming its own hypotheses and reporting why results came out as they did are not shown, so short of 80."
         },
         "range": {
           "score": 50,
@@ -1238,13 +1339,19 @@
           "url": "https://www.medra.ai/ai-experimentalist",
           "publisher": "Medra",
           "date": "2026-12-06"
+        },
+        {
+          "title": "AI Experimentalist: builds a campaign’s assay cascade from the available assays, interprets results and deploys revised protocols (updated December 1, 2026)",
+          "url": "https://www.medra.ai/ai-experimentalist",
+          "publisher": "Medra",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "radical-ai",
@@ -1274,7 +1381,7 @@
         },
         "range": {
           "score": 30,
-          "rationale": "Materials science in aim, but its lab today mixes, melts and tests alloys, more than 25 a day: a subfield, like the 25 anchor’s battery materials, lifted slightly because it says it is also pursuing batteries, semiconductors and heat-resistant alloys."
+          "rationale": "Radical AI’s self-driving lab mixes, melts and tests alloys, more than 25 a day, and Purdue’s torch test confirmed one of its aerospace alloys (August 2026): one subfield, the 25 anchor. A partnership with Sandia National Laboratories on materials for hydrogen purification (September 2026), a single case in a further subfield, lifts it by 5. Chips and energy are named as aims without results, so they do not count."
         },
         "access": {
           "score": 25,
@@ -1377,13 +1484,19 @@
           "url": "https://www.radical-ai.com",
           "publisher": "Radical AI",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Radical AI site: Purdue torch test (August 7, 2026), Sandia hydrogen-purification partnership (September 29, 2026), Wiley data partnership",
+          "url": "https://www.radical-ai.com",
+          "publisher": "Radical AI",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chemify",
@@ -1423,6 +1536,7 @@
       "lastRound": {
         "series": "Series B",
         "amountUsd": 70000000,
+        "newMoneyUsd": 20000000,
         "postMoneyUsd": 145730000,
         "date": "2026-09-16",
         "leads": [
@@ -1481,13 +1595,25 @@
           "url": "https://www.chemify.io/news/",
           "publisher": "Chemify",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Chemify Series B extended to £51.9M ($70M)",
+          "url": "https://www.cityam.com/?p=2458046",
+          "publisher": "Chemify / Business Wire via City AM",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Chemify site: Genesis programmes; complex molecules made today, materials and formulations named as capabilities",
+          "url": "https://www.chemify.io/",
+          "publisher": "Chemify",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "potato",
@@ -1517,7 +1643,7 @@
         }
       ],
       "parent": null,
-      "traction": "Free Open Access tier; Potato+ ($1,500 a month) and PotatoPro ($10,000 a month, closed-loop optimization with automation) are offered through early access, with enterprise robot and instrument integrations.",
+      "traction": "Free introductory tools for select users on request; Potato+ ($1,500 a month) and PotatoPro ($10,000 a month, closed-loop optimization with Bayesian next-round recommendations) are offered through early access, with robot and instrument integrations for enterprises.",
       "axes": {
         "autonomy": {
           "score": 20,
@@ -1528,8 +1654,8 @@
           "rationale": "Focused on protocols and plate-based assay optimization in biology labs."
         },
         "access": {
-          "score": 55,
-          "rationale": "Potato’s paid optimization plans run through early access, a product researchers can apply for (50), lifted because a free tier is open to anyone. The paid products are not generally available, so short of 75."
+          "score": 50,
+          "rationale": "Potato’s paid optimization plans, Potato+ and PotatoPro, run through early access: a product researchers can apply for, the 50 anchor. Its free introductory tools, for literature and protocols, now go to select users on request rather than to anyone, so they no longer lift it, and the paid plans are not generally available, so short of 75."
         }
       },
       "lastRound": {
@@ -1598,6 +1724,12 @@
           "url": "https://www.potato.ai",
           "publisher": "Potato",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Potato pricing: free introductory tools for select users on request; Potato+ and PotatoPro through early access, with Bayesian next-round recommendations",
+          "url": "https://www.potato.ai/pricing",
+          "publisher": "Potato",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
@@ -1606,7 +1738,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "edison-scientific",
@@ -1638,8 +1770,8 @@
           "rationale": "Kosmos reads literature, analyses data, generates and branches hypotheses and steers each investigation mid-run on questions scientists set, then surfaces what it found: the 80 anchor."
         },
         "range": {
-          "score": 60,
-          "rationale": "Kosmos covers biology and medicine first, one science (50), lifted by work across other data-rich sciences. Several sciences are not yet shown, so short of 75."
+          "score": 55,
+          "rationale": "Kosmos is deployed across biology and medicine, from target identification through clinical development: one science, the 50 anchor. A single case outside it, MIT mechanical-engineering professor Tonio Buonassisi’s team running 292 analysis trajectories with Kosmos in a day, lifts it by 5. Sustained work in another science is not shown, so short of 75."
         },
         "access": {
           "score": 75,
@@ -1702,10 +1834,16 @@
           "url": "https://edisonscientific.com",
           "publisher": "Edison Scientific",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Edison Scientific site: Kosmos across drug development; MIT’s Tonio Buonassisi on 292 analysis trajectories in 24 hours",
+          "url": "https://edisonscientific.com",
+          "publisher": "Edison Scientific",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "autoscience",
@@ -1838,10 +1976,16 @@
           "url": "https://www.autoscience.ai/",
           "publisher": "Autoscience",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Mira: agents work for weeks from early hypotheses through successive experiments; results checked before later agents build on them",
+          "url": "https://www.autoscience.ai/mira",
+          "publisher": "Autoscience",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "drylab",
@@ -2111,7 +2255,7 @@
       "region": "US",
       "hq": "San Francisco Bay Area, United States",
       "website": "https://intology.ai",
-      "description": "Research lab building “artificial scientists” for AI research: Zochi wrote a paper accepted to the ACL 2025 main track, and Locus runs thousands of experiments in parallel over days to improve models, now including molecular-design models.",
+      "description": "Research lab building systems that automate AI research and development. Its Locus runs thousands of experiments in parallel over days to improve models, now including molecular-design models; its earlier system, Zochi, wrote a paper accepted to the ACL 2025 main track.",
       "founded": 2025,
       "founders": [
         {
@@ -2124,16 +2268,16 @@
       "traction": "Locus beat human experts on METR’s RE-Bench in November 2025, set a NanoGPT speedrun record in January 2026, reported state-of-the-art automated post-training in August 2026 and molecular-discovery results in November 2026, including a proprietary commercial task.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Zochi took a paper through ACL 2025 main-conference peer review from only a research area people supplied, choosing the direction, designing the method, its experiments and ablations, and writing it up: the 80 anchor. Locus, Intology’s newer system, runs closed loops against set benchmarks and is not what this row scores."
+          "score": 60,
+          "rationale": "Locus (November 2026) formulates experiment ideas, runs many in parallel and samples new ones from evaluation feedback toward a metric people set, and changes its own methods along the way, generating nearly 1M synthetic training molecules and scaling models to billions of parameters: the 60 anchor, as for Autoscience’s Mira, Aemon and Hiverge. It returns the best model rather than investigating a question and reporting why, so short of 80. Zochi, the earlier system whose ACL 2025 paper set the old score, is not what Intology now leads with."
         },
         "range": {
           "score": 35,
-          "rationale": "Locus works on AI research and model building, one subfield (25), lifted by applications to molecular property prediction and antibody design. Not yet a whole science, so short of 50."
+          "rationale": "Locus (November 2026) works on AI research and model building, one subfield (25), lifted by applying it to molecular property prediction, small-molecule potency prediction and antibody design. Not yet a whole science, so short of 50."
         },
         "access": {
           "score": 20,
-          "rationale": "Intology offers no public product: its results come from its own runs (0) and an unnamed commercial task, which suggests work with partners by arrangement, so just below the 25 anchor."
+          "rationale": "Locus has no public product: its results come from Intology’s own runs, the 0 anchor. It has worked on outside problems, a proprietary commercial task and adapting Boltz’s Boltz-2 models (November 2026), which lifts it by 10; Boltz is named, with its CTO quoted, lifting it by 5; and the results are published, in relative terms for the commercial task, lifting it by 5. Locus is not offered to others, so short of 25."
         }
       },
       "lastRound": {
@@ -2189,6 +2333,18 @@
           "url": "https://intology.ai/blog/zochi-acl",
           "publisher": "Intology",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Intology site leads with Locus; Zochi listed fifth",
+          "url": "https://intology.ai",
+          "publisher": "Intology",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Locus automating AI R&D for molecular discovery (November 3, 2026): Boltz-2 adapted, with Boltz’s CTO quoted; a proprietary commercial task reported in relative terms",
+          "url": "https://intology.ai/blog/automating-ai-rd-for-molecular-discovery",
+          "publisher": "Intology",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
@@ -2197,7 +2353,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "autolab",
@@ -2291,22 +2447,23 @@
     },
     {
       "id": "sakana-ai-scientist",
-      "name": "The AI Scientist (Sakana AI)",
-      "shortName": "AI Scientist",
+      "name": "The Agentic Scientist (Sakana AI)",
+      "shortName": "Agentic Scientist",
       "company": "Sakana AI",
       "aliases": [
-        "The AI Scientist"
+        "The AI Scientist",
+        "AI Scientist-v3"
       ],
       "class": "platform",
       "category": "computational",
       "brand": "Sakana AI",
       "region": "Japan",
       "hq": "Tokyo, Japan",
-      "website": "https://sakana.ai/ai-scientist/",
-      "description": "Open-source system from Tokyo’s Sakana AI that automates machine-learning research end to end: it generates ideas, writes and runs experiment code, evaluates results and drafts papers. Its third generation, The Agentic Scientist (AI Scientist-v3, October 2026), orchestrates coding agents that test hypotheses in parallel against a scripted evaluator and ground the manuscript in the winning results.",
+      "website": "https://sakana.ai/agentic-scientist/",
+      "description": "The Agentic Scientist (AI Scientist-v3, October 2026) is the third generation of Tokyo-based Sakana AI’s open-source research system, formerly The AI Scientist, which automates machine-learning research end to end: it generates ideas, writes and runs experiment code, evaluates results and drafts papers. It orchestrates coding agents that test hypotheses in parallel against a scripted evaluator and grounds the manuscript in the winning results.",
       "founded": null,
       "founders": [],
-      "parent": "Sakana AI — private Tokyo AI company, valued at about $2.6B after a $135M Series B in November 2025. The AI Scientist is one open-source research system; the company's valuation is not a standalone figure for it.",
+      "parent": "Sakana AI — private Tokyo AI company, valued at about $2.6B after a $135M Series B in November 2025. The Agentic Scientist is one open-source research system; the company's valuation is not a standalone figure for it.",
       "traction": "Code released openly on GitHub. A paper written by its second version passed peer review at an ICLR 2025 workshop, the system was described in Nature in March 2026, and a paper co-discovered with The Agentic Scientist was accepted as an ALIFE 2026 oral presentation.",
       "axes": {
         "autonomy": {
@@ -2427,10 +2584,16 @@
           "url": "https://github.com/SakanaAI/AI-Scientist-v3",
           "publisher": "GitHub",
           "date": "2026-12-06"
+        },
+        {
+          "title": "The Agentic Scientist: people set the question and chose directions between rounds; the ALIFE 2026 paper studies Error Diffusion, a learning rule",
+          "url": "https://sakana.ai/agentic-scientist/",
+          "publisher": "Sakana AI",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "atinary",
@@ -2472,7 +2635,7 @@
         },
         "access": {
           "score": 60,
-          "rationale": "Sold to companies as software and through its Boston lab, by arrangement: past pilots (25) and previews (50), toward a generally available product (75)."
+          "rationale": "SDLabs is sold to companies through “Contact us”, the 50 anchor, and companies set it up and run it themselves in a browser, deploying it in under two hours, which lifts it by 10. There is no open sign-up or public price, so short of 75."
         }
       },
       "lastRound": {
@@ -2534,10 +2697,16 @@
           "url": "https://atinary.com/news/",
           "publisher": "Atinary",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Atinary site: SDLabs runs in a browser and deploys in under two hours; Contact us",
+          "url": "https://atinary.com",
+          "publisher": "Atinary",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "orbital-industries",
@@ -2671,10 +2840,22 @@
           "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
           "publisher": "Orbital Industries",
           "date": "2026-12-06"
+        },
+        {
+          "title": "BASF ECMS licenses and deploys CurieOS (August 5, 2026)",
+          "url": "https://www.orbitalindustries.com/news/press/basf-ecms-ai-materials-discovery-platform",
+          "publisher": "Orbital Industries",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Orbital Industries site: CurieOS waitlist",
+          "url": "https://www.orbitalindustries.com/",
+          "publisher": "Orbital Industries",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "altrove",
@@ -2714,8 +2895,8 @@
           "rationale": "Inorganic materials that replace critical raw materials: one subfield, the 25 anchor."
         },
         "access": {
-          "score": 10,
-          "rationale": "Used for its own materials, which it plans to make and sell: near the 0 anchor."
+          "score": 25,
+          "rationale": "Altrove offers partnerships to industrial companies through “Partner with us”, designing and making substitutes for their critical materials with its AI and automated labs: partnerships by arrangement, the 25 anchor."
         }
       },
       "lastRound": {
@@ -2781,10 +2962,16 @@
           "url": "https://www.altrove.ai/resources",
           "publisher": "Altrove",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Altrove site: Partner with us, substitutes for industrial partners’ critical materials",
+          "url": "https://www.altrove.ai",
+          "publisher": "Altrove",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "owkin",
@@ -2935,7 +3122,7 @@
         },
         "access": {
           "score": 35,
-          "rationale": "Invitation-based testing with selected companies: past pilots by arrangement (25), but not yet open to apply (50). The XtalPi Scientists Program, announced December 2, 2026, will take applications from early-career researchers once its first challenges open; it is not scored until then."
+          "rationale": "XtalPi Science (released July 29, 2026) is in invitation-based testing with selected pharmaceutical and materials companies, who use the platform themselves: partnerships by arrangement (25), lifted by 10 for an invitation-only preview. It is not yet open to apply (50). The XtalPi Scientists Program, announced December 2, 2026, will take applications from early-career researchers once its first challenges open; it is not scored until then."
         }
       },
       "lastRound": {
@@ -3590,8 +3777,8 @@
       "traction": "Announced May 6, 2026. In an anti-aging target study it ranked targets, ran a seven-step cell experiment and updated the target rankings, with researchers confirming three decisions.",
       "axes": {
         "autonomy": {
-          "score": 0,
-          "rationale": "LabClaw (May 2026) takes a research question from target selection through robotic experiments and analysis to updated target rankings, with a scientist confirming three critical steps: one full research cycle for people to review, the 0 anchor. Running round after round is not shown."
+          "score": 5,
+          "rationale": "LabClaw (May 2026) takes a research question from target selection through robotic experiments and analysis, with a scientist confirming three critical steps: one full research cycle for people to review, the 0 anchor. It then feeds the results back into PandaOmics and updates the target rankings, proposing the next round from the results, which lifts it by 5. Running that next round is not shown, so short of 20."
         },
         "range": {
           "score": 50,
@@ -3679,8 +3866,8 @@
           "rationale": "Ascent takes a research goal, surveys the literature and plans its own experiments, then its agents run experiment after experiment against a fixed evaluation for hours or days, keeping or discarding each change: it chooses its own approach toward an evaluation people set, the 60 anchor. Its results are measured against that evaluation rather than reported on an open question, so short of 80."
         },
         "range": {
-          "score": 25,
-          "rationale": "Ascent is built for frontier AI research, with one protein-binder screen shown: one subfield, the 25 anchor’s machine-learning example."
+          "score": 30,
+          "rationale": "Ascent is built for frontier AI research: one subfield, the 25 anchor’s machine-learning example. A protein-binder screen shown on Synthetic Sciences’ site, a single result in a further subfield, lifts it by 5."
         },
         "access": {
           "score": 50,
@@ -3725,10 +3912,16 @@
           "url": "https://tryascent.ai/",
           "publisher": "Synthetic Sciences",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Ascent: research-goal sessions return results for people to inspect; agent swarms hill-climb against a locked evaluation",
+          "url": "https://tryascent.ai/",
+          "publisher": "Synthetic Sciences",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "chempilot",
@@ -3774,7 +3967,7 @@
         },
         "access": {
           "score": 10,
-          "rationale": "Used for its own materials, which it plans to make and sell, with some work through defense partners: near the 0 anchor, as for Altrove."
+          "rationale": "ChemPilot’s lab is used for its own materials, which it plans to make and sell: the 0 anchor. Work on energetic materials with partners lifts it by 10; the partners are not named, no results from that work are published and the lab is not offered to others, so short of 25."
         }
       },
       "lastRound": {
@@ -3809,10 +4002,16 @@
           "url": "https://chempilot.ai/",
           "publisher": "ChemPilot",
           "date": "2026-12-06"
+        },
+        {
+          "title": "ChemPilot site: building an autonomous lab for defense and aerospace materials; Talk to us",
+          "url": "https://chempilot.ai/",
+          "publisher": "ChemPilot",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "autopoiesis",
@@ -3850,16 +4049,16 @@
       "traction": "Aristotle is used by researchers at Pfizer, GSK, AstraZeneca, Merck, the FDA, Stanford and MIT, among others, per the company and its lead investor. Columbus-1’s announced results (July 31, 2026): eight Bluetooth zero-day vulnerabilities, found with Xchg Labs, and a self-landing rocket design.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Columbus-1 runs weeks-long investigations on problems people set, exploring, executing and challenging its own ideas with search, code, simulation and CAD, and reopening abandoned paths from the results: the 80 anchor."
+          "score": 85,
+          "rationale": "Columbus-1 (July 2026) runs weeks-long investigations on problems people set, exploring, executing and challenging its own ideas with search, code, simulation and CAD, killing false positives and reopening abandoned paths from the results: the 80 anchor. Xchg Labs independently reproduced and confirmed its Bluetooth findings, a discovery confirmed outside the company, one piece of 100, which lifts it by 5. People chose both of its problems, so short of 100."
         },
         "range": {
-          "score": 75,
-          "rationale": "Columbus-1’s announced results span wireless security, rocket design and machine-learning interpretability: several fields, the 75 anchor."
+          "score": 30,
+          "rationale": "Columbus-1 (July 2026) has two published results: eight Bluetooth vulnerabilities in BlueZ, in computer security, and a self-landing rocket design, in aerospace engineering. Results in one subfield are the 25 anchor; a single result in a second field lifts it by 5. The steering analysis in the same post is the team’s study of its own model, not a Columbus-1 result, and two single results are not work across several sciences, so short of 50."
         },
         "access": {
           "score": 20,
-          "rationale": "Columbus-1 is not offered; its results come from its own runs and one partnership, with Xchg Labs: just below the 25 anchor of partnerships by arrangement, as for Intology."
+          "rationale": "Columbus-1 is not offered: its results come from its own runs, the 0 anchor. It has worked with an outside organization on its Bluetooth findings, which lifts it by 10; the partner, Xchg Labs, is named, lifting it by 5; and the results are published, lifting it by 5. It is not offered to others, so short of 25."
         }
       },
       "lastRound": {
@@ -3914,10 +4113,16 @@
           "url": "https://autopoiesis.science/blog/",
           "publisher": "Autopoiesis Sciences",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Columbus-1: Bluetooth findings reproduced and confirmed by Xchg Labs, and a self-landing rocket design; the steering analysis studies the team’s own model",
+          "url": "https://autopoiesis.science/blog/columbus-1/",
+          "publisher": "Autopoiesis",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "aemon",
@@ -3991,10 +4196,16 @@
           "url": "https://aemon.ai/",
           "publisher": "Aemon",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Aemon site: locked evaluation built with the customer’s team, literature study, circle-packing result",
+          "url": "https://aemon.ai/",
+          "publisher": "Aemon",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "dp-technology",
@@ -4141,8 +4352,8 @@
           "rationale": "The Hive’s published results improve algorithms for mathematical optimisation (NVIDIA’s cuOpt), automated planning (Airbus), machine-learning training (CIFAR-10) and quantum computing (with Quantinuum): computer science and applied mathematics, one science, the 50 anchor. Drug discovery and materials are named as uses without results, so short of 75."
         },
         "access": {
-          "score": 25,
-          "rationale": "The Hive is offered to organisations that contact Hiverge, which then invites their users to the platform, its command-line tool and dashboard: partnerships by arrangement, the 25 anchor, as for Lila Sciences."
+          "score": 35,
+          "rationale": "The Hive is offered to organisations that contact Hiverge, the 25 anchor of partnerships by arrangement. Their users then get invited accounts on the platform itself, with its command-line tool, dashboard and public documentation, an invitation-only preview, which lifts it by 10, as for XtalPi Science. It is not open to apply, so short of 50."
         }
       },
       "lastRound": {
@@ -4304,7 +4515,7 @@
       "axes": {
         "autonomy": {
           "score": 50,
-          "rationale": "Discovery Loop’s in-house system has run more than 5,000 automated improvement loops in which agents run experiments and use the observations to improve its own models and infrastructure: a closed loop toward targets people set, the 40 anchor. Its agents also author code changes, which points to 60, but it has published no description of how a loop works or what people decide, so held below 60."
+          "rationale": "Discovery Loop’s in-house system has run more than 5,000 automated improvement loops in which agents run experiments and use the observations to improve its own models and infrastructure: a closed loop toward targets people set, the 40 anchor. Discovery Loop says its agents also author code changes, the 60 anchor’s capability, stated for its loops but not described, which lifts it by 10. It has published no description of how a loop works or what people decide, so held below 60."
         },
         "range": {
           "score": 25,
@@ -4312,7 +4523,7 @@
         },
         "access": {
           "score": 10,
-          "rationale": "Discovery Loop’s in-house system is used on its own models and infrastructure (0), lifted slightly because it has begun sharing early results with a small group of companies. No product, pilot or partnership is offered, so well short of 25."
+          "rationale": "Discovery Loop’s in-house system is used on its own models and infrastructure, the 0 anchor. It has begun sharing early results with a small group of companies, which lifts it by 10. None is named, and no product, pilot or partnership is offered, so short of 25."
         }
       },
       "lastRound": {

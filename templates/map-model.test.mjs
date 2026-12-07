@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
+import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, totalMoney, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
 const dataset = JSON.parse(fs.readFileSync(new URL('../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
@@ -15,6 +15,16 @@ test('categories come from the dataset, with "all" kept first', () => {
   assert.deepEqual(Object.keys(CATEGORIES), ['all', 'x']);
   configureCategories(dataset.market.categories);
 });
+test('the 12-month total: whole millions under $1B, two decimals to $10B, one above', () => {
+  assert.equal(totalMoney(386.2e6), '$386M');
+  assert.equal(totalMoney(42.5e6), '$43M');
+  assert.equal(totalMoney(2.3749e9), '$2.37B');
+  assert.equal(totalMoney(2.5e9), '$2.50B');
+  assert.equal(totalMoney(9.4e9), '$9.40B');
+  assert.equal(totalMoney(12.46e9), '$12.5B');
+  assert.equal(totalMoney(10e9), '$10.0B');
+});
+
 test('money rounds to one decimal place and never pads with zeros', () => {
   assert.equal(money(30e6), '$30M');
   assert.equal(money(5.2e6), '$5.2M');
@@ -113,7 +123,7 @@ test('hero stats sum latest rounds in the snapshot year, count recent ones, and 
     { cls: 'platform', lastDate: '2026-09-10', lastAmount: 1e9 },
     { cls: 'acquired', lastSeries: 'Acquired', lastDate: '2026-09-02', lastAmount: null },
   ];
-  assert.deepEqual(heroStats(rows, '2026-09-26'), { tracked: 6, year: 2026, raisedThisYear: 15, roundsThisYear: 2, recentRounds: 1, platforms: 1 });
+  assert.deepEqual(heroStats(rows, '2026-09-26'), { tracked: 6, recentRounds: 1, platforms: 1 });
 });
 test('explicit views and all chart options survive a link opened on another device', () => {
   const state = readState('?view=table&cat=workflow&owner=independent&q=calendar&axis=breadth&size=raised&sort=valuation&company=motion');

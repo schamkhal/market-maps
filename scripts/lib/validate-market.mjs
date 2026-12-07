@@ -61,6 +61,15 @@ export function validateMarket(doc) {
   if (new Set(axes).size !== axes.length) fail('', 'market.axes reuses an axis key');
   for (const key of axes) if (RESERVED_AXIS_KEYS.includes(key)) fail('', `axis key "${key}" collides with a page field; rename the axis`);
   const after = d => d && new Date(d) > new Date(market.asOf);
+  const checkRounds = (at, rounds) => {
+    for (const r of rounds ?? []) {
+      if (after(r.date)) fail(at, `round dated ${r.date} is after market.asOf`);
+      if (after(r.source?.date)) fail(at, `round source dated ${r.source.date} is after market.asOf`);
+      if (r.amountUsd != null && !['reported', 'minimum', 'manual', 'estimated', 'rumored'].includes(r.confidence)) fail(at, `a round with an amount cannot be "${r.confidence}"`);
+    }
+  };
+  // A company that shut down or was acquired keeps its rounds on its judgedExcluded entry.
+  for (const item of market.judgedExcluded ?? []) checkRounds(item.name, item.rounds);
 
   const ids = new Set();
   const unsourcedTotals = [];
@@ -122,6 +131,18 @@ export function validateMarket(doc) {
     if (after(c.metrics?.totalRaisedSource?.date)) fail(at, `metrics.totalRaisedSource.date ${c.metrics.totalRaisedSource.date} is after market.asOf`);
     for (const n of c.news ?? []) if (after(n.date)) fail(at, `news item dated ${n.date} is after market.asOf`);
     for (const n of c.checks ?? []) if (after(n.date)) fail(at, `check dated ${n.date} is after market.asOf`);
+
+    // Rule 19: the map adds up every round announced in the 12 months to the
+    // snapshot, so earlier rounds are dated, sourced and older than the latest,
+    // and an extension says how much of its amount was new money.
+    checkRounds(at, c.earlierRounds);
+    for (const r of c.earlierRounds ?? []) {
+      if (round?.date && r.date > round.date) fail(at, `earlier round dated ${r.date} is after lastRound.date ${round.date}`);
+    }
+    if (round?.newMoneyUsd != null) {
+      if (round.amountUsd == null || round.newMoneyUsd > round.amountUsd) fail(at, 'lastRound.newMoneyUsd must be part of lastRound.amountUsd');
+      if (!round.note) fail(at, 'lastRound.newMoneyUsd needs a note explaining the extension');
+    }
 
     // Rule 7: a platform has no founders of its own — it needs a parent description
     // instead, so its page is as informative as an independent's.
