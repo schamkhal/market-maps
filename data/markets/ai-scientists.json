@@ -18,7 +18,7 @@
       "France",
       "Switzerland"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi, DP Technology and Insilico Medicine’s LabClaw (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), ChemLex and Drylab (Singapore), Atinary (Switzerland), and Chemify, LabGenius and Orbital Industries (UK). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi, DP Technology and Insilico Medicine’s LabClaw (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), ChemLex and Drylab (Singapore), Atinary (Switzerland), and Chemify, Hiverge, LabGenius and Orbital Industries (UK). Each profile gives the headquarters.",
     "inclusion": [
       "Runs research steps itself: proposes, runs and learns from experiments, computational or physical",
       "Aimed at discovery: new findings in science or AI research, not writing help or search",
@@ -850,6 +850,11 @@
             "why": "A closed loop toward a set target or evaluation keeps its meaning at the new 40 anchor; changing its own methods is not shown."
           }
         ]
+      },
+      {
+        "date": "2026-12-06",
+        "note": "Hiverge (algorithm discovery, Cambridge, UK) joined the map at research autonomy 60, scientific range 50 and access 25, and Discovery Loop (Jeff Dean’s company automating machine-learning research) at 50, 25 and 10, scored on what it has shown of its in-house system. No other score changed.",
+        "changes": []
       }
     ]
   },
@@ -4087,6 +4092,299 @@
           "title": "DP Technology site: SciMaster, Bohrium",
           "url": "https://www.dp.tech/en",
           "publisher": "DP Technology",
+          "date": "2026-12-06"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "hiverge",
+      "name": "Hiverge",
+      "company": "Hiverge",
+      "aliases": [
+        "the Hive"
+      ],
+      "class": "independent",
+      "category": "computational",
+      "region": "UK",
+      "hq": "Cambridge, UK",
+      "website": "https://hiverge.ai",
+      "description": "Algorithm-discovery company from the Google DeepMind researchers behind AlphaTensor and FunSearch. Its platform, the Hive, runs swarms of AI research agents that propose, test and evolve algorithms in parallel against a customer’s own code, data and evaluation metric, keeping the strongest over successive generations; the results are readable code the customer owns.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Alhussein Fawzi",
+          "role": "Co-founder & CEO; co-inventor of AlphaTensor and FunSearch at Google DeepMind",
+          "linkedin": null
+        },
+        {
+          "name": "Bernardino Romera-Paredes",
+          "role": "Co-founder & CTO; formerly Google DeepMind",
+          "linkedin": null
+        },
+        {
+          "name": "Hamza Fawzi",
+          "role": "Co-founder & Chief Scientist; professor of applied mathematics, University of Cambridge",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "NVIDIA’s cuOpt team used the Hive to make cuOpt the top open-source solver on the MIPfeas optimisation benchmark (December 2026). Quantinuum uses it to search for quantum algorithms, with NVIDIA and AWS (March 2026), and Airbus applies it to planning for its observation satellites and Beluga aircraft. It also set a CIFAR-10 training-speed record (October 2025).",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "The Hive’s agents propose, test and evolve algorithms in parallel against the customer’s own evaluator, generating competing solutions and improving the strongest over successive generations: it changes the code it tries toward an evaluation people set, the 60 anchor, as for Computational Discovery. The customer sets the target and the metric, so short of 80."
+        },
+        "range": {
+          "score": 50,
+          "rationale": "The Hive’s published results improve algorithms for mathematical optimisation (NVIDIA’s cuOpt), automated planning (Airbus), machine-learning training (CIFAR-10) and quantum computing (with Quantinuum): computer science and applied mathematics, one science, the 50 anchor. Drug discovery and materials are named as uses without results, so short of 75."
+        },
+        "access": {
+          "score": 25,
+          "rationale": "The Hive is offered to organisations that contact Hiverge, which then invites their users to the platform, its command-line tool and dashboard: partnerships by arrangement, the 25 anchor, as for Lila Sciences."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 40000000,
+        "postMoneyUsd": null,
+        "date": "2026-12-03",
+        "leads": [
+          "Plural"
+        ],
+        "otherInvestors": [
+          "NVIDIA",
+          "Ahren",
+          "AIC",
+          "Flying Fish",
+          "10x Founders",
+          "1st Kind",
+          "Vela"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Total funding of $45M counts the $5M seed announced in September 2025 and this round (Tech.eu). NVIDIA is also a customer. Valuation not disclosed.",
+        "source": {
+          "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+          "publisher": "Hiverge",
+          "date": "2026-12-03"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 45000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-03"
+        }
+      },
+      "news": [
+        {
+          "title": "Pushing the limits of NVIDIA cuOpt performance with Hiverge",
+          "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
+          "publisher": "Hiverge",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Hiverge raises $40 million to transform the algorithms the world runs on",
+          "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+          "publisher": "Hiverge",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Announcing Hive integration with NVIDIA, Quantinuum, and AWS",
+          "url": "https://hiverge.ai/blog/quantinuum-nvidia-collaboration",
+          "publisher": "Hiverge",
+          "date": "2026-03-16"
+        },
+        {
+          "title": "Long-horizon planning for Airbus Beluga aircraft",
+          "url": "https://hiverge.ai/blog/long-horizon-planning-with-hiverges-platform",
+          "publisher": "Hiverge",
+          "date": "2025-11-25"
+        },
+        {
+          "title": "Achieving AI training world record with the Hive",
+          "url": "https://hiverge.ai/blog/accelerating-ai-training-made-simple",
+          "publisher": "Hiverge",
+          "date": "2025-10-16"
+        },
+        {
+          "title": "Introducing Hiverge: our mission and early results",
+          "url": "https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results",
+          "publisher": "Hiverge",
+          "date": "2025-09-17"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Hiverge site: the Hive, founders, customers",
+          "url": "https://hiverge.ai",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Hiverge press release: $40M led by Plural with NVIDIA and existing investors; Airbus satellite work",
+          "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Hiverge news: post dates",
+          "url": "https://hiverge.ai/news",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Hive documentation: agent swarms against a target and evaluator, invited accounts, CLI and dashboard",
+          "url": "https://docs.hiverge.ai/",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "NVIDIA cuOpt on MIPfeas with the Hive",
+          "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Quantum algorithm search with Quantinuum, NVIDIA and AWS",
+          "url": "https://hiverge.ai/blog/quantinuum-nvidia-collaboration",
+          "publisher": "Hiverge",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Tech.eu: $40M Series A after a $5M seed in September 2025",
+          "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-06"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "discovery-loop",
+      "name": "Discovery Loop",
+      "company": "Discovery Loop",
+      "aliases": [],
+      "class": "independent",
+      "category": "computational",
+      "region": "US",
+      "hq": "United States",
+      "website": "https://www.discoveryloop.com",
+      "description": "Public benefit corporation founded by Jeff Dean, Sanjay Ghemawat, Quoc Le and Oriol Vinyals to automate the experimental loop in machine learning, science and engineering. Its first domain is machine-learning research and engineering, with itself as the first customer: agents propose, run and learn from experiments to improve its own models and infrastructure.",
+      "founded": 2026,
+      "founders": [
+        {
+          "name": "Jeff Dean",
+          "role": "Co-founder & CEO; formerly Google’s chief scientist",
+          "linkedin": null
+        },
+        {
+          "name": "Sanjay Ghemawat",
+          "role": "Co-founder; formerly a Google senior fellow",
+          "linkedin": null
+        },
+        {
+          "name": "Quoc Le",
+          "role": "Co-founder; founding member of Google Brain",
+          "linkedin": null
+        },
+        {
+          "name": "Oriol Vinyals",
+          "role": "Co-founder; formerly Google DeepMind",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Launched August 5, 2026; 43 people by December. By its own account it has run more than 5,000 automated improvement loops on its own models, infrastructure and research subproblems, and has begun sharing early results with a small group of companies. It plans to expand from machine learning to other fields of science and engineering.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Discovery Loop’s in-house system has run more than 5,000 automated improvement loops in which agents run experiments and use the observations to improve its own models and infrastructure: a closed loop toward targets people set, the 40 anchor. Its agents also author code changes, which points to 60, but it has published no description of how a loop works or what people decide, so held below 60."
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Discovery Loop’s in-house system works on machine-learning research and engineering for its own models: one subfield, the 25 anchor’s own example. Science and engineering beyond it are planned, not shown."
+        },
+        "access": {
+          "score": 10,
+          "rationale": "Discovery Loop’s in-house system is used on its own models and infrastructure (0), lifted slightly because it has begun sharing early results with a small group of companies. No product, pilot or partnership is offered, so well short of 25."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 1200000000,
+        "postMoneyUsd": null,
+        "date": "2026-12-02",
+        "leads": [
+          "Radical Ventures",
+          "Khosla Ventures"
+        ],
+        "otherInvestors": [
+          "Lightspeed",
+          "Kleiner Perkins",
+          "Doerr Capital",
+          "Alphabet"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Discovery Loop named Radical Ventures and Khosla Ventures as its leads when it launched on August 5, 2026, and announced the close and size of the round on December 2; more than 200 individuals also invested. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-02"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 1200000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-02"
+        }
+      },
+      "news": [
+        {
+          "title": "Our Seed Round",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Announcing Discovery Loop",
+          "url": "https://www.discoveryloop.com/blog/announcing-discovery-loop/",
+          "publisher": "Discovery Loop",
+          "date": "2026-08-05"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Discovery Loop site: approach, ML research first, team",
+          "url": "https://www.discoveryloop.com",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Our Seed Round: $1.2B, investors, 43 people, 5,000+ automated improvement loops, early results shared",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Announcing Discovery Loop: founders, public benefit corporation, own first customer",
+          "url": "https://www.discoveryloop.com/blog/announcing-discovery-loop/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "TechCrunch: Discovery Loop’s $1.2B seed",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "publisher": "TechCrunch",
           "date": "2026-12-06"
         }
       ],

@@ -65,6 +65,12 @@
     "file": "computational-discovery.png",
     "fetched": "2026-11-07"
   },
+  "discovery-loop": {
+    "page": "https://www.discoveryloop.com",
+    "light": "https://www.discoveryloop.com/assets/apple-touch-icon.png",
+    "file": "discovery-loop.png",
+    "fetched": "2026-12-06"
+  },
   "dp-technology": {
     "page": "https://www.dp.tech/en",
     "light": "https://www.dp.tech/dp-favicon.png",
@@ -88,6 +94,12 @@
     "light": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png",
     "file": "google-co-scientist.png",
     "fetched": "2026-11-05"
+  },
+  "hiverge": {
+    "page": "https://hiverge.ai",
+    "light": "https://cdn.prod.website-files.com/699ccf7107fd1d43a7ac3de3/69a6f10336fb0fa4890e6ea3_webclip.svg",
+    "file": "hiverge.svg",
+    "fetched": "2026-12-06"
   },
   "iktos": {
     "page": "https://iktos.ai",

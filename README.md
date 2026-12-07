@@ -149,8 +149,8 @@ sort. A click anywhere on a row opens its profile. A coloured dot marks each com
 platform row shows one muted "Platform" across the money columns; the table fits
 without sideways scrolling from a 1,024px window. Profiles open in a keyboard-accessible dialog, and the dialog is the whole
 profile: founders (with LinkedIn links where a profile could be confirmed),
-confidence notes, a "Why this figure?" explanation, every source (the latest four
-stories show; older ones fold open) and the verification log. A company's own
+confidence notes, a "Why this figure?" explanation and every source (the latest four
+stories show; older ones fold open). A company's own
 address, `/<map>/<company>/`, forwards to its profile on the map, so links shared
 before still land on the same company; the forwards stay out of the sitemap. Previous and next (or ← and →) walk the companies in the order
 you are viewing them. Opening a profile adds one history entry, so the Back button
@@ -246,9 +246,9 @@ AMD bought in a deal valued at $8.2B, is the only one so far.
 **`news` and `checks`** are separate. `news` is published coverage — articles,
 announcements, data profiles — and feeds the research section. `checks` is the
 verification log: pages an editor visited to confirm a fact ("Product availability
-and features", dated the day it was checked). Checks appear only in each profile's
-verification log, so they never crowd reporting out of the feed. Validation rule 10
-fails any news title that reads like a check.
+and features", dated the day it was checked). Checks stay in the data as the record
+behind `lastVerified`; the site does not show them or ship them to the browser.
+Validation rule 10 fails any news title that reads like a check.
 
 `shortName` is an optional compact map label (`Comet` for Comet (Perplexity));
 `brand` is the consumer-facing parent a platform product is labelled with.
@@ -568,8 +568,8 @@ open-ended research programmes on its own, in software or in a lab), **scientifi
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
-29 entries, 16 US-based; the edition also covers Chemify, LabGenius and Orbital
-Industries (UK), ChemLex and Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
+31 entries, 17 US-based; the edition also covers Chemify, Hiverge, LabGenius and
+Orbital Industries (UK), ChemLex and Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
 and Owkin (France) and XtalPi, DP Technology and Insilico Medicine's LabClaw (China).
 Added in November 2026: Atinary, Chemix, Orbital Industries, Altrove, Owkin, XtalPi,
 Google's Computational Discovery, Iktos, Synfini, LabGenius, ChemLex, Insilico's
@@ -602,7 +602,17 @@ Agentic Scientist (65) and Phylo's Biomni Swarm (55) sit between. Most self-driv
 labs and machine-learning research agents, Lila, Mira and Medra among them, run closed
 loops (50). Periodic Labs, whose AI does not yet choose its experiments, Iktos, Potato
 and ChemPilot run cycles that people direct (25), and seven companies run one cycle at
-a time (0). The map has 29 entries.
+a time (0).
+
+Also on December 6, **Hiverge** and **Discovery Loop** joined the map. Hiverge,
+founded in Cambridge by the DeepMind researchers behind AlphaTensor and FunSearch,
+sells the Hive, which evolves algorithms against a customer's own metric (autonomy
+60, range 50, access 25); it raised a $40M Series A led by Plural with NVIDIA.
+Discovery Loop, Jeff Dean's public benefit corporation, raised a $1.2B seed led by
+Radical Ventures and Khosla Ventures and has shipped nothing publicly; it is scored on
+what it has shown of its in-house system, more than 5,000 automated improvement loops
+on its own machine-learning work (autonomy 50, range 25, access 10). The map has 31
+entries.
 
 Later on December 6, **research autonomy moved to six steps**: 0 is one full research cycle for people
 to review; 20 is cycle after cycle with people directing each round; 40 is a closed loop toward a target or
