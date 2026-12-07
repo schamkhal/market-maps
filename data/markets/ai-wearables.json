@@ -1193,19 +1193,31 @@
         }
       },
       "lastRound": {
-        "series": "Series C",
-        "amountUsd": null,
+        "series": "Strategic investment",
+        "amountUsd": 26000000,
         "postMoneyUsd": null,
-        "date": null,
+        "date": "2026-03-29",
         "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": null,
-        "note": "Recent rounds are reported inconsistently: trackers list a Series C in February 2026, and SCMP reported a RMB 180M (about $26M) investment from Conant Optical. Valuation not confirmed.",
-        "source": null
+        "otherInvestors": [
+          "Conant Optical"
+        ],
+        "confidence": "minimum",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Conant Optical (HKEX: 2276) announced on March 29, 2026 that it would invest RMB 180M (about $26M) in the latest round of Lingban Technology, Rokid’s parent, for ordinary shares of no more than 5% of the company after the round. The round’s total and other investors were not disclosed, so the amount shown is Conant’s part, a lower bound. From January 24 to 29, 2026, Lingban added about 39 shareholders, Lens Technology and SenseTime among them, in four capital increases ahead of a planned listing; no amounts were disclosed. Trackers that list a $2B round on January 28 appear to have taken Rokid’s lifetime funding in yuan for a round in dollars. Total funding is the more than RMB 2 billion (about $286M) Rokid has raised since 2014, as reported on 36Kr. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.itiger.com/news/1188709200",
+          "publisher": "Tiger Brokers (Conant Optical announcement)",
+          "date": "2026-03-29"
+        }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 286000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://www.36kr.com/p/3749473406972678",
+          "publisher": "36Kr",
+          "date": "2026-04-02"
+        }
       },
       "news": [
         {
@@ -1232,6 +1244,18 @@
           "title": "Rokid Glasses page: transcribes meeting audio with speaker identification and summaries; “Hi Rokid” assistant; real-time translation",
           "url": "https://global.rokid.com/products/b-h-rokid-glasses-with-display",
           "publisher": "Rokid",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Conant Optical to invest RMB 180M in the latest round of Lingban Technology (Rokid), for no more than 5% after the round",
+          "url": "https://www.itiger.com/news/1188709200",
+          "publisher": "Tiger Brokers",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Rokid’s parent added about 39 shareholders in four capital increases, January 24–29, 2026; more than RMB 2 billion raised since 2014",
+          "url": "https://www.36kr.com/p/3749473406972678",
+          "publisher": "36Kr",
           "date": "2026-12-06"
         }
       ],
@@ -1740,17 +1764,18 @@
       "lastRound": {
         "series": "Not disclosed",
         "amountUsd": null,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 45000000,
         "date": null,
         "leads": [],
         "otherInvestors": [],
         "confidence": "undisclosed",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Tracker reports of about $15M in venture funding for Gyges Labs are not confirmed by a primary source. Kickstarter backers’ $3.3M paid for preorders and is not investment.",
+        "postMoneyConfidence": "manual",
+        "note": "The $45M post-money valuation, set at a 2022 round, and the $26M total funding were entered manually from a source that is not public; no later valuation is known. The latest round’s size and date are not public. Kickstarter backers’ $3.3M paid for preorders and is not investment.",
         "source": null
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 26000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1786,7 +1811,10 @@
           "date": "2026-12-05"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-05"
     },
     {

@@ -615,15 +615,15 @@ Scientist at 70, and Kosmos, Zochi and Columbus-1 at 80.
 As of the November 8, 2026 pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
 updated on December 5 and AI Scientists on December 6.
 
-- **Figures entered by hand.** Eleven valuations across four maps have no public source
-  (five on AI Scientists, four on Personal AI Agents, one each on AI Wearables and
+- **Figures entered by hand.** Twelve valuations across four maps have no public source
+  (five on AI Scientists, four on Personal AI Agents, two on AI Wearables, one on
   World Models), and neither does Midcentury's round on Robot Training Data: the $6M
   first tranche of its seed, the only one received so far, where its January 2026
   Form D reports $8.9M of equity sold and Dealroom a $15M seed. They are marked
   `manual` and locked, and each profile says so.
 - **Old figures still size some bubbles.** Duckbill's and Rye's latest public
-  rounds are from 2023 and 2022, and Owkin is drawn at its 2022 valuation of $1.65B;
-  its December 2024 round has no known figures.
+  rounds are from 2023 and 2022, and Owkin and Halliday are drawn at valuations set
+  in 2022 ($1.65B and $45M); Owkin's December 2024 round has no known figures.
   Bootstrapped companies such as Plaud have no figure and are drawn hollow.
   World Labs is drawn at the $8.2B value of AMD's all-stock purchase, which closed
   on November 16, 2026, beside companies drawn at round valuations.
@@ -643,7 +643,9 @@ updated on December 5 and AI Scientists on December 6.
   rounds are not itemised, so total funding shows what is public and is drawn as a
   lower bound ("$50M+"). Hub's total is the "more than" figure the company
   states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
-  Genspark's total is Dealroom's "more than $645M".
+  Genspark's total is Dealroom's "more than $645M". Rokid's total is the more than
+  RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
+  latest round shows only Conant Optical's RMB 180M part.
 - **Details not public.** Hub's total is the more than $20M the company states on
   its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
   (among them Sponge, Locus, Synthetic Sciences, ChemPilot, Aemon, Asimov, Praxis,
