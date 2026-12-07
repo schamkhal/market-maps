@@ -1272,12 +1272,6 @@
           "date": "2026-11-13"
         },
         {
-          "title": "Ropedia introduces Xperience 2 to turn human activity into reusable robot training data",
-          "url": "https://www.techedt.com/ropedia-introduces-xperience-2-to-turn-human-activity-into-reusable-robot-training-data",
-          "publisher": "Tech Edition",
-          "date": "2026-11-13"
-        },
-        {
           "title": "Singapore's Ropedia opens physical AI data platform to academic researchers worldwide",
           "url": "https://technode.global/2026/09/29/singapores-ropedia-opens-physical-ai-data-platform-to-academic-researchers-worldwide/",
           "publisher": "TechNode Global",
@@ -1738,12 +1732,6 @@
       },
       "news": [
         {
-          "title": "How Micro1 Founder Ali Ansari Built A $4.1 Billion AI Data Company At 25",
-          "url": "https://www.forbes.com/sites/noemi-kis/2026/12/03/how-micro1-founder-ali-ansari-built-a-41-billion-ai-data-company-at-25/",
-          "publisher": "Forbes",
-          "date": "2026-12-03"
-        },
-        {
           "title": "Meet AI’s 26-Year-Old Billionaire Data Dealer",
           "url": "https://www.forbes.com/sites/annatong/2026/11/30/meet-ais-26-year-old-billionaire-data-dealer/",
           "publisher": "Forbes",
@@ -1928,21 +1916,9 @@
           "date": "2026-11-13"
         },
         {
-          "title": "Nvidia's model GR00T 2 watches humans on video, then imagines itself as the robot",
-          "url": "https://the-decoder.com/nvidias-model-gr00t-2-watches-humans-on-video-then-imagines-itself-as-the-robot/",
-          "publisher": "The Decoder",
-          "date": "2026-11-10"
-        },
-        {
           "title": "Practice Makes Precise: At CoRL, NVIDIA and Partners Reveal How Robots Rehearse Delicate Work in Simulation",
           "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
           "publisher": "NVIDIA",
-          "date": "2026-11-09"
-        },
-        {
-          "title": "NVIDIA's GR00T 2 lets robots learn tasks from humans, not machines",
-          "url": "https://interestingengineering.com/ai-robotics/nvidia-groot-2-human-robot-skill-transfer",
-          "publisher": "Interesting Engineering",
           "date": "2026-11-09"
         },
         {
@@ -2024,12 +2000,6 @@
         }
       },
       "news": [
-        {
-          "title": "GenRobot AI raises $100 million to expand robot training data infrastructure",
-          "url": "https://roboticsandautomationnews.com/2026/11/10/genrobot-ai-raises-100-million-to-expand-robot-training-data-infrastructure/106905/",
-          "publisher": "Robotics & Automation News",
-          "date": "2026-11-10"
-        },
         {
           "title": "Robot training data startup GenRobot AI raises $100 million in Series A+ funding",
           "url": "https://technode.com/2026/11/02/robot-training-data-startup-genrobot-ai-raises-100-million-in-series-a-funding/",
@@ -3262,12 +3232,6 @@
         }
       },
       "news": [
-        {
-          "title": "Memories.ai builds standardized egocentric video pipeline",
-          "url": "https://www.therobotreport.com/memories-ai-builds-standardized-egocentric-video-pipeline/",
-          "publisher": "The Robot Report",
-          "date": "2026-11-11"
-        },
         {
           "title": "Memories.ai Launches Memories Upload, Turning First-Person Video Into Training-Ready Data for Frontier Robotics Labs",
           "url": "https://www.einpresswire.com/article/954240119/memories-ai-launches-memories-upload-turning-first-person-video-into-training-ready-data-for-frontier-robotics-labs",

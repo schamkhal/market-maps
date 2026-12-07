@@ -607,33 +607,9 @@
       },
       "news": [
         {
-          "title": "Plaud One Review: ‘Agentic’ AI Earbuds May Actually Be a Good Idea",
-          "url": "https://gizmodo.com/plaud-one-earbuds-review-agentic-ai-2000847621",
-          "publisher": "Gizmodo",
-          "date": "2026-12-04"
-        },
-        {
           "title": "Plaud One review: AI earbuds (almost) done right",
           "url": "https://www.engadget.com/2331559/plaud-one-review/",
           "publisher": "Engadget",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Plaud One AI Earbuds Review: Half-Baked for Now, With More Features Coming",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/plaud-one-ai-earbuds-review-half-baked-for-now-with-more-features-coming",
-          "publisher": "Bloomberg",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Plaud One Hands-On: The Versatile Recorder Offers AI Smarts And Call Capture",
-          "url": "https://www.forbes.com/sites/davidphelan/2026/12/03/plaud-one-hands-on-the-versatile-recorder-offers-ai-smarts-and-call-capture/",
-          "publisher": "Forbes",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Plaud’s futuristic AI earbuds are now available – and I’ve tried them out",
-          "url": "https://www.stuff.tv/features/plauds-futuristic-ai-earbuds-are-now-available-and-ive-tried-them-out/",
-          "publisher": "Stuff",
           "date": "2026-12-03"
         },
         {
@@ -657,24 +633,6 @@
         {
           "title": "Your meeting notes are now finished work (Artifacts and Connectors)",
           "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
-          "publisher": "Plaud",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Introducing Plaud Credits",
-          "url": "https://www.plaud.ai/blogs/news/introducing-plaud-credits",
-          "publisher": "Plaud",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "A better-organized knowledge base means smarter AI answers",
-          "url": "https://www.plaud.ai/blogs/news/plaud-knowledge-base",
-          "publisher": "Plaud",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Ask Plaud is about to work in a whole new way",
-          "url": "https://www.plaud.ai/blogs/news/ask-plaud-chat-work",
           "publisher": "Plaud",
           "date": "2026-11-17"
         },
@@ -1204,12 +1162,6 @@
           "date": "2026-11-17"
         },
         {
-          "title": "Even Realities’ enterprise push begins with the launch of an SDK",
-          "url": "https://9to5google.com/2026/11/11/even-realities-enterprise-sdk/",
-          "publisher": "9to5Google",
-          "date": "2026-11-11"
-        },
-        {
           "title": "Introducing the Even G2 Enterprise SDK",
           "url": "https://www.evenrealities.com/blogs/news/introducing-the-even-g2-enterprise-sdk",
           "publisher": "Even Realities",
@@ -1519,24 +1471,6 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Meta’s AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
-          "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
-          "publisher": "Engadget",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Mercedes-Benz is the first carmaker to build in Meta AI glasses",
-          "url": "https://thenextweb.com/news/mercedes-benz-meta-ai-glasses-in-car-audio",
-          "publisher": "The Next Web",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
-          "url": "https://malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-          "publisher": "Malwarebytes",
-          "date": "2026-12-01"
-        },
-        {
           "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns",
           "url": "https://kelo.com/2026/11/26/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns/",
           "publisher": "Reuters via KELO",
@@ -1636,12 +1570,6 @@
           "title": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
           "url": "https://technode.com/2026/12/04/xiaomi-ai-glasses-pro-reportedly-adds-eye-tracking-and-50mp-camera/",
           "publisher": "TechNode",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Xiaomi Opens Pre-Orders For Next-Gen AI Glasses Ahead Of December Launch",
-          "url": "https://www.ubergizmo.com/2026/12/xiaomi-next-gen-ai-glasses/",
-          "publisher": "Ubergizmo",
           "date": "2026-12-04"
         },
         {
@@ -2346,99 +2274,15 @@
           "date": "2026-12-06"
         },
         {
-          "title": "Samsung AI Glasses Sell Out in Hours as Preorders Open",
-          "url": "https://en.sedaily.com/business/2026/11/19/samsung-ai-glasses-sell-out-in-hours-as-preorders-open",
-          "publisher": "Seoul Economic Daily",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "Warby Parker introduces first Intelligent Eyewear frame collection",
-          "url": "https://glance.eyesoneyecare.com/stories/2026-11-18/warby-parker-introduces-first-intelligent-eyewear-frame-collection/",
-          "publisher": "Glance by Eyes On Eyecare",
-          "date": "2026-11-18"
-        },
-        {
           "title": "Samsung-Google AI glasses sell out in early preorders ahead of December launch",
           "url": "https://www.koreaherald.com/article/10938540",
           "publisher": "The Korea Herald",
           "date": "2026-11-16"
         },
         {
-          "title": "Half of Samsung’s Intelligent Eyewear lineup sold out within hours",
-          "url": "https://www.sammobile.com/news/half-of-samsung-intelligent-eyewear-lineup-sold-out-within-hours/",
-          "publisher": "SamMobile",
-          "date": "2026-11-16"
-        },
-        {
-          "title": "Samsung and Google Open AI Glasses Preorders: What $395 Gets You",
-          "url": "https://www.techrepublic.com/article/news-samsung-google-ai-glasses-preorders/",
-          "publisher": "TechRepublic",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Samsung finally announces prices and dates for its Ray-Ban-rivalling smart glasses",
-          "url": "https://www.t3.com/tech/vr/samsung-finally-announces-prices-and-dates-for-its-ray-ban-rivalling-smart-glasses",
-          "publisher": "T3",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Google and Samsung’s smart glasses are finally here: The final piece of the Android XR puzzle",
-          "url": "https://chromeunboxed.com/google-and-samsungs-smart-glasses-are-finally-here-the-final-piece-of-the-android-xr-puzzle/",
-          "publisher": "Chrome Unboxed",
-          "date": "2026-11-13"
-        },
-        {
           "title": "Samsung announces December release for Intelligent Eyewear",
           "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
           "publisher": "Samsung Newsroom",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "See our intelligent eyewear lineup and pre-order your pair",
-          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
-          "publisher": "Google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Warby Parker Opens Preorders for First Intelligent Eyewear Collection",
-          "url": "https://www.businesswire.com/news/home/20261112472878/en/Warby-Parker-Opens-Preorders-for-First-Intelligent-Eyewear-Collection",
-          "publisher": "Business Wire",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google, Samsung Launch Sales of Smart Glasses With Warby Parker, Gentle Monster",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-12/google-samsung-launch-sales-of-smart-glasses-with-warby-parker-gentle-monster",
-          "publisher": "Bloomberg",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google launches Intelligent Eyewear glasses: $395+, pre-order today, ships Dec. 10",
-          "url": "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
-          "publisher": "9to5Google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "I tried Google’s new Intelligent Eyewear from Warby Parker and Gentle Monster — here’s what impressed me (and what still needs work)",
-          "url": "https://www.tomsguide.com/computing/smart-glasses/i-tried-googles-new-smart-glasses-and-a-5-minute-conversation-changed-my-mind-about-intelligent-eyewear",
-          "publisher": "Tom's Guide",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Samsung’s Intelligent Eyewear glasses are now up for pre-order",
-          "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_now_up_for_preorder-news-75454.php",
-          "publisher": "GSMArena",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Hands-on: Google and Samsung’s vision for Android XR glasses is 20/20",
-          "url": "https://9to5google.com/2026/11/12/google-glasses-hands-on/",
-          "publisher": "9to5Google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Samsung and Google's first Android XR glasses are here, starting at $395",
-          "url": "https://www.androidpolice.com/samsung-android-xr-glasses-pre-order-start/",
-          "publisher": "Android Police",
           "date": "2026-11-12"
         }
       ],
