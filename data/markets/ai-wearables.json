@@ -1495,6 +1495,18 @@
       },
       "news": [
         {
+          "title": "Samsung and Google to set sights on Meta and Chinese rivals in Korea’s AI glasses market",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-and-google-to-set-sights-on-meta-and-chinese-rivals-in-koreas-ai-glasses-market/12996806",
+          "publisher": "Korea JoongAng Daily",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
+          "url": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
+          "publisher": "9to5Google",
+          "date": "2026-12-04"
+        },
+        {
           "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
           "url": "https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai",
           "publisher": "Tech Policy Press",
@@ -2328,6 +2340,12 @@
       },
       "news": [
         {
+          "title": "Samsung and Google to set sights on Meta and Chinese rivals in Korea’s AI glasses market",
+          "url": "https://www.koreajoongangdaily.com/business/samsung-and-google-to-set-sights-on-meta-and-chinese-rivals-in-koreas-ai-glasses-market/12996806",
+          "publisher": "Korea JoongAng Daily",
+          "date": "2026-12-06"
+        },
+        {
           "title": "Samsung AI Glasses Sell Out in Hours as Preorders Open",
           "url": "https://en.sedaily.com/business/2026/11/19/samsung-ai-glasses-sell-out-in-hours-as-preorders-open",
           "publisher": "Seoul Economic Daily",
@@ -2409,6 +2427,18 @@
           "title": "Samsung’s Intelligent Eyewear glasses are now up for pre-order",
           "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_now_up_for_preorder-news-75454.php",
           "publisher": "GSMArena",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Hands-on: Google and Samsung’s vision for Android XR glasses is 20/20",
+          "url": "https://9to5google.com/2026/11/12/google-glasses-hands-on/",
+          "publisher": "9to5Google",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Samsung and Google's first Android XR glasses are here, starting at $395",
+          "url": "https://www.androidpolice.com/samsung-android-xr-glasses-pre-order-start/",
+          "publisher": "Android Police",
           "date": "2026-11-12"
         }
       ],
