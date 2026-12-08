@@ -1,6 +1,10 @@
 const $ = selector => document.querySelector(selector);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const MOBILE = '(max-width:700px)';
+// Phones show the list only: the map needs a wider screen. The reader's own
+// choice of view stays in state (and the URL) for when the screen widens.
+const mobile = matchMedia(MOBILE);
+const currentView = () => mobile.matches ? 'table' : state.view;
 configureCategories(SITE.categories, SITE.allDescription);
 configureAxes(SITE.axes);
 configureDefaults({ size: SITE.defaultSize });
@@ -67,11 +71,10 @@ function initialize() {
   const raised = SITE.raisedLastYear;
   $('#marketStats').innerHTML = [
     [stats.tracked, 'products tracked'],
-    [totalMoney(raised.totalUsd), 'raised in the last 12 months'],
+    [totalMoney(raised.totalUsd), 'publicly raised in the last 12 months'],
     [stats.recentRounds, 'rounds in the last 90 days'],
     [stats.platforms, 'big-platform products'],
   ].map(([value, label]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('');
-  $('#statsNote').textContent = `Adds up every funding round announced from ${date(raised.since)} to ${date(SITE.asOf)} by companies on this map, ${raised.rounds} ${raised.rounds === 1 ? 'round' : 'rounds'} at ${raised.companies} ${raised.companies === 1 ? 'company' : 'companies'}, including companies that shut down or were acquired in that time. Rounds whose size was not disclosed, platform products and acquisition prices are left out, so the true figure is higher.`;
   document.querySelectorAll('[data-home]').forEach(link => link.href = SITE.home);
   if (SITE.maps?.length > 1) {
     $('#mapSwitch').hidden = false;
@@ -191,25 +194,22 @@ function initialize() {
   });
   plot.addEventListener('focusout', () => { highlight(null); tooltip.hidden = true; });
 
-  // Chart options stay open on desktop and fold away on phones, where they
-  // would otherwise push the map below the fold.
-  const mobile = matchMedia(MOBILE);
-  const syncOptions = () => { $('#chartOptions').open = !mobile.matches; };
-  syncOptions();
-  mobile.addEventListener('change', syncOptions);
+  // Crossing the phone breakpoint swaps between the list-only phone page and
+  // the reader's chosen view.
+  mobile.addEventListener('change', () => render());
   // The map is drawn at the frame's real pixel width, so it re-lays out
   // (never scrolls sideways) when the frame changes size.
   new ResizeObserver(entries => {
     const width = Math.round(entries[0].contentRect.width);
     if (!width || Math.abs(width - layoutWidth) < 8) return;
-    if (state.view === 'map' && currentRows.length) renderMap(currentRows);
+    if (currentView() === 'map' && currentRows.length) renderMap(currentRows);
   }).observe($('#plotFrame'));
   trackSections();
   const initialSelection = state.selected;
   state.selected = null;
   render();
   if (initialSelection && DATA.some(c => c.id === initialSelection)) openProfile(initialSelection, null, { push: false });
-  document.fonts.ready.then(() => { mapSignature = ''; if (state.view === 'map' && currentRows.length) renderMap(currentRows); });
+  document.fonts.ready.then(() => { mapSignature = ''; if (currentView() === 'map' && currentRows.length) renderMap(currentRows); });
 }
 
 // The masthead marks the section being read, not a fixed "Landscape".
@@ -251,19 +251,20 @@ function render() {
     button.setAttribute('aria-pressed', String(state.category === button.dataset.category));
     button.querySelector('.count').textContent = filterCompanies(DATA, state, button.dataset.category).length;
   }
-  document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(state.view === button.dataset.view)));
+  const view = currentView();
+  document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(view === button.dataset.view)));
   $('#categoryCopy').textContent = CATEGORIES[state.category].description;
-  $('#viewTitle').textContent = state.view === 'map' ? 'Capability landscape' : 'Company directory';
+  $('#viewTitle').textContent = view === 'map' ? 'Capability landscape' : 'Company directory';
   $('#resultCount').textContent = `${currentRows.length} of ${DATA.length} products`;
   $('#chartSummary').textContent = `${AXIS_NAMES[state.axis]} · ${SIZE_NAMES[state.size]}`;
   $('#resetFilters').hidden = state.category === 'all' && state.ownership === 'all' && !state.query;
-  $('#chartOptions').hidden = state.view !== 'map' || !currentRows.length;
-  $('#listControls').hidden = state.view !== 'table' || !currentRows.length;
-  $('#mapView').hidden = state.view !== 'map' || !currentRows.length;
-  $('#listView').hidden = state.view !== 'table' || !currentRows.length;
+  $('#chartOptions').hidden = view !== 'map' || !currentRows.length;
+  $('#listControls').hidden = view !== 'table' || !currentRows.length;
+  $('#mapView').hidden = view !== 'map' || !currentRows.length;
+  $('#listView').hidden = view !== 'table' || !currentRows.length;
   $('#emptyState').hidden = currentRows.length > 0;
-  if (state.view === 'map' && currentRows.length) renderMap(currentRows);
-  if (state.view === 'table') renderList(currentRows);
+  if (view === 'map' && currentRows.length) renderMap(currentRows);
+  if (view === 'table') renderList(currentRows);
   renderResearch(currentRows);
   syncUrl();
 }
@@ -454,7 +455,7 @@ function renderResearch(rows) {
 const profileRows = () => currentRows.some(c => c.id === state.selected) ? currentRows : DATA;
 function triggerFor(id) {
   const selector = `[data-company="${CSS.escape(id)}"]`;
-  if (state.view === 'map') return plot.querySelector(`[role="button"]${selector}`);
+  if (currentView() === 'map') return plot.querySelector(`[role="button"]${selector}`);
   return [...document.querySelectorAll(`#listView ${selector}`)].find(el => el.offsetParent !== null) || null;
 }
 function stepProfile(delta) {

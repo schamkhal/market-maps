@@ -108,14 +108,16 @@ chart names each focus colour as well as each shape. The methodology section
 publishes the scoring rubrics, one row per anchored score, and the scope from the
 canonical dataset.
 
-The figures at the top of each map are the products tracked, the money raised in the
-last 12 months, the rounds announced in the last 90 days and the big-platform
-products. **Raised in the last 12 months** adds up every funding round announced in
+The figures at the top of each map are the products tracked, the money publicly
+raised in the last 12 months, the rounds announced in the last 90 days and the
+big-platform products. **Publicly raised in the last 12 months** adds up every
+funding round announced in
 the year to `asOf` by a company on the map, not only each company's latest round,
 and it includes companies that shut down or were acquired in that year and have
 since moved to the judged-and-excluded list. Platform products, acquisition prices
-and rounds whose size was not disclosed are left out, so the note under the figures
-says the true number is higher. `scripts/lib/funding.mjs` works it out at build time
+and rounds whose size was not disclosed are left out, so the true number is higher;
+"publicly" in the label says as much, and since December 7, 2026 no note sits under
+the figures. `scripts/lib/funding.mjs` works it out at build time
 from `lastRound`, `earlierRounds` and `judgedExcluded[].rounds`, so every refresh
 recalculates it. It rounds to whole millions under $1B ($386M), two decimals from
 $1B to $10B ($2.37B) and one above that ($12.4B). On desktop the masthead carries no
@@ -144,22 +146,29 @@ before it gives up. `npm test` checks that from 500px up every company is named
 in every view (both axes, all three bubble modes, every 20px of width), and,
 with approximate text widths, that every figure shows beside its name from a
 1,280px window up. In the browser a figure can still give way in the tightest
-spots, where showing it would take a leader line. On the
-phones at most two names per view can give way (three on the very narrowest
-charts, about 333px wide, or one in eight on a map of thirty); their marks keep the
-tooltip, accessible name and profile, and the note under the chart says how many
-were hidden. On phones, leaders never cross, and a label without a leader always
-sits nearest its own mark. On phones labels are name-only and the chart options
-fold into one row. Below 700px, a map of more than 30 companies is drawn taller
-(1.8 times its width, up to 760px, rather than 1.4 times, up to 600px), whatever
-the filter, so its crowded rows keep room for their names.
+spots, where showing it would take a leader line. Phones never draw the map (see
+below), but a chart under 700px wide, in a narrow browser window or on a small
+tablet, uses a compact layout: at most two names per view can give way (three on
+the very narrowest charts, about 333px wide, or one in eight on a map of thirty);
+their marks keep the tooltip, accessible name and profile, and the note under the
+chart says how many were hidden. On compact charts, leaders never cross, a label
+without a leader always sits nearest its own mark, and labels are name-only. A
+compact chart of more than 30 companies is drawn taller (1.8 times its width, up to
+760px, rather than 1.4 times, up to 600px), whatever the filter, so its crowded
+rows keep room for their names. `npm test` still checks the compact layout down to
+333px.
 
 Labels carry a halo in the page colour rather than a box. Hovering or focusing a
 company brings its mark, label and leader forward and dims the rest; a mark keeps
 its white border on hover, and keyboard focus adds a ring. Keyboard focus shows the
 same figures a mouse hover does.
 
-The map is the default view on every screen, phones included; the sortable company list is one tap away (`?view=table`).
+On screens wider than 700px the map is the default view and the sortable company
+list is one click away (`?view=table`). Since December 7, 2026 phones (700px and
+narrower) show the list only, since the map needs more room than a phone has: the
+Map / List switch and the chart options are gone there, and a line above the list
+says to open the page on a computer to see the map. A shared `?view=map` link opens
+the list on a phone and the map on a wider screen.
 The list has one column per axis plus valuation and total funding, and its headers
 sort. A click anywhere on a row opens its profile. A coloured dot marks each company's focus beside a short ownership tag, and a
 platform row shows one muted "Platform" across the money columns; the table fits
@@ -359,11 +368,16 @@ map (0, 25, 50, 75, 100), with its reasoning shown under it. Scores are never mo
 to tidy the chart: companies with identical scores are drawn side by side around
 their shared point, and crowded labels are the label placer's problem. Where a tie
 still lands on another company's mark, the tied marks step a little further apart;
-on phone-width charts they keep a wider gap, and two ties one score step apart
+on compact charts (under 700px wide) they keep a wider gap, and two ties one score step apart
 share one circle, so every mark keeps a way out for its label's leader line. A score
 between two anchors says which anchor the company meets and what lifts it above, or
-holds it below, the next; on AI Scientists, written lift criteria set how far (see its
-scope section). Only what has shipped is scored, including invite-only
+holds it below, the next. Since December 7, 2026, written lift criteria set how far
+on every map (see each map's scope section): a company sits on the highest anchor one
+of its shipped products fully meets, and only evidence of the next anchor lifts it,
+by 5 for each piece of that anchor, or, where the anchor is one capability, by 5 when
+shown in part and by 10 when shown in full but for one stated limit. Plans, more of
+the anchor already met and evidence of a later anchor do not lift, and no score is
+held below an anchor it meets. Only what has shipped is scored, including invite-only
 betas and research previews; announced features are mentioned but not scored. Every change
 to a published score is logged in `market.scoreLog` with its reason (rule 18); the
 log stays in the data and is not shown on the site.
@@ -425,6 +439,54 @@ app, Android's built-in assistant. The map has 28 entries.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
+**Between anchors** (December 7, 2026). As on AI Scientists, a score between two
+anchors follows written lift criteria. A company sits on the highest anchor it fully
+meets in a shipped product and is lifted toward the next one only by evidence of that
+next anchor, never as far as reaching it. Each piece of the next anchor lifts by 5;
+where the next anchor is one capability, it lifts by 5 when shown in part and by 10
+when shown in full but for one stated limit. Evidence of a later anchor, more of the
+anchor already met and plans do not lift, and no score is held below an anchor it
+meets.
+
+- *Autonomy* (steps of 20). Toward 20, chaining a lookup to an action lifts by 5.
+  Toward 40, work that runs on its own, such as routines or reminders that go out by
+  themselves, lifts by 5, and errands done end to end with a stated limit (Duckbill's
+  human staff) by 10. Toward 60, check-ins it makes on its own lift by 5. Toward 80,
+  working toward longer goals on its own initiative, following up, and reaching out
+  first each lift by 5. Toward 100, running continuously on standing goals and acting
+  with minimal oversight each lift by 5. An agent's own phone number, card or computer
+  is how it runs errands, not a lift.
+- *Distribution* (steps of 25). Being reachable by text, email or Slack is the 50
+  anchor itself; reports that only arrive by email lift 25 by 5. Living inside the
+  messaging apps you use is the 75 anchor whether it is one app or several; living
+  inside one that is still rolling out lifts 50 by 10 (Grok Bot's X Chat). A built-in
+  assistant reaching hundreds of millions rather than billions lifts 75 by 10 (Alexa+).
+- *Context breadth* (steps of 25). Toward 50, reading whatever is on screen lifts by 5.
+  Toward 75, the other part of life, bookings, and purchases each lift by 5. Toward
+  100, payments, health, the home and travel each lift by 5.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a score depended on them. Thirty-one scores moved. On autonomy, Claude
+Duet rose from 80 to 85, since it checks your apps every few hours on its own, as
+ChatGPT's dots run continuously; Muse fell from 85 to 80, since booking and paying
+belong to earlier anchors; Poke and Martin fell from 70 to 65, since each shows one
+piece of the 80 anchor, reaching out first; Simular fell from 65 to 60, Tomo from 50
+to 45, Fo from 45 to 40, Duckbill from 35 to 30, Alexa+ from 35 to 25, Littlebird and
+Pally from 30 to 25, and Superhuman Go from 25 to 20, whose unprompted suggestions all
+wait for you. On distribution, seven agents that live in several messaging apps or work
+tools (Instinct, Superhuman Go, Martin, Fo, Poke, Tab and Agent) fell from 80 to 75,
+since the 75 anchor already describes several; Littlebird, ChatGPT's dots and Simular
+fell from 60 to 50, since being reachable by text is the 50 anchor itself; Yutori fell
+from 35 to 30 and Comet from 35 to 25. On breadth, Superhuman Go rose from 45 to 50,
+since it covers mail, calendar, documents and chat as the 50 anchor lists them, and
+Duckbill rose from 55 to 60 for bookings and purchases; Alexa+ fell from 65 to 60,
+Claude Duet, Grok Bot and Tomo from 65 to 55 (purchases only), and Poke from 75 to 55,
+since its site shows no bookings or purchases. Microsoft's Autopilot is a Microsoft 365
+agent for organizations, so it does not count for the consumer Copilot. Tasks in
+Gemini and ChatGPT's dots on autonomy, Grok Bot and Alexa+ on distribution, and Muse,
+Tasks in Gemini, ChatGPT, Fo, Genspark and Littlebird on breadth already followed the
+criteria and keep their scores.
+
 ## Scope of map 02
 
 Companies worldwide, judged on the same criteria; each profile gives the
@@ -471,6 +533,51 @@ founders; Decart still offers Lucy and Oasis. The map has 21 entries.
 
 Also on December 6, **interactivity moved to six steps**: 0 renders ahead of time; 20 is a persistent world that does not react, or a planner too slow for the robot; 40 reacts step by step below real time; 60 reacts in real time for a minute or two; 80 does so through sessions of several minutes (three or more); 100 is unchanged. Happy Oyster, whose Directing Mode runs up to three minutes, is at 80. Genie 4 is at 65: Google DeepMind says it supports around a minute of continuous interaction, not the few minutes the map had said.
 
+**Between anchors** (December 7, 2026). As on AI Scientists, a score between two
+anchors follows written lift criteria. A company sits on the highest anchor it fully
+meets in a shipped model and is lifted toward the next one only by evidence of that
+next anchor, never as far as reaching it. Each piece of the next anchor lifts by 5;
+where the next anchor is one capability, it lifts by 5 when shown in part and by 10
+when shown in full but for one stated limit. Evidence of a later anchor, more of the
+anchor already met and plans do not lift, and no score is held below an anchor it
+meets.
+
+- *Interactivity* (steps of 20). Each next anchor is one capability. Reacting live at
+  a little under the real-time pace (15 or 16 steps a second) is the 60 anchor in full
+  but for that limit, +10; reacting live where only the camera responds is the 60
+  anchor in part, +5; about half the real-time pace is the 40 anchor itself. Sessions
+  with no preset length, or a model built for long-horizon consistency, without
+  published session lengths, show the 80 anchor in part, +5. Toward 100, staying
+  consistent for many minutes and reacting to any action each lift by 5. Higher frame
+  rates and lower latency are more of the 60 anchor and do not lift.
+- *Generality* (steps of 25). Toward 100, four pieces each lift by 5: building
+  worlds from text, an image and video; objects and events that react; characters
+  that move and react; and physics that move and react, such as collisions and
+  flowing water. Toward 75, worlds across many domains shown only in part (two
+  domains from separate models) lift by 5, and in full but for one stated limit
+  (only real physical settings) by 10. What a model learned from does not lift.
+- *Access* (steps of 25). Open weights anyone can run, under a licence that bars
+  commercial use, are the 75 anchor's commercial license in full but for that limit,
+  +10 on the 50 anchor. Open weights under a commercial licence that excludes some
+  regions or large users are the 100 anchor in full but for that limit, +10 on the 75
+  anchor.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a score depended on them. Twenty-one scores moved. On interactivity,
+ABot-World fell from 75 to 50 and Cosmos from 55 to 50, since each reacts live a
+little under real time and longer runs do not lift; HY-World 1.5 fell from 70 to 65;
+Lucy 2.6, Waypoint-1.5, Genie 4 and Matrix-Game 3.0 fell from 65 to 60, since faster
+frames, lower latency and typed events do not lift the 60 anchor; and GigaWorld fell
+from 10 to 0, since video that follows the actions it is given is the 0 anchor itself.
+On generality, GWM Worlds 2 rose from 85 to 90, level with Genie 4, for characters,
+events and physics laws that react; HappyOyster, PixVerse R2 and LingBot-World 2.0
+rose from 80 to 85 for characters and events that react; Odyssey-3 rose from 75 to 80
+for events; Waypoint-1.5 rose from 40 to 50, since it builds first-person game worlds
+from any starting image, as Matrix-Game 3.0 does; HY-World 1.5 fell from 80 to 75,
+Cosmos from 65 to 60, GigaWorld from 60 to 55 and V-JEPA 2 from 55 to 50. On access,
+HY-World 1.5 fell from 90 to 85, level with FLUX 3 Action, and Muse and
+LingBot-World 2.0 fell from 65 to 60.
+
 ## Scope of map 03: Agentic Commerce
 
 Infrastructure built for AI agents to pay and buy. A company is included if it
@@ -516,6 +623,51 @@ entries.
 
 Also on December 6, **spending autonomy moved to six steps** and its 0 was re-anchored. No company on the map only hands off to a person to pay, so 0 is now checkout with each payment approved; 20 pays without approval at one merchant or for one product a person budgeted for, or with any limits left to the app built on it; 40 spends within limits set in advance; 60 also pays per call or from cards or a balance funded in advance; 80 holds its own funded balance or wallet; 100 is unchanged. Razorpay moved from the limits step to 20 alongside Prava, because its UPI Reserve Pay limit is approved for one merchant, and Cloudflare Pay Per Use moved up to 60 with the other per-request payments.
 
+**Between anchors** (December 7, 2026). As on AI Scientists, a score between two
+anchors follows written lift criteria. A company sits on the highest anchor one of its
+shipped products fully meets and is lifted toward the next one only by evidence of
+that next anchor, never as far as reaching it. Each piece of the next anchor lifts by
+5; where the next anchor is one capability, it lifts by 5 when shown in part and by 10
+when shown in full but for one stated limit. A score is not held below an anchor it
+meets, plans do not lift, and more of the anchor already met does not lift.
+
+- *Spending autonomy* (steps of 20). Toward 80, a funded wallet or account that
+  agents pay from by policy, owned by the person or organization rather than by the
+  agent, lifts by 10. Toward 100, agents being paid into their own wallets and needing
+  no account, limit or approval from a person each lift by 5.
+- *Merchant reach* (steps of 25). Toward 50, an opted-in network, or a set of more
+  than 50 merchants or services, not shown to number in the thousands, lifts by 5.
+  Toward 75, a network counted in the millions, or bank transfers that reach any
+  account without the payee joining, lifts by 10. Toward 100, being live in more than
+  one major region, a rail beyond cards (bank transfers or stablecoins) and other agents
+  as payees each lift by 5. How agents pay, and which assistants can pay, are not whom
+  they reach.
+- *Availability* (steps of 25). Toward 75, availability in full but for one stated
+  limit, such as a rollout platform by platform, lifts by 10. Toward 100, live use
+  inside widely used agents and stores, or at scale, lifts by 10 when the other half is
+  not shown.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a score depended on them. Twenty-five scores moved. On autonomy, Skyfire
+rose from 70 to 85, since its documentation gives each agent its own wallet and pays
+seller agents into theirs; Natural from 80 to 85, since Accept lets an agent take
+payments; and Crossmint from 60 to 80 for its agents' own stablecoin wallets. Snaplii
+fell from 70 to 60, since its keys share the user's one balance. On reach, Stripe and
+Sponge rose from 75 to 85 for stablecoin payments and, respectively, more than one
+region and agents as payees; Crossmint rose to 80 for stablecoins; and Amex's kit rose
+from 65 to 75, since Amex is accepted at 99% of US places that take cards. Mastercard
+fell from 85 to 80, Visa from 55 to 50, and Henry Labs from 70 to 30, since its
+documentation now lists the merchants it supports rather than any merchant by URL.
+Firmly, Snaplii, Cloudflare, Nevermined, SolvaPay and Skyfire moved to 30, and Locus
+rose to it, for opted-in networks or partner sets not shown in the thousands. On
+availability, Stripe rose from 60 to 85, since any business can sell through agents
+from its Dashboard and it runs inside Muse, Claude Duet and Facebook checkout; Skyfire
+(60) and SolvaPay (65) rose to 75 and Mastercard from 70 to 75, since they meet the
+anchor; PayPal rose to 60 and Google to 50; and Visa fell from 60 to 50, since Agentic
+Ready is a testing program. Coinbase's x402, Kite, Sponge, Catena and Nevermined on
+autonomy, Natural, Catena, PayPal, Google, Shopify and Kite on reach, and x402 and
+Shopify on availability already followed the criteria and keep their scores.
+
 ## Scope of map 04: Robot Training Data
 
 Companies whose product is training data for robot foundation models. A company is
@@ -551,6 +703,56 @@ openness from 50 to 70. DoorDash now sells custom data collection to outside
 buyers, so its openness rose from 10 to 25. The map has 29 entries.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
+
+**Between anchors** (December 7, 2026). As on AI Scientists, a score between two
+anchors follows written lift criteria. A company sits on the highest anchor one of the
+data lines it sells fully meets and is lifted toward the next one only by evidence of
+that next anchor, never as far as reaching it. Each piece of the next anchor lifts by
+5; where the next anchor is one capability, it lifts by 5 when shown in part and by 10
+when shown in full but for one stated limit. Evidence of a later anchor, more of the
+anchor already met and plans do not lift, and no score is held below an anchor it
+meets, so first-person video sold beside gripper or robot data no longer holds a
+company down.
+
+- *Real-world grounding* (steps of 20). Hand and body motion tracked by cameras
+  rather than sensors, or gloves that measure touch and force rather than motion, are
+  the 60 anchor in full but for that limit, +10. Toward 100, robot runs at real sites
+  or in field deployments, not shown doing the sites' own work, lift by 5; robots
+  doing real work without described force data, or with force for only some phases,
+  lift by 10.
+- *Breadth* (steps of 25). Two kinds of settings rather than three are the 75 anchor
+  in full but for that limit, +10; programs built to many customers' specifications
+  show many tasks in part, +5. Toward 100, four pieces each lift by 5: whole-body data
+  as well as manipulation; homes, workplaces and outdoors together; collection on
+  several continents; and robot data on more than one kind of robot. A piece that is
+  how a company meets 75 (several embodiments from hands to whole body) does not lift
+  it again, and many countries do not lift a company that sits below 75.
+- *Openness* (steps of 25). A public dataset gated by hand, or small next to the
+  catalog, is the 75 anchor in full but for that limit, +10; a marketplace catalog
+  for a dataset sold to order is the 50 anchor in full but for that limit, +10. Toward
+  100, a large public dataset under a licence that allows commercial use, beside a
+  main corpus that is not open, lifts by 5; an open dataset that is the only corpus,
+  as for GR00T-Dreams, lifts by 10.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a score depended on them. Twenty-eight scores moved, most of them on
+grounding, where companies now sit on their best data line. iMerit, Midcentury and
+Toloka rose to 80 (from 55, 55 and 45) for teleoperation datasets, handheld-gripper
+data and VR teleoperation; Config rose from 70 to 80 for HABIT's robot demonstrations
+and GenRobot from 65 to 80 for its gripper recordings; Hub rose from 70 to 85, since
+its robots also collect at real sites, level with Scale and Galaxea; Cortex AI rose
+from 85 to 90, since its robots work in real workplaces, level with XDOF and AgiBot
+World; Appen rose from 50 to 60 for measured wrist pose; and Lightwheel from 30 to 40
+for EgoSuite's video. On breadth, Hub rose from 75 to 90 for whole-body data, several
+continents and three kinds of robot; Memories.ai rose from 80 to 85, and Human
+Archive, Scale, GenRobot and Praxis from 75 to 85, each for two pieces of the 100
+anchor; Lightwheel, Asimov and Luel rose from 75 to 80 for one; Cortex AI rose from
+60 to 75 for hand, body, manipulator and humanoid data; micro1 fell from 60 to 50,
+since homes are one kind of setting; and Appen fell from 40 to 30. On openness, XDOF,
+Config, GenRobot and Hub rose from 75 to 80, since their public datasets allow
+commercial use; GR00T-Dreams fell from 90 to 85; Lightwheel fell from 70 to 60, level
+with Ropedia, since both public datasets are gated by hand; and Luel fell from 40
+to 35.
 
 ## Scope of map 05: AI Wearables
 
@@ -591,6 +793,45 @@ on; 80 listens all day by default; 100 is unchanged. Meta's and Samsung's glasse
 start, are at 40. Five glasses that record and transcribe meetings when you start them (Even G2, Rokid,
 Xiaomi, Qwen and Xiaodu) had been scored only on their wake words; they are now at 60 with Plaud, Halliday
 and Memoket. RayNeo iO is at 70 for Lifelog, which captures audio all day once you turn it on.
+
+**Between anchors** (December 7, 2026). As on AI Scientists, a score between two
+anchors follows written lift criteria: a company sits on the highest anchor it fully
+meets in a shipped product and is lifted toward the next one only by evidence of that
+next anchor, never as far as reaching it. Each piece of the next anchor lifts by 5;
+where the next anchor is one capability, it lifts by 5 when shown in part and by 10
+when shown in full but for one stated limit. Plans do not lift, and neither does more
+of the anchor already met.
+
+- *Always-on capture* (steps of 20). Toward 20, a press that starts a recording
+  running until the next press, rather than a hold, lifts by 5. Toward 80, listening
+  all day once you switch it on, rather than by default, lifts by 10.
+- *Agency* (steps of 25). The 50 anchor is met by pushing reminders, to-dos or
+  insights to you unasked. Toward 25, talking with you about what it hears, without
+  summarizing it or answering questions about it, lifts by 5. Memory, translation,
+  visual answers and teleprompting are more of the 25 anchor and do not lift it.
+  Acting in apps ranks above pushing reminders: each kind of action a product takes in
+  a connected app, with approval, lifts 50 by 5, and filing its own notes, to-dos or
+  events into other apps does not count. Toward 100, completing errands and
+  transactions, such as bookings and purchases, while asking before each, lifts by 10.
+- *Availability* (steps of 25). A shipping window is a plan and does not lift. Toward
+  100, being in shops (its own, an optician's or a retailer's) and not only online lifts
+  by 5, and sales in many countries lift by 5.
+
+Every company was checked against these on its evidence, with first-party pages read
+again where a score depended on them. Thirteen scores moved. On agency, Persona's
+Agent and Qwen Glasses rose from 80 to 85, since they complete bookings and purchases
+and only ask before each; Even G2 rose
+from 35 to 50, since its AI Cues show context for a name or reference unasked during a
+conversation, as Halliday's glasses do; Rokid, Brilliant Labs' Halo and Looktech fell
+from 40 to 25, since their lifts came from translation, visual answers and memory,
+which are more of the 25 anchor; and Friend fell from 10 to 5, since it talks about
+what it hears without summarizing it or answering questions about it. On availability,
+Omi, Halliday and Memoket rose from 75 to 80 for sales in many countries, and Xiaomi's
+and Alibaba's Qwen Glasses for being in shops; Sandbar fell from 35 to 25, since its
+shop gives a shipping window rather than saying its rings have shipped. The agency of
+Xiaomi and TAYA, the capture of TAYA and RayNeo iO, and the
+availability of Even Realities and Rokid already followed the criteria and keep their
+scores.
 
 ## Scope of map 06: AI Scientists
 
@@ -710,8 +951,8 @@ from 25 to 35 for invited accounts on the Hive. Radical AI's range and the acces
 Intology, Autopoiesis, ChemPilot, Discovery Loop, XtalPi Science and Atinary hold, with
 rationales reworded to the criteria. The companies still on anchors match an anchor's
 description exactly; most self-driving labs, for instance, choose the next test toward a
-set target and nothing more, so they stay at 40. The other five maps keep their current
-practice for now.
+set target and nothing more, so they stay at 40. On December 7 the owner asked for the
+same practice on the other five maps; each scope section sets out its criteria.
 
 ## Known gaps
 

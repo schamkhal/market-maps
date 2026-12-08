@@ -40,10 +40,15 @@ while (i < lines.length) {
       rows.slice(2).map(r=>`<tr>${cells(r).map(c=>`<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
     continue; }
   if (/^- /.test(l)) { const it=[];
-    while (i<lines.length && /^- /.test(lines[i])) { it.push(lines[i].slice(2)); i++; }
+    while (i<lines.length && /^- /.test(lines[i])) { let x=lines[i].slice(2); i++;
+      // an indented line continues the item above it
+      while (i<lines.length && /^\s+\S/.test(lines[i])) { x+=' '+lines[i].trim(); i++; }
+      it.push(x); }
     out.push(`<ul>${it.map(x=>`<li>${inline(x)}</li>`).join('')}</ul>`); continue; }
   if (/^\d+\. /.test(l)) { const it=[];
-    while (i<lines.length && /^\d+\. /.test(lines[i])) { it.push(lines[i].replace(/^\d+\. /,'')); i++; }
+    while (i<lines.length && /^\d+\. /.test(lines[i])) { let x=lines[i].replace(/^\d+\. /,''); i++;
+      while (i<lines.length && /^\s+\S/.test(lines[i])) { x+=' '+lines[i].trim(); i++; }
+      it.push(x); }
     out.push(`<ol>${it.map(x=>`<li>${inline(x)}</li>`).join('')}</ol>`); continue; }
   const h = l.match(/^(#{1,3}) (.+)$/);
   if (h) { const lv=h[1].length, t=h[2];
@@ -52,7 +57,9 @@ while (i < lines.length) {
     i++; continue; }
   if (l.trim()==='---') { out.push('<hr>'); i++; continue; }
   if (l.trim()==='') { i++; continue; }
-  const p=[]; while (i<lines.length && lines[i].trim()!=='' && !/^[#\-|>]|^\d+\.|^```/.test(lines[i])) { p.push(lines[i]); i++; }
+  // the first line always belongs to the paragraph, so a wrapped line such as "35." cannot stall the loop
+  const p=[lines[i]]; i++;
+  while (i<lines.length && lines[i].trim()!=='' && !/^[#\-|>]|^\d+\.|^```/.test(lines[i])) { p.push(lines[i]); i++; }
   out.push(`<p>${inline(p.join(' '))}</p>`);
 }
 

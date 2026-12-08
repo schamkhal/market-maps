@@ -11,7 +11,7 @@
   <main>
     <section class="hero" aria-labelledby="pageTitle">
       <div class="hero-copy"><h1 id="pageTitle"></h1><p class="lede" id="tagline"></p><p class="byline" id="byline"></p></div>
-      <div class="snapshot"><dl class="snapshot-numbers" id="marketStats"></dl><p class="snapshot-note" id="statsNote"></p></div>
+      <div class="snapshot"><dl class="snapshot-numbers" id="marketStats"></dl></div>
     </section>
 
     <section id="landscape" class="workspace" aria-label="Market landscape">
@@ -23,6 +23,7 @@
         <div class="view-switch" aria-label="Display view"><button data-view="map" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="5" r="3"/><circle cx="15" cy="14" r="2"/></svg>Map</button><button data-view="table" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h12"/></svg>List</button></div>
       </div>
       <div class="workspace-heading"><div><h2 id="viewTitle">Capability landscape</h2><p id="categoryCopy"></p></div><span id="resultCount" class="result-count" role="status" aria-live="polite"></span></div>
+      <p class="desktop-note">The interactive map needs a wider screen. Open this page on a computer to see it.</p>
       <details class="chart-options" id="chartOptions" open><summary><span>Chart options</span><span class="chart-summary" id="chartSummary"></span></summary><div class="chart-controls" id="chartControls"><label><span>Vertical axis</span><select id="yAxis"></select></label><label><span>Bubble area</span><select id="sizeBy"><option value="valuation">Post-money valuation</option><option value="raised">Total funding</option></select></label><a href="#methodology">How to read this map <span aria-hidden="true">↗</span></a></div></details>
       <div class="list-controls" id="listControls" hidden><span>Open a company to see its sources and scoring rationale.</span><label>Sort by <select id="sortBy"></select></label></div>
       <div class="map-view" id="mapView"><div class="plot-frame" id="plotFrame"><svg id="plot" viewBox="0 0 1160 530" role="group" aria-label="Companies plotted on the map"></svg></div><div id="tooltip" class="tooltip" role="tooltip" hidden></div><div class="map-footer"><div class="symbol-key"><span class="key-group" id="categoryKey"></span><span class="key-group"><span><i class="symbol circle"></i>Company</span><span><i class="symbol square"></i>Platform product</span><span id="acquiredKey"><i class="symbol ringed"></i>Acquired company</span><span><i class="symbol hollow"></i>Undisclosed figure</span></span></div><div id="sizeLegend" class="size-legend"></div></div><p class="chart-note" id="chartNote"></p></div>

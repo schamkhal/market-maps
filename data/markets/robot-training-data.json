@@ -653,6 +653,208 @@
             "why": "Video of people without measured actions is the new 40 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook, as on AI Scientists. A company sits on the highest anchor one of its shipped products fully meets, here the data lines it sells; each piece of the next anchor it also shows lifts it by 5, and where the next anchor is one capability it lifts by 5 when shown in part and by 10 when shown in full but for one stated limit, never as far as the next anchor. Scores are no longer held below an anchor they meet, plans do not lift, and more of the anchor already met does not lift. Every company was checked against the criteria on its evidence, with pages read again where a score depended on them, and none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "cortex-ai",
+            "axis": "grounding",
+            "from": 85,
+            "to": 90,
+            "why": "Under the written criteria the egocentric video Cortex also sells does not hold it below: robot runs in real workplaces without described force data are the 100 anchor but for one limit, as for XDOF."
+          },
+          {
+            "id": "config",
+            "axis": "grounding",
+            "from": 70,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: HABIT’s robot demonstrations are the 80 anchor, which the earlier score held below for the human data alongside."
+          },
+          {
+            "id": "hub",
+            "axis": "grounding",
+            "from": 70,
+            "to": 85,
+            "why": "Under the written criteria the egocentric video Hub also sells does not hold it below the 80 anchor its gripper and robot data meet; runs at real sites lift it by 5, as for Scale and Galaxea."
+          },
+          {
+            "id": "genrobot",
+            "axis": "grounding",
+            "from": 65,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: GenRobot’s gripper recordings are the 80 anchor."
+          },
+          {
+            "id": "appen-physical-ai",
+            "axis": "grounding",
+            "from": 50,
+            "to": 60,
+            "why": "Appen’s page describes wrist pose measured and synchronized with its first-person capture: the 60 anchor. The earlier score held it below for coverage, which the criteria do not allow."
+          },
+          {
+            "id": "imerit-physical-ai",
+            "axis": "grounding",
+            "from": 55,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: iMerit’s teleoperation datasets are the 80 anchor."
+          },
+          {
+            "id": "midcentury",
+            "axis": "grounding",
+            "from": 55,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: Midcentury’s gripper and teleoperation data are the 80 anchor."
+          },
+          {
+            "id": "toloka-physical-ai",
+            "axis": "grounding",
+            "from": 45,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: Toloka’s teleoperation and gripper capture are the 80 anchor."
+          },
+          {
+            "id": "lightwheel",
+            "axis": "grounding",
+            "from": 30,
+            "to": 40,
+            "why": "Under the written criteria a company sits on the highest anchor one of its data lines fully meets: EgoSuite’s egocentric video is the 40 anchor, which the earlier score held below for the simulated data alongside."
+          },
+          {
+            "id": "memories-ai",
+            "axis": "breadth",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: homes, workplaces and outdoors, and capture on five continents."
+          },
+          {
+            "id": "human-archive",
+            "axis": "breadth",
+            "from": 75,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: whole-body data from body IMUs, and outdoor settings alongside homes and workplaces."
+          },
+          {
+            "id": "lightwheel",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria whole-body data is one piece of the 100 anchor: EgoSuite-Open100K includes full-body pose."
+          },
+          {
+            "id": "scale-physical-ai",
+            "axis": "breadth",
+            "from": 75,
+            "to": 85,
+            "why": "Scale’s page describes collection around the world and across embodiments, from bimanual robots to customers’ own hardware: two pieces of the 100 anchor, a lift of 10."
+          },
+          {
+            "id": "genrobot",
+            "axis": "breadth",
+            "from": 75,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: whole-body rigs, and outdoor agricultural work alongside homes and workplaces."
+          },
+          {
+            "id": "hub",
+            "axis": "breadth",
+            "from": 75,
+            "to": 90,
+            "why": "Hub’s site shows whole-body humanoid teleoperation, field operators on several continents and data on three kinds of robot: three pieces of the 100 anchor, a lift of 15."
+          },
+          {
+            "id": "asimov",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria whole-body data is one piece of the 100 anchor: Asimov annotates 3D body pose."
+          },
+          {
+            "id": "praxis-robotics",
+            "axis": "breadth",
+            "from": 75,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: whole-body motion capture, and collection on five continents."
+          },
+          {
+            "id": "luel-egocentric-video",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria homes, workplaces and outdoors together are one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "micro1-robotics",
+            "axis": "breadth",
+            "from": 60,
+            "to": 50,
+            "why": "Under the written criteria evidence of a later anchor does not lift: 71 countries is part of the 100 anchor, and homes are one kind of setting."
+          },
+          {
+            "id": "cortex-ai",
+            "axis": "breadth",
+            "from": 60,
+            "to": 75,
+            "why": "Under the written criteria no score is held below an anchor it meets: hand and body pose plus manipulator and humanoid data are several embodiments from hands to whole body, the 75 anchor, as for Mecka."
+          },
+          {
+            "id": "appen-physical-ai",
+            "axis": "breadth",
+            "from": 40,
+            "to": 30,
+            "why": "Under the written criteria the 50 anchor shown in part lifts the 25 anchor by 5; scores are not held between those steps."
+          },
+          {
+            "id": "nvidia-gr00t-dreams",
+            "axis": "openness",
+            "from": 90,
+            "to": 85,
+            "why": "Under the written criteria the 100 anchor shown in full but for one stated limit lifts the 75 anchor by 10; open workflows do not lift further."
+          },
+          {
+            "id": "xdof",
+            "axis": "openness",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria a large public dataset under a commercial licence shows the 100 anchor in part, a lift of 5."
+          },
+          {
+            "id": "config",
+            "axis": "openness",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria a large public dataset under a commercial licence shows the 100 anchor in part, a lift of 5, as for XDOF."
+          },
+          {
+            "id": "genrobot",
+            "axis": "openness",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria a large public dataset under a commercial licence shows the 100 anchor in part, a lift of 5, as for XDOF."
+          },
+          {
+            "id": "hub",
+            "axis": "openness",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria a large public dataset under a commercial licence shows the 100 anchor in part, a lift of 5, as for XDOF and GenRobot."
+          },
+          {
+            "id": "lightwheel",
+            "axis": "openness",
+            "from": 70,
+            "to": 60,
+            "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts by 10; a commercial licence is evidence of a later anchor. Lightwheel’s gated public dataset is the same evidence as Ropedia’s."
+          },
+          {
+            "id": "luel-egocentric-video",
+            "axis": "openness",
+            "from": 40,
+            "to": 35,
+            "why": "Under the written criteria the 50 anchor shown in full but for one stated limit lifts the 25 anchor by 10; scores are not held between those steps."
+          }
+        ]
       }
     ]
   },
@@ -691,15 +893,15 @@
       "axes": {
         "grounding": {
           "score": 90,
-          "rationale": "XDOF’s data is mostly teleoperation on real robots, including the customer’s own deployed robot, the 100 anchor, held below it because a tier of first-person human video sits underneath."
+          "rationale": "XDOF’s data is mostly teleoperation on real robots, including the customer’s own deployed robot: runs on real robots doing real work, the 100 anchor in full but for one stated limit, since synchronized force data is not described. That lifts the 80 anchor by 10. The first-person human video it also sells does not lower it."
         },
         "breadth": {
           "score": 60,
-          "rationale": "Bimanual manipulation across many tasks in warehouse and household-style settings: two kinds of settings, between one (50) and three or more (75)."
+          "rationale": "Bimanual manipulation across many tasks in warehouse and household-style settings: many tasks in one kind of setting (50), and the 75 anchor in full but for one stated limit, two kinds of settings rather than three: a lift of 10."
         },
         "openness": {
-          "score": 75,
-          "rationale": "A large open dataset (ABC-130K, Apache 2.0) alongside paid collection programs."
+          "score": 80,
+          "rationale": "ABC-130K, a large open dataset under Apache 2.0, sits alongside paid collection programs: the 75 anchor. Its licence allows commercial use, the 100 anchor shown in part, which lifts it by 5. The data XDOF collects for customers is not open, so short of 100."
         }
       },
       "lastRound": {
@@ -753,10 +955,16 @@
           "url": "https://www.xdof.ai/",
           "publisher": "XDOF",
           "date": "2026-12-05"
+        },
+        {
+          "title": "XDOF about page: production-scale datasets, robotic systems and tooling for robotics labs; GELLO teleoperation",
+          "url": "https://www.xdof.ai/about",
+          "publisher": "XDOF",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "config",
@@ -791,16 +999,16 @@
       "traction": "Data operations in Seoul and Hanoi with nearly 300 people; reported to hold more than 100,000 hours of human motion data. Its investors are Korea's largest manufacturers, which are also its customers. Offices in Seoul and San Jose.",
       "axes": {
         "grounding": {
-          "score": 70,
-          "rationale": "Config’s Loop platform converts human bimanual demonstrations into robot actions: measured human motion, the 60 anchor. It is lifted because CFG-1 is also trained on in-house robot data, its HABIT dataset records demonstrations on real two-armed robots (80), and policies are tested on real robots. Its main pipeline starts from human motion, so short of 80."
+          "score": 80,
+          "rationale": "Config’s HABIT dataset records 10,563 demonstrations on real two-armed robots across 60 tasks, and CFG-1 is trained on in-house robot data: teleoperated runs on real robots doing set collection tasks, the 80 anchor. Its Loop platform also converts human demonstrations, which does not lower it. Real work is not shown, so not lifted."
         },
         "breadth": {
           "score": 35,
           "rationale": "Bimanual manipulation on two-armed robots: one robot type, the 25 anchor, lifted by HABIT’s 60 tasks in spaces shared with people. Config does not show those tasks spanning a kind of setting such as factories or homes, so short of 50."
         },
         "openness": {
-          "score": 75,
-          "rationale": "HABIT (August 2026), 10,563 episodes and 164 hours across 60 tasks, is public on Hugging Face under CC BY 4.0, alongside custom data programs: a large public dataset with paid programs, the 75 anchor, as for XDOF."
+          "score": 80,
+          "rationale": "HABIT (August 2026), 10,563 episodes and 164 hours across 60 tasks, is public on Hugging Face under CC BY 4.0, alongside custom data programs: the 75 anchor. Its licence allows commercial use, the 100 anchor shown in part, which lifts it by 5, as for XDOF."
         }
       },
       "lastRound": {
@@ -1005,7 +1213,7 @@
         },
         "breadth": {
           "score": 75,
-          "rationale": "Hands, gait and whole-body motion across household and work settings: several embodiments from hands to whole body, the 75 anchor."
+          "rationale": "Hands, gait and whole-body motion across household and work settings: several embodiments from hands to whole body, the 75 anchor. Outdoor settings, many countries and robot data are not shown, so no piece of the 100 anchor lifts it."
         },
         "openness": {
           "score": 75,
@@ -1143,7 +1351,7 @@
         },
         "breadth": {
           "score": 60,
-          "rationale": "Factory jobs across automotive, logistics and food, plus household tasks: two kinds of settings, between one (50) and three or more (75)."
+          "rationale": "Factory jobs across automotive, logistics and food, plus household tasks: many tasks in one kind of setting (50), and the 75 anchor in full but for one stated limit, two kinds of settings rather than three: a lift of 10."
         },
         "openness": {
           "score": 25,
@@ -1249,15 +1457,15 @@
       "axes": {
         "grounding": {
           "score": 50,
-          "rationale": "HOMIE records first-person video together with hand tracking, body motion, depth and gaze: video of people doing tasks (40), lifted because its cameras track hand and body motion. No gloves or motion sensors measure them, so short of 60."
+          "rationale": "HOMIE records first-person video together with hand tracking, body motion, depth and gaze: video of people doing tasks (40). Hand and body motion are tracked, the 60 anchor in full but for one stated limit, since cameras rather than gloves or body-worn sensors track them: a lift of 10."
         },
         "breadth": {
           "score": 60,
-          "rationale": "Everyday tasks in homes and workplaces across Southeast Asia and North America: two kinds of settings, between one (50) and three or more (75)."
+          "rationale": "Everyday tasks in homes and workplaces across Southeast Asia and North America: many tasks in one kind of setting (50), and the 75 anchor in full but for one stated limit, two kinds of settings rather than three: a lift of 10. Its geography belongs to the 100 anchor and does not lift it."
         },
         "openness": {
           "score": 60,
-          "rationale": "Xperience-10M, 10,000 hours of first-person data, is on Hugging Face for non-commercial use only, with access approved by hand and possibly an agreement: more than a licensable catalog (50), but gated, so short of a public dataset (75)."
+          "rationale": "Xperience-10M, 10,000 hours of first-person data, is on Hugging Face for non-commercial use: more than a licensable catalog (50), and a large public dataset in full but for one stated limit, since access is approved by hand and may need an agreement: a lift of 10."
         }
       },
       "lastRound": {
@@ -1478,8 +1686,8 @@
           "rationale": "Human Archive’s HA-Multi aligns vision and stereo depth with tactile gloves, body IMUs and wrist cameras: measured hand and body motion, the 60 anchor. HA-Ego is video only."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "HA-Multi and HA-Ego are recorded in homes, restaurants, hotels, shops, transport, construction, horticulture and industrial sites: many tasks across three or more kinds of settings, the 75 anchor."
+          "score": 85,
+          "rationale": "HA-Multi and HA-Ego are recorded in homes, restaurants, hotels, shops, transport, construction, horticulture and industrial sites: many tasks across three or more kinds of settings, the 75 anchor. Body IMUs alongside tactile gloves add whole-body data to manipulation, and outdoor work joins homes and workplaces: two pieces of the 100 anchor, each lifting it by 5. Many countries and robot data are not shown."
         },
         "openness": {
           "score": 50,
@@ -1570,16 +1778,16 @@
       "traction": "Names Google DeepMind, Figure, AgiBot, ByteDance, Geely and BYD among teams using its assets; reported RMB 550M (about $77M) of new orders in Q1 2026.",
       "axes": {
         "grounding": {
-          "score": 30,
-          "rationale": "Lightwheel’s SimReady assets carry measured real-world physical properties: the 20 anchor. EgoSuite-Open100K (August 2026) adds up to 100,000 hours of head-view egocentric video with 3D hand pose, some with full-body pose: video of people doing tasks, the 40 anchor. Simulated assets and generated behaviour data remain the core of its data engine, so it sits between the two."
+          "score": 40,
+          "rationale": "Lightwheel’s EgoSuite-Open100K (August 2026) is up to 100,000 hours of head-view egocentric video with 3D hand pose, some with full-body pose: video of people doing tasks, the 40 anchor. Its SimReady assets with measured physical properties (20) do not lower it. Hand pose measured by gloves or sensors is not described, so not lifted."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "SimReady scenes and EgoSuite data span manufacturing, automotive, healthcare and homes, for many robot makers: many tasks across three or more kinds of settings, the 75 anchor."
+          "score": 80,
+          "rationale": "SimReady scenes and EgoSuite data span manufacturing, automotive, healthcare and homes, for many robot makers: the 75 anchor. EgoSuite’s full-body pose adds whole-body data to manipulation, one piece of the 100 anchor, which lifts it by 5. Outdoor settings and collection across many countries are not shown."
         },
         "openness": {
-          "score": 70,
-          "rationale": "Lightwheel licenses its SimReady Library, EgoSuite data and RoboFinals evaluation: the 50 anchor, lifted by EgoSuite-Open100K on Hugging Face under a licence that allows commercial model training but not resale. Access is reviewed by hand and the hours are released in stages, so short of the 75 anchor’s public dataset; above Ropedia’s non-commercial Xperience-10M (60)."
+          "score": 60,
+          "rationale": "Lightwheel licenses its SimReady Library, EgoSuite data and RoboFinals evaluation: catalog datasets buyers license directly, the 50 anchor. EgoSuite-Open100K is on Hugging Face, a large public dataset in full but for one stated limit, since access is reviewed by hand: a lift of 10, as for Ropedia. Its licence for commercial training belongs to the 100 anchor and does not lift it further."
         }
       },
       "lastRound": {
@@ -1700,11 +1908,11 @@
       "axes": {
         "grounding": {
           "score": 85,
-          "rationale": "Scale’s Physical AI data engine records human demonstrations (60) and teleoperated runs on real robots (80), lifted toward 100 by teleoperation on Universal Robots production arms through the UR AI Trainer. Human demonstrations remain a large part of its collection, so short of 100."
+          "rationale": "Scale’s Physical AI data engine sells teleoperated demonstrations from bimanual robots: runs on real robots doing set collection tasks, the 80 anchor. Its collection platforms are also deployed in the field at commercial and industrial sites and operating businesses, the 100 anchor shown in part, which lifts it by 5. Robots doing the businesses’ own work, with force data, are not shown."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Data factories, homes and commercial deployments: many tasks across three kinds of settings, the 75 anchor."
+          "score": 85,
+          "rationale": "Data factories, homes and commercial and industrial deployments: many tasks across three kinds of settings, the 75 anchor. Scale collects in diverse locations around the world, on bimanual robots, its robotless Harness and customers’ own hardware: many countries and more than one kind of robot body, two pieces of the 100 anchor, each lifting it by 5. Whole-body data and outdoor settings are not shown."
         },
         "openness": {
           "score": 25,
@@ -1744,10 +1952,16 @@
           "url": "https://scale.com/physical-ai",
           "publisher": "Scale AI",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Scale Physical AI Data Engine: teleoperated bimanual robots, in-field deployments, data collected around the world across embodiments",
+          "url": "https://scale.com/physical-ai",
+          "publisher": "Scale AI",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "micro1-robotics",
@@ -1772,8 +1986,8 @@
           "rationale": "micro1’s video of people doing household tasks, without measured actions: the 40 anchor."
         },
         "breadth": {
-          "score": 60,
-          "rationale": "Household tasks in homes across 71 countries: one kind of setting, with unusually wide geography."
+          "score": 50,
+          "rationale": "Household tasks in homes across 71 countries: many tasks in one kind of setting, the 50 anchor. Collection in many countries belongs to the 100 anchor and does not lift it toward 75."
         },
         "openness": {
           "score": 25,
@@ -1848,7 +2062,7 @@
         },
         "breadth": {
           "score": 60,
-          "rationale": "DoorDash Tasks collects chores in homes and tasks at commercial locations across the US: two kinds of settings, between one (50) and three or more (75), as for XDOF and Ropedia."
+          "rationale": "DoorDash Tasks collects chores in homes and tasks at commercial locations across the US: many tasks in one kind of setting (50), and the 75 anchor in full but for one stated limit, two kinds of settings rather than three: a lift of 10, as for XDOF and Ropedia."
         },
         "openness": {
           "score": 25,
@@ -1936,8 +2150,8 @@
           "rationale": "Humanoids and arms across many tasks and scenes: several embodiments, the 75 anchor."
         },
         "openness": {
-          "score": 90,
-          "rationale": "NVIDIA publishes the GR00T-Dreams blueprint and the open NVIDIA Physical AI Dataset on Hugging Face: a large public dataset (75), lifted because the workflows themselves are open. The trajectories GR00T-Dreams generates belong to whoever runs it, so there is no main corpus openly licensed as the 100 anchor describes."
+          "score": 85,
+          "rationale": "NVIDIA publishes the GR00T-Dreams blueprint and the open NVIDIA Physical AI Dataset on Hugging Face: a large public dataset, the 75 anchor. The trajectories GR00T-Dreams generates belong to whoever runs it, so its main corpus is open in full but for one stated limit, there is no corpus of its own beyond the public dataset: a lift of 10. Open workflows are more of the anchor met."
         }
       },
       "lastRound": {
@@ -2028,16 +2242,16 @@
       "traction": "Says it holds more than one million hours of data and works with more than 30 AI-company partners. Gen-HumanEgo, 1,848 hours across 44,632 episodes, is open on Hugging Face under CC BY-SA 4.0.",
       "axes": {
         "grounding": {
-          "score": 65,
-          "rationale": "GenRobot’s DAS Fingers, DAS Dex and whole-body rigs measure hand and body motion, with tactile and encoder readings: the 60 anchor. It is lifted because DAS Gripper and dual-gripper recordings capture manipulation in a robot gripper’s own form (80); its site leads with human hand and body data, so short of 80."
+          "score": 80,
+          "rationale": "GenRobot’s DAS Gripper and dual-gripper recordings capture manipulation in a robot gripper’s own form: the 80 anchor. Its DAS Fingers, Dex and whole-body rigs, which measure human hand and body motion, do not lower it. Runs on real robots doing real work are not shown, so not lifted."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Gen-HumanEgo spans home, business, industry and agriculture, in more than 40 real environments: many tasks across three or more kinds of settings, the 75 anchor."
+          "score": 85,
+          "rationale": "Gen-HumanEgo spans home, business, industry and agriculture, in more than 40 real environments: the 75 anchor. Whole-body rigs add body data to manipulation, and agriculture takes it outdoors alongside homes and workplaces: two pieces of the 100 anchor, each lifting it by 5. Many countries and robot data are not shown."
         },
         "openness": {
-          "score": 75,
-          "rationale": "Gen-HumanEgo, 1,848 hours under CC BY-SA 4.0 behind an automatically approved form, and a 10,000-hour RealOmni open set sit alongside data sold to more than 30 partners: a large public dataset alongside paid programs, the 75 anchor. The million-hour main corpus is not open, so not 100."
+          "score": 80,
+          "rationale": "Gen-HumanEgo, 1,848 hours under CC BY-SA 4.0 behind an automatically approved form, and a 10,000-hour RealOmni open set sit alongside data sold to more than 30 partners: the 75 anchor. Gen-HumanEgo’s licence allows commercial use, the 100 anchor shown in part, which lifts it by 5. The million-hour main corpus is not open."
         }
       },
       "lastRound": {
@@ -2135,16 +2349,16 @@
       "traction": "Says it works with frontier AI labs, Fortune 500 companies and top robotics companies, on multiple seven- to eight-figure contracts. Its site lists 860,000 verified operators, more than 7,300 commercial sites and 680+ catalogued tasks.",
       "axes": {
         "grounding": {
-          "score": 70,
-          "rationale": "Hub’s human demonstrations add 3D hand tracking, body pose and tactile data to six-camera egocentric video: the 60 anchor. Handheld grippers in real workplaces, and teleoperated manipulators, humanoids and quadrupeds in working environments, lift it toward 80. Its human data at scale is egocentric video, and HubEgo-100K is video with IMU only, so short of 80."
+          "score": 85,
+          "rationale": "Hub sells handheld-gripper recordings from real workplaces and teleoperated runs on manipulators, humanoids and quadrupeds: data in a robot’s own form, the 80 anchor. Its mobile manipulators collect on-policy data in warehouses and industrial sites, and its humanoids run under teleoperation and autonomy in working environments, the 100 anchor shown in part, which lifts it by 5. Robots doing the sites’ own work, with force data, are not shown."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Hub lists 680+ catalogued tasks at more than 7,300 commercial sites in 100+ industries, from food service, warehouses and factories to construction and outdoor public spaces, with robot data on manipulators, humanoids and quadrupeds: many tasks across three or more kinds of settings, the 75 anchor. Homes are not among its listed settings and the share of whole-body data is not shown, so short of 100."
+          "score": 90,
+          "rationale": "Hub lists 680+ catalogued tasks at more than 7,300 commercial sites in 100+ industries, from food service, warehouses and factories to construction and outdoor public spaces: the 75 anchor. Full-body teleoperation of humanoids and 3D body pose add whole-body data, field operators collect in the US, France, the UAE and Latin America, and its robot data covers manipulators, humanoids and quadrupeds: three pieces of the 100 anchor, each lifting it by 5. Homes are not among its settings, so short of 100."
         },
         "openness": {
-          "score": 75,
-          "rationale": "HubEgo-100K, 20,113 hours of first-person video of skilled work in Releases 1 and 2 (November 2026), is free on Hugging Face under CC BY 4.0, commercial use included, with automatic approval, alongside data commissioned to spec: a large public dataset alongside paid programs, the 75 anchor, as for GenRobot. Its commissioned data is not open, so not 100."
+          "score": 80,
+          "rationale": "HubEgo-100K, 20,113 hours of first-person video of skilled work in Releases 1 and 2 (November 2026), is free on Hugging Face with automatic approval, alongside data commissioned to spec: the 75 anchor. Its CC BY 4.0 licence allows commercial use, the 100 anchor shown in part, which lifts it by 5, as for GenRobot. Its commissioned data is not open."
         }
       },
       "lastRound": {
@@ -2205,10 +2419,16 @@
           "url": "https://hub.xyz/",
           "publisher": "Hub",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Hub site: on-policy mobile manipulators in warehouses; humanoid full-body teleoperation; quadrupeds; handheld grippers; operators in the US, France, UAE and LATAM",
+          "url": "https://hub.xyz/",
+          "publisher": "Hub",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cortex-ai",
@@ -2236,12 +2456,12 @@
       "traction": null,
       "axes": {
         "grounding": {
-          "score": 85,
-          "rationale": "Cortex AI’s robot trajectories come from manipulators and humanoids doing real work at industrial sites, the 100 anchor, held below it because egocentric video with hand and body pose sits alongside them."
+          "score": 90,
+          "rationale": "Cortex AI collects robot trajectories in real workplaces through its industry partners and supports real-world deployments with human oversight, capturing recovery data: robots doing real work, the 100 anchor in full but for one stated limit, since synchronized force data is not described. That lifts the 80 anchor by 10, as for XDOF."
         },
         "breadth": {
-          "score": 60,
-          "rationale": "Many tasks in industrial workplaces (50), lifted by data from people, manipulators and humanoids; one kind of setting keeps it below 75."
+          "score": 75,
+          "rationale": "Cortex AI’s egocentric data carries hand and body pose in every frame, and its robot data comes from manipulators and humanoids, all in industrial workplaces: several embodiments from hands to whole body, the 75 anchor. Homes and outdoors, and collection across many countries, are not shown, so not lifted."
         },
         "openness": {
           "score": 25,
@@ -2289,10 +2509,16 @@
           "url": "https://cortexrobot.ai/",
           "publisher": "Cortex AI",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Cortex AI site: egocentric data with hand and body pose; robot trajectories in real workplaces through industry partners; human-in-the-loop deployment",
+          "url": "https://cortexrobot.ai/",
+          "publisher": "Cortex AI",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "maxinsights",
@@ -2326,11 +2552,11 @@
       "axes": {
         "grounding": {
           "score": 50,
-          "rationale": "Maxinsights’ video of people at real work (40), lifted by MaxGlove’s touch and force readings; how much of the corpus carries measured hand motion is not stated, so short of 60."
+          "rationale": "Maxinsights’ video of people at real work, with hand and body motion recovered by its own models: video of people doing tasks (40). MaxGlove measures touch and force on the hand, the 60 anchor in full but for one stated limit, since it records contact rather than hand motion: a lift of 10."
         },
         "breadth": {
           "score": 50,
-          "rationale": "Everyday jobs filmed by more than 5,000 people; the kinds of settings are not broken out: the 50 anchor."
+          "rationale": "Everyday jobs filmed by 3,500+ field operators in more than 50,000 real-world environments across eight countries; the kinds of settings are not broken out: many tasks, the 50 anchor. Its eight countries belong to the 100 anchor and do not lift it toward 75."
         },
         "openness": {
           "score": 25,
@@ -2395,10 +2621,16 @@
           "url": "https://www.maxinsights.ai/",
           "publisher": "Maxinsights",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Maxinsights site: motion recovered by in-house models; contact and force need dedicated sensing; 8 countries",
+          "url": "https://www.maxinsights.ai/",
+          "publisher": "Maxinsights",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "toloka-physical-ai",
@@ -2422,8 +2654,8 @@
       "traction": "Says catalog datasets can be delivered within 48 hours; contributes to the PhAIL robot leaderboard.",
       "axes": {
         "grounding": {
-          "score": 45,
-          "rationale": "Toloka Physical AI is mostly egocentric video of people, from 200,000+ contributors in 100+ countries (40), lifted by VR teleoperation on single-arm and two-arm robots in its own lab, with a 40-hour, 5,000-episode sample, and handheld-gripper (UMI) capture, both forms of the 80 anchor. Both are small next to its 25,000-hour video set, so well short of 60."
+          "score": 80,
+          "rationale": "Toloka Physical AI runs VR teleoperation on single-arm and two-arm robots in its own lab, with a 40-hour, 5,000-episode sample, and handheld-gripper (UMI) capture: data in a robot’s own form, the 80 anchor. Its egocentric video does not lower it. Real work is not shown, so not lifted."
         },
         "breadth": {
           "score": 50,
@@ -2431,7 +2663,7 @@
         },
         "openness": {
           "score": 60,
-          "rationale": "Off-the-shelf datasets buyers license directly (50), lifted by the open HomER set; HomER is small next to the catalog, so it is not the 75 anchor’s large public dataset."
+          "rationale": "Off-the-shelf datasets buyers license directly: the 50 anchor. The open HomER set is a public dataset in full but for one stated limit, its size, small next to the catalog: a lift of 10."
         }
       },
       "lastRound": {
@@ -2488,12 +2720,12 @@
       "traction": null,
       "axes": {
         "grounding": {
-          "score": 50,
-          "rationale": "Appen Physical AI’s egocentric and third-person video (40), lifted by recorded wrist pose and gripper state; measured motion is not shown across the whole corpus, so short of 60."
+          "score": 60,
+          "rationale": "Appen Physical AI sells first-person stereo capture with sensor-synchronized, spatially calibrated wrist pose and gripper state: human demonstrations with measured hand motion, the 60 anchor. Whether the gripper is one a robot could use is not described, so not lifted toward 80."
         },
         "breadth": {
-          "score": 40,
-          "rationale": "Collected to each customer’s specification; no standing corpus across settings is described, so between one task family (25) and many tasks in one setting (50)."
+          "score": 30,
+          "rationale": "Appen captures manipulation data in purpose-built facilities to each customer’s specification: one task family in one kind of setting, the 25 anchor. Programs built to many customers’ specifications show many tasks in part, which lifts it by 5; no standing corpus across tasks is described."
         },
         "openness": {
           "score": 25,
@@ -2528,10 +2760,16 @@
           "url": "https://www.appen.com/physical-ai",
           "publisher": "Appen",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Appen Physical AI: first-person stereo capture with synchronized wrist pose and gripper state, in purpose-built facilities",
+          "url": "https://www.appen.com/physical-ai",
+          "publisher": "Appen",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "imerit-physical-ai",
@@ -2555,8 +2793,8 @@
       "traction": null,
       "axes": {
         "grounding": {
-          "score": 55,
-          "rationale": "iMerit Physical AI offers egocentric video of people (40) and teleoperation datasets for dexterous manipulation (80); the programs shown are mostly video, so between them, below 60."
+          "score": 80,
+          "rationale": "iMerit Physical AI offers teleoperation datasets for dexterous manipulation: runs on real robots doing set collection tasks, the 80 anchor. The egocentric video programs it also runs do not lower it. Real work is not shown, so not lifted."
         },
         "breadth": {
           "score": 50,
@@ -2641,7 +2879,7 @@
       "axes": {
         "grounding": {
           "score": 90,
-          "rationale": "AgiBot World records teleoperated and autonomous runs on real AgiBot robots, with failed rollouts and human corrections annotated (100); synchronized force data is not confirmed for every phase, so just below that anchor."
+          "rationale": "AgiBot World records teleoperated and autonomous runs on real AgiBot robots, with failed rollouts and human corrections annotated: the 100 anchor in full but for one stated limit, since synchronized force data covers only some phases. That lifts the 80 anchor by 10."
         },
         "breadth": {
           "score": 75,
@@ -2732,7 +2970,7 @@
       "axes": {
         "grounding": {
           "score": 85,
-          "rationale": "The Galaxea Open-World Dataset records real R1 Lite robots at 11 real sites, with synchronized joint actions, proprioception and four camera streams: beyond the 80 anchor’s set collection tasks, toward 100. Force and touch data are not included, so it is below that anchor and below AgiBot World, which has force data for some phases."
+          "rationale": "The Galaxea Open-World Dataset records real R1 Lite robots at 11 real sites, with synchronized joint actions, proprioception and four camera streams: beyond set collection tasks in a lab (80), the 100 anchor shown in part, which lifts it by 5. The robots collect at the sites rather than doing their work, and force and touch data are not included."
         },
         "breadth": {
           "score": 75,
@@ -2815,8 +3053,8 @@
           "rationale": "Asimov’s first-person video from phone head mounts, with 3D body pose and depth estimated in annotation rather than measured by sensors: video of people doing tasks, the 40 anchor."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Everyday and work tasks in homes, kitchens, offices, hotels and warehouses: many tasks across three or more kinds of settings, the 75 anchor."
+          "score": 80,
+          "rationale": "Everyday and work tasks in homes, kitchens, offices, hotels and warehouses: many tasks across three or more kinds of settings, the 75 anchor. Its 3D body pose annotations add whole-body data, one piece of the 100 anchor, which lifts it by 5. Outdoor settings, many countries and robot data are not shown."
         },
         "openness": {
           "score": 25,
@@ -2900,8 +3138,8 @@
           "rationale": "Praxis records head and wrist cameras with live 3D motion capture, glove kinematics and haptics: human demonstrations with measured hand and body motion, the 60 anchor."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Industrial and residential work across 150 environment types on five continents, by its own account: many tasks across three or more kinds of settings, the 75 anchor. Whole-body data outdoors and across robot bodies is not shown, so short of 100."
+          "score": 85,
+          "rationale": "Industrial and residential work across 150 environment types: the 75 anchor. Live motion capture of the body adds whole-body data to manipulation, and it collects on five continents, by its own account: two pieces of the 100 anchor, each lifting it by 5. Outdoor settings and robot data are not shown."
         },
         "openness": {
           "score": 25,
@@ -3135,8 +3373,8 @@
       "traction": "Its catalog lists about 2 million hours of first-person video, 400,000+ hours of handheld-gripper data, 1,500+ hours of teleoperation and 1,000 hours of tactile data. Came out of stealth on September 23, 2026; Matrix takes early-access requests.",
       "axes": {
         "grounding": {
-          "score": 55,
-          "rationale": "Midcentury’s catalog is mostly first-person video, about 2 million hours with IMU and hand-pose labels: the 40 anchor, lifted by 400,000+ hours of handheld-gripper (UMI) data with 6-DoF tool pose (80), plus tactile-glove and robot teleoperation sets. Measured data is a minority of the hours, so short of 60; the gripper and teleoperation hours put it above Appen and Maxinsights, level with iMerit."
+          "score": 80,
+          "rationale": "Midcentury licenses 400,000+ hours of handheld-gripper (UMI) data with 6-DoF tool pose, plus robot teleoperation sets: data in a robot’s own form, the 80 anchor. Its 2 million hours of first-person video do not lower it. Real work on real robots is not shown, so not lifted."
         },
         "breadth": {
           "score": 75,
@@ -3267,8 +3505,8 @@
           "rationale": "Memories.ai’s data lake is first-person video from head, wrist and chest cameras, with hand pose and per-hand action labels produced by its models rather than measured: video of people doing tasks, the 40 anchor, as for Asimov. Its wrist EMG force data is announced, not scored."
         },
         "breadth": {
-          "score": 80,
-          "rationale": "Memories.ai records real work in factories, construction sites, kitchens, stores, labs, farms and homes, 1K+ tasks across 20+ industries: many tasks across three or more kinds of settings, the 75 anchor, lifted by capture on five continents, outdoors included. It is human hand data only, with no whole-body or robot embodiments, so well short of 100."
+          "score": 85,
+          "rationale": "Memories.ai records real work in factories, construction sites, kitchens, stores, labs, farms and homes, 1K+ tasks across 20+ industries: the 75 anchor. Homes, workplaces and outdoors, and capture on five continents, are two pieces of the 100 anchor, each lifting it by 5. It is human hand data only, with no whole-body or robot data."
         },
         "openness": {
           "score": 50,
@@ -3381,12 +3619,12 @@
           "rationale": "Luel’s General Egocentric Video is first-person video with synchronized IMU, without measured hand or body motion: video of people doing tasks, the 40 anchor, as for micro1 and Build AI."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "General Egocentric Video spans 20,000+ tasks in households, factories, shops, hospitality, repair and outdoor errands: many tasks across three or more kinds of settings, the 75 anchor."
+          "score": 80,
+          "rationale": "General Egocentric Video spans 20,000+ tasks in households, factories, shops, hospitality, repair and outdoor errands: the 75 anchor. Homes, workplaces and outdoors together are one piece of the 100 anchor, which lifts it by 5. Whole-body data, many countries and robot data are not shown."
         },
         "openness": {
-          "score": 40,
-          "rationale": "Luel’s General Egocentric Video is scoped to order, with samples on request and licensing arranged with its team: custom collection on contract, the 25 anchor, lifted because completed collections become catalogue datasets in its marketplace. Buyers cannot license it directly off the shelf, so short of 50."
+          "score": 35,
+          "rationale": "Luel’s General Egocentric Video is scoped to order, with samples on request and licensing arranged with its team: custom collection on contract, the 25 anchor. Completed collections become catalogue datasets in its marketplace, the 50 anchor in full but for one stated limit, since this dataset is sold to order rather than off the shelf: a lift of 10."
         }
       },
       "lastRound": {

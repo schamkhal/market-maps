@@ -777,6 +777,159 @@
             "why": "Step-by-step reaction below real time is the new 40 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook, as on AI Scientists. A company sits on the highest anchor one of its shipped products fully meets; each piece of the next anchor it also shows lifts it by 5, and where the next anchor is one capability it lifts by 5 when shown in part and by 10 when shown in full but for one stated limit, never as far as the next anchor. Scores are no longer held below an anchor they meet, plans do not lift, and more of the anchor already met does not lift. Every company was checked against the criteria on its evidence, with pages read again where a score depended on them, and none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "abot-world",
+            "axis": "interactivity",
+            "from": 75,
+            "to": 50,
+            "why": "Under the written criteria only evidence of the next anchor lifts. ABot-World’s 16 fps falls just short of real time, the 60 anchor in full but for one limit: 40 plus 10. Its 24-hour run belongs to the 80 and 100 anchors and no longer lifts it, as for Cosmos 3 Edge."
+          },
+          {
+            "id": "hy-world",
+            "axis": "interactivity",
+            "from": 70,
+            "to": 65,
+            "why": "Under the written criteria the 80 anchor is one capability: long-horizon consistency without published session lengths shows it in part, a lift of 5, as for Runway."
+          },
+          {
+            "id": "decart",
+            "axis": "interactivity",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria more of the anchor already met does not lift: Lucy’s low latency is real-time response, the 60 anchor itself."
+          },
+          {
+            "id": "overworld",
+            "axis": "interactivity",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria more of the anchor already met does not lift: frame rates above 20 fps are the 60 anchor itself."
+          },
+          {
+            "id": "genie",
+            "axis": "interactivity",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria only evidence of the next anchor lifts. Responding to typed events is part of the 100 anchor; the 80 anchor’s several-minute sessions are not supported, as Google DeepMind’s page says."
+          },
+          {
+            "id": "matrix-game",
+            "axis": "interactivity",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria more of the anchor already met does not lift: 40 fps over minute-long sequences is the 60 anchor itself."
+          },
+          {
+            "id": "cosmos",
+            "axis": "interactivity",
+            "from": 55,
+            "to": 50,
+            "why": "Under the written criteria the 60 anchor shown in full but for one stated limit lifts the 40 anchor by 10: Cosmos 3 Edge reacts at 15 Hz rather than 20."
+          },
+          {
+            "id": "gigaai",
+            "axis": "interactivity",
+            "from": 10,
+            "to": 0,
+            "why": "Under the written criteria video that follows the actions it is given is the 0 anchor’s own description, not a lift toward 20."
+          },
+          {
+            "id": "runway",
+            "axis": "generality",
+            "from": 85,
+            "to": 90,
+            "why": "Runway’s research page describes subjects that take typed actions, scene events and laws governing gravity and collision: three pieces of the 100 anchor, as for Genie 4."
+          },
+          {
+            "id": "hy-world",
+            "axis": "generality",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria consistent geometry does not lift: no piece of the 100 anchor (video input, reacting objects, characters or physics) is shown."
+          },
+          {
+            "id": "happy-oyster",
+            "axis": "generality",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: characters redirected mid-scene and elements added mid-scene."
+          },
+          {
+            "id": "pixverse",
+            "axis": "generality",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: characters that react, and vehicles and weather called in mid-world."
+          },
+          {
+            "id": "lingbot-world",
+            "axis": "generality",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: steered characters and scene elements added as it plays."
+          },
+          {
+            "id": "odyssey",
+            "axis": "generality",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria events that change the world are one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "cosmos",
+            "axis": "generality",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts by 10: Cosmos covers many physical domains but not imagined worlds."
+          },
+          {
+            "id": "gigaai",
+            "axis": "generality",
+            "from": 60,
+            "to": 55,
+            "why": "Under the written criteria the 75 anchor shown in part lifts by 5: robotics and driving come from separate models."
+          },
+          {
+            "id": "v-jepa",
+            "axis": "generality",
+            "from": 55,
+            "to": 50,
+            "why": "Under the written criteria training data does not lift: the planner works in one domain."
+          },
+          {
+            "id": "overworld",
+            "axis": "generality",
+            "from": 40,
+            "to": 50,
+            "why": "Under the written criteria no score is held below an anchor it meets: Waypoint-1.5 builds first-person game worlds from any starting image, one domain, the same evidence as Matrix-Game 3.0."
+          },
+          {
+            "id": "hy-world",
+            "axis": "access",
+            "from": 90,
+            "to": 85,
+            "why": "Under the written criteria the 100 anchor shown in full but for one stated limit lifts the 75 anchor by 10; scores are not held between those steps."
+          },
+          {
+            "id": "microsoft-muse",
+            "axis": "access",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts the 50 anchor by 10: open research weights without commercial use."
+          },
+          {
+            "id": "lingbot-world",
+            "axis": "access",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts the 50 anchor by 10, as for Microsoft’s Muse."
+          }
+        ]
       }
     ]
   },
@@ -823,11 +976,11 @@
       "axes": {
         "interactivity": {
           "score": 45,
-          "rationale": "Frameboy (November 2026) generates new Atlas frames live in your browser at up to 15 fps as you steer the camera through a generated or real scene: step by step but below real time, the 40 anchor, lifted by live generation. Only the camera responds; the world itself does not react."
+          "rationale": "Frameboy (November 2026) generates new Atlas frames live in your browser at up to 15 fps as you steer the camera through a generated or real scene: step by step but below real time, the 40 anchor. Only the camera responds and the world itself does not react, so it shows the 60 anchor only in part, which lifts it by 5."
         },
         "generality": {
           "score": 80,
-          "rationale": "Atlas builds any scene, real or imagined, from text, images, video or a rough 3D layout, and reconstructs real places for robot simulation: open-ended worlds (75), lifted by real-place reconstruction. Its worlds are static, so short of 100."
+          "rationale": "Atlas builds any scene, real or imagined, from text, images, video or a rough 3D layout, and reconstructs real places for robot simulation: open-ended worlds (75). Building from text, an image and video is one piece of the 100 anchor, which lifts it by 5. Its worlds are static, so not lifted further."
         },
         "access": {
           "score": 75,
@@ -994,8 +1147,8 @@
           "rationale": "Odyssey-3 (October 8, 2026) builds worlds from a prompt and predicts how they change as you act or introduce events; its distilled Flash variant runs in real time, and Agora-2 adds real-time interaction between several agents: the 60 anchor. Session lengths are not published, so not above it."
         },
         "generality": {
-          "score": 75,
-          "rationale": "Odyssey-3 builds general-purpose worlds from a prompt, trained on real-world video, that change as you act, for uses from games and film to robotics: the 75 anchor. How far its physics and characters hold up is not published, so nothing lifts it further."
+          "score": 80,
+          "rationale": "Odyssey-3 builds general-purpose worlds from a prompt, trained on real-world video, for uses from games and film to robotics (75). It predicts how they change as you act or introduce events: objects and events that react, one piece of the 100 anchor, which lifts it by 5. How far its physics and characters hold up is not published, so not lifted further."
         },
         "access": {
           "score": 50,
@@ -1133,12 +1286,12 @@
       "traction": "Amazon runs Lucy on its Trainium chips. On November 23, 2026 Amazon agreed to buy the technology behind the Decart Optimization Stack and hire co-founders Dean Leitersdorf, Moshe Shalev and Orian Leitersdorf with their team, subject to regulatory clearance; Bloomberg reported a price of about $7.5B and that Lucy and Oasis are not part of the deal, and Decart still offers both. Anthropic held talks in August 2026 to buy Decart for about $6B and walked away on September 8.",
       "axes": {
         "interactivity": {
-          "score": 65,
-          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream, and Lucy responds to input in under 30 ms: real time (60), lifted by that latency. Sessions of several minutes kept consistent are not published, so short of 80."
+          "score": 60,
+          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream in under 30 ms: real time, the 60 anchor. Low latency is more of that anchor and does not lift it; sessions of several minutes kept consistent are not published, so not above 60."
         },
         "generality": {
           "score": 55,
-          "rationale": "Lucy 2.6 restyles and edits any live video you feed it, from live commerce to games, transforming an existing stream rather than inventing a world: one domain (50), lifted because it works on any footage."
+          "rationale": "Lucy 2.6 restyles and edits any live video you feed it, from live commerce to games: one domain, the 50 anchor. Because it works on any footage, worlds across many domains are shown in part, which lifts it by 5; it transforms an existing stream rather than building a world from a prompt, so not lifted further."
         },
         "access": {
           "score": 75,
@@ -1311,7 +1464,7 @@
       "axes": {
         "interactivity": {
           "score": 85,
-          "rationale": "MIRA generates Rocket League footage at 20 fps in response to players’ actions on a single B200 GPU, and General Intuition says it runs indefinitely without diverging: past the 80 anchor’s several minutes, toward 100. That claim is not independently shown, so short of 100."
+          "rationale": "MIRA generates Rocket League footage at 20 fps in response to players’ actions on a single B200 GPU, and General Intuition says it runs indefinitely without diverging: sessions of several minutes kept consistent, the 80 anchor. Staying consistent for many minutes is one piece of the 100 anchor, which lifts it by 5. It responds to Rocket League’s controls rather than to any action, so short of 100."
         },
         "generality": {
           "score": 0,
@@ -1458,11 +1611,11 @@
       "axes": {
         "interactivity": {
           "score": 65,
-          "rationale": "GWM Worlds 2 generates 720p video with audio at 24 fps in real time, steered by camera moves and typed actions, the 60 anchor, lifted by sessions with no fixed length and several players at once. Consistency over several minutes is not published, so short of 80."
+          "rationale": "GWM Worlds 2 generates 720p video with audio at 24 fps in real time, steered by camera moves and typed actions: the 60 anchor. Runway says the world continues from each new input with no preset session length and can generate indefinitely, the 80 anchor shown in part, which lifts it by 5. Consistency over several minutes is not published, so not lifted further."
         },
         "generality": {
-          "score": 85,
-          "rationale": "GWM Worlds 2 makes worlds from a text prompt and a first frame, with the environment, subjects, style, physical rules and ambience set by you, generated audio, and characters and scenes that take typed actions: open-ended worlds (75), lifted by characters and events that react. Consistency over long sessions is not published, so short of 100."
+          "score": 90,
+          "rationale": "GWM Worlds 2 builds worlds from a genesis prompt and a first frame across games, film, robotics and design (75). Subjects take any action you type, scenes flood or storm on command, and laws you set govern gravity and collision: characters, events and physics that react, three pieces of the 100 anchor, each lifting it by 5. It does not build worlds from video, so short of 100."
         },
         "access": {
           "score": 25,
@@ -1591,10 +1744,16 @@
           "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
           "publisher": "Runway",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Introducing GWM Worlds 2: genesis prompt and first frame; subjects take typed actions; laws for gravity and collision; no preset session length",
+          "url": "https://runway.com/research/introducing-gwm-worlds-2",
+          "publisher": "Runway",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "moonlake",
@@ -1632,7 +1791,7 @@
         },
         "generality": {
           "score": 55,
-          "rationale": "Moonlake reconstructs real scenes and objects from images, video or text into simulation-ready scenes for robot training: one domain (50), lifted because any real scene a physics simulator can represent can be built. It does not make open-ended worlds across domains, so short of 75."
+          "rationale": "Moonlake reconstructs real scenes and objects from images, video or text into simulation-ready scenes for robot training: one domain, the 50 anchor. Any real scene a physics simulator can represent can be built, so worlds across many domains are shown in part, which lifts it by 5. It does not build open-ended worlds across domains."
         },
         "access": {
           "score": 25,
@@ -1749,12 +1908,12 @@
       "traction": "Waypoint 2 runs locally on a PC or by streaming; Terraformer, built on it, turns a single prompt into a first-person game.",
       "axes": {
         "interactivity": {
-          "score": 65,
-          "rationale": "Waypoint-1.5 responds to keyboard and mouse input frame by frame, at 56 fps at 720p on an RTX 5090 and 30 fps on an RTX 3090 per its model card: real time, the 60 anchor, lifted by frame rates well above 20. How long it stays consistent is not published, so short of 80."
+          "score": 60,
+          "rationale": "Waypoint-1.5 responds to keyboard and mouse input frame by frame, at 56 fps at 720p on an RTX 5090 and 30 fps on an RTX 3090 per its model card: real time, the 60 anchor. Frame rates above 20 are more of that anchor and do not lift it, and the card warns that long rollouts may drift, so not above 60."
         },
         "generality": {
-          "score": 40,
-          "rationale": "Waypoint-1.5 is trained on video-game footage, so its worlds look and behave like games: more than one game (25), short of a whole genre (50)."
+          "score": 50,
+          "rationale": "Waypoint-1.5 builds an explorable world from any starting image or video and plays it with keyboard and mouse, trained on video-game footage: first-person game worlds, one domain, the 50 anchor, as for Matrix-Game 3.0. Worlds across many domains are not shown, so it is not lifted."
         },
         "access": {
           "score": 100,
@@ -1836,10 +1995,16 @@
           "url": "https://over.world/blog",
           "publisher": "Overworld",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Waypoint-1.5-1B model card: starting image or video, keyboard and mouse; 56 fps on an RTX 5090; long rollouts may drift",
+          "url": "https://huggingface.co/Overworld/Waypoint-1.5-1B",
+          "publisher": "Overworld",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "genie",
@@ -1865,12 +2030,12 @@
       "traction": "Project Genie opened to Google AI Ultra subscribers in the US on January 29, 2026 and has rolled out to eligible subscribers worldwide (18+) since May 19, 2026; on November 18 it added Genie 4, an agent that helps build worlds, and a community gallery. Genie 4 is generally available on the Gemini API's paid tier at about $0.10 a second of 24 fps video, stereo audio included.",
       "axes": {
         "interactivity": {
-          "score": 65,
-          "rationale": "Genie 4 generates the world ahead in real time as you move, and Google DeepMind’s model page says it currently supports around a minute of continuous interaction rather than extended sessions: the 60 anchor. It is lifted because it responds mid-session to typed events, new characters and weather changes. Genie 3, which runs up to 3 minutes in Project Genie, is not what this row scores."
+          "score": 60,
+          "rationale": "Genie 4 generates the world ahead in real time as you move, and Google DeepMind’s model page says it currently supports around a minute of continuous interaction rather than extended sessions: the 60 anchor. Its response to typed events, new characters and weather is evidence of the 100 anchor’s any action, which does not lift it, and sessions of several minutes are not supported. Genie 3, which runs up to 3 minutes in Project Genie, is not what this row scores."
         },
         "generality": {
           "score": 90,
-          "rationale": "Genie 4 builds worlds whose characters, events and weather you change live in plain language, with native sound and talking characters, grounded in real-world appearance and behaviour by Gemini Omni: characters and events that react, near the 100 anchor. How well its physics hold over long sessions is not shown, so just below."
+          "rationale": "Genie 4 builds open-ended worlds from a text description or an image (75). Generated characters move and behave naturally, events, characters and weather change live in plain language, and objects collide and water flows: three pieces of the 100 anchor, each lifting it by 5. It does not build worlds from video, so short of 100."
         },
         "access": {
           "score": 75,
@@ -1964,10 +2129,16 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
           "publisher": "Google",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Genie 4 model page: built from a text description or image; objects collide, water flows; characters behave naturally; around a minute of continuous interaction",
+          "url": "https://deepmind.google/models/genie/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cosmos",
@@ -1990,12 +2161,12 @@
       "traction": "Cosmos 3 Super, Nano and Edge are open on Hugging Face and GitHub; Edge runs on RTX, DGX and Jetson hardware. Cosmos Coalition members include Runway, Skild AI and Black Forest Labs. GR00T 2 (November 2026), NVIDIA's world action model built on Cosmos, predicts video and robot actions together; its code is due in December.",
       "axes": {
         "interactivity": {
-          "score": 55,
-          "rationale": "Cosmos 3 Edge (July 2026) runs inside a robot’s control loop at 15 Hz on Jetson Thor, reacting to each control step: real-time robot control is the 60 anchor, held just below it because 15 steps a second is under the 20 the anchor sets. Cosmos 3 itself predicts world states ahead of time for training and evaluation."
+          "score": 50,
+          "rationale": "Cosmos 3 Edge (July 2026) runs inside a robot’s control loop at 15 Hz on Jetson Thor, reacting to each control step: below the 20 steps a second the 60 anchor sets, so the 40 anchor. It reacts live in a real robot’s loop in full but for one stated limit, its pace, which lifts it by 10, as for ABot-World. Cosmos 3 itself predicts world states ahead of time for training and evaluation."
         },
         "generality": {
-          "score": 65,
-          "rationale": "Cosmos 3 covers physical-world video across robotics, driving and vision-agent domains: one domain (50), lifted by spanning three. It is not built for imagined or game worlds from a prompt, so short of 75."
+          "score": 60,
+          "rationale": "Cosmos 3 generates physical-world video from prompts across robotics, driving and vision-agent domains: one domain (50) at least. Open-ended worlds across many domains, the 75 anchor, are shown in full but for one stated limit, since it covers real physical settings and not imagined or game worlds: a lift of 10."
         },
         "access": {
           "score": 100,
@@ -2089,15 +2260,15 @@
       "axes": {
         "interactivity": {
           "score": 40,
-          "rationale": "Muse responds to controller input frame by frame, but slowly: WHAM 1.6B ran at about one frame per second, and WHAM-RT's Quake II demo at a little over 10 fps. Step by step below real time, the 40 anchor."
+          "rationale": "Muse responds to controller input frame by frame, but slowly: WHAM 1.6B ran at about one frame per second, and WHAM-RT’s Quake II demo at a little over 10 fps. Step by step below real time is the 40 anchor itself; about half the real-time pace does not show the 60 anchor even in part."
         },
         "generality": {
           "score": 0,
           "rationale": "Each model learns one game: WHAM learned Bleeding Edge and WHAM-RT a single Quake II level, the 0 anchor."
         },
         "access": {
-          "score": 65,
-          "rationale": "WHAM 1.6B and 200M weights are downloadable for research under the Microsoft Research License, more than an open beta (50) because anyone can run them, but the licence bars commercial use, so short of a commercial license (75)."
+          "score": 60,
+          "rationale": "WHAM 1.6B and 200M weights are downloadable for anyone to run under the Microsoft Research License: open to the public, the 50 anchor. The licence bars commercial use, so the 75 anchor’s commercial license is shown in full but for one stated limit: a lift of 10."
         }
       },
       "lastRound": {
@@ -2188,8 +2359,8 @@
           "rationale": "The action-conditioned V-JEPA 2-AC plans a robot arm’s moves toward a goal image inside the robot’s loop, but planning each move takes seconds, too slow to keep up with the robot: the 20 anchor."
         },
         "generality": {
-          "score": 55,
-          "rationale": "V-JEPA 2 learned from over a million hours of internet video, but its robot planning is shown on tabletop manipulation: one domain (50), lifted by the breadth of video it learned from. It does not generate open-ended worlds, so short of 75."
+          "score": 50,
+          "rationale": "V-JEPA 2’s robot planning is shown on tabletop manipulation: one domain, the 50 anchor. It learned from over a million hours of internet video, but what a model learned from is not a world it builds, so nothing lifts it toward 75."
         },
         "access": {
           "score": 100,
@@ -2312,7 +2483,7 @@
         },
         "generality": {
           "score": 75,
-          "rationale": "Any scene from a single image or a text prompt, from real rooms (Echo-3 rebuilds them from an iPhone capture) to imagined settings; Echo-2’s worlds are static: the 75 anchor under the revised rubric."
+          "rationale": "Any scene from a single image or a text prompt, from real rooms (Echo-3 rebuilds them from an iPhone capture) to imagined settings: the 75 anchor. Echo-2’s worlds are static, and it does not build from video, so no piece of the 100 anchor lifts it."
         },
         "access": {
           "score": 75,
@@ -2393,6 +2564,12 @@
           "url": "https://spaitial.ai/blog/echo-3-mesh-release",
           "publisher": "SpAItial",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Introducing Echo-3: phone captures turned into 3D environments",
+          "url": "https://www.spaitial.ai/blog/echo-3-release",
+          "publisher": "SpAItial",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
@@ -2400,7 +2577,7 @@
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "gigaai",
@@ -2430,12 +2607,12 @@
       "traction": "Raised CNY3.5B ($518M) across three rounds from March to June 2026. It has converted into a joint-stock company ahead of a planned Hong Kong listing, with an application reported as early as the end of 2026. GigaWorld-1, released with open weights in July 2026, is built to evaluate robot policies; GigaAI ran the world-model track of the CVPR 2026 challenge. GigaBrain models are deployed with clients including Li Auto and ECARX.",
       "axes": {
         "interactivity": {
-          "score": 10,
-          "rationale": "GigaWorld-1 renders 33-second videos at 10 fps of what a robot's actions will do, to score its policy, and GigaWorld-0 makes training scenes under control of camera, action and appearance: rendered ahead of time, the 0 anchor, lifted slightly because the video follows the actions it is given. Neither reacts live, so short of 20."
+          "score": 0,
+          "rationale": "GigaWorld-1 renders 33-second videos at 10 fps of what a robot’s actions will do, to score its policy, and GigaWorld-0 makes training scenes under control of camera, action and appearance: video of the result of actions rendered ahead of time, the 0 anchor. Neither offers a world you move through or a planner in a robot’s loop, so it is not lifted toward 20."
         },
         "generality": {
-          "score": 60,
-          "rationale": "GigaWorld-0 and GigaWorld-1 cover robot scenes in factories and homes, and GigaAI's DriveDreamer models cover driving: one domain (50), lifted by spanning several. They do not make open-ended worlds from a prompt, so short of 75."
+          "score": 55,
+          "rationale": "GigaWorld-0 and GigaWorld-1 cover robot scenes in factories and homes: one domain, the 50 anchor. GigaAI’s DriveDreamer models add driving, so worlds across more than one domain are shown in part, which lifts it by 5. They are separate models and do not build open-ended worlds from a prompt."
         },
         "access": {
           "score": 100,
@@ -2627,7 +2804,7 @@
         },
         "access": {
           "score": 85,
-          "rationale": "FLUX 3 Action’s weights are on Hugging Face under a non-commercial licence, with self-hosted commercial licences on offer: a commercial license (75), lifted by open weights. Commercial use needs a paid licence, so short of 100."
+          "rationale": "FLUX 3 Action’s weights are on Hugging Face under a non-commercial licence, with self-hosted commercial licences on offer: a commercial license (75). Open weights anyone can run are shown in full but for one stated limit, commercial use needs a paid licence: a lift of 10."
         }
       },
       "lastRound": {
@@ -2751,16 +2928,16 @@
       "traction": "Code and weights on GitHub and Hugging Face: HY-World 1.5 under a Tencent community licence that excludes the EU, UK and South Korea, HY-World 2.0 under a Tencent community licence, Hy-Nomas under Apache 2.0. Tencent says HY-World 2.0 ranks first among open models on the WorldScore benchmark; Hy-Nomas, an 8B model, makes 100-second 1280×704 clips at 24 fps on one RTX 4090.",
       "axes": {
         "interactivity": {
-          "score": 70,
-          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps (60), lifted because Tencent built it for long-term geometric consistency over long-horizon streams. How many minutes it holds is not published, so short of 80."
+          "score": 65,
+          "rationale": "HY-World 1.5 responds to keyboard and mouse in real time at 24 fps: the 60 anchor. Tencent built it for long-term geometric consistency over long-horizon streams, the 80 anchor shown in part, which lifts it by 5. How many minutes it holds is not published, so not lifted further."
         },
         "generality": {
-          "score": 80,
-          "rationale": "HY-World 1.5 builds a world from a text prompt or a single image, across many domains (75), lifted by its consistent 3D geometry; objects and characters that react are not described, so short of 100."
+          "score": 75,
+          "rationale": "HY-World 1.5 builds a world from a text prompt or a single image, across many domains: the 75 anchor. Consistent 3D geometry is more of that anchor; objects and characters that react are not described, and it does not build from video, so no piece of the 100 anchor lifts it."
         },
         "access": {
-          "score": 90,
-          "rationale": "HY-World 1.5 code and weights are on GitHub and Hugging Face under Tencent’s community licence: open weights (100), held just below because the licence does not apply in the EU, UK or South Korea and needs a separate Tencent licence above one million monthly users."
+          "score": 85,
+          "rationale": "HY-World 1.5 code and weights are on GitHub and Hugging Face under Tencent’s community licence, which permits commercial use: a commercial license (75). Open weights anyone can run are shown in full but for one stated limit, since the licence does not apply in the EU, UK or South Korea and needs a separate Tencent licence above one million monthly users: a lift of 10, as for FLUX 3 Action."
         }
       },
       "lastRound": {
@@ -2860,12 +3037,12 @@
       "traction": "Apache 2.0 code and weights on GitHub and Hugging Face; trained on Unreal Engine scenes, game recordings and real-world video.",
       "axes": {
         "interactivity": {
-          "score": 65,
-          "rationale": "Matrix-Game 3.0 responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sessions: the 60 anchor, lifted by its frame rate. Sessions of several minutes are not shown, so short of 80. Matrix-Game 4.0 hands gameplay to a conventional engine and is not what this row scores."
+          "score": 60,
+          "rationale": "Matrix-Game 3.0 responds to actions frame by frame at 40 fps in 720p, with a memory that holds the world together over minute-long sequences: the 60 anchor. A higher frame rate is more of that anchor and does not lift it; sessions of several minutes are not shown. Matrix-Game 4.0 hands gameplay to a conventional engine and is not what this row scores."
         },
         "generality": {
           "score": 50,
-          "rationale": "Game-like and real-world scenes from an image and a text prompt, trained largely on game and engine footage."
+          "rationale": "Matrix-Game 3.0 builds explorable worlds from an image and a text prompt, trained on Unreal Engine scenes, game footage and real-world video: game-like and real-world first-person worlds, one domain, the 50 anchor. Open-ended worlds across many domains are not shown, so it is not lifted."
         },
         "access": {
           "score": 100,
@@ -2917,10 +3094,22 @@
           "url": "https://github.com/SkyworkAI/Matrix-Game",
           "publisher": "Skywork AI / GitHub",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Matrix-Game 3.0 model card: 720p at 40 fps; memory consistency over minute-long sequences; Unreal, game and real-world training data",
+          "url": "https://huggingface.co/Skywork/Matrix-Game-3.0",
+          "publisher": "Skywork",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Matrix-Game repository: 4.0 renders gameplay from an engine; 3.0 is the streaming world model",
+          "url": "https://github.com/SkyworkAI/Matrix-Game",
+          "publisher": "Skywork",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "happy-oyster",
@@ -2948,8 +3137,8 @@
           "rationale": "HappyOyster 1.0 generates while you steer, adding elements, redirecting characters or moving the camera mid-scene, and its Directing Mode runs sessions up to three minutes long that you can steer at any point: the 80 anchor. Sessions do not run for many minutes, so not above it."
         },
         "generality": {
-          "score": 80,
-          "rationale": "HappyOyster 1.0 builds open-ended worlds for games, film and drama from text and image prompts (75), lifted by characters you can redirect mid-scene and generated sound; physics beyond the scene is not described, so it is short of 100."
+          "score": 85,
+          "rationale": "HappyOyster 1.0 builds open-ended worlds for games, film and drama from text and image prompts (75). You redirect characters and add elements mid-scene: characters, and objects and events, that react, two pieces of the 100 anchor, each lifting it by 5. Physics beyond the scene is not described, and it does not build from video, so short of 100."
         },
         "access": {
           "score": 75,
@@ -3060,8 +3249,8 @@
           "rationale": "PixVerse R2 runs real-time worlds you move through with WASD keys and change with prompts while they generate: the 60 anchor. Sessions of several minutes are not shown, so not above it."
         },
         "generality": {
-          "score": 80,
-          "rationale": "PixVerse R2 builds open-ended worlds from a prompt on a general video model, and prompts change how characters move or call in vehicles and weather mid-world, with generated audio: open-ended worlds (75), lifted by characters and events that react. Physics beyond that is not described, so short of 100."
+          "score": 85,
+          "rationale": "PixVerse R2 builds open-ended worlds from a prompt on a general video model (75). Prompts change how characters move, and call in vehicles and weather mid-world: characters, and objects and events, that react, two pieces of the 100 anchor, each lifting it by 5. Physics beyond that is not described, so short of 100."
         },
         "access": {
           "score": 50,
@@ -3207,15 +3396,15 @@
       "axes": {
         "interactivity": {
           "score": 85,
-          "rationale": "LingBot-World 2.0's real-time variant drives 720p video at 60 fps while characters take a broad set of actions and typed events change the scene, and Robbyant says the interaction horizon is unbounded: past the 80 anchor’s several minutes, toward 100. The horizon is Robbyant’s own measurement, so short of 100."
+          "rationale": "LingBot-World 2.0’s real-time variant drives 720p video at 60 fps, and Robbyant says the interaction horizon is unbounded while output quality holds: the 80 anchor. Staying consistent for many minutes is one piece of the 100 anchor, which lifts it by 5. It responds to a broad set of character actions (attacking, archery, spell-casting, shooting) and typed events rather than to any action, so short of 100."
         },
         "generality": {
-          "score": 80,
-          "rationale": "LingBot-World 2.0 builds open-ended worlds from an image, with typed events and agents that steer characters and add scene elements: open-ended worlds (75), lifted by characters and events that react. It generates no sound and physics beyond character actions is not described, so well short of 100."
+          "score": 85,
+          "rationale": "LingBot-World 2.0 builds open-ended worlds from an image and a prompt (75). A pilot agent plans characters’ behaviour and a director agent adds new scene elements as it plays, with typed events: characters, and objects and events, that react, two pieces of the 100 anchor, each lifting it by 5. Physics beyond character actions is not described, so short of 100."
         },
         "access": {
-          "score": 65,
-          "rationale": "LingBot-World 2.0 weights are on Hugging Face and ModelScope under CC BY-NC-SA 4.0, which bars commercial use: more than an open beta (50) because anyone can run them, but short of a commercial licence (75), as for Microsoft's Muse. Version 1 remains under Apache 2.0."
+          "score": 60,
+          "rationale": "LingBot-World 2.0 weights are on Hugging Face and ModelScope for anyone to run under CC BY-NC-SA 4.0: open to the public, the 50 anchor. The licence bars commercial use, so the 75 anchor’s commercial license is shown in full but for one stated limit: a lift of 10, as for Microsoft’s Muse. Version 1 remains under Apache 2.0."
         }
       },
       "lastRound": {
@@ -3287,10 +3476,16 @@
           "url": "https://github.com/Robbyant/lingbot-world-v2",
           "publisher": "Robbyant / GitHub",
           "date": "2026-12-05"
+        },
+        {
+          "title": "LingBot-World 2.0 repository: unbounded interaction horizon; 60 fps real-time variant; broader actions and text-driven events; pilot and director agents",
+          "url": "https://github.com/Robbyant/lingbot-world-v2",
+          "publisher": "Robbyant",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "abot-world",
@@ -3316,8 +3511,8 @@
       "traction": "Released July 16, 2026. Amap says ABot-World-0 has kept one session going for 24 hours on a single consumer GPU; it also released 30,969 action-conditioned training episodes (2.74 TB).",
       "axes": {
         "interactivity": {
-          "score": 75,
-          "rationale": "ABot-World responds to actions as it plays at up to 16 frames a second on one desktop GPU, a little under the real-time pace of the 60 anchor, and Amap says sessions have run for 24 hours, far beyond the 80 anchor’s several minutes. The pace, and a long-run figure that is Amap’s own measurement, hold it below 80."
+          "score": 50,
+          "rationale": "ABot-World responds to actions as it plays at up to 16 frames a second on one desktop GPU: step by step, below the real-time pace of about 20 the 60 anchor sets, so the 40 anchor. It reacts live in full but for one stated limit, its pace, which lifts it by 10. Amap’s 24-hour run is evidence of later anchors and does not lift it."
         },
         "generality": {
           "score": 75,
@@ -3373,10 +3568,16 @@
           "url": "https://abot-world.amap.com",
           "publisher": "Amap",
           "date": "2026-12-05"
+        },
+        {
+          "title": "ABot World Studio: text-to-world, image-to-world and real-time worlds; render latency under 1.5 s",
+          "url": "https://abot-world.amap.com",
+          "publisher": "Amap",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "manifold-ai",

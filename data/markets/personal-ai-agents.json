@@ -1261,6 +1261,229 @@
             "why": "Dots are reached in ChatGPT’s own apps plus Slack and, in beta for Pro users in North America, iMessage or RCS text: the same evidence that puts Littlebird and Simular at 60. 1-800-CHATGPT and WhatsApp, which set 55, reach the general ChatGPT, not dots."
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook, as on AI Scientists. A company sits on the highest anchor it fully meets in a shipped product; each piece of the next anchor it also shows lifts it by 5, and where the next anchor is one capability it lifts by 5 when shown in part and by 10 when shown in full but for one stated limit, never as far as the next anchor. Evidence of a later anchor, more of the anchor already met and plans do not lift, and no score is held below an anchor it meets. Every company was checked against the criteria on its evidence, and none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "superhuman-go",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 20,
+            "why": "Under the written criteria only evidence of the next anchor lifts a score: Go acts on nothing without your approval, so its unprompted suggestions do not lift it toward running errands on its own (40)."
+          },
+          {
+            "id": "littlebird",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "Under the written criteria part of the next anchor lifts by 5: Routines that run on their own show working without approval in part."
+          },
+          {
+            "id": "pally",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 25,
+            "why": "Under the written criteria part of the next anchor lifts by 5, as for Littlebird."
+          },
+          {
+            "id": "alexa",
+            "axis": "autonomy",
+            "from": 35,
+            "to": 25,
+            "why": "Under the written criteria only evidence of the next anchor lifts a score: Routines show working on its own in part (+5); reaching out first belongs to a later anchor."
+          },
+          {
+            "id": "duckbill",
+            "axis": "autonomy",
+            "from": 35,
+            "to": 30,
+            "why": "Under the written criteria the 40 anchor shown in full but for one stated limit lifts the 20 anchor by 10; 35 is not a step the criteria allow."
+          },
+          {
+            "id": "wajo",
+            "axis": "autonomy",
+            "from": 45,
+            "to": 40,
+            "why": "Under the written criteria more of the anchor already met does not lift: Fo’s own email, number and card are how it runs errands (40), not background tasks (60)."
+          },
+          {
+            "id": "tomo",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 45,
+            "why": "Under the written criteria part of the next anchor lifts by 5: Tomo’s check-ins are background work in part, not the scheduled tasks and watches the 60 anchor describes."
+          },
+          {
+            "id": "martin",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 65,
+            "why": "Under the written criteria each piece of the 80 anchor lifts by 5: Martin reaches out first, but working toward longer goals and following up on its own are not shown."
+          },
+          {
+            "id": "poke",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 65,
+            "why": "Under the written criteria each piece of the 80 anchor lifts by 5: Poke reaches out first, but working toward longer goals and following up on its own are not shown."
+          },
+          {
+            "id": "simular",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria more of the anchor already met does not lift: long runs and helper agents serve the tasks you set (60), not work on its own initiative (80)."
+          },
+          {
+            "id": "muse",
+            "axis": "autonomy",
+            "from": 85,
+            "to": 80,
+            "why": "Under the written criteria only evidence of the next anchor lifts a score: Muse’s errands (booking, forms, payments) belong to earlier anchors, and running around the clock on standing goals is not shown."
+          },
+          {
+            "id": "cowork",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria running continuously is one piece of the 100 anchor, a lift of 5: Duet checks your apps every few hours on its own, the same evidence as ChatGPT’s dots."
+          },
+          {
+            "id": "comet",
+            "axis": "distribution",
+            "from": 35,
+            "to": 25,
+            "why": "Under the written criteria only evidence of the next anchor lifts a score: working across sites inside Comet is more of its own app, not a channel you already use."
+          },
+          {
+            "id": "yutori",
+            "axis": "distribution",
+            "from": 35,
+            "to": 30,
+            "why": "Under the written criteria part of the next anchor lifts by 5: reports reach you by email, but you cannot hand it work there."
+          },
+          {
+            "id": "littlebird",
+            "axis": "distribution",
+            "from": 60,
+            "to": 50,
+            "why": "Under the written criteria being reachable by text in messaging apps is the 50 anchor itself, not a lift above it; Littlebird still needs its Mac app."
+          },
+          {
+            "id": "chatgpt",
+            "axis": "distribution",
+            "from": 60,
+            "to": 50,
+            "why": "Under the written criteria being reachable in Slack and by text is the 50 anchor itself, not a lift above it."
+          },
+          {
+            "id": "simular",
+            "axis": "distribution",
+            "from": 60,
+            "to": 50,
+            "why": "Under the written criteria being reachable by text is the 50 anchor itself, not a lift above it."
+          },
+          {
+            "id": "instinct",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "superhuman-go",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "martin",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "wajo",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "poke",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "tab",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "persona",
+            "axis": "distribution",
+            "from": 80,
+            "to": 75,
+            "why": "Under the written criteria more of the anchor already met does not lift: the 75 anchor already describes living inside the messaging apps or work tools you use, plural, and being added as a contact is not being built in (100)."
+          },
+          {
+            "id": "superhuman-go",
+            "axis": "breadth",
+            "from": 45,
+            "to": 50,
+            "why": "Superhuman Go covers mail, calendar, documents and chat for work, the four the 50 anchor names: that anchor, which the criteria do not allow holding below."
+          },
+          {
+            "id": "cowork",
+            "axis": "breadth",
+            "from": 65,
+            "to": 55,
+            "why": "Under the written criteria the 75 anchor has three pieces, personal and work life together, bookings and purchases, each lifting by 5: Duet shows purchases only."
+          },
+          {
+            "id": "grok-bot",
+            "axis": "breadth",
+            "from": 65,
+            "to": 55,
+            "why": "Under the written criteria each piece of the 75 anchor lifts by 5: Grok Bot shows purchases only."
+          },
+          {
+            "id": "tomo",
+            "axis": "breadth",
+            "from": 65,
+            "to": 55,
+            "why": "Under the written criteria each piece of the 75 anchor lifts by 5: Tomo shows purchases; work is a side use and bookings are not shown."
+          },
+          {
+            "id": "alexa",
+            "axis": "breadth",
+            "from": 65,
+            "to": 60,
+            "why": "Under the written criteria each piece of the 75 anchor lifts by 5: Alexa+ shows bookings and purchases but little of work."
+          },
+          {
+            "id": "duckbill",
+            "axis": "breadth",
+            "from": 55,
+            "to": 60,
+            "why": "Under the written criteria each piece of the 75 anchor lifts by 5: bookings and purchases, as for Alexa+."
+          },
+          {
+            "id": "poke",
+            "axis": "breadth",
+            "from": 75,
+            "to": 55,
+            "why": "Poke’s site shows email, calendar, Notion, Oura and recipes, but no bookings or purchases, two of the 75 anchor’s three pieces."
+          }
+        ]
       }
     ]
   },
@@ -1293,7 +1516,7 @@
         },
         "breadth": {
           "score": 75,
-          "rationale": "Aimed at the whole of a person's digital life with persistent memory; shopping, rides and documents at launch."
+          "rationale": "Hark Pro books rides, shops and works with your documents at launch: work and personal life together, including bookings and purchases, the 75 anchor. Payments, health, home and travel are not shown, so not above it."
         },
         "distribution": {
           "score": 25,
@@ -1457,8 +1680,8 @@
           "rationale": "Email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets and carpools: work and personal life together with bookings and purchases, the 75 anchor. It has no payments of its own, health or home, so nothing lifts it above."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Reached by text and phone with no app, and since October 5, 2026 it joins group chats, even with friends who have no account: it lives in channels you already use (75), lifted by covering several of them, like Pally and Tab."
+          "score": 75,
+          "rationale": "Reached by text and phone with no app, and since October 5, 2026 it joins group chats, even with friends who have no account: it lives in the messaging apps you already use, the 75 anchor. Covering several of them is what that anchor describes; it is not built into an operating system or an app billions use, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -1811,16 +2034,16 @@
       "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack. More than 1 million monthly active users (November 2026). A personal assistant inside Go was announced on November 19, 2026; it has not shipped and is not scored.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Superhuman Go drafts, sorts, schedules and updates across connected apps, stopping for your approval before anything goes out: the 20 anchor, lifted because it looks for chances to help without being prompted. Every action waits for you (“Go suggests, you decide”), so it does not run errands on its own (40)."
+          "score": 20,
+          "rationale": "Superhuman Go drafts, sorts, schedules and updates across connected apps, stopping for your approval before anything goes out (“Go suggests, you decide”): the 20 anchor. Looking for chances to help unprompted is a suggestion, not something it does on its own, so nothing lifts it toward 40."
         },
         "breadth": {
-          "score": 45,
-          "rationale": "Email, calendar, documents and tickets through connectors to Gmail, Google Calendar and Jira, and it works inside Slack: most of work life, just short of the 50 anchor because its actions reach a few named connectors rather than all of work."
+          "score": 50,
+          "rationale": "Email, calendar, documents and chat for work, through connectors to Gmail, Google Calendar and Jira and inside Slack: all of one part of life, work, exactly as the 50 anchor lists it (mail, calendar, documents, chat). Personal life, bookings and purchases are not covered, so nothing lifts it."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Superhuman Go runs as Chrome and Edge extensions, Windows and Mac apps, on phones, on the web and inside Slack: inside the work tools you already use (75), lifted because it spans several of them, as for Martin and Wajo."
+          "score": 75,
+          "rationale": "Superhuman Go runs as Chrome and Edge extensions, Windows and Mac apps, on phones, on the web and inside Slack: inside the work tools you already use, the 75 anchor. Spanning several of them is what that anchor describes; it is not built into Gmail or an operating system, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -1932,12 +2155,12 @@
       "traction": "Direct app signup is available; execution infrastructure is also offered to other AI products.",
       "axes": {
         "autonomy": {
-          "score": 35,
-          "rationale": "You hand Duckbill an errand, such as a return, an appointment or a gift, and it is done end to end without step-by-step approvals, as the 40 anchor describes. Duckbill’s human staff carry out much of the work, so the software alone is held below 40."
+          "score": 30,
+          "rationale": "You hand Duckbill an errand, such as a return, an appointment or a gift, and it is done end to end without step-by-step approvals: multi-step tasks you start (20), and the 40 anchor in full but for one stated limit, since Duckbill’s human staff carry out much of the work, a lift of 10."
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Duckbill handles household errands, returns, appointments, gifts and bookings: all of home errands (50), lifted by bookings and purchases. It does not reach your inbox or calendar, so short of 75’s work and personal life together."
+          "score": 60,
+          "rationale": "Duckbill handles household errands, returns, appointments, gifts and bookings: all of home errands (50). Bookings and purchases are two pieces of the 75 anchor, each lifting it by 5, as for Alexa+. It does not reach your inbox or calendar, so short of 75’s work and personal life together."
         },
         "distribution": {
           "score": 50,
@@ -2046,16 +2269,16 @@
       "traction": "Free download and mobile companions are advertised; users can pause capture, exclude sources and delete stored context.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Littlebird reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start (20); its scheduled Routines also run on their own to produce briefs and updates, part of the 60 anchor, which lifts it above 20. It does not run errands end to end on its own, so it stays below 40."
+          "score": 25,
+          "rationale": "Littlebird reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start: the 20 anchor. Its scheduled Routines run on their own to produce briefs and updates, the 40 anchor’s working on its own shown in part, which lifts it by 5. It does not run errands end to end on its own, so short of 40."
         },
         "breadth": {
           "score": 30,
-          "rationale": "Littlebird sees your active window and meetings and works through connected apps: several surfaces within work, the 25 anchor, lifted because it reads whatever is on screen. It sees one window at a time rather than your whole mail, calendar and documents, and little personal life, so short of 50."
+          "rationale": "Littlebird sees your active window and meetings and works through connected apps: several surfaces within work, the 25 anchor. It reads whatever is on screen, all of work shown in part, which lifts it by 5; it sees one window at a time rather than your whole mail, calendar and documents, so short of 50."
         },
         "distribution": {
-          "score": 60,
-          "rationale": "A Mac app (25) that you can also text in iMessage or WhatsApp, in beta after sign-up and a short code: the 50 anchor, lifted because those are messaging apps you already use. Its core still runs on the desktop, so it does not live inside them as the 75 anchor describes."
+          "score": 50,
+          "rationale": "A Mac app that you can also text in iMessage or WhatsApp, in beta after sign-up and a short code: reachable through channels you already use, the 50 anchor. Its core still runs on the desktop app you install, so it does not live inside those apps as the 75 anchor describes, and nothing lifts it."
         }
       },
       "lastRound": {
@@ -2161,7 +2384,7 @@
       "axes": {
         "autonomy": {
           "score": 25,
-          "rationale": "Ohai turns forwarded emails, texts and voice requests into schedules, reminders and plans for the family: multi-step tasks you start, the 20 anchor, lifted because the reminders it sets up go out on their own. It does not run errands end to end on its own, so short of 40."
+          "rationale": "Ohai turns forwarded emails, texts and voice requests into schedules, reminders and plans for the family: multi-step tasks you start, the 20 anchor. The reminders it sets up go out on their own, the 40 anchor’s working on its own shown in part, which lifts it by 5. It does not run errands end to end on its own, so short of 40."
         },
         "breadth": {
           "score": 50,
@@ -2285,8 +2508,8 @@
       "traction": "Free plan; Pro $25/month; Max $100/month. Calling allowances and connected-app limits vary by plan.",
       "axes": {
         "autonomy": {
-          "score": 30,
-          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 20 anchor, lifted because its briefs, reminders and automations run on their own, as Littlebird’s Routines do. Those approvals hold it below 40."
+          "score": 25,
+          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 20 anchor. Its briefs, reminders and automations run on their own, the 40 anchor’s working on its own shown in part, which lifts it by 5, as for Littlebird. Those approvals hold it below 40."
         },
         "breadth": {
           "score": 75,
@@ -2419,16 +2642,16 @@
       "traction": "Basic $35/month or $21/month billed annually; Pro $49/month or $30/month billed annually. Seven-day trial advertised.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Martin runs scheduled work such as wake-up calls, calendar scheduling and inbox drafts and labels (60), and reaches out first with what it found or what needs your attention, as Poke does, which lifts it toward 80. Working toward longer goals on its own is not described, so short of 80."
+          "score": 65,
+          "rationale": "Martin runs scheduled work such as wake-up calls, calendar scheduling and inbox drafts and labels: the 60 anchor. It reaches out first with what it found or what needs your attention, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative and following up are not described, so short of 80."
         },
         "breadth": {
           "score": 50,
           "rationale": "Inbox, calendar, to-do lists, calls and texts: the everyday admin cluster."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Reachable by phone, SMS, WhatsApp, email and Slack, with an iOS app: it lives in channels you already use (75), lifted by covering several of them."
+          "score": 75,
+          "rationale": "Reachable by phone, SMS, WhatsApp, email and Slack, with an optional iOS app: it lives in the channels you already use, the 75 anchor. Covering several of them is what that anchor describes; you add it as a contact rather than finding it built in, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -2546,8 +2769,8 @@
           "rationale": "Anything you can do on a website you are signed into: shopping, travel, forms, email in the browser."
         },
         "distribution": {
-          "score": 35,
-          "rationale": "Comet is Perplexity’s own browser, which you switch to, the 25 anchor, lifted because once you browse in it, it works inside every site you are signed into. It is not reachable through channels you already use, so short of 50."
+          "score": 25,
+          "rationale": "Comet is Perplexity’s own browser, which you switch to: its own app that you go to, the 25 anchor. Working inside every site you are signed into happens inside that app; it is not reachable through channels you already use (50), so nothing lifts it."
         }
       },
       "lastRound": {
@@ -2620,12 +2843,12 @@
       "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026; voice and expressive avatars arrived in the Muse app on November 5. Spaces, custom views you build by describing them, arrived on November 6. Muse Charm, a $299 pocket device for Muse, went on sale in the US in the first week of December 2026.",
       "axes": {
         "autonomy": {
-          "score": 85,
-          "rationale": "Muse works in the background in its own virtual computer and keeps making progress on longer goals after you close the app, the 80 anchor, lifted because it books, fills forms, negotiates and pays. It asks when it needs approval, so short of 100’s minimal oversight."
+          "score": 80,
+          "rationale": "Muse works in the background in its own virtual computer and keeps making progress on longer goals after you close the app: the 80 anchor. Booking, filling forms, negotiating and paying are how it runs errands, not pieces of the 100 anchor; it asks when it needs approval, and running around the clock on standing goals is not described, so not above 80."
         },
         "breadth": {
           "score": 80,
-          "rationale": "Muse covers email, travel, forms, shopping and payments across connected apps: work and personal life together, including bookings and purchases (75), lifted by payments, as for Wajo. Health and home are not described, so short of 100."
+          "rationale": "Muse covers email, travel, forms and shopping across connected apps: work and personal life together, including bookings and purchases (75). It also pays and negotiates for you, payments, one piece of the 100 anchor, which lifts it by 5, as for Wajo. Health and home are not described, so short of 100."
         },
         "distribution": {
           "score": 100,
@@ -2861,11 +3084,11 @@
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) works in the background in its own cloud machine, runs scheduled tasks you can pause and resume, and notifies you as updates come in: the 80 anchor, lifted because up to 15 tasks run around the clock, toward the 100 anchor’s standing goals. It still pauses before critical steps such as clicking “Buy” unless you set “Always allow”, and some sites hand the last click back to you, so short of 100."
+          "rationale": "Tasks in Gemini (Gemini 4 Hydrogen, November 2026) works in the background in its own cloud machine, runs scheduled tasks you can pause and resume, and notifies you as updates come in: the 80 anchor. Up to 15 tasks run around the clock, one piece of the 100 anchor, which lifts it by 5. It still pauses before critical steps such as clicking “Buy” unless you set “Always allow”, so short of 100’s minimal oversight."
         },
         "breadth": {
           "score": 80,
-          "rationale": "Tasks in Gemini covers work and personal life with bookings and purchases: it calls businesses and books appointments, checks out with Google Pay, watches prices and works across Gmail, Calendar and 60+ connected apps, the 75 anchor. It is lifted because household admin is in reach too: utility bills, school schedules, groceries, medical bills and insurance renewals. Health and the home itself are not, so short of 100."
+          "rationale": "Tasks in Gemini covers work and personal life with bookings and purchases: it calls businesses and books appointments, checks out with Google Pay, watches prices and works across Gmail, Calendar and 60+ connected apps, the 75 anchor. It also handles utility and medical bills, payments, one piece of the 100 anchor, which lifts it by 5. Health records and the home itself are not covered, so short of 100."
         },
         "distribution": {
           "score": 100,
@@ -2992,15 +3215,15 @@
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "ChatGPT’s dots pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 80 anchor, lifted by running continuously. Results still come back to you, so it is not the 100 anchor of standing goals with minimal oversight."
+          "rationale": "ChatGPT’s dots pursue goals you set in the background on their own cloud computer and browser and bring results back for review: the 80 anchor. They run continuously, one piece of the 100 anchor, which lifts it by 5. Results still come back to you for review, so short of 100’s minimal oversight."
         },
         "breadth": {
           "score": 80,
-          "rationale": "Dots connect your email and calendar from Google, Microsoft or iCloud, draw on the Health and Finances plugins, and book or buy through OpenTable, Instacart, DoorDash, Walmart, Best Buy and Shop among more than 10,000 plugins, paying with ChatGPT Wallet in the US: work and personal life with purchases (75), lifted by health and finances. The home is not covered, so short of 100."
+          "rationale": "Dots connect your email and calendar from Google, Microsoft or iCloud and book or buy through OpenTable, Instacart, DoorDash, Walmart, Best Buy and Shop among more than 10,000 plugins, paying with ChatGPT Wallet in the US: work and personal life with purchases (75). The Health plugin adds health, one piece of the 100 anchor, which lifts it by 5. The home is not covered, so short of 100."
         },
         "distribution": {
-          "score": 60,
-          "rationale": "Dots live in ChatGPT’s own apps on the web, desktop and phone (25), and you can also reach your dot in Slack, by direct message or by mentioning it in a channel, and, for Pro users in the US, Canada and Mexico, by iMessage or RCS text in beta: the 50 anchor, lifted because those are apps you already use, as for Littlebird and Simular. You still set it up in ChatGPT, so it does not live inside them as the 75 anchor does. 1-800-CHATGPT and WhatsApp reach the general ChatGPT, not your dot."
+          "score": 50,
+          "rationale": "Dots live in ChatGPT’s own apps on the web, desktop and phone, and you can also reach your dot in Slack, by direct message or by mentioning it in a channel, and, for Pro users in the US, Canada and Mexico, by iMessage or RCS text in beta: reachable through channels you already use, the 50 anchor. You still set it up in ChatGPT, so it does not live inside those apps as the 75 anchor does. 1-800-CHATGPT and WhatsApp reach the general ChatGPT, not your dot."
         }
       },
       "lastRound": {
@@ -3167,12 +3390,12 @@
       "traction": "Research preview by waitlist since October 21, 2026, starting with US Pro, Max and Ultra subscribers; by December 2026 open to those plans in the US, India, Indonesia, Brazil and Japan, not yet Team or Enterprise. Included in those plans at no extra cost; its background checks count against normal Claude usage limits.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Claude Duet (research preview, on Opus 5.5) sends a morning brief, checks your connected apps every few hours, follows up on threads that have gone quiet and messages you first when something needs you, working on its own cloud computer while you are away: the 80 anchor. It asks before it sends, pays, signs or deletes anything, so short of 100."
+          "score": 85,
+          "rationale": "Claude Duet (research preview, on Opus 5.5) sends a morning brief, follows up on threads that have gone quiet and messages you first when something needs you, working on its own cloud computer while you are away: the 80 anchor. It checks your connected apps every few hours, running continuously on standing work, one piece of the 100 anchor, which lifts it by 5, as for ChatGPT’s dots. It asks before it sends, pays, signs or deletes anything, so short of 100."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Claude Duet (research preview) works across the apps connected to your Claude account, such as Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot and Docusign, and uses its own cloud browser elsewhere: all of work (50). It is lifted because it pays for purchases you approve with Link or Shop Pay, each on a one-time card, the same evidence that gives Grok Bot 65. Anthropic says personal errands such as booking tickets are weaker, and Personal Finance is not available in Claude Duet, so short of 75."
+          "score": 55,
+          "rationale": "Claude Duet (research preview) works across the apps connected to your Claude account, such as Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot and Docusign, and uses its own cloud browser elsewhere: all of work (50). It pays for purchases you approve with Link or Shop Pay, each on a one-time card, one piece of the 75 anchor, which lifts it by 5. Anthropic says personal errands such as booking tickets are weaker, and Personal Finance is not available in Claude Duet, so bookings and personal life are not shown."
         },
         "distribution": {
           "score": 25,
@@ -3301,16 +3524,16 @@
       "traction": "US Prime members get full Alexa+ at no extra charge; non-Prime full access costs $19.99/month, with a limited free text-chat tier. Amazon says Alexa+ Update 12 is rolling out, first in English on its newest devices (November 2026).",
       "axes": {
         "autonomy": {
-          "score": 35,
-          "rationale": "Alexa+ carries out multi-step tasks you start, chaining services in one request, such as an OpenTable booking, an Uber for a friend and a text with the plan (20). Custom Routines run on their own, and it reaches out first when it matters, such as a gift you wanted going on sale, which lifts it above Littlebird. Amazon says Alexa+ “will be able to” book a repair through Thumbtack without supervision; that is announced, not scored, so short of 40."
+          "score": 25,
+          "rationale": "Alexa+ carries out multi-step tasks you start, chaining services in one request, such as an OpenTable booking, an Uber for a friend and a text with the plan: the 20 anchor. Custom Routines run on their own, the 40 anchor’s working on its own shown in part, which lifts it by 5. Reaching out first, as when a gift you wanted goes on sale, belongs to the 80 anchor and does not lift it toward 40. Amazon says Alexa+ “will be able to” book a repair through Thumbtack without supervision; that is announced, not scored."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Alexa+ covers smart home, shopping, restaurant reservations, rides, home services and family calendars: all of home life (50), lifted by bookings and purchases. It reaches little of work, so short of 75’s work and personal life together."
+          "score": 60,
+          "rationale": "Alexa+ covers smart home, shopping, restaurant reservations, rides, home services and family calendars: all of home life (50). Bookings and purchases are two pieces of the 75 anchor, each lifting it by 5. It reaches little of work, so short of 75’s work and personal life together."
         },
         "distribution": {
           "score": 85,
-          "rationale": "Alexa+ is built into hundreds of millions of Alexa devices plus the app and the web: past living in tools you already use (75) toward the 100 anchor’s built-in assistant, held below it because Alexa devices number in the hundreds of millions rather than billions."
+          "rationale": "Alexa+ is built into Alexa devices plus the app and the web: it lives where you already are (75), and it is the 100 anchor’s built-in assistant in full but for one stated limit, since Alexa devices number in the hundreds of millions rather than billions: a lift of 10."
         }
       },
       "lastRound": {
@@ -3409,7 +3632,7 @@
       "axes": {
         "autonomy": {
           "score": 5,
-          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor, lifted slightly because it chains a lookup to an action. It does not carry out multi-step tasks you start, so short of 20."
+          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor. It chains a lookup to an action, the 20 anchor’s multi-step work in part, which lifts it by 5."
         },
         "breadth": {
           "score": 50,
@@ -3556,16 +3779,16 @@
       "traction": "Opened to the public on September 28, 2026 after a month of invite-only alpha: a free Fo Mini plan with a daily task limit, invite-only OG Fo with unlimited tasks, and a Pro plan priced on request. Fo acts with its own phone number, email address and single-use payment cards, and hands a task to a human operator when a business will not deal with AI. Company-wide financing figures are user-provided, not publicly verified.",
       "axes": {
         "autonomy": {
-          "score": 45,
-          "rationale": "Editorial estimate: Fo runs real-world errands end to end within permission boundaries, the 40 anchor, lifted because it acts and pays with its own email address, phone number and payment card, handing off to a human assistant when stuck. No background routines or watchers are described, so short of 60."
+          "score": 40,
+          "rationale": "Editorial estimate: Fo runs real-world errands end to end within permission boundaries, acting and paying with its own email address, phone number and payment card and handing off to a human assistant when stuck: the 40 anchor. Its own address, number and card are how it runs errands, more of that anchor; no background routines or watchers are described, so nothing lifts it toward 60."
         },
         "breadth": {
           "score": 80,
-          "rationale": "Email, phone calls, calendars, errands, bookings and purchases: work and personal life together (75), lifted because Fo pays with its own payment cards, as Muse does at 80; no health or home."
+          "rationale": "Email, phone calls, calendars, errands, bookings and purchases: work and personal life together (75). Fo pays with its own payment cards, payments, one piece of the 100 anchor, which lifts it by 5, as for Muse. No health or home."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Reached by text, email and phone with its own number and address, and it joins group conversations: it lives in channels you already use (75), lifted by covering several of them."
+          "score": 75,
+          "rationale": "Reached by text, email and phone with its own number and address, and it joins group conversations: it lives in the channels you already use, the 75 anchor. Covering several of them is what that anchor describes, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -3667,16 +3890,16 @@
       "traction": "Still available after joining Cognition. Free, Pro $19/month and Ultra $199/month plans are advertised.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Poke runs reminders and recipe automations on your schedule in the background (60), and proactively keeps you in the loop, using your connected services and its memory to message you first, which lifts it toward 80. How far it acts on its own varies with each integration and the approvals you set, so short of 80."
+          "score": 65,
+          "rationale": "Poke runs reminders and recipe automations on your schedule in the background: the 60 anchor. It proactively keeps you in the loop, using your connected services and its memory to message you first, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative is not described, so short of 80."
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Email, calendars, planning, health and fitness, smart-home controls and photos through connected services, recipes and reminders."
+          "score": 55,
+          "rationale": "Poke works through Gmail, calendars and Notion, all of work as the 50 anchor lists it, and reaches personal life through Oura sleep and activity, smart-home controls, photos, recipes and reminders, one piece of the 75 anchor, which lifts it by 5. Bookings and purchases are not shown, so short of 75."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Poke lives inside Messages, WhatsApp and Telegram with no app to install: inside the messaging apps you already use (75), lifted because it spans several of them, as for Martin and Wajo."
+          "score": 75,
+          "rationale": "Poke lives inside Messages, WhatsApp and Telegram with no app to install: inside the messaging apps you already use, the 75 anchor. Spanning several of them is what that anchor describes; you add it as a contact rather than finding it built into WhatsApp, as Muse is, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -3776,6 +3999,12 @@
           "url": "https://techcrunch.com/2026/04/08/poke-makes-ai-agents-as-easy-as-sending-a-text/",
           "publisher": "TechCrunch",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Poke home page: Messages, WhatsApp and Telegram; Notion, Oura and Gmail integrations, recipes, reminders, proactive updates",
+          "url": "https://poke.com",
+          "publisher": "Poke",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
@@ -3806,12 +4035,12 @@
           "rationale": "Editorial estimate: Grok Bot runs scheduled routines on persistent cloud computers and connected apps: the 60 anchor. Each purchase waits for your approval, and work on its own initiative is not described, so short of 80."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Grok Bot covers research, inbox, calendar and scheduled routines, all of work (50), lifted because since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase. Bookings and the rest of personal life are not described, so short of 75."
+          "score": 55,
+          "rationale": "Grok Bot covers research, inbox, calendar and scheduled routines, all of work (50). Since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase, one piece of the 75 anchor, which lifts it by 5, as for Claude Duet. Bookings and the rest of personal life are not described."
         },
         "distribution": {
           "score": 60,
-          "rationale": "Its own Grok surfaces, included with X Premium and higher (25), plus its own email address and X Chat inside the X app, which is rolling out gradually: the 50 anchor, lifted by X Chat. Until X Chat reaches everyone it does not live inside the app as the 75 anchor describes."
+          "rationale": "Its own Grok surfaces, included with X Premium and higher, plus its own email address: reachable through a channel you already use, the 50 anchor. X Chat puts it inside the X app with no new app, the 75 anchor in full but for one stated limit, since X Chat is still rolling out gradually: a lift of 10."
         }
       },
       "lastRound": {
@@ -4003,7 +4232,7 @@
       "axes": {
         "autonomy": {
           "score": 20,
-          "rationale": "Copilot books and buys on your behalf through partner sites and acts across Edge tabs, but every booking or purchase waits for your confirmation: the 20 anchor. The always-on Autopilot is still a private preview, so it is not scored."
+          "rationale": "Copilot books and buys on your behalf through partner sites and acts across Edge tabs, but every booking or purchase waits for your confirmation: the 20 anchor. Autopilot, Microsoft’s always-on agent (first called Scout), is a Microsoft 365 agent for organizations that you work with in Teams, not the consumer assistant scored here."
         },
         "breadth": {
           "score": 75,
@@ -4059,10 +4288,16 @@
           "url": "https://copilot.microsoft.com",
           "publisher": "Microsoft",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Introducing Microsoft Scout (June 2, 2026): the first Autopilot agent, built on Microsoft 365, used in Teams, for organizations",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
+          "publisher": "Microsoft",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "genspark",
@@ -4106,7 +4341,7 @@
         },
         "breadth": {
           "score": 55,
-          "rationale": "Genspark’s Super Agent works across email, calendar, phone calls, documents and the web: all of work (50), lifted by phone calls that book appointments and reservations. No payments, home or health, so short of 75."
+          "rationale": "Genspark’s Super Agent works across email, calendar, phone calls, documents and the web: all of work (50). Its phone calls book appointments and reservations, one piece of the 75 anchor, which lifts it by 5. No purchases or personal life, so short of 75."
         },
         "distribution": {
           "score": 25,
@@ -4214,8 +4449,8 @@
           "rationale": "Flights, groceries, calls, email drafts and documents, plus watching prices and resales: work and personal life together with bookings and purchases, the 75 anchor; no health or home."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Tab lives inside iMessage and WhatsApp with no app to install: inside the messaging apps you already use (75), lifted because it spans more than one, as for Martin and Wajo; still a waitlisted private beta."
+          "score": 75,
+          "rationale": "Tab lives inside iMessage and WhatsApp with no app to install: inside the messaging apps you already use, the 75 anchor; still a waitlisted private beta. Spanning more than one is what that anchor describes, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -4337,8 +4572,8 @@
           "rationale": "Agent covers travel, scheduling, email and messages, bills and subscriptions, with purchases on approval: work and personal life together, the 75 anchor; no health or home."
         },
         "distribution": {
-          "score": 80,
-          "rationale": "Agent lives in iMessage and WhatsApp with no app to install: inside the messaging apps you already use (75), lifted because it spans more than one of them. Its own iOS and Android app and the Band are further ways in."
+          "score": 75,
+          "rationale": "Agent lives in iMessage and WhatsApp with no app to install: inside the messaging apps you already use, the 75 anchor. Its own app and the Band are further ways in; spanning several apps is what that anchor describes, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -4449,12 +4684,12 @@
       "traction": "More than 100,000 users (October 2026), grown by word of mouth from more than 10,000 paying subscribers in about 3.5 months in stealth; users text it on average 20 days a month. Plans from $19.99 a month. In October 2026 it agreed to acquire Fae, an iMessage agent for Gen Z, whose users began moving to Tomo on November 2; on November 6 it introduced Dachi 1.0, its first in-house model. A companion app for its most active users generates personalized trackers. Named to Newcomer and Felicis’s Emergent list in November 2026.",
       "axes": {
         "autonomy": {
-          "score": 50,
-          "rationale": "Tomo buys things for you, each purchase approved with a tap through Stripe’s Link (September 2026), and handles reminders, calendar and shopping when asked: the 40 anchor. It also plans, checks in on its own and keeps your streaks going, which lifts it above 40; it runs no tasks in the background beyond those check-ins, so short of 60."
+          "score": 45,
+          "rationale": "Tomo buys things for you, each purchase approved with a tap through Stripe’s Link (September 2026), and handles reminders, calendar and shopping when asked: the 40 anchor. It checks in on its own and keeps your streaks going, the 60 anchor’s background work shown in part, which lifts it by 5. It runs no other tasks in the background, so short of 60."
         },
         "breadth": {
-          "score": 65,
-          "rationale": "Tomo covers fitness and food tracking, budgeting, screen time, reminders, calendar and shopping: much of personal life (50). It is lifted because since September 9, 2026 it buys things for you once you approve each purchase in Stripe’s Link, and because it reaches email, Notion and Drive. It is not shown making bookings, and work is a side use, so short of 75."
+          "score": 55,
+          "rationale": "Tomo covers fitness and food tracking, budgeting, screen time, reminders, calendar and shopping: personal life (50). Since September 9, 2026 it buys things for you once you approve each purchase in Stripe’s Link, one piece of the 75 anchor, which lifts it by 5. It reaches email, Notion and Drive, but work is a side use, and it is not shown making bookings."
         },
         "distribution": {
           "score": 75,
@@ -4617,12 +4852,12 @@
       "traction": "Generally available since September 2026; Simular says Sai can run for hours and across 100 machines at once.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Sai runs on schedules, daily, weekly or on a custom cadence, and on event triggers and webhooks such as a new email or an opened pull request: the 60 anchor, lifted because it works for hours on its own computer and spawns helper agents. It acts on the schedules and triggers you set rather than on its own initiative, so short of 80."
+          "score": 60,
+          "rationale": "Sai runs on schedules, daily, weekly or on a custom cadence, and on event triggers and webhooks such as a new email or an opened pull request: the 60 anchor. Working for hours on its own computer and spawning helper agents is more of that work; it acts on the schedules and triggers you set rather than on its own initiative, so nothing lifts it toward 80."
         },
         "distribution": {
-          "score": 60,
-          "rationale": "Sai’s own apps on the web, Windows, macOS and Linux (25), and you can also text it over iMessage, SMS or Telegram: the 50 anchor, lifted because those are messaging apps you already use, as for Littlebird. Its work still runs on its own computer, so it is short of 75."
+          "score": 50,
+          "rationale": "Sai’s own apps on the web, Windows, macOS and Linux, and you can also text it over iMessage, SMS or Telegram: reachable through channels you already use, the 50 anchor, as for Littlebird. Its work still runs on its own computer and apps, so it is short of 75."
         },
         "breadth": {
           "score": 50,
@@ -4757,8 +4992,8 @@
           "rationale": "Yutori’s Scouts watch the web for what you ask about and report back, and Delegate runs recurring tasks: the 60 anchor. Working toward longer goals on its own initiative is not described, so short of 80."
         },
         "distribution": {
-          "score": 35,
-          "rationale": "Its own web app, with Scouts’ reports arriving by email: above the 25 anchor, but you still go to Yutori to hand it work, so not the 50 anchor."
+          "score": 30,
+          "rationale": "Its own web app, which you go to: the 25 anchor. Scouts’ reports arrive by email, a channel you already use, shown in part, which lifts it by 5; you still go to Yutori to hand it work, so short of 50."
         },
         "breadth": {
           "score": 50,

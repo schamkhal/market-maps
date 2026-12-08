@@ -264,7 +264,7 @@ test('front-page previews spread tied scores apart, so no mark hides another', a
   }
 });
 
-test('each map shows money raised in the last 12 months, and no score log or reading notes', () => {
+test('each map shows money publicly raised in the last 12 months, and no score log or reading notes', () => {
   const { files } = buildSite(published, { templates, relative: true });
   for (const doc of published) {
     const page = files.get(`${doc.market.id}/index.html`), site = siteJSON(page);
@@ -273,5 +273,17 @@ test('each map shows money raised in the last 12 months, and no score log or rea
     assert.equal(site.scoreLog, undefined, 'the score log stays in the data');
     assert.ok(site.judgedExcluded.every(item => item.rounds === undefined), 'departed companies\' rounds stay behind the total');
     assert.doesNotMatch(page, /How have scores changed|scoreLogPanel|researchSummary|Positions reflect editorial judgment|latest rounds announced/);
+    assert.match(page, /'publicly raised in the last 12 months'/);
+    assert.doesNotMatch(page, /statsNote|Adds up every funding round/, 'no note sits under the hero figures');
+  }
+});
+
+test('phones get the company list and a pointer to the map on a computer', () => {
+  const { files } = buildSite(published, { templates, relative: true });
+  for (const doc of published) {
+    const page = files.get(`${doc.market.id}/index.html`);
+    assert.match(page, /<p class="desktop-note">The interactive map needs a wider screen\. Open this page on a computer to see it\.<\/p>/);
+    assert.match(page, /const currentView = \(\) => mobile\.matches \? 'table' : state\.view;/, 'phones always show the list');
+    assert.match(page, /@media\(max-width:700px\)\{[^@]*\.view-switch\{display:none\}/, 'phones have no Map / List switch');
   }
 });

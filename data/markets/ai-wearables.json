@@ -141,7 +141,7 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-06",
+    "asOf": "2026-12-07",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -436,6 +436,103 @@
             "why": "Listening all day by default keeps its meaning at the new 80 anchor."
           }
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook, as on AI Scientists. A company sits on the highest anchor it fully meets; each piece of the next anchor it also shows lifts it by 5; where the next anchor is one capability, it lifts by 5 when shown in part and by 10 when shown in full but for one stated limit, never as far as the next anchor. Plans, and more of the anchor already met (memory, translation, visual answers), do not lift. Every company was checked against the criteria on its evidence, and none moved to tidy the chart. Xiaomi, TAYA, RayNeo iO, Even Realities and Rokid keep scores that already followed the criteria, with rationales reworded to them.",
+        "changes": [
+          {
+            "id": "friend",
+            "axis": "agency",
+            "from": 10,
+            "to": 5,
+            "why": "Under the written criteria, talking with you about what it hears, without summarizing it or answering questions about it, shows the 25 anchor in part: a lift of 5, not 10."
+          },
+          {
+            "id": "even-realities",
+            "axis": "agency",
+            "from": 35,
+            "to": 50,
+            "why": "Even’s page shows AI Cues, which put context for an unfamiliar name or reference in view unasked during a conversation: proactive insights, the 50 anchor, the same evidence as Halliday’s."
+          },
+          {
+            "id": "rokid",
+            "axis": "agency",
+            "from": 40,
+            "to": 25,
+            "why": "Under the written criteria only evidence of the next anchor lifts a score. Rokid’s page shows answers, translation, transcription with summaries, teleprompting and video, all at the 25 anchor, and nothing pushed to you unasked."
+          },
+          {
+            "id": "brilliant-labs",
+            "axis": "agency",
+            "from": 40,
+            "to": 25,
+            "why": "Under the written criteria memory does not lift: it serves the 25 anchor’s answers. Halo’s page shows nothing pushed to you unasked."
+          },
+          {
+            "id": "looktech",
+            "axis": "agency",
+            "from": 40,
+            "to": 25,
+            "why": "Under the written criteria memory does not lift: it serves the 25 anchor’s answers. Looktech’s page shows nothing pushed to you unasked."
+          },
+          {
+            "id": "sandbar",
+            "axis": "availability",
+            "from": 35,
+            "to": 25,
+            "why": "Under the written criteria plans do not lift. Sandbar’s shop gives a shipping window for batches one to five, not a statement that they have shipped, and no deliveries have been reported."
+          },
+          {
+            "id": "omi",
+            "axis": "availability",
+            "from": 75,
+            "to": 80,
+            "why": "Omi’s shipping policy says it ships worldwide: sales in many countries, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "halliday",
+            "axis": "availability",
+            "from": 75,
+            "to": 80,
+            "why": "Halliday’s shipping policy lists about 40 countries: sales in many countries, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "memoket",
+            "axis": "availability",
+            "from": 75,
+            "to": 80,
+            "why": "Memoket ships to the US, UK, Canada, the EU, Japan, Australia, Singapore and elsewhere: sales in many countries, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "xiaomi-ai-glasses",
+            "axis": "availability",
+            "from": 75,
+            "to": 80,
+            "why": "Xiaomi sells the glasses in its own stores as well as online: in shops, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "qwen-glasses",
+            "axis": "availability",
+            "from": 75,
+            "to": 80,
+            "why": "Qwen Glasses are sold in more than 600 optical stores as well as online: in shops, one piece of the 100 anchor, a lift of 5."
+          },
+          {
+            "id": "persona",
+            "axis": "agency",
+            "from": 80,
+            "to": 85,
+            "why": "Under the written criteria the 100 anchor is one capability, running errands and transactions for you; Agent shows it in full but for one stated limit, asking before anything that spends money or speaks in your name, a lift of 10."
+          },
+          {
+            "id": "qwen-glasses",
+            "axis": "agency",
+            "from": 80,
+            "to": 85,
+            "why": "Qwen Glasses complete food orders, rides and hotel bookings, the 100 anchor’s capability in full but for asking before each: a lift of 10, as for Persona."
+          }
+        ]
       }
     ]
   },
@@ -472,8 +569,8 @@
           "rationale": "The Agent Band wakes when you flick your wrist or press its button, a gesture or tap: the 20 anchor. Its microphone is off otherwise."
         },
         "agency": {
-          "score": 80,
-          "rationale": "Through the Agent Band, Agent makes calls, books tables and appointments, handles bills, and writes and sends messages, asking first before anything that spends money or speaks in your name: actions in connected apps with approval, the 75 anchor, lifted because it completes bookings and purchases, part of the 100 anchor. Each purchase still waits for your yes, so well short of 100."
+          "score": 85,
+          "rationale": "Through the Agent Band, Agent makes calls, books tables and appointments, handles bills, and writes and sends messages: actions in connected apps with approval, the 75 anchor. It also runs errands and transactions, bookings and purchases, the 100 anchor’s capability in full but for one stated limit, since it asks first before anything that spends money or speaks in your name, which lifts it by 10. Running them on your behalf without asking is the 100 anchor, so short of it."
         },
         "availability": {
           "score": 25,
@@ -734,8 +831,8 @@
           "rationale": "Stream organizes voice notes and answers questions about them: the 25 anchor. It does not push reminders or act in other apps."
         },
         "availability": {
-          "score": 35,
-          "rationale": "Stream is sold through preorder batches (25): batches one to five ship in fall and winter 2026 and batch six in January 2027, which lifts it above preorder alone. Deliveries have not been independently confirmed, so short of shipping in limited quantities (50)."
+          "score": 25,
+          "rationale": "Stream is sold through preorder batches: batches one to five are sold out with shipping given as fall and winter 2026, and batch six ships in January 2027, in the US only. Open for preorder, the 25 anchor. A shipping window is a plan, and no deliveries have been reported, so not above it."
         }
       },
       "lastRound": {
@@ -786,10 +883,16 @@
           "url": "https://shop.sandbar.com/",
           "publisher": "Sandbar",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Stream shop: batches 1–5 sold out, shipping fall/winter 2026; batch 6 January 2027; ships in the US",
+          "url": "https://shop.sandbar.com/",
+          "publisher": "Sandbar",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "taya",
@@ -818,11 +921,11 @@
       "axes": {
         "capture": {
           "score": 5,
-          "rationale": "TAYA records only between two presses of its button, near the 0 anchor, lifted slightly because one press starts a recording that runs until the next. The company says there is no passive mode, and it is built for passing thoughts, not whole conversations, so well short of 20."
+          "rationale": "TAYA records only between two presses of its button: one press starts a recording that runs until the next, rather than a hold, which lifts the 0 anchor by 5. The company says there is no passive mode, and it wakes for no exchanges, so short of 20."
         },
         "agency": {
           "score": 25,
-          "rationale": "Its app organizes captured thoughts into lists and cues to revisit; it does not act in other apps."
+          "rationale": "TAYA’s app organizes captured thoughts into lists and cues that make them easier to revisit, summarizing what it captured: the 25 anchor. It does not push reminders or act in other apps."
         },
         "availability": {
           "score": 25,
@@ -879,10 +982,16 @@
           "url": "https://tayanecklace.com/faq",
           "publisher": "Taya",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TAYA FAQ: the app turns thoughts into lists and cues to revisit; preorder with deposit",
+          "url": "https://tayanecklace.com/faq",
+          "publisher": "TAYA",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "omi",
@@ -917,8 +1026,8 @@
           "rationale": "Omi turns conversations into summaries, memories and to-dos, sends action items to your task app and keeps Google Calendar and Gmail in sync, and add-on apps push reminders: proactive to-dos and reminders, the 50 anchor. It files its own notes in other apps rather than acting there for you (75)."
         },
         "availability": {
-          "score": 75,
-          "rationale": "On sale online to anyone, shipping worldwide from the US: on sale broadly in a major market, the 75 anchor, which counts online sales."
+          "score": 80,
+          "rationale": "On sale online to anyone, with orders processed in one to four business days: on sale broadly in a major market, the 75 anchor. Omi ships worldwide, sales in many countries, which lifts it by 5. It is sold only online, not in shops, so short of 100."
         }
       },
       "lastRound": {
@@ -970,10 +1079,16 @@
           "url": "https://www.omi.me",
           "publisher": "Omi",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Omi shipping policy: orders processed in 1–4 business days and ship worldwide",
+          "url": "https://www.omi.me/policies/shipping-policy",
+          "publisher": "Omi",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "friend",
@@ -1002,8 +1117,8 @@
           "rationale": "The 2026 Friend pendant listens all day by default: the 80 anchor. It has no camera (100)."
         },
         "agency": {
-          "score": 10,
-          "rationale": "Friend (2026) talks with you about what it hears, more than recording alone (0), but as a companion: it does not summarize, organize or answer questions about what it captured, as the 25 anchor describes."
+          "score": 5,
+          "rationale": "Friend (2026) talks with you about what it hears, more than recording alone (0). As a companion it does not summarize, organize or answer questions about what it captured, so it shows the 25 anchor only in part, a lift of 5."
         },
         "availability": {
           "score": 75,
@@ -1070,10 +1185,16 @@
           "url": "https://friend.com/?page=shop",
           "publisher": "Friend",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Friend home page",
+          "url": "https://friend.com",
+          "publisher": "Friend",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "even-realities",
@@ -1104,12 +1225,12 @@
           "rationale": "Even G2 records a whole conversation once you start Conversate: it captures and transcribes every word and leaves a summary in the Even Realities app when the conversation ends, the 60 anchor, as for Halliday. It has no camera and does not listen by default, so not above it."
         },
         "agency": {
-          "score": 35,
-          "rationale": "Even G2’s assistant answers questions, translates and shows navigation, the 25 anchor, lifted by live prompts during talks. It is not described pushing reminders or to-dos of its own (50), and its actions in other apps are limited."
+          "score": 50,
+          "rationale": "Even G2’s Conversate pushes context into view unasked: when an unfamiliar name or reference comes up in a conversation, AI Cues show it in your line of sight, proactive insights pushed to you, the 50 anchor, as for Halliday. You edit calendar events and tasks yourself; the assistant takes no actions in other apps (75)."
         },
         "availability": {
           "score": 85,
-          "rationale": "Even G2 is on sale broadly in major markets, the 75 anchor, lifted because it ships to many countries. It sells mainly through its own store and selected opticians rather than mainstream retail, so short of 100."
+          "rationale": "Even G2 is on sale broadly in major markets from its own store: the 75 anchor. It ships to many countries and is sold through selected opticians, in shops, each of which lifts it by 5. It is not in mainstream retail across many countries, so short of 100."
         }
       },
       "lastRound": {
@@ -1180,10 +1301,16 @@
           "url": "https://www.evenrealities.com/smart-glasses",
           "publisher": "Even Realities",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Even G2: Conversate’s AI Cues put context for an unfamiliar name or reference in view during a conversation; calendar, QuickList, translation, teleprompter",
+          "url": "https://www.evenrealities.com/smart-glasses",
+          "publisher": "Even Realities",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "rokid",
@@ -1214,12 +1341,12 @@
           "rationale": "Rokid Glasses (with display) transcribe meeting audio, with speaker identification and summaries, and wake on “Hi Rokid” for short exchanges: records whole meetings when you switch it on, the 60 anchor. They do not listen by default, so not above it."
         },
         "agency": {
-          "score": 40,
-          "rationale": "Rokid Glasses answer questions about what you see and hear, the 25 anchor, lifted by visual answers through the camera, translation, recording and teleprompting. No proactive reminders or to-dos are described, so short of 50."
+          "score": 25,
+          "rationale": "Rokid Glasses answer questions about what you see and hear and summarize transcribed meetings: the 25 anchor. Translation, visual answers, teleprompting and video are more of that anchor, not proactive reminders, to-dos or insights pushed to you, so they do not lift it."
         },
         "availability": {
           "score": 85,
-          "rationale": "Rokid Glasses are on sale broadly in China, the 75 anchor, lifted by sales in international markets. They are not in mainstream retail across many countries, so short of 100."
+          "rationale": "Rokid Glasses are on sale broadly in China: the 75 anchor. They are sold in shops, through optician chain Krys in France and retailers such as B&H in the US, and Rokid’s own store ships worldwide, each of which lifts it by 5. They are not in mainstream retail across many countries, so short of 100."
         }
       },
       "lastRound": {
@@ -1299,10 +1426,16 @@
           "url": "https://www.36kr.com/p/3749473406972678",
           "publisher": "36Kr",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Rokid Glasses (with display) through B&H: answers, translation, transcription with summaries, teleprompter, navigation; worldwide shipping",
+          "url": "https://global.rokid.com/products/b-h-rokid-glasses-with-display",
+          "publisher": "Rokid",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "bee",
@@ -1533,11 +1666,11 @@
         },
         "agency": {
           "score": 55,
-          "rationale": "Xiaomi’s Hyper XiaoAi answers about what you see and translates (25), and pays Alipay QR codes once you confirm the amount aloud: one action in a connected app with approval, part of the 75 anchor, which lifts it to 55. It takes no other actions in apps, so well short of 75."
+          "rationale": "Xiaomi’s Hyper XiaoAi answers about what you see and translates (25), and it pays Alipay QR codes once you confirm the amount aloud: one kind of action in a connected app with approval. On this scale acting in apps ranks above pushing reminders, so one kind of action shows the 75 anchor in part, 50 lifted by 5, whether or not anything is pushed to you. It takes no other actions in apps, so well short of 75."
         },
         "availability": {
-          "score": 75,
-          "rationale": "On sale broadly in mainland China, online and in Xiaomi stores; not sold elsewhere."
+          "score": 80,
+          "rationale": "On sale broadly in mainland China, online and in Xiaomi stores: the 75 anchor. Being in shops, not only online, lifts it by 5. It is not sold outside mainland China, so short of 100."
         }
       },
       "lastRound": {
@@ -1629,12 +1762,12 @@
           "rationale": "Qwen Glasses transcribe meetings, among the features Alibaba lists for the glasses on sale since March 8, and wake on “Hello Qwen” or a touch for short exchanges: records whole meetings when you switch it on, the 60 anchor. Proactive reminders draw on location, weather and calendar, not continuous capture, so not above it."
         },
         "agency": {
-          "score": 80,
-          "rationale": "Voice-ordered food delivery, rides and hotel booking through Alibaba’s apps, with approval, rolled out in phases from late March 2026, and iris-verified payment on the N1 Pro: actions in connected apps (75), lifted by completing transactions, as for Persona at 80. Not yet independently tested."
+          "score": 85,
+          "rationale": "Qwen Glasses order food delivery, rides and hotel bookings by voice through Alibaba’s apps, rolled out in phases from late March 2026, with iris-verified payment on the N1 Pro: actions in connected apps with approval, the 75 anchor. Completing these errands and transactions, the 100 anchor’s capability in full but for asking before each, lifts it by 10, as for Persona. Not yet independently tested."
         },
         "availability": {
-          "score": 75,
-          "rationale": "On sale broadly in mainland China, online and in optical stores; the international version is not yet on sale."
+          "score": 80,
+          "rationale": "On sale broadly in mainland China on Tmall, JD.com and Douyin: the 75 anchor. Being in shops, more than 600 optical stores, lifts it by 5. The international version is not yet on sale, so short of 100."
         }
       },
       "lastRound": {
@@ -1741,8 +1874,8 @@
           "rationale": "Halo wakes at a click, and Noa runs the assistant conversations and notes you start by clicking or speaking to it: the 20 anchor. Brilliant Labs advertises all-day memory that carries every conversation forward, but does not describe Halo capturing a conversation you have not started or recording a whole one, so not above 20."
         },
         "agency": {
-          "score": 40,
-          "rationale": "Answers questions and recalls people and conversations from its long-term memory (25), lifted by that memory; proactive reminders pushed to you are not described, so short of 50."
+          "score": 25,
+          "rationale": "Halo’s Noa answers questions and recalls names, conversations and details from its persistent memory: the 25 anchor. Memory, mini-apps you describe and the Narrative game are not proactive reminders, to-dos or insights pushed to you, so they do not lift it."
         },
         "availability": {
           "score": 50,
@@ -1819,10 +1952,16 @@
           "url": "https://docs.brilliant.xyz/halo/using-halo/",
           "publisher": "Brilliant Labs",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Halo: persistent memory, mini-apps you describe, Narrative; $399",
+          "url": "https://brilliant.xyz/products/halo",
+          "publisher": "Brilliant Labs",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "halliday",
@@ -1853,8 +1992,8 @@
           "rationale": "Pushes translations, lookups and answers during live conversations without being asked: proactive insights, the 50 anchor."
         },
         "availability": {
-          "score": 75,
-          "rationale": "Halliday G2 is on sale from its own site, with non-prescription orders shipping within three days to about 40 countries across North America, Europe, Asia and Oceania: on sale broadly in a major market, the 75 anchor, as for Friend."
+          "score": 80,
+          "rationale": "Halliday G2 is on sale from its own site, with non-prescription orders shipping within three days: on sale broadly in a major market, the 75 anchor. It ships to about 40 countries across North America, Europe, Asia and Oceania, sales in many countries, which lifts it by 5. It is sold only online, not in shops, so short of 100."
         }
       },
       "lastRound": {
@@ -1911,13 +2050,19 @@
           "url": "https://www.hallidayglobal.com/products/halliday-g2",
           "publisher": "Halliday",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Halliday shipping policy: about 40 countries across North America, Europe, Asia and Oceania",
+          "url": "https://www.hallidayglobal.com/policies/shipping-policy",
+          "publisher": "Halliday",
+          "date": "2026-12-07"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "xiaodu-ai-glasses",
@@ -2038,7 +2183,7 @@
       "axes": {
         "capture": {
           "score": 70,
-          "rationale": "RayNeo iO records meetings at a tap with automatic minutes (60), lifted because Lifelog, once you turn it on, captures audio all day and turns it into to-dos and summaries. It does not listen by default, so short of 80."
+          "rationale": "RayNeo iO records meetings at a tap with automatic minutes: the 60 anchor. Lifelog captures audio all day once you switch it on, the 80 anchor’s listening except that it is not on by default, which lifts it by 10. It does not listen by default, so short of 80."
         },
         "agency": {
           "score": 50,
@@ -2129,10 +2274,16 @@
           "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
           "publisher": "RayNeo",
           "date": "2026-12-06"
+        },
+        {
+          "title": "RayNeo iO: in stock at $499; Lifelog personal timeline, recording and AI meeting notes, live captions in 55 languages",
+          "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
+          "publisher": "RayNeo",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "looktech",
@@ -2155,8 +2306,8 @@
           "rationale": "Looktech AI Glasses wake Memo on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 20 anchor. Memo remembers your past conversations with it, but the glasses are not described recording meetings or listening continuously, so not above 20."
         },
         "agency": {
-          "score": 40,
-          "rationale": "Answers questions and transcribes recordings (25), lifted by a memory of routines, preferences and past conversations; proactive reminders are not described, so short of 50, as for Brilliant Labs."
+          "score": 25,
+          "rationale": "Looktech’s Memo, built on Gemini, answers questions and transcribes recordings, remembering routines, preferences and past conversations: the 25 anchor, as for Brilliant Labs. Memory is not a proactive reminder or insight pushed to you, so it does not lift it."
         },
         "availability": {
           "score": 50,
@@ -2201,10 +2352,16 @@
           "url": "https://www.looktech.ai/",
           "publisher": "Looktech",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Looktech AI Glasses: Gemini assistant, 13MP camera, $299 with free US shipping",
+          "url": "https://www.looktech.ai/products/ai-glasses-v2",
+          "publisher": "Looktech",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "samsung-intelligent-eyewear",
@@ -2331,8 +2488,8 @@
           "rationale": "Memoket Gem's app summarizes, pulls out action items and links each recording to earlier ones, and writes events and to-dos into your calendars by default: to-dos pushed to you, the 50 anchor, as for Omi. It files its own notes in Slack, Asana and other apps rather than taking actions you ask for there (75)."
         },
         "availability": {
-          "score": 75,
-          "rationale": "Memoket Gem is on sale to anyone from its own store and Amazon in the US, delivered in two to seven business days, and ships to many other countries: on sale broadly in a major market, the 75 anchor, as for Halliday."
+          "score": 80,
+          "rationale": "Memoket Gem is on sale to anyone from its own store and Amazon in the US, delivered in two to seven business days: the 75 anchor. It ships to the UK, Canada, the EU, Japan, Australia, Singapore and elsewhere, sales in many countries, which lifts it by 5. It is sold online, not in shops, so short of 100."
         }
       },
       "lastRound": {

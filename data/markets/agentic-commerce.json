@@ -711,6 +711,187 @@
         "date": "2026-12-06",
         "note": "Ralio, a London company whose agents pay suppliers, invoices and payroll from a business’s own accounts under rules set for each agent, joined the map at spending autonomy 60, reach 50 and availability 25. No other score changed.",
         "changes": []
+      },
+      {
+        "date": "2026-12-07",
+        "note": "Scores between anchors now follow written lift criteria, set out in the handbook, as on AI Scientists. A company sits on the highest anchor one of its shipped products fully meets; each piece of the next anchor it also shows lifts it by 5, and where the next anchor is one capability it lifts by 5 when shown in part and by 10 when shown in full but for one stated limit, never as far as the next anchor. Scores are no longer held below an anchor they meet, plans do not lift, and more of the anchor already met does not lift. Every company was checked against the criteria on its evidence, with pages read again where a score depended on them, and none moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "skyfire",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 85,
+            "why": "Skyfire’s documentation says each agent account comes with its own wallet and that seller agents receive payment into theirs: the 80 anchor, lifted by 5 for agents being paid, as for Kite and Sponge. The earlier score read the wallet as the owner’s."
+          },
+          {
+            "id": "natural",
+            "axis": "autonomy",
+            "from": 80,
+            "to": 85,
+            "why": "Natural’s site now offers Accept, which turns an agent into a merchant that processes payments: agents being paid, one piece of the 100 anchor, a lift of 5, as for Kite and Sponge."
+          },
+          {
+            "id": "crossmint",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 80,
+            "why": "Under the written criteria a company sits on the highest anchor a shipped product fully meets. Crossmint’s agent wallets are each agent’s own funded wallet, paying per call under spending controls: the 80 anchor, the same evidence as MoonPay Agents and Locus."
+          },
+          {
+            "id": "snaplii-a2m",
+            "axis": "autonomy",
+            "from": 70,
+            "to": 60,
+            "why": "Under the written criteria the lift toward 80 needs a funded wallet or account for each agent. Snaplii’s keys share the user’s one balance, each with its own limit: the 60 anchor."
+          },
+          {
+            "id": "mastercard",
+            "axis": "reach",
+            "from": 85,
+            "to": 80,
+            "why": "Under the written criteria worldwide reach is one piece of the 100 anchor, a lift of 5: Agent Pay is live in the US, Singapore and Malaysia. Agent Pay for Machines’ stablecoin and agent-to-agent payments are in an early-access sandbox."
+          },
+          {
+            "id": "stripe",
+            "axis": "reach",
+            "from": 75,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: MPP adds stablecoin payments and reaches more than 30 countries."
+          },
+          {
+            "id": "crossmint",
+            "axis": "reach",
+            "from": 75,
+            "to": 80,
+            "why": "Under the written criteria a further rail beyond cards is one piece of the 100 anchor: Crossmint’s stablecoin wallets lift it by 5."
+          },
+          {
+            "id": "sponge",
+            "axis": "reach",
+            "from": 75,
+            "to": 85,
+            "why": "Under the written criteria each piece of the 100 anchor lifts by 5: stablecoin payments and other agents as payees."
+          },
+          {
+            "id": "amex-ace",
+            "axis": "reach",
+            "from": 65,
+            "to": 75,
+            "why": "Amex’s merchant page says the card is accepted at 99% of US places that take credit cards, so agents paying wherever Amex is accepted online reach most online merchants in a major region: the 75 anchor. The earlier score held it below for narrower acceptance, which the criteria do not allow."
+          },
+          {
+            "id": "visa",
+            "axis": "reach",
+            "from": 55,
+            "to": 50,
+            "why": "Under the written criteria the size of Visa’s issuer and acquirer network does not lift by itself; Agentic Ready is a testing program, and participating merchants are not shown to number in the millions."
+          },
+          {
+            "id": "locus",
+            "axis": "reach",
+            "from": 25,
+            "to": 30,
+            "why": "Under the written criteria a set of more than 50 merchants or services, not shown to number in the thousands, lifts the 25 anchor by 5: Locus lists 75 providers."
+          },
+          {
+            "id": "snaplii-a2m",
+            "axis": "reach",
+            "from": 40,
+            "to": 30,
+            "why": "Under the written criteria a partner set of more than 50 brands lifts by 5; the size of the largest partners and in-store use are not pieces of the 50 anchor."
+          },
+          {
+            "id": "skyfire",
+            "axis": "reach",
+            "from": 35,
+            "to": 30,
+            "why": "Under the written criteria an opted-in network not shown to number in the thousands lifts the 25 anchor by 5."
+          },
+          {
+            "id": "nevermined",
+            "axis": "reach",
+            "from": 35,
+            "to": 30,
+            "why": "Under the written criteria an opted-in network not shown to number in the thousands lifts the 25 anchor by 5; payment methods count toward 100, not 50."
+          },
+          {
+            "id": "solvapay",
+            "axis": "reach",
+            "from": 35,
+            "to": 30,
+            "why": "Under the written criteria an opted-in network not shown to number in the thousands lifts the 25 anchor by 5; the assistants that can pay do not add reach."
+          },
+          {
+            "id": "firmly",
+            "axis": "reach",
+            "from": 40,
+            "to": 30,
+            "why": "Under the written criteria an opted-in network not shown to number in the thousands lifts the 25 anchor by 5; the channels firmly sells through do not add reach."
+          },
+          {
+            "id": "henry-labs",
+            "axis": "reach",
+            "from": 70,
+            "to": 30,
+            "why": "Henry’s documentation now lists supported merchants one by one, with checkout at a subset of 1,300+ searchable merchants, rather than any merchant by URL: a set of merchants (25) lifted by 5. The earlier 70 held it just below 75."
+          },
+          {
+            "id": "cloudflare-pay-per-use",
+            "axis": "reach",
+            "from": 40,
+            "to": 30,
+            "why": "Under the written criteria an opted-in network not shown to number in the thousands lifts the 25 anchor by 5."
+          },
+          {
+            "id": "stripe",
+            "axis": "availability",
+            "from": 60,
+            "to": 85,
+            "why": "Stripe’s Sessions 2026 post says any business can now sell through agents from the Dashboard: generally available and self-serve (75). Its agentic commerce page shows it live inside Muse, Claude Duet and Facebook checkout, a lift of 10, as for Shopify. The earlier score held it at 60 for Shared Payment Tokens alone."
+          },
+          {
+            "id": "mastercard",
+            "axis": "availability",
+            "from": 70,
+            "to": 75,
+            "why": "Under the written criteria a score is not held below an anchor it meets: Agent Pay is live for all US cardholders with no merchant work, generally available, and the anchor says nothing about regions."
+          },
+          {
+            "id": "visa",
+            "axis": "availability",
+            "from": 60,
+            "to": 50,
+            "why": "Under the written criteria live use in more places is more of the 50 anchor and does not lift it; Agentic Ready, opened on November 17, 2026, is a testing program."
+          },
+          {
+            "id": "skyfire",
+            "axis": "availability",
+            "from": 60,
+            "to": 75,
+            "why": "Under the written criteria a score is not held below an anchor it meets: Skyfire is live and self-serve for developers, the 75 anchor; merchants’ pilots are not part of it."
+          },
+          {
+            "id": "solvapay",
+            "axis": "availability",
+            "from": 65,
+            "to": 75,
+            "why": "Under the written criteria a score is not held below an anchor it meets: SolvaPay’s selling side is live and self-serve, the 75 anchor."
+          },
+          {
+            "id": "paypal",
+            "axis": "availability",
+            "from": 55,
+            "to": 60,
+            "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts by 10: Agent Ready is open to PayPal merchants but still reaching merchant platforms one by one."
+          },
+          {
+            "id": "google-ucp",
+            "axis": "availability",
+            "from": 45,
+            "to": 50,
+            "why": "Under the written criteria a score sits on the anchor it meets: UCP checkout is live with named retailers in the US and Canada, a limited release (50). Plans neither lift nor hold a score down."
+          }
+        ]
       }
     ]
   },
@@ -748,12 +929,12 @@
       "traction": "Six products live at the Series A (July 2026), with agent-issued cards, per-call billing and credit lines on the roadmap; 17 employees at the time.",
       "axes": {
         "autonomy": {
-          "score": 80,
-          "rationale": "Natural’s agents hold their own insured balances and send, request and transfer money through the API under owner rules, rather than approving each payment: the 80 anchor."
+          "score": 85,
+          "rationale": "Natural’s agents hold their own FDIC-insured accounts and send, request and transfer money through the API under owner rules, with no approval for each payment: the 80 anchor. Natural Accept turns an agent into a merchant that takes payments into its account, one piece of the 100 anchor, which lifts it by 5. Owners set the rules, so short of 100."
         },
         "reach": {
           "score": 60,
-          "rationale": "Natural’s API pays people and businesses by bank transfer through its partner bank: beyond one opted-in network (50), lifted because a bank transfer reaches any account without the payee joining. Agent cards for merchant checkout are still on the roadmap, so it does not reach most online merchants as the 75 anchor describes."
+          "rationale": "Natural’s API pays people and businesses by bank transfer through its partner bank: beyond one opted-in network (50), and reaching any account without the payee joining, the 75 anchor’s reach in full but for one stated limit, since it pays by bank transfer rather than at merchants’ card checkouts: a lift of 10. Its agent cards are marked as coming soon."
         },
         "availability": {
           "score": 75,
@@ -830,10 +1011,16 @@
           "url": "https://www.natural.com",
           "publisher": "Natural",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Natural home page: accounts agents hold, receive and send from; Accept turns an agent into a merchant; cards marked Soon",
+          "url": "https://www.natural.com",
+          "publisher": "Natural",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "catena-labs",
@@ -861,11 +1048,11 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Catena’s agents pay from accounts their organization opens and funds, under policies on amounts, counterparties and approvals, per call over x402 and MPP or by ACH and wire, with no person approving payments the policy allows: the 60 anchor, lifted toward 80 because each agent pays from a funded account by policy, as for Skyfire. The accounts belong to the organization, which grants each agent access, so short of 80."
+          "rationale": "Catena’s agents pay from accounts their organization opens and funds, under policies on amounts, counterparties and approvals, per call over x402 and MPP or by ACH and wire, with no person approving payments the policy allows: the 60 anchor. Each agent pays from a funded account by policy, the 80 anchor in full but for one stated limit, since the accounts belong to the organization, which grants each agent access: a lift of 10."
         },
         "reach": {
           "score": 60,
-          "rationale": "Catena's agents pay x402 and MPP services, an opted-in protocol network (50), lifted because ACH and wires reach any US bank account without the payee joining, as for Natural at 60. There is no route into card checkout, so short of 75."
+          "rationale": "Catena’s agents pay x402 and MPP services, an opted-in protocol network (50). ACH and wires reach any US bank account without the payee joining, the 75 anchor’s reach in full but for one stated limit, no route into card checkout, which lifts it by 10, as for Natural."
         },
         "availability": {
           "score": 75,
@@ -1271,11 +1458,11 @@
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "Kite Agent Passport gives each agent its own identity and wallet, paying per call within the budget a user approves for a spending session (80), lifted because services, agents among them, are paid straight to their own wallets over x402 or MPP, part of the 100 anchor, as for Sponge."
+          "rationale": "Kite Agent Passport gives each agent its own identity and wallet, paying per call within the budget a user approves for a spending session: the 80 anchor. Services, agents among them, are paid straight to their own wallets over x402 or MPP, one piece of the 100 anchor, which lifts it by 5. A person still approves each session’s budget, so short of 100."
         },
         "reach": {
           "score": 30,
-          "rationale": "Kite Agent Passport reaches more than 90 integrated service providers: a partner set, the 25 anchor, lifted by their number. PayPal and Shopify are still at the pilot stage, so it is well short of an opted-in network in the thousands (50)."
+          "rationale": "Kite Agent Passport reaches more than 90 integrated service providers: a partner set, the 25 anchor, lifted by 5 because the set is larger than a hand-picked few. PayPal and Shopify are still at the pilot stage, and its providers are not counted in the thousands, so well short of 50."
         },
         "availability": {
           "score": 75,
@@ -1387,12 +1574,12 @@
       "traction": "Its agent cards run on Visa Intelligent Commerce; earlier customers for its wider stablecoin infrastructure include Adidas and Red Bull.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Crossmint’s stablecoin wallets let an agent pay on its own under programmable limits, per call over x402: the 60 anchor. Its agent cards on a person’s own card add per-purchase approvals, so the product as a whole is not lifted toward 80 as Skyfire’s funded wallets are."
+          "score": 80,
+          "rationale": "Crossmint’s agent wallets are non-custodial stablecoin wallets that each agent holds and pays from on its own, per call over x402 and MPP, under programmable spending controls: the 80 anchor, as for MoonPay Agents and Locus. Its agent cards on a person’s own card ask for a budget approval, but a company sits on the highest anchor one of its shipped products meets. Agents being paid or needing no person are not shown, so not above 80."
         },
         "reach": {
-          "score": 75,
-          "rationale": "Agent cards on a person’s own card at online merchants with no merchant integration, a checkout API across online stores, and stablecoin payments: the 75 anchor."
+          "score": 80,
+          "rationale": "Agent cards on a person’s own card at online merchants with no merchant integration, and a checkout API across online stores: the 75 anchor. Stablecoin payments from its agent wallets, a further rail, lift it by 5. More than one major region and other agents as payees are not shown, so short of 100."
         },
         "availability": {
           "score": 75,
@@ -1487,10 +1674,16 @@
           "url": "https://www.crossmint.com/solutions/ai-agents",
           "publisher": "Crossmint",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Crossmint agentic payments: non-custodial agent wallets with programmable spending controls, agent cards with budgets, agent checkout, x402 and MPP",
+          "url": "https://www.crossmint.com/solutions/agentic-payments",
+          "publisher": "Crossmint",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "skyfire",
@@ -1520,16 +1713,16 @@
       "traction": "Widened its partnership with Forter in October 2026 so merchants can approve verified agent purchases; Jomashop piloted it. Integrated with F5's bot defense from April 2026.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Skyfire agents pay from wallets the owner funds by card, bank transfer or USDC, with per-agent spending limits, using KYAPay tokens and no person approving each purchase: the 60 anchor, lifted toward 80 by the funded wallets each agent spends from. The balance is the owner’s, issued to agents as tokens, so short of 80."
+          "score": 85,
+          "rationale": "On Skyfire each agent account has its own wallet, funded by its user, and a buyer agent pays sellers per transaction with KYAPay tokens under spending limits, with no person approving each purchase: the 80 anchor. Seller agents are paid into their own wallets once a service is delivered, one piece of the 100 anchor, which lifts it by 5. Users fund the wallets and set the limits, so short of 100."
         },
         "reach": {
-          "score": 35,
-          "rationale": "Merchants and services that accept Skyfire’s KYAPay: a partner set (25), lifted by Forter’s and F5’s merchant networks. Acceptance by thousands of opted-in merchants is not shown, so short of 50."
+          "score": 30,
+          "rationale": "Merchants and services that accept Skyfire’s KYAPay, with Forter’s and F5’s merchant networks able to recognize verified agents: an opted-in network, lifted from the 25 anchor by 5. Acceptance by thousands of merchants is not shown, so short of 50."
         },
         "availability": {
-          "score": 60,
-          "rationale": "Skyfire’s network and the KYAPay protocol are live and public, past a public beta (50), but merchant acceptance is still in pilots, so short of generally available (75)."
+          "score": 75,
+          "rationale": "Skyfire’s network and the KYAPay protocol are live and public: anyone can sign up from the dashboard, where a personal account gets a buyer agent automatically and sellers are created in a few clicks, generally available and self-serve for developers, the 75 anchor. Merchant acceptance is still in pilots, and use at scale inside widely used agents is not shown, so not above 75."
         }
       },
       "lastRound": {
@@ -1579,10 +1772,22 @@
           "url": "https://skyfire.xyz",
           "publisher": "Skyfire",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Skyfire platform structure: each agent account has its own wallet; seller agents receive funds",
+          "url": "https://docs.skyfire.xyz/docs/platform-structure",
+          "publisher": "Skyfire",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Skyfire wallet funding: card or USDC; funds issue pay and kya-pay tokens",
+          "url": "https://docs.skyfire.xyz/docs/wallet-funding",
+          "publisher": "Skyfire",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "prava",
@@ -1839,8 +2044,8 @@
           "rationale": "The agent completes checkout inside the AI app and the shopper confirms each purchase; firmly carries the order to the merchant: the 0 anchor."
         },
         "reach": {
-          "score": 40,
-          "rationale": "Merchants that connect through firmly, distributed across AI apps such as Perplexity, publishers and other channels: more than a partner set (25), but the number of connected merchants is not shown in the thousands (50)."
+          "score": 30,
+          "rationale": "Merchants that connect through firmly, on Shopify, Salesforce Commerce Cloud, Adobe Commerce and other platforms: an opted-in network, lifted from the 25 anchor by 5. The number of connected merchants is not shown, so short of 50; the AI apps, publishers and ads it reaches are where it sells, not whom agents can pay."
         },
         "availability": {
           "score": 75,
@@ -1910,10 +2115,16 @@
           "url": "https://www.firmly.ai/about",
           "publisher": "Firmly",
           "date": "2026-12-05"
+        },
+        {
+          "title": "firmly home page: firmly Connect live; merchants on Shopify, Salesforce, Adobe and other platforms; no merchant count",
+          "url": "https://www.firmly.ai",
+          "publisher": "firmly",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "henry-labs",
@@ -1927,7 +2138,7 @@
       "region": "US",
       "hq": "United States",
       "website": "https://www.henrylabs.ai",
-      "description": "Embedded checkout SDK for AI shopping apps: product data from any merchant URL (it cites more than a billion SKUs), a universal cart across merchants, and checkout that keeps the buyer inside the app, built on Nekuda's wallet infrastructure.",
+      "description": "Embedded checkout SDK for AI shopping apps: product search across more than 1,300 merchants, a universal cart across merchants, and checkout at the merchants it supports, with no integration by the merchant, so the buyer stays inside the app. Built on Nekuda’s wallet infrastructure.",
       "founded": null,
       "founders": [],
       "parent": null,
@@ -1938,8 +2149,8 @@
           "rationale": "Henry Labs’ one-click checkout inside the app, with the shopper confirming each order: the 0 anchor."
         },
         "reach": {
-          "score": 70,
-          "rationale": "Product data from any merchant URL and one cart across merchants, checked out inside the app without merchant integration: close to the 75 anchor, held just below it because how many merchants its checkout completes at is not published."
+          "score": 30,
+          "rationale": "Henry’s checkout works at the merchants it supports, such as Best Buy, eBay, Zara and Gap, with no integration by the merchant, and its product search spans more than 1,300 merchants: a set of merchants, the 25 anchor, lifted by 5 because it is larger than a hand-picked few. Checkout coverage is listed merchant by merchant without a count, and unlisted stores are not reached, so short of 50."
         },
         "availability": {
           "score": 75,
@@ -1975,10 +2186,28 @@
           "url": "https://www.henrylabs.ai",
           "publisher": "Henry Labs",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Henry Labs home page: embedded checkout, universal cart, live in an hour",
+          "url": "https://www.henrylabs.ai",
+          "publisher": "Henry Labs",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Henry docs: product search across 1,300+ merchants; checkout at supported merchants, no per-merchant integration",
+          "url": "https://docs.henrylabs.ai/v1/sdk/server/getting-started/introduction",
+          "publisher": "Henry Labs",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Henry docs: merchant coverage listed per merchant and method",
+          "url": "https://docs.henrylabs.ai/v1/sdk/server/guides/merchant",
+          "publisher": "Henry Labs",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "nevermined",
@@ -2004,11 +2233,11 @@
       "axes": {
         "autonomy": {
           "score": 70,
-          "rationale": "Nevermined agents pay per call over x402 within a delegation the user sets (an amount, an expiry and a number of purchases), the 60 anchor, lifted because each account gets its own stablecoin smart-account wallet that the agent pays from. A person still creates the API key and enrolls any card, so short of 80."
+          "rationale": "Nevermined agents pay per call over x402 within a spending delegation the user sets: the 60 anchor. Each account gets its own funded stablecoin smart-account wallet that the agent pays from, the 80 anchor in full but for one stated limit, since a person creates the account’s API key and enrolls any card: a lift of 10."
         },
         "reach": {
-          "score": 35,
-          "rationale": "Services in Nevermined’s own catalog and merchants that list with it: a partner set (25), lifted by payment by card or stablecoin. Its catalog is not counted in the thousands and bank rails are not yet live, so short of 50."
+          "score": 30,
+          "rationale": "Services in Nevermined’s own catalog and merchants that list with it: an opted-in network, lifted from the 25 anchor by 5. Its catalog is not counted in the thousands (50); payment by card or stablecoin is how agents pay, not whom they reach, so it does not lift it."
         },
         "availability": {
           "score": 75,
@@ -2087,10 +2316,16 @@
           "url": "https://nevermined.ai",
           "publisher": "Nevermined",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Nevermined docs: the account’s funded smart-account wallet; a person creates the API key and enrolls any card",
+          "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
+          "publisher": "Nevermined",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "solvapay",
@@ -2129,12 +2364,12 @@
           "rationale": "A business’s own agents buy within a spending ceiling through SolvaPay, without approving each purchase, and pay per call: the 60 anchor, as for Sapiom. They hold no balance of their own."
         },
         "reach": {
-          "score": 35,
-          "rationale": "Services that integrate SolvaPay, payable by agents inside Claude, ChatGPT and Cursor: a partner set (25), lifted because the main AI assistants can pay them. They are not shown to number in the thousands (50)."
+          "score": 30,
+          "rationale": "Services that integrate SolvaPay, payable by agents inside Claude, ChatGPT and Cursor: an opted-in network, lifted from the 25 anchor by 5. They are not shown to number in the thousands (50); which assistants can pay is not whom they reach."
         },
         "availability": {
-          "score": 65,
-          "rationale": "SolvaPay is live and self-serve for sellers, the 75 anchor for that side, held below it because agent buying is still in early access, a limited release (50)."
+          "score": 75,
+          "rationale": "SolvaPay is live and self-serve for sellers at 1% of payment volume on top of Stripe’s fee: generally available and self-serve for merchants, the 75 anchor. Agent buying is still in early access, and use at scale inside widely used agents is not shown, so not above 75."
         }
       },
       "lastRound": {
@@ -2220,12 +2455,12 @@
           "rationale": "Visa Intelligent Commerce: agents spend with tokenized credentials under limits the cardholder sets, authenticated with payment passkeys: the 40 anchor."
         },
         "reach": {
-          "score": 55,
-          "rationale": "Agentic tokens work at merchants that take part through the Trusted Agent Protocol and Visa’s Agent Directory, and Intelligent Commerce Connect, the single merchant integration, is still in pilot: an opted-in network (50), lifted by Visa’s issuers and acquirers. Ordinary card acceptance does not yet carry agent payments everywhere, so it is not the 75 anchor."
+          "score": 50,
+          "rationale": "Agentic tokens work at merchants that take part through the Trusted Agent Protocol and Visa’s Agent Directory, and Agentic Ready, opened to merchants, payment providers and acquirers on November 17, 2026, is a program for testing agent transactions: an opted-in network, the 50 anchor. Ordinary card acceptance does not yet carry agent payments everywhere, and the participants are not shown to reach millions of merchants, so not lifted toward 75."
         },
         "availability": {
-          "score": 60,
-          "rationale": "Live transactions through partners and issuers (50), lifted by live use across Europe and the US; Intelligent Commerce Connect, the single merchant integration, is still in pilot, so it is not yet generally available (75)."
+          "score": 50,
+          "rationale": "Live transactions through partners and issuers, across Europe and the US: a limited release, the 50 anchor. Intelligent Commerce Connect, the single merchant integration, is still in pilot, and Agentic Ready is a program for testing agent transactions, so it is not generally available and not lifted toward 75."
         }
       },
       "lastRound": {
@@ -2321,10 +2556,16 @@
           "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
           "publisher": "Visa",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Visa expands Agentic Ready to the acceptance ecosystem (November 17, 2026): 140+ participants testing agent transactions",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+          "publisher": "Visa",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "mastercard",
@@ -2349,12 +2590,12 @@
           "rationale": "Mastercard Agentic Tokens carry controls the cardholder sets, so agents spend within preset limits, and Agent Pay for Machines (June 2026) lets machines pay continuously without per-payment checkout: the 60 anchor. Agents hold no balance of their own."
         },
         "reach": {
-          "score": 85,
-          "rationale": "Agents submit Agentic Tokens in a merchant’s existing checkout form, with no code for the merchant to add, so they work wherever Mastercard is accepted online: the 75 anchor, lifted by worldwide acceptance. Live for US cardholders and rolling out across Asia-Pacific."
+          "score": 80,
+          "rationale": "Agents submit Agentic Tokens in a merchant’s existing checkout form, with no code for the merchant to add, so they work wherever Mastercard is accepted online: the 75 anchor. Agent Pay is live for cardholders in the US, Singapore and Malaysia, more than one major region, which lifts it by 5. Agent Pay for Machines, with stablecoin settlement and agent-to-agent payments, is an early-access sandbox, so it does not lift it."
         },
         "availability": {
-          "score": 70,
-          "rationale": "Mastercard Agent Pay is live for US cardholders, past a limited release (50), and held below the 75 anchor because cardholders elsewhere are still being added region by region."
+          "score": 75,
+          "rationale": "Mastercard Agent Pay is live for all cardholders in the US, then Singapore and Malaysia, at merchants with no changes to make: generally available, the 75 anchor. Agent Pay for Machines is in early access. Live use at scale inside widely used agents is not shown, so not above 75."
         }
       },
       "lastRound": {
@@ -2444,10 +2685,16 @@
           "url": "https://kyodonewsprwire.jp/release/202611190548",
           "publisher": "Mastercard and Ant International (PR Newswire)",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Mastercard Agent Pay for Machines: early access with sandbox; fiat or stablecoin settlement in pilots",
+          "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
+          "publisher": "Mastercard",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "stripe",
@@ -2472,12 +2719,12 @@
           "rationale": "Stripe’s Shared Payment Tokens let an agent pay one seller up to one amount within limits set in advance, and the Machine Payments Protocol adds per-request payments: the 60 anchor. The Link wallet asks the user to approve spend requests, and agents hold no balance of their own."
         },
         "reach": {
-          "score": 75,
-          "rationale": "Stripe merchants worldwide plus network agent tokens; token card payments are in the US and Canada, machine payments in 30-plus countries."
+          "score": 85,
+          "rationale": "Stripe’s agent tokens and Link’s one-time cards pay at online merchants that take Visa and Mastercard, with no merchant integration: the 75 anchor. The Machine Payments Protocol adds stablecoin payments and runs in more than 30 countries, a further rail and more than one major region, each lifting it by 5. Other agents as payees are not shown, so short of 100."
         },
         "availability": {
-          "score": 60,
-          "rationale": "Stripe’s Agentic Commerce Suite is live with launch brands and MPP is live, past a limited release (50); Shared Payment Tokens are still in public preview, so short of generally available (75)."
+          "score": 85,
+          "rationale": "Since Sessions in April 2026 any Stripe business can sell through AI agents by uploading its catalog and managing agent access from the Dashboard, and accept agent payments over MPP and Shared Payment Tokens: generally available and self-serve, the 75 anchor. Stripe powers buying inside Meta’s Muse, Claude Duet and Facebook checkout, the 100 anchor in full but for one stated limit, since how much buying runs through them is not disclosed: a lift of 10, as for Shopify."
         }
       },
       "lastRound": {
@@ -2549,10 +2796,22 @@
           "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
           "publisher": "Stripe",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Stripe Sessions 2026: sell through AI agents from the Dashboard; accept agent payments over MPP in stablecoins and through Shared Payment Tokens",
+          "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026",
+          "publisher": "Stripe",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Stripe agentic commerce: live with Muse, Claude Duet, Facebook checkout and AWS",
+          "url": "https://stripe.com/use-cases/agentic-commerce",
+          "publisher": "Stripe",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "paypal",
@@ -2580,11 +2839,11 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "PayPal’s existing merchants, counted in the millions, can accept agent payments without extra work: one network (50), lifted by its size, as Shopify is at 60. It is not the card networks’ reach the 75 anchor describes."
+          "rationale": "PayPal’s existing merchants, counted in the millions, can accept agent payments without extra work: one network (50). A network counted in the millions is the 75 anchor’s reach in full but for one stated limit, since it is PayPal’s network rather than the card networks: a lift of 10, as for Shopify."
         },
         "availability": {
-          "score": 55,
-          "rationale": "PayPal Agent Ready has been available to existing PayPal merchants since early 2026, past a limited release (50), and is still being extended merchant platform by merchant platform, so short of generally available to all (75)."
+          "score": 60,
+          "rationale": "PayPal Agent Ready has been available to existing PayPal merchants since early 2026: past a limited release (50), and generally available in full but for one stated limit, since it is still being extended merchant platform by merchant platform, a lift of 10."
         }
       },
       "lastRound": {
@@ -2671,7 +2930,7 @@
       "axes": {
         "autonomy": {
           "score": 90,
-          "rationale": "Under x402, agents pay per request from their own stablecoin wallets (80) and services, other agents among them, are paid straight to theirs, part of the 100 anchor, as for Kite and Sponge. Lifted a step further because the protocol needs no account, limit or approval from a person; agents do not yet earn and move money among themselves at large, so short of 100."
+          "rationale": "Under x402, agents pay per request from their own stablecoin wallets: the 80 anchor. Services, other agents among them, are paid straight to their own wallets, and the protocol needs no account, limit or approval from a person: two pieces of the 100 anchor, each lifting it by 5. Agents do not yet earn and move money among themselves at large, so short of 100."
         },
         "reach": {
           "score": 50,
@@ -2679,7 +2938,7 @@
         },
         "availability": {
           "score": 85,
-          "rationale": "x402 is an open protocol anyone can implement, generally available and self-serve (75), lifted because it runs at scale on AWS AgentCore and Coinbase Business. Payments are concentrated on one blockchain and it is not yet inside widely used consumer agents and stores, so short of 100."
+          "rationale": "x402 is an open protocol anyone can implement, generally available and self-serve: the 75 anchor. It runs at scale, with more than 165 million transactions across about 480,000 transacting agents by April 2026, on AWS AgentCore and Coinbase Business: the 100 anchor in full but for one stated limit, since it is not yet inside widely used consumer agents and stores, a lift of 10."
         }
       },
       "lastRound": {
@@ -2778,11 +3037,11 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "Merchants that join Google’s UCP, including major US retailers and Shopify stores: an opted-in protocol (50), lifted by the Shopify merchants it reaches, as for PayPal at 60. It does not reach merchants that have not opted in, so short of 75."
+          "rationale": "Merchants that join Google’s UCP, including major US retailers and Shopify stores: an opted-in protocol (50). Through Shopify it reaches merchants counted in the millions, the 75 anchor’s reach in full but for one stated limit, since merchants must opt in: a lift of 10, as for PayPal."
         },
         "availability": {
-          "score": 45,
-          "rationale": "Universal Cart and UCP checkout are rolling out in the US, close to a limited release (50), held just below because AP2 reaches Google’s own agents only in the coming months."
+          "score": 50,
+          "rationale": "Universal Cart and UCP checkout are live in the US and, since November 4, 2026, in Canada with named retailers: a limited release, the 50 anchor. Simplified setup in Merchant Center is due in 2027, so merchants cannot yet set it up themselves and it is not lifted toward 75."
         }
       },
       "lastRound": {
@@ -2880,11 +3139,11 @@
         },
         "reach": {
           "score": 60,
-          "rationale": "Shopify Agentic Storefronts reach millions of Shopify merchants by default: one platform (50), lifted by its size and by brands outside Shopify that join the Agentic plan. Merchants off Shopify are reached only if they opt in, so short of 75."
+          "rationale": "Shopify Agentic Storefronts reach millions of Shopify merchants by default: one platform (50). A platform counted in the millions is the 75 anchor’s reach in full but for one stated limit, since merchants off Shopify are reached only if they opt in: a lift of 10."
         },
         "availability": {
           "score": 85,
-          "rationale": "Agentic Storefronts have been on by default for Shopify merchants since March 2026, generally available (75), lifted because they are live inside ChatGPT, Copilot, Google AI Mode and Gemini. How much buying runs through them is not disclosed, so “at scale” (100) is not shown."
+          "rationale": "Agentic Storefronts have been on by default for Shopify merchants since March 2026, generally available: the 75 anchor. They are live inside ChatGPT, Copilot, Google AI Mode and Gemini, the 100 anchor in full but for one stated limit, since how much buying runs through them is not disclosed: a lift of 10."
         }
       },
       "lastRound": {
@@ -3432,8 +3691,8 @@
           "rationale": "Under the ACE kit, the cardmember approves a purchase intent in advance and a registered agent buys once its criteria are met, with spend controls in the Amex app: spending within limits set in advance, the 40 anchor, as for the Visa row."
         },
         "reach": {
-          "score": 65,
-          "rationale": "Merchants need no changes, so registered agents can pay wherever Amex is accepted online, toward the 75 anchor; Amex is taken at fewer merchants than Visa or Mastercard, so it is below 75."
+          "score": 75,
+          "rationale": "Merchants need no changes, so registered agents can pay wherever Amex is accepted online, and American Express says it is accepted at 99% of places in the US that take credit cards: most online merchants in a major region through a card network, with no merchant integration, the 75 anchor."
         },
         "availability": {
           "score": 25,
@@ -3497,10 +3756,16 @@
           "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
           "publisher": "American Express",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Amex merchant page: accepted at 99% of places in the US that accept credit cards",
+          "url": "https://www.americanexpress.com/us/merchant/accept-the-card.html",
+          "publisher": "American Express",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "cloudflare-pay-per-use",
@@ -3529,8 +3794,8 @@
           "rationale": "Under Pay per crawl, crawlers pay per request up to a maximum price their operator sets; under Pay Per Use, the buyer reports each use at a price it offered. Cloudflare bills them either way, with no approval of each payment: paying per request within limits set in advance, the 60 anchor, as for Sapiom."
         },
         "reach": {
-          "score": 40,
-          "rationale": "Sites on Cloudflare whose owners opt in, which can run into the thousands (50), but only for one thing, their content: the 25 anchor’s single category, so between the two."
+          "score": 30,
+          "rationale": "Sites on Cloudflare whose owners opt in, but only for one thing, their content: one category, the 25 anchor. They form an opted-in network, which lifts it by 5; how many sites take part is not shown, so short of 50."
         },
         "availability": {
           "score": 50,
@@ -3716,10 +3981,16 @@
           "url": "https://kyodonewsprwire.jp/release/202611190548",
           "publisher": "Mastercard and Ant International (PR Newswire)",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Ant International release (September 18, 2026): Account for Agent described without how agents pay from it",
+          "url": "https://fxnewsgroup.com/forex-news/payments/ant-international-launches-full-stack-of-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations/",
+          "publisher": "FX News Group",
+          "date": "2026-12-07"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-07"
     },
     {
       "id": "t54-labs",
@@ -3861,11 +4132,11 @@
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "Sponge wallets give each agent its own account to pay from under budgets, per-transaction limits and allowed merchants (80), lifted because Sponge Gateway lets agents also be paid by other agents, part of the 100 anchor."
+          "rationale": "Sponge wallets give each agent its own account to pay from under budgets, per-transaction limits and allowed merchants: the 80 anchor. Sponge Gateway lets agents also be paid by other agents, one piece of the 100 anchor, which lifts it by 5. A person sets the budgets, so short of 100."
         },
         "reach": {
-          "score": 75,
-          "rationale": "The Sponge card, issued by Rain on Visa, is “accepted wherever Visa is accepted”, with crypto payments and x402 and MPP services besides: most online merchants through the card networks, the 75 anchor, as for Crossmint."
+          "score": 85,
+          "rationale": "The Sponge card, issued by Rain on Visa, is “accepted wherever Visa is accepted”: most online merchants through the card networks, the 75 anchor. Crypto payments and x402 and MPP services add a further rail, and Sponge Gateway lets agents take payments from other agents, each lifting it by 5. More than one major region is not shown, so short of 100."
         },
         "availability": {
           "score": 75,
@@ -3944,8 +4215,8 @@
           "rationale": "Pay With Locus agents pay per call from a funded balance, with a cap per call, a run budget and a monthly hard limit and no approval for each payment: the 80 anchor, as for Monid."
         },
         "reach": {
-          "score": 25,
-          "rationale": "Pay With Locus reaches the tools in Locus’s own catalog, more than 17,900 from 75 providers: a set of partner services, the 25 anchor, as for Monid."
+          "score": 30,
+          "rationale": "Pay With Locus reaches the tools in Locus’s own catalog, more than 17,900 from 75 providers: a set of partner services, the 25 anchor, lifted by 5 because it numbers more than 50 providers. They are not an opted-in network counted in the thousands, so short of 50."
         },
         "availability": {
           "score": 75,
@@ -4047,11 +4318,11 @@
       "axes": {
         "autonomy": {
           "score": 60,
-          "rationale": "Agentcard Vault lets users auto-approve purchases within limits they set, and Issuing cards spend from a prefunded balance under purchase limits: the 60 anchor, as for Crossmint. Vault’s default asks for a passkey, Face ID or voice approval for each purchase, so the product as a whole is not lifted toward 80."
+          "rationale": "Agentcard Vault lets users auto-approve purchases within limits they set, and Issuing cards spend from a prefunded balance under purchase limits: paying from a balance funded in advance within limits, the 60 anchor, as for Sapiom. The balance is the user’s, not a funded wallet or account for each agent, so it is not lifted toward 80; Vault’s default asks for a passkey, Face ID or voice approval for each purchase."
         },
         "reach": {
           "score": 75,
-          "rationale": "Agentcard's cards, the user's own in Vault or ones Issuing creates, pay at online merchants that take cards, with no merchant integration: the 75 anchor, as for Crossmint and Alchemy's AgentCard."
+          "rationale": "Agentcard's cards, the user's own in Vault or ones Issuing creates, pay at online merchants that take cards, with no merchant integration: the 75 anchor, as for Prava and Alchemy's AgentCard. Cards are its only rail, and more than one major region is not shown, so not above 75."
         },
         "availability": {
           "score": 50,
@@ -4168,7 +4439,7 @@
         },
         "reach": {
           "score": 75,
-          "rationale": "AgentCard's one-time-use cards run on a Mastercard you already have through Mastercard Agent Pay, and any other card works too, at online merchants that take cards, with no merchant integration: the 75 anchor, as for Crossmint and Sapiom."
+          "rationale": "AgentCard's one-time-use cards run on a Mastercard you already have through Mastercard Agent Pay, and any other card works too, at online merchants that take cards, with no merchant integration: the 75 anchor, as for Prava and Sapiom. Cards are its only rail, so not above 75."
         },
         "availability": {
           "score": 75,
@@ -4253,12 +4524,12 @@
       "traction": "Launched May 6, 2026. Snaplii says A2M works at more than 500,000 North American locations, including Amazon, Walmart, Home Depot and DoorDash, online and in store. In September 2026 it described an integration that pays for purchases made by the Muse agent.",
       "axes": {
         "autonomy": {
-          "score": 70,
-          "rationale": "Snaplii A2M spends from the user’s prefunded Snaplii Cash balance through API keys, each with a daily limit of $100 to $1,000 and a scope, and asks for no confirmation of each purchase: the 60 anchor, lifted toward 80 because each key spends on its own, as for Skyfire. The balance is the user’s, shared by every key, so short of 80."
+          "score": 60,
+          "rationale": "Snaplii A2M spends from the user’s prefunded Snaplii Cash balance through API keys, each with a daily limit of $100 to $1,000 and a scope, and asks for no confirmation of each purchase: paying from a balance funded in advance within limits, the 60 anchor. Every key draws on the same balance, the user’s, so no agent has a funded wallet or account of its own, and it is not lifted toward 80."
         },
         "reach": {
-          "score": 40,
-          "rationale": "Snaplii A2M pays with gift cards from Snaplii's 500+ partner brands, which work at more than 500,000 North American locations, including Amazon, Walmart, Home Depot and DoorDash, online and in store: a partner set (25), lifted by the largest US retailers and in-store use. It reaches only brands that sell gift cards through Snaplii, not an opted-in network counted in the thousands (50)."
+          "score": 30,
+          "rationale": "Snaplii A2M pays with gift cards from Snaplii’s 500+ partner brands, which work at more than 500,000 North American locations, including Amazon, Walmart, Home Depot and DoorDash: a partner set, the 25 anchor, lifted by 5 because it numbers in the hundreds. It reaches only brands that sell gift cards through Snaplii, not an opted-in network counted in the thousands (50)."
         },
         "availability": {
           "score": 75,
