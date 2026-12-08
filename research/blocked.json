@@ -1,0 +1,8 @@
+{
+  "note": "Sites that refuse automated reading. The watch skips them and a refresh does not work around them: it uses another source or keeps the older date.",
+  "sites": [
+    { "host": "businesswire.com", "reason": "answers automated requests with 403", "since": "2026-12-06" },
+    { "host": "yicai.com", "reason": "browser access was not approved; read the story through another outlet", "since": "2026-12-06" },
+    { "host": "bloomberg.com", "reason": "paywalled, often blocks automated reading; confirm through the company or other tier-1 reporting", "since": "2026-12-06" }
+  ]
+}

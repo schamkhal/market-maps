@@ -1,0 +1,353 @@
+{
+  "market": "robot-training-data",
+  "companies": {
+    "xdof": {
+      "pages": [
+        {
+          "url": "https://www.xdof.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.xdof.ai/about",
+          "kind": "product"
+        }
+      ]
+    },
+    "config": {
+      "pages": [
+        {
+          "url": "https://config.inc/",
+          "kind": "home"
+        }
+      ]
+    },
+    "prismax": {
+      "pages": [
+        {
+          "url": "https://prismax.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.prismax.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding",
+          "kind": "article"
+        }
+      ]
+    },
+    "mecka": {
+      "pages": [
+        {
+          "url": "https://www.mecka.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "microagi": {
+      "pages": [
+        {
+          "url": "https://www.microagi.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "ropedia": {
+      "pages": [
+        {
+          "url": "https://ropedia.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "build-ai": {
+      "pages": [
+        {
+          "url": "https://www.build.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "human-archive": {
+      "pages": [
+        {
+          "url": "https://www.humanarchive.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "lightwheel": {
+      "pages": [
+        {
+          "url": "https://www.lightwheel.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.lightwheel.ai/blogs",
+          "kind": "product"
+        }
+      ]
+    },
+    "scale-physical-ai": {
+      "pages": [
+        {
+          "url": "https://scale.com/physical-ai",
+          "kind": "product"
+        }
+      ]
+    },
+    "micro1-robotics": {
+      "pages": [
+        {
+          "url": "https://www.micro1.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "doordash-tasks": {
+      "pages": [
+        {
+          "url": "https://www.doordash.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://about.doordash.com/en-us/news/how-we-made-dashing-better-in-2026",
+          "kind": "product"
+        },
+        {
+          "url": "https://developer.doordash.com/en-US/tasks/TrainingData/",
+          "kind": "product"
+        }
+      ]
+    },
+    "nvidia-gr00t-dreams": {
+      "pages": [
+        {
+          "url": "https://nvidianews.nvidia.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://developer.nvidia.com/isaac",
+          "kind": "product"
+        },
+        {
+          "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+          "kind": "article"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/",
+          "kind": "article"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
+          "kind": "article"
+        },
+        {
+          "url": "https://developer.nvidia.com/blog/enhance-robot-learning-with-synthetic-trajectory-data-generated-by-world-foundation-models",
+          "kind": "article"
+        },
+        {
+          "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+          "kind": "article"
+        }
+      ]
+    },
+    "genrobot": {
+      "pages": [
+        {
+          "url": "https://www.genrobot.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.genrobot.ai/data/open-dataset/",
+          "kind": "product"
+        }
+      ]
+    },
+    "hub": {
+      "pages": [
+        {
+          "url": "https://hub.xyz/",
+          "kind": "home"
+        },
+        {
+          "url": "https://hub.xyz/datasets",
+          "kind": "product"
+        }
+      ]
+    },
+    "cortex-ai": {
+      "pages": [
+        {
+          "url": "https://cortexrobot.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "maxinsights": {
+      "pages": [
+        {
+          "url": "https://www.maxinsights.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "toloka-physical-ai": {
+      "pages": [
+        {
+          "url": "https://toloka.ai/physical-ai",
+          "kind": "product"
+        },
+        {
+          "url": "https://toloka.ai/robotics",
+          "kind": "product"
+        }
+      ]
+    },
+    "appen-physical-ai": {
+      "pages": [
+        {
+          "url": "https://appen.com/physical-ai",
+          "kind": "product"
+        }
+      ]
+    },
+    "imerit-physical-ai": {
+      "pages": [
+        {
+          "url": "https://imerit.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "agibot-world": {
+      "pages": [
+        {
+          "url": "https://agibot-world.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "galaxea-open-world": {
+      "pages": [
+        {
+          "url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+          "kind": "product"
+        }
+      ]
+    },
+    "asimov": {
+      "pages": [
+        {
+          "url": "https://tryasimov.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "praxis-robotics": {
+      "pages": [
+        {
+          "url": "https://www.praxisrobotics.io/",
+          "kind": "home"
+        }
+      ]
+    },
+    "axonnic": {
+      "pages": [
+        {
+          "url": "https://www.axonnic.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "6thsense": {
+      "pages": [
+        {
+          "url": "https://6thsense.dev/",
+          "kind": "home"
+        },
+        {
+          "url": "https://6thsense.dev/products",
+          "kind": "product"
+        }
+      ]
+    },
+    "midcentury": {
+      "pages": [
+        {
+          "url": "https://www.midcentury.xyz/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.midcentury.xyz/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.midcentury.xyz/datasets/catalog",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.midcentury.xyz/blog/post-training-pi05",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.midcentury.xyz/blog/steam",
+          "kind": "article"
+        }
+      ]
+    },
+    "memories-ai": {
+      "pages": [
+        {
+          "url": "https://memories.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://memories.ai/press",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://memories.ai/data-catalogue",
+          "kind": "product"
+        }
+      ]
+    },
+    "luel-egocentric-video": {
+      "pages": [
+        {
+          "url": "https://www.luel.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.luel.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.luel.ai/datasets/egocentric-video",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.luel.ai/marketplace",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.luel.ai/blog/one-million-contributors",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.luel.ai/blog/pii-redaction-that-keeps-the-recording-intact",
+          "kind": "article"
+        }
+      ]
+    }
+  }
+}

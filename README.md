@@ -322,8 +322,9 @@ A `manual` figure was entered by hand from a source that is not public. The map,
 | 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
 | — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique |
-| — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays |
+| — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays (30 days when the watch saw every listed page of the company unchanged near the snapshot; past 30 days a full read is due either way) |
 | — | *(warning)* Total-funding figures with no recorded source, listed in one line |
+| — | Research files (see Research tooling): each ledger entry has a date read, a page without tracking parameters, a result and, unless the page was blocked, a quote of at most 200 characters; source lists name a real map and a known `kind` for each page, with no page listed twice; the blocked list is well formed. *(warning)* A ledger company on neither the map nor its judged-and-excluded list, or a listed page on a blocked site |
 
 Rule 4 caught a real gap on its first run: Superhuman's $825M was marked estimated with nothing saying it was a pre-acquisition primary round rather than an exit price.
 
@@ -332,24 +333,94 @@ Rule 4 caught a real gap on its first run: Superhuman's $825M was marked estimat
 There is no scheduled agent. A refresh happens when you ask for one, about weekly,
 and nothing is published until you approve the push to `main`.
 
-A refresh, for each company on a map:
+A refresh, for each map:
 
-1. Reads first-party sources first: the company's site, blog and newsroom, and for
-   platform products the parent's product blog.
-2. Looks for news from the last 90 days and for new launches, and confirms any
-   aggregator claim (Dealroom, Crunchbase and similar) against the company or
-   tier-1 reporting before it changes a figure.
-3. Records what it looked at as a dated entry in `checks`. `lastVerified` is the
+1. Runs the watch and reads the plan: `npm run watch -- --map <map>`, then
+   `npm run report -- plan <map>`. The plan lists, for each company, the listed
+   pages that changed since someone last read them, came back blank, blocked or
+   walled, or have no recorded quote, any stable fact the ledger says news has
+   contradicted, and whether a full read is due (none in 30 days).
+2. Reads first-party sources first: the company's site, blog and newsroom, and for
+   platform products the parent's product blog. It reads every page the plan lists,
+   and every page of a company whose full read is due. A page the watch found
+   unchanged needs no reading unless the news says otherwise.
+3. Looks for news from the last 90 days and for new launches, for every company
+   whatever the watch says, and confirms any aggregator claim (Dealroom, Crunchbase
+   and similar) against the company or tier-1 reporting before it changes a figure.
+4. Checks facts by how often they change. Volatile facts (shipped features,
+   availability, pricing, traction, status) are confirmed at every refresh. Stable
+   facts (founders, founding year, rounds already announced) are re-read only when
+   news or a page contradicts them.
+5. Writes every finding to the research ledger as it is made, confirmations
+   included: `npm run research -- add …` with the company, the claim, the page, the
+   date read, the result and a short quote (see Research tooling below).
+6. Records what it read as a dated entry in `checks`. `lastVerified` is the
    newest check's date (rule 17), so a "last verified" date always points at a page
-   someone actually read. A site that cannot be reached keeps its older date, and
-   `npm run validate` warns about it.
-4. Leaves locked fields alone and reports any conflict with them.
-5. Keeps every round of the last 12 months: when a new round replaces `lastRound`,
+   someone actually read. Watch results are never checks. A site that cannot be
+   reached keeps its older date, and `npm run validate` warns about it.
+7. Leaves locked fields alone and reports any conflict with them.
+8. Keeps every round of the last 12 months: when a new round replaces `lastRound`,
    the old one moves into `earlierRounds`; when a company shuts down or is acquired
    and leaves the map, its rounds go with it to its `judgedExcluded` entry. Rounds
    older than a year can be dropped from `earlierRounds`.
-6. Moves `market.asOf` to the refresh date and runs `npm run validate` and
+9. Moves `market.asOf` to the refresh date and runs `npm run validate` and
    `npm test`. The 12-month figure is recalculated by the build.
+
+A **score reassessment** (to check scores against the anchors, or when marks clump
+on a gridline) reads the evidence for every company it scores, from ledger quotes or
+the page itself. It never skips a company because the watch saw no change.
+`npm run report -- peers <map> <axis> [score]` lists the companies on each anchor
+with their rationales, and `npm run report -- company <map> <id>` shows one
+company's scores against its anchors beside its ledger quotes.
+
+### Research tooling
+
+Nothing here is built into the site. It exists so a refresh reads less and keeps
+what it found.
+
+| File | What it holds |
+|------|---------------|
+| `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `facts` may list short quotes the watch should always find. |
+| `research/blocked.json` | Sites that refuse automated reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them and a refresh does not work around them. |
+| `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. |
+| `research/watch/<map>.json` | What the watch saw for each page: status, a hash of its text, its length, the day it last changed, feeds found. No page text. |
+
+Commands:
+
+- `npm run research -- sources-seed [map]` adds the first-party pages the data
+  already links to (the company's own site only), the blog or newsroom index they
+  sit in, and feeds the watch has found. It never removes or rewrites a listed page.
+- `npm run research -- add --market … --company … --result … --claim "…" --url … --quote "…"`
+  appends one finding (`add -` takes JSON lines on stdin). Quotes are the page's own
+  words, at most 200 characters: enough to find the fact again, never a copy.
+- `npm run research -- ledger <map> [id]` and `npm run research -- sources <map> [id]`
+  print what is recorded; `npm run research -- check` validates the research files,
+  as `npm run validate` also does.
+- `npm run watch -- --map <map> [--company id]` fetches each listed page. It
+  identifies itself as `source-watch` (set `WATCH_USER_AGENT` to change the
+  wording), obeys robots.txt and the blocked list, never retries a refusal and
+  waits between requests to one site.
+- `npm run report -- company | peers | rounds | layout | plan …` prints short
+  reports (`--json` for data): one company against its rubric; the companies on
+  each anchor with their rationales; the rounds in each map's 12-month window and
+  those left out, with the reason; a count of hidden labels, overlapping marks,
+  labels over other marks and marks outside the plot at desktop widths (phones show
+  the list; label widths are estimated); and the refresh plan.
+
+**How the watch decides.** A page counts as unchanged only when someone read it on
+or after the day its text last changed and every quote the ledger recorded at that
+reading is still on it. Everything else goes to a reader: a changed page, a page
+with no recorded quote, a missing quote, a page that comes back nearly empty (drawn
+by script, or walled), a refusal, or an error. So each reading should leave at least
+one quote in the ledger, or the watch can never clear that page.
+
+**Watch results are not checks.** They never go in `checks` and never move
+`lastVerified`. They change one thing: when the watch saw every listed page of a
+company unchanged within 7 days of the snapshot, the staleness warning waits 30 days
+instead of 7. Past 30 days a full read is due whatever the watch says.
+
+The repository is public, so the ledger, the source lists and the watch log are
+published with it when pushed.
 
 ## Editorial policy
 

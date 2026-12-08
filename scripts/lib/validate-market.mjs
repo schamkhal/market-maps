@@ -44,7 +44,11 @@ const usd = v => v >= 1e9 ? `$${+(v / 1e9).toFixed(2)}B` : `$${+(v / 1e6).toFixe
  * @returns {{ errors: {at: string, msg: string}[], warnings: {at: string, msg: string}[] }}
  * `at` is a company id, or '' for the file as a whole.
  */
-export function validateMarket(doc) {
+// `watchConfirmed` maps company ids to the date the page watch last saw every
+// listed page of that company unchanged, with its recorded quotes still on it
+// (scripts/lib/research.mjs). It only relaxes the staleness warning; it is
+// never a check and never moves `lastVerified`.
+export function validateMarket(doc, { watchConfirmed = {} } = {}) {
   const errors = [], warnings = [];
   const validate = schemaValidator();
   if (!validate(doc)) {
@@ -216,10 +220,14 @@ export function validateMarket(doc) {
     // Staleness is a warning, not an error — it is what the weekly refresh exists to fix.
     // Two thresholds: long-unverified, and lagging the snapshot date the site shows,
     // which would otherwise imply every row was checked on that day.
+    // A company whose pages the watch saw unchanged near the snapshot may go
+    // 30 days between full reads instead of 7; past 30 it is read in full anyway.
     const days = (new Date(market.asOf) - new Date(c.lastVerified)) / 864e5;
+    const watched = watchConfirmed[c.id] && watchConfirmed[c.id] >= c.lastVerified;
     if (!c.lastVerified) warn(at, 'never verified: no recorded check');
     else if (days > 60) warn(at, `not verified in ${Math.round(days)} days`);
-    else if (days > 7) warn(at, `last verified ${c.lastVerified}, ${Math.round(days)} days before the ${market.asOf} snapshot — re-verify`);
+    else if (days > 30) warn(at, `last verified ${c.lastVerified}, ${Math.round(days)} days before the ${market.asOf} snapshot — monthly full read due`);
+    else if (days > 7 && !watched) warn(at, `last verified ${c.lastVerified}, ${Math.round(days)} days before the ${market.asOf} snapshot — re-verify`);
   }
 
   // Rule 18: the score log is the record of every published change. Each entry

@@ -1,0 +1,609 @@
+{
+  "market": "ai-scientists",
+  "companies": {
+    "lila-sciences": {
+      "pages": [
+        {
+          "url": "https://www.lila.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.lila.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.lila.ai/people-stories/meet-the-team-training-ai-to-run-its-own-experiments",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.lila.ai/news/seeing-molecules-from-any-direction",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.lila.ai/news/rss.xml",
+          "kind": "rss"
+        }
+      ]
+    },
+    "periodic-labs": {
+      "pages": [
+        {
+          "url": "https://periodic.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://periodic.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://periodic.com/news/building-labs-that-learn",
+          "kind": "article"
+        }
+      ]
+    },
+    "medra": {
+      "pages": [
+        {
+          "url": "https://www.medra.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.medra.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.medra.ai/ai-experimentalist",
+          "kind": "product"
+        }
+      ]
+    },
+    "radical-ai": {
+      "pages": [
+        {
+          "url": "https://www.radical-ai.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.radical-ai.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.radical-ai.com/news/radical-simulates-millions-of-atoms-with-coreweave",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.radical-ai.com/news/series-seed",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.radical-ai.com/news/wiley-partners-with-radical-ai-to-superpower-materials-scientists",
+          "kind": "article"
+        }
+      ]
+    },
+    "chemify": {
+      "pages": [
+        {
+          "url": "https://www.chemify.io/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.chemify.io/news/",
+          "kind": "newsroom"
+        }
+      ]
+    },
+    "potato": {
+      "pages": [
+        {
+          "url": "https://www.potato.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.potato.ai/pricing",
+          "kind": "pricing"
+        }
+      ]
+    },
+    "edison-scientific": {
+      "pages": [
+        {
+          "url": "https://edisonscientific.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://edisonscientific.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://edisonscientific.com/news/edison-scientific-hires-former-palantir-healthcare-leader-lewis-woolfson-as-head-of-forward-deployed-engineering",
+          "kind": "article"
+        }
+      ]
+    },
+    "autoscience": {
+      "pages": [
+        {
+          "url": "https://www.autoscience.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.autoscience.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.autoscience.ai/get-started",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.autoscience.ai/mira",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.autoscience.ai/blog/introducing-mira",
+          "kind": "article"
+        }
+      ]
+    },
+    "drylab": {
+      "pages": [
+        {
+          "url": "https://thedrylab.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://blog.thedrylab.com/",
+          "kind": "blog"
+        },
+        {
+          "url": "https://thedrylab.com/pricing",
+          "kind": "pricing"
+        },
+        {
+          "url": "https://blog.thedrylab.com/blog",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.thedrylab.com/blog/self-improving-intelligence",
+          "kind": "article"
+        }
+      ]
+    },
+    "phylo": {
+      "pages": [
+        {
+          "url": "https://phylo.bio/",
+          "kind": "home"
+        },
+        {
+          "url": "https://phylo.bio/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://phylo.bio/pricing",
+          "kind": "pricing"
+        },
+        {
+          "url": "https://phylo.bio/blog/bayer-partnership",
+          "kind": "article"
+        },
+        {
+          "url": "https://phylo.bio/blog/biomni-agent-swarm",
+          "kind": "article"
+        }
+      ]
+    },
+    "intology": {
+      "pages": [
+        {
+          "url": "https://intology.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://intology.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://intology.ai/blog/automating-ai-rd-for-molecular-discovery",
+          "kind": "article"
+        },
+        {
+          "url": "https://intology.ai/blog/previewing-locus",
+          "kind": "article"
+        },
+        {
+          "url": "https://intology.ai/blog/scaling-automated-post-training",
+          "kind": "article"
+        },
+        {
+          "url": "https://intology.ai/blog/zochi-acl",
+          "kind": "article"
+        }
+      ]
+    },
+    "autolab": {
+      "pages": [
+        {
+          "url": "https://www.autolab.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.autolab.ai/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://autolab.ai/own-intelligence-research.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.autolab.ai/research/best-model/",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.autolab.ai/research/blog-1-how-to-pick-the-best-model/",
+          "kind": "article"
+        }
+      ]
+    },
+    "sakana-ai-scientist": {
+      "pages": [
+        {
+          "url": "https://sakana.ai/blog/",
+          "kind": "blog"
+        },
+        {
+          "url": "https://pub.sakana.ai/agentic-scientist/",
+          "kind": "product"
+        },
+        {
+          "url": "https://sakana.ai/agentic-scientist/",
+          "kind": "product"
+        },
+        {
+          "url": "https://sakana.ai/ai-scientist/",
+          "kind": "product"
+        },
+        {
+          "url": "https://sakana.ai/applied-research-lab/",
+          "kind": "product"
+        },
+        {
+          "url": "https://sakana.ai/sakana-defense/",
+          "kind": "product"
+        }
+      ]
+    },
+    "atinary": {
+      "pages": [
+        {
+          "url": "https://atinary.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://atinary.com/news/",
+          "kind": "newsroom"
+        }
+      ]
+    },
+    "orbital-industries": {
+      "pages": [
+        {
+          "url": "https://www.orbitalindustries.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.orbitalindustries.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.orbitalindustries.com/news/announcements/press-release-orbital-materials-to-advance-materials-and-climate-technologies-with-ai-using-investment-from-nventures",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.orbitalindustries.com/news/blog/curieos-agent-harness-benchmarks",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.orbitalindustries.com/news/press/basf-ecms-ai-materials-discovery-platform",
+          "kind": "article"
+        }
+      ]
+    },
+    "altrove": {
+      "pages": [
+        {
+          "url": "https://www.altrove.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.altrove.ai/resources",
+          "kind": "product"
+        }
+      ]
+    },
+    "owkin": {
+      "pages": [
+        {
+          "url": "https://www.owkin.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.owkin.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://owkin.com/newsfeed/owkin-to-build-ai-agents-as-part-of-a-multi-year-k-pro-license-agreement-with-astrazeneca",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.owkin.com/newsfeed/estonia-and-owkin-partner-to-advance-sovereign-ai-in-biology",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.owkin.com/newsfeed/owkin-launches-k-pro-the-first-agentic-ai-co-pilot-for-biopharma-powered-by-biological-reasoning-models",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.owkin.com/newsfeed/owkin-to-license-k-pro-and-multimodal-data-to-servier-to-advance-oncology-research",
+          "kind": "product"
+        }
+      ]
+    },
+    "xtalpi-science": {
+      "pages": [
+        {
+          "url": "https://en.xtalpi.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://en.xtalpi.com/category/news/",
+          "kind": "product"
+        },
+        {
+          "url": "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/",
+          "kind": "product"
+        },
+        {
+          "url": "https://en.xtalpi.com/xtalpis-intelligent-autonomous-lab-solution-platform-drives-multi-industry-innovation",
+          "kind": "product"
+        }
+      ]
+    },
+    "computational-discovery": {
+      "pages": [
+        {
+          "url": "https://labs.google/science",
+          "kind": "product"
+        }
+      ]
+    },
+    "iktos": {
+      "pages": [
+        {
+          "url": "https://iktos.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform",
+          "kind": "product"
+        }
+      ]
+    },
+    "synfini": {
+      "pages": [
+        {
+          "url": "https://www.synfini.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://synfini.com/press",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://synfini.com/about/",
+          "kind": "product"
+        },
+        {
+          "url": "https://synfini.com/press-releases/",
+          "kind": "product"
+        },
+        {
+          "url": "https://synfini.com/press/seed-round-discovery-funding/",
+          "kind": "article"
+        },
+        {
+          "url": "https://synfini.com/press/synfini-opens-foundry-access/",
+          "kind": "article"
+        },
+        {
+          "url": "https://synfini.com/press/transcripta-bio-synfini-collaborate-to-identify-lead-candidate-huntingtons-disease/",
+          "kind": "article"
+        }
+      ]
+    },
+    "labgenius": {
+      "pages": [
+        {
+          "url": "https://labgeniustx.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://labgeniustx.com/news/",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://labgeniustx.com/partnerships/",
+          "kind": "product"
+        },
+        {
+          "url": "https://labgeniustx.com/pipeline/",
+          "kind": "product"
+        },
+        {
+          "url": "https://labgeniustx.com/team/",
+          "kind": "product"
+        },
+        {
+          "url": "https://labgeniustx.com/technology/",
+          "kind": "product"
+        }
+      ]
+    },
+    "chemlex": {
+      "pages": [
+        {
+          "url": "https://www.chemlex.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.chemlex.com/news.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.chemlex.com/our-approach.html",
+          "kind": "product"
+        }
+      ]
+    },
+    "insilico-labclaw": {
+      "pages": [
+        {
+          "url": "https://insilico.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "synthetic-sciences": {
+      "pages": [
+        {
+          "url": "https://syntheticsciences.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "chempilot": {
+      "pages": [
+        {
+          "url": "https://chempilot.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "autopoiesis": {
+      "pages": [
+        {
+          "url": "https://autopoiesis.science/",
+          "kind": "home"
+        },
+        {
+          "url": "https://autopoiesis.science/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://autopoiesis.science/blog/columbus-1/",
+          "kind": "article"
+        }
+      ]
+    },
+    "aemon": {
+      "pages": [
+        {
+          "url": "https://aemon.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "dp-technology": {
+      "pages": [
+        {
+          "url": "https://www.dp.tech/en",
+          "kind": "product"
+        }
+      ]
+    },
+    "hiverge": {
+      "pages": [
+        {
+          "url": "https://hiverge.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://hiverge.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://hiverge.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.hiverge.ai/",
+          "kind": "docs"
+        },
+        {
+          "url": "https://hiverge.ai/blog/accelerating-ai-training-made-simple",
+          "kind": "article"
+        },
+        {
+          "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+          "kind": "article"
+        },
+        {
+          "url": "https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results",
+          "kind": "article"
+        },
+        {
+          "url": "https://hiverge.ai/blog/long-horizon-planning-with-hiverges-platform",
+          "kind": "article"
+        },
+        {
+          "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
+          "kind": "article"
+        },
+        {
+          "url": "https://hiverge.ai/blog/quantinuum-nvidia-collaboration",
+          "kind": "article"
+        }
+      ]
+    },
+    "discovery-loop": {
+      "pages": [
+        {
+          "url": "https://www.discoveryloop.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.discoveryloop.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.discoveryloop.com/blog/announcing-discovery-loop/",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "kind": "article"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "market": "ai-wearables",
+  "companies": {
+    "persona": {
+      "pages": [
+        {
+          "url": "https://meetagent.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://meetagent.com/band",
+          "kind": "product"
+        }
+      ]
+    },
+    "plaud": {
+      "pages": [
+        {
+          "url": "https://www.plaud.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/introducing-plaud-intelligence",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/meet-new-plaud-intelligence",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/nyse-spotlight-plaud-s-wearable-ai-notetaker-with-founder-ceo-nathan-xu",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-artifacts-connectors",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-skills-routines",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/blogs/news/plaud-notepin-s-named-one-of-time-s-best-inventions-of-2026",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/pages/about-us",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.plaud.ai/products/plaud-one",
+          "kind": "product"
+        }
+      ]
+    },
+    "sandbar": {
+      "pages": [
+        {
+          "url": "https://shop.sandbar.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.sandbar.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "taya": {
+      "pages": [
+        {
+          "url": "https://tayanecklace.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://tayanecklace.com/faq",
+          "kind": "product"
+        }
+      ]
+    },
+    "omi": {
+      "pages": [
+        {
+          "url": "https://www.omi.me/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.omi.me/blogs/news/omi-raises-2m",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.omi.me/pages/learn-omi-faq",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.omi.me/policies/shipping-policy",
+          "kind": "product"
+        }
+      ]
+    },
+    "friend": {
+      "pages": [
+        {
+          "url": "https://friend.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://friend.com/?page=shop",
+          "kind": "home"
+        }
+      ]
+    },
+    "even-realities": {
+      "pages": [
+        {
+          "url": "https://www.evenrealities.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.evenrealities.com/blogs/news/introducing-the-even-g2-enterprise-sdk",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.evenrealities.com/smart-glasses",
+          "kind": "product"
+        }
+      ]
+    },
+    "rokid": {
+      "pages": [
+        {
+          "url": "https://global.rokid.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://global.rokid.com/blogs/news/rokid-at-web-summit-2026-how-ai-glasses-can-make-information-more-accessible",
+          "kind": "product"
+        },
+        {
+          "url": "https://global.rokid.com/blogs/news/step-into-ai-glasses-rokid-opens-a-self-service-experience-store-in-hong-kong",
+          "kind": "product"
+        },
+        {
+          "url": "https://global.rokid.com/products/b-h-rokid-glasses-with-display",
+          "kind": "product"
+        }
+      ]
+    },
+    "bee": {
+      "pages": [
+        {
+          "url": "https://bee.computer/",
+          "kind": "home"
+        }
+      ]
+    },
+    "meta-ai-glasses": {
+      "pages": [
+        {
+          "url": "https://www.meta.com/ai-glasses/",
+          "kind": "product"
+        }
+      ]
+    },
+    "xiaomi-ai-glasses": {
+      "pages": [
+        {
+          "url": "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.mi.com/prod/xiaomi-ai-glasses",
+          "kind": "product"
+        }
+      ]
+    },
+    "qwen-glasses": {
+      "pages": [
+        {
+          "url": "https://www.alibabacloud.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-agentic-computer-ai-wearables-and-more-at-2026-apsara-conference_603599",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen-glasses-at-mwc-barcelona-accelerating-ai-hardware-ambitions_602920",
+          "kind": "article"
+        }
+      ]
+    },
+    "brilliant-labs": {
+      "pages": [
+        {
+          "url": "https://brilliant.xyz/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.brilliant.xyz/halo/using-halo/",
+          "kind": "docs"
+        },
+        {
+          "url": "https://brilliant.xyz/products/halo",
+          "kind": "product"
+        }
+      ]
+    },
+    "halliday": {
+      "pages": [
+        {
+          "url": "https://hallidayglobal.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.hallidayglobal.com/policies/shipping-policy",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.hallidayglobal.com/products/halliday-g2",
+          "kind": "product"
+        }
+      ]
+    },
+    "xiaodu-ai-glasses": {
+      "pages": [
+        {
+          "url": "https://www.xiaodu.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "rayneo-io": {
+      "pages": [
+        {
+          "url": "https://www.rayneo.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
+          "kind": "product"
+        }
+      ]
+    },
+    "looktech": {
+      "pages": [
+        {
+          "url": "https://www.looktech.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.looktech.ai/products/ai-glasses-v2",
+          "kind": "product"
+        }
+      ]
+    },
+    "samsung-intelligent-eyewear": {
+      "pages": [
+        {
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "kind": "article"
+        }
+      ]
+    },
+    "memoket": {
+      "pages": [
+        {
+          "url": "https://memoket.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://memoket.ai/pages/about-us",
+          "kind": "product"
+        },
+        {
+          "url": "https://memoket.ai/pages/faq",
+          "kind": "product"
+        },
+        {
+          "url": "https://memoket.ai/pages/integrations",
+          "kind": "product"
+        }
+      ]
+    },
+    "neosapien": {
+      "pages": [
+        {
+          "url": "https://neosapien.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://neosapien.ai/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://neosapien.ai/shop",
+          "kind": "product"
+        }
+      ]
+    }
+  }
+}

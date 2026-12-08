@@ -1,0 +1,357 @@
+{
+  "market": "world-models",
+  "companies": {
+    "world-labs": {
+      "pages": [
+        {
+          "url": "https://www.worldlabs.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://worldlabs.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://worldlabs.ai/atlas",
+          "kind": "product"
+        },
+        {
+          "url": "https://worldlabs.ai/blog/funding-2026",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.worldlabs.ai/blog/atlas",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.worldlabs.ai/blog/atlas-realtime",
+          "kind": "article"
+        }
+      ]
+    },
+    "odyssey": {
+      "pages": [
+        {
+          "url": "https://odyssey.systems/",
+          "kind": "home"
+        },
+        {
+          "url": "https://odyssey.systems/meet-odyssey-3",
+          "kind": "product"
+        },
+        {
+          "url": "https://odyssey.systems/our-series-b",
+          "kind": "product"
+        }
+      ]
+    },
+    "decart": {
+      "pages": [
+        {
+          "url": "https://decart.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.platform.decart.ai/getting-started/pricing",
+          "kind": "docs"
+        },
+        {
+          "url": "https://decart.ai/publications/introducing-lucy-2-6",
+          "kind": "product"
+        },
+        {
+          "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
+          "kind": "product"
+        }
+      ]
+    },
+    "general-intuition": {
+      "pages": [
+        {
+          "url": "https://www.generalintuition.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "runway": {
+      "pages": [
+        {
+          "url": "https://runway.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://runway.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://runway.com/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
+          "kind": "article"
+        },
+        {
+          "url": "https://runway.com/news/company-news/runway-meta-praxis-1-executorch",
+          "kind": "article"
+        },
+        {
+          "url": "https://runway.com/news/runway-series-e-funding",
+          "kind": "article"
+        },
+        {
+          "url": "https://runway.com/research/introducing-gwm-worlds-2",
+          "kind": "article"
+        },
+        {
+          "url": "https://runway.com/research/introducing-runway-gwm-1",
+          "kind": "article"
+        }
+      ]
+    },
+    "moonlake": {
+      "pages": [
+        {
+          "url": "https://moonlakeai.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://moonlakeai.com/articles",
+          "kind": "product"
+        },
+        {
+          "url": "https://moonlakeai.com/articles?type=news",
+          "kind": "product"
+        }
+      ]
+    },
+    "overworld": {
+      "pages": [
+        {
+          "url": "https://over.world/",
+          "kind": "home"
+        },
+        {
+          "url": "https://over.world/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://over.world/waypoint-2.0",
+          "kind": "product"
+        }
+      ]
+    },
+    "genie": {
+      "pages": [
+        {
+          "url": "https://blog.google/",
+          "kind": "blog"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/",
+          "kind": "article"
+        }
+      ]
+    },
+    "cosmos": {
+      "pages": [
+        {
+          "url": "https://investor.nvidia.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.nvidia.com/en-us/ai/cosmos/",
+          "kind": "product"
+        },
+        {
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Cosmos-3-the-Open-Frontier-Foundation-Model-for-Physical-AI/default.aspx",
+          "kind": "article"
+        }
+      ]
+    },
+    "microsoft-muse": {
+      "pages": [
+        {
+          "url": "https://news.xbox.com/en-us/2025/02/19/muse-ai-xbox-empowering-creators-and-players/",
+          "kind": "article"
+        }
+      ]
+    },
+    "v-jepa": {
+      "pages": [
+        {
+          "url": "https://ai.meta.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://ai.meta.com/vjepa/",
+          "kind": "product"
+        },
+        {
+          "url": "https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/",
+          "kind": "article"
+        }
+      ]
+    },
+    "spaitial": {
+      "pages": [
+        {
+          "url": "https://www.spaitial.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.spaitial.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.spaitial.ai/api/getting-started",
+          "kind": "docs"
+        },
+        {
+          "url": "https://spaitial.ai/blog/echo-3-mesh-release",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.spaitial.ai/blog/echo-3-release",
+          "kind": "article"
+        }
+      ]
+    },
+    "gigaai": {
+      "pages": [
+        {
+          "url": "https://gigaai.cc/",
+          "kind": "home"
+        }
+      ]
+    },
+    "black-forest-labs": {
+      "pages": [
+        {
+          "url": "https://bfl.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://bfl.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "kind": "article"
+        },
+        {
+          "url": "https://bfl.ai/blog/flux-3-action",
+          "kind": "article"
+        },
+        {
+          "url": "https://bfl.ai/blog/flux-3-video",
+          "kind": "article"
+        },
+        {
+          "url": "https://bfl.ai/blog/flux-video-upscale",
+          "kind": "article"
+        },
+        {
+          "url": "https://bfl.ai/blog/textur1-graswald",
+          "kind": "article"
+        }
+      ]
+    },
+    "hy-world": {
+      "pages": [
+        {
+          "url": "https://huggingface.co/tencent/Hy-Nomas",
+          "kind": "product"
+        },
+        {
+          "url": "https://huggingface.co/tencent/HY-World-2.0",
+          "kind": "product"
+        },
+        {
+          "url": "https://huggingface.co/tencent/HY-WorldPlay",
+          "kind": "product"
+        }
+      ]
+    },
+    "matrix-game": {
+      "pages": [
+        {
+          "url": "https://github.com/SkyworkAI/Matrix-Game",
+          "kind": "product"
+        }
+      ]
+    },
+    "happy-oyster": {
+      "pages": [
+        {
+          "url": "https://fal.ai/happy-oyster",
+          "kind": "product"
+        }
+      ]
+    },
+    "pixverse": {
+      "pages": [
+        {
+          "url": "https://pixverse.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://pixverse.ai/en/blog",
+          "kind": "product"
+        },
+        {
+          "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
+          "kind": "product"
+        },
+        {
+          "url": "https://pixverse.ai/en/blog/pixverse-introduces-r2-real-time-world-model",
+          "kind": "product"
+        },
+        {
+          "url": "https://pixverse.ai/en/blog/pixverse-joins-global-ai-unicorns-asia-largest-funding-ai-video",
+          "kind": "product"
+        },
+        {
+          "url": "https://pixverse.ai/en/model/pixverse-r2",
+          "kind": "product"
+        }
+      ]
+    },
+    "lingbot-world": {
+      "pages": [
+        {
+          "url": "https://technology.robbyant.com/lingbot-worldModel",
+          "kind": "product"
+        }
+      ]
+    },
+    "abot-world": {
+      "pages": [
+        {
+          "url": "https://abot-world.amap.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "manifold-ai": {
+      "pages": [
+        {
+          "url": "https://manifoldai.cn/",
+          "kind": "home"
+        }
+      ]
+    }
+  }
+}

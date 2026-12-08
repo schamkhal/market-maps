@@ -8,12 +8,15 @@
     "validate": "node scripts/validate.mjs",
     "build": "npm run validate && node scripts/build.mjs",
     "admin": "node scripts/admin.mjs",
-    "test": "node --test templates/map-model.test.mjs templates/profile.test.mjs templates/label-layout.test.mjs scripts/lib/validate-market.test.mjs scripts/lib/site.test.mjs scripts/lib/edit-company.test.mjs scripts/lib/funding.test.mjs",
+    "test": "node --test templates/map-model.test.mjs templates/profile.test.mjs templates/label-layout.test.mjs scripts/lib/validate-market.test.mjs scripts/lib/site.test.mjs scripts/lib/edit-company.test.mjs scripts/lib/funding.test.mjs scripts/lib/research.test.mjs scripts/lib/reports.test.mjs",
     "preview": "node scripts/preview.mjs",
     "build:relative": "RELATIVE=1 node scripts/build.mjs",
     "docs": "node scripts/docs.mjs",
     "logos": "node scripts/fetch-logos.mjs",
-    "previews": "node scripts/previews.mjs"
+    "previews": "node scripts/previews.mjs",
+    "research": "node scripts/research.mjs",
+    "watch": "node scripts/watch.mjs",
+    "report": "node scripts/report.mjs"
   },
   "devDependencies": {
     "ajv": "^8.17.1",

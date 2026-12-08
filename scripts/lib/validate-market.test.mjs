@@ -126,6 +126,21 @@ test('"last verified" is the date of the newest recorded check, never a bare cla
   assert.ok(none.warnings.some(w => /never verified/.test(w.msg)));
 });
 
+test('a watch run that saw every page unchanged relaxes the 7-day warning to 30, never more', () => {
+  const at = verified => company({ checks: [{ title: 'Acme site', url: 'https://acme.test/', publisher: 'Acme', date: verified }], lastVerified: verified });
+  const stale = (verified, watch) => validateMarket(doc([at(verified)]), { watchConfirmed: watch }).warnings.map(w => w.msg).filter(msg => /verif|full read/.test(msg)).join(' | ');
+  // 20 days old: a warning, unless the watch confirmed every page near the snapshot.
+  assert.match(stale('2026-09-06', {}), /re-verify/);
+  assert.equal(stale('2026-09-06', { acme: '2026-09-25' }), '');
+  // A watch run older than the last read says nothing new.
+  assert.match(stale('2026-09-06', { acme: '2026-09-01' }), /re-verify/);
+  // Past 30 days a full read is due whatever the watch says, and past 60 the old warning stands.
+  assert.match(stale('2026-08-20', { acme: '2026-09-25' }), /monthly full read due/);
+  assert.match(stale('2026-07-01', { acme: '2026-09-25' }), /not verified in 87 days/);
+  // The watch never changes what counts as a check (rule 17 still applies).
+  assert.equal(validateMarket(doc([at('2026-09-06')]), { watchConfirmed: { acme: '2026-09-25' } }).errors.length, 0);
+});
+
 test('every score change is logged, and the log agrees with the scores shown (rule 18)', () => {
   const log = changes => ({ scoreLog: [{ date: '2026-09-20', note: 'Recalibrated', changes }] });
   const change = over => ({ id: 'acme', axis: 'autonomy', from: 55, to: 50, why: 'Acts only on approval.', ...over });

@@ -31,6 +31,16 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   it was read. `lastVerified` is the newest check's date (rule 17). Pages that block
   automated access are not worked around; use another source or leave the older
   date.
+- **Research files** (README, Research tooling). Start a refresh with
+  `npm run watch -- --map <map>` and `npm run report -- plan <map>`: read the pages it
+  lists and every company due its monthly full read, and run the 90-day news search
+  for every company. Confirm volatile facts (features, availability, pricing,
+  traction, status) every refresh; re-read stable ones (founders, founding year, past
+  rounds) only when contradicted. Write each finding to the ledger as it is made,
+  confirmations included, with a quote of at most 200 characters
+  (`npm run research -- add`). Watch results are never checks.
+- **Reassessments** read the evidence for every company scored, from ledger quotes
+  or the page. Never skip a company because the watch saw no change.
 - **Figures the owner supplies** are their own estimates. Mark them `manual`, lock
   the path and explain them in a note. The map shows them as plain numbers; only the
   profile says "entered manually · source not public". Do not attribute them to

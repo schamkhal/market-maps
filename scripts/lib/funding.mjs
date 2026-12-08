@@ -13,7 +13,7 @@
  */
 
 // Confidence levels whose amounts are added up. Manual figures are the owner's own.
-const COUNTED = new Set(['reported', 'minimum', 'manual']);
+export const COUNTED = new Set(['reported', 'minimum', 'manual']);
 
 // lastRound also records events that are not money raised.
 const NOT_A_ROUND = /^(acquired|public company|private — not comparable|parent product)/i;

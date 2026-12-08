@@ -1,0 +1,657 @@
+{
+  "market": "agentic-commerce",
+  "companies": {
+    "natural": {
+      "pages": [
+        {
+          "url": "https://www.natural.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.natural.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.natural.com/blog/accept",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.natural.com/blog/voice",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.natural.com/blog/welcoming-ai-agents-into-banking",
+          "kind": "article"
+        }
+      ]
+    },
+    "catena-labs": {
+      "pages": [
+        {
+          "url": "https://catena.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://catena.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.catena.com/",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.catena.com/changelog.md",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.catena.com/llms.txt",
+          "kind": "docs"
+        },
+        {
+          "url": "https://catena.com/blog/banking-governance-platform-for-ai-agents-open",
+          "kind": "article"
+        },
+        {
+          "url": "https://catena.com/blog/catena-receives-conditional-occ-approval-for-a-national-trust-bank-built-for-ai-agents",
+          "kind": "article"
+        },
+        {
+          "url": "https://catena.com/blog/introducing-catena-assure",
+          "kind": "article"
+        },
+        {
+          "url": "https://catena.com/blog/x402-on-catena-dollar-accounts-controls-and-evidence",
+          "kind": "article"
+        }
+      ]
+    },
+    "sapiom": {
+      "pages": [
+        {
+          "url": "https://www.sapiom.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "monid": {
+      "pages": [
+        {
+          "url": "https://monid.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "kite": {
+      "pages": [
+        {
+          "url": "https://gokite.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.gokite.ai/kite-agent-passport/service-provider-guide",
+          "kind": "docs"
+        }
+      ]
+    },
+    "crossmint": {
+      "pages": [
+        {
+          "url": "https://www.crossmint.com/announcement/confidential-onramping-solana",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.crossmint.com/announcement/introducing-menta",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.crossmint.com/announcement/introducing-quorum-signers",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.crossmint.com/solutions/agentic-payments",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.crossmint.com/solutions/ai-agents",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.crossmint.com/team",
+          "kind": "product"
+        }
+      ]
+    },
+    "skyfire": {
+      "pages": [
+        {
+          "url": "https://skyfire.xyz/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.skyfire.xyz/docs/platform-structure",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.skyfire.xyz/docs/wallet-funding",
+          "kind": "docs"
+        }
+      ]
+    },
+    "prava": {
+      "pages": [
+        {
+          "url": "https://www.prava.space/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.prava.space/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.prava.space/",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.prava.space/changelog.md",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.prava.space/guides/go-live-checklist.md",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.prava.space/llms.txt",
+          "kind": "docs"
+        }
+      ]
+    },
+    "rye": {
+      "pages": [
+        {
+          "url": "https://rye.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://rye.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://rye.com/blog/agentic-commerce-startups",
+          "kind": "article"
+        }
+      ]
+    },
+    "firmly": {
+      "pages": [
+        {
+          "url": "https://www.firmly.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.firmly.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.firmly.ai/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.firmly.ai/blog/holiday-ai-ready",
+          "kind": "article"
+        }
+      ]
+    },
+    "henry-labs": {
+      "pages": [
+        {
+          "url": "https://www.henrylabs.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.henrylabs.ai/v1/sdk/server/getting-started/introduction",
+          "kind": "docs"
+        },
+        {
+          "url": "https://docs.henrylabs.ai/v1/sdk/server/guides/merchant",
+          "kind": "docs"
+        }
+      ]
+    },
+    "nevermined": {
+      "pages": [
+        {
+          "url": "https://nevermined.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://nevermined.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
+          "kind": "docs"
+        },
+        {
+          "url": "https://nevermined.ai/blog/agent-spending-limits",
+          "kind": "article"
+        },
+        {
+          "url": "https://nevermined.ai/blog/zinc-in-the-catalog",
+          "kind": "article"
+        }
+      ]
+    },
+    "solvapay": {
+      "pages": [
+        {
+          "url": "https://www.solvapay.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "visa": {
+      "pages": [
+        {
+          "url": "https://usa.visa.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
+          "kind": "product"
+        },
+        {
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21961.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+          "kind": "product"
+        }
+      ]
+    },
+    "mastercard": {
+      "pages": [
+        {
+          "url": "https://www.mastercard.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2026/36-hours-to-build-trust-in-machine-driven-commerce.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay/insights/agentic-tokenization-explained.html",
+          "kind": "product"
+        }
+      ]
+    },
+    "stripe": {
+      "pages": [
+        {
+          "url": "https://stripe.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://stripe.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+          "kind": "docs"
+        },
+        {
+          "url": "https://stripe.com/use-cases/agentic-commerce",
+          "kind": "product"
+        },
+        {
+          "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026",
+          "kind": "article"
+        },
+        {
+          "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "kind": "article"
+        }
+      ]
+    },
+    "paypal": {
+      "pages": [
+        {
+          "url": "https://www.paypal.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "coinbase-x402": {
+      "pages": [
+        {
+          "url": "https://www.coinbase.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.coinbase.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.coinbase.com/blog/coinbase-and-aws-let-publishers-accept-agents-as-customers-via-x402",
+          "kind": "article"
+        }
+      ]
+    },
+    "google-ucp": {
+      "pages": [
+        {
+          "url": "https://www.google.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://developers.google.com/merchant/ucp",
+          "kind": "product"
+        }
+      ]
+    },
+    "shopify": {
+      "pages": [
+        {
+          "url": "https://www.shopify.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.shopify.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.shopify.com/agentic",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.shopify.com/news/a-stronger-network",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.shopify.com/news/ai-commerce-at-scale",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.shopify.com/news/bfcm-data-2026",
+          "kind": "article"
+        }
+      ]
+    },
+    "alipay-ai-pay": {
+      "pages": [
+        {
+          "url": "https://www.alipay.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "adyen-agentic": {
+      "pages": [
+        {
+          "url": "https://www.adyen.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.adyen.com/press-and-media",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.adyen.com/press-and-media/adyen-agentic",
+          "kind": "product"
+        }
+      ]
+    },
+    "razorpay-agentic": {
+      "pages": [
+        {
+          "url": "https://razorpay.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://razorpay.com/newsroom",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://razorpay.com/agentic-payments/",
+          "kind": "product"
+        },
+        {
+          "url": "https://razorpay.com/newsroom/razorpay-goes-live-on-meta-business-agent-enabling-payments-inside-whatsapp-business-app/",
+          "kind": "article"
+        },
+        {
+          "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/",
+          "kind": "article"
+        }
+      ]
+    },
+    "moonpay-agents": {
+      "pages": [
+        {
+          "url": "https://www.moonpay.com/newsroom",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.moonpay.com/newsroom/moonpay-agents",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.moonpay.com/newsroom/open-wallet-standard",
+          "kind": "article"
+        }
+      ]
+    },
+    "agentcore-payments": {
+      "pages": [
+        {
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+          "kind": "product"
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/",
+          "kind": "product"
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+          "kind": "product"
+        }
+      ]
+    },
+    "amex-ace": {
+      "pages": [
+        {
+          "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.americanexpress.com/us/merchant/accept-the-card.html",
+          "kind": "product"
+        }
+      ]
+    },
+    "cloudflare-pay-per-use": {
+      "pages": [
+        {
+          "url": "https://blog.cloudflare.com/",
+          "kind": "blog"
+        },
+        {
+          "url": "https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/",
+          "kind": "product"
+        },
+        {
+          "url": "https://blog.cloudflare.com/monetization-gateway/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.cloudflare.com/pay-per-use/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.cloudflare.com/tag/payments/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.cloudflare.com/tag/x402/",
+          "kind": "article"
+        }
+      ]
+    },
+    "antom-agentic": {
+      "pages": [
+        {
+          "url": "https://www.antom.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.antom.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
+          "kind": "article"
+        }
+      ]
+    },
+    "t54-labs": {
+      "pages": [
+        {
+          "url": "https://www.t54.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.t54.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.t54.ai/docs/products/claw-credit/payments",
+          "kind": "docs"
+        },
+        {
+          "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+          "kind": "article"
+        }
+      ]
+    },
+    "sponge": {
+      "pages": [
+        {
+          "url": "https://paysponge.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "locus": {
+      "pages": [
+        {
+          "url": "https://paywithlocus.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.paywithlocus.com/",
+          "kind": "docs"
+        }
+      ]
+    },
+    "agentcard": {
+      "pages": [
+        {
+          "url": "https://agentcard.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://agentcard.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://docs.agentcard.com/",
+          "kind": "docs"
+        },
+        {
+          "url": "https://agentcard.com/pricing",
+          "kind": "pricing"
+        },
+        {
+          "url": "https://agentcard.com/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://agentcard.com/get-started",
+          "kind": "product"
+        },
+        {
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "kind": "article"
+        }
+      ]
+    },
+    "alchemy-agentcard": {
+      "pages": [
+        {
+          "url": "https://agentcard.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://agentcard.ai/blog",
+          "kind": "blog"
+        }
+      ]
+    },
+    "snaplii-a2m": {
+      "pages": [
+        {
+          "url": "https://www.snaplii.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.snaplii.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.snaplii.com/a2m",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.snaplii.com/blog/why-ai-agents-need-their-own-payment-layer",
+          "kind": "article"
+        }
+      ]
+    },
+    "ralio": {
+      "pages": [
+        {
+          "url": "https://ralio.ai/",
+          "kind": "home"
+        }
+      ]
+    }
+  }
+}

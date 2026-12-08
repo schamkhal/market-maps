@@ -1,0 +1,493 @@
+{
+  "market": "personal-ai-agents",
+  "companies": {
+    "hark": {
+      "pages": [
+        {
+          "url": "https://hark.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://hark.com/articles/hark-announces-multi-year-partnership-with-nvidia",
+          "kind": "product"
+        }
+      ]
+    },
+    "instinct": {
+      "pages": [
+        {
+          "url": "https://instinct.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "town": {
+      "pages": [
+        {
+          "url": "https://www.town.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.town.com/press",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.town.com/updates",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.town.com/docs",
+          "kind": "docs"
+        },
+        {
+          "url": "https://www.town.com/press/introducing-town-for-business",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.town.com/press/series-a",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.town.com/press/series-b",
+          "kind": "article"
+        }
+      ]
+    },
+    "superhuman-go": {
+      "pages": [
+        {
+          "url": "https://blog.superhuman.com/",
+          "kind": "blog"
+        },
+        {
+          "url": "https://help.superhuman.com/hc/en-us/articles/46242137727757-About-Superhuman-Go-agents-and-connectors",
+          "kind": "product"
+        },
+        {
+          "url": "https://superhuman.com/products/go-ai-assistant",
+          "kind": "product"
+        },
+        {
+          "url": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+          "kind": "article"
+        },
+        {
+          "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
+          "kind": "article"
+        }
+      ]
+    },
+    "duckbill": {
+      "pages": [
+        {
+          "url": "https://www.getduckbill.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://lp.getduckbill.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
+          "kind": "article"
+        }
+      ]
+    },
+    "littlebird": {
+      "pages": [
+        {
+          "url": "https://littlebird.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://littlebird.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://littlebird.ai/features/mobile",
+          "kind": "product"
+        },
+        {
+          "url": "https://littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai",
+          "kind": "article"
+        }
+      ]
+    },
+    "ohai": {
+      "pages": [
+        {
+          "url": "https://www.ohai.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "pally": {
+      "pages": [
+        {
+          "url": "https://pally.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "martin": {
+      "pages": [
+        {
+          "url": "https://www.trymartin.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://docs.trymartin.com/introduction",
+          "kind": "docs"
+        },
+        {
+          "url": "https://www.trymartin.com/pricing",
+          "kind": "pricing"
+        }
+      ]
+    },
+    "comet": {
+      "pages": [
+        {
+          "url": "https://comet.perplexity.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "muse": {
+      "pages": [
+        {
+          "url": "https://meta.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://research.meta.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember",
+          "kind": "article"
+        }
+      ]
+    },
+    "spark": {
+      "pages": [
+        {
+          "url": "https://gemini.google.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
+          "kind": "product"
+        }
+      ]
+    },
+    "chatgpt": {
+      "pages": [
+        {
+          "url": "https://chatgpt.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/dots/channels",
+          "kind": "docs"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/use-chatgpt",
+          "kind": "docs"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/whats-new",
+          "kind": "docs"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
+          "kind": "docs"
+        }
+      ]
+    },
+    "cowork": {
+      "pages": [
+        {
+          "url": "https://claude.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://claude.com/changelog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://claude.com/claude-in-chrome",
+          "kind": "product"
+        },
+        {
+          "url": "https://claude.com/product/claude-duet",
+          "kind": "product"
+        },
+        {
+          "url": "https://claude.com/product/cowork",
+          "kind": "product"
+        },
+        {
+          "url": "https://claude.com/resources/articles/claude-duet",
+          "kind": "product"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/12650343-use-claude-for-excel",
+          "kind": "product"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "kind": "product"
+        },
+        {
+          "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
+          "kind": "product"
+        },
+        {
+          "url": "https://claude.com/blog/claude-duet",
+          "kind": "article"
+        },
+        {
+          "url": "https://claude.com/blog/cowork-is-now-claude",
+          "kind": "article"
+        },
+        {
+          "url": "https://claude.com/changelog/claude-duet-research-preview",
+          "kind": "article"
+        }
+      ]
+    },
+    "alexa": {
+      "pages": [
+        {
+          "url": "https://www.amazon.com/alexaplus",
+          "kind": "product"
+        }
+      ]
+    },
+    "siri": {
+      "pages": [
+        {
+          "url": "https://www.apple.com/newsroom",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.apple.com/apple-intelligence/",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.apple.com/siri/",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+          "kind": "article"
+        }
+      ]
+    },
+    "wajo": {
+      "pages": [
+        {
+          "url": "https://wajo.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://wajo.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://wajo.ai/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://wajo.ai/support",
+          "kind": "product"
+        },
+        {
+          "url": "https://wajo.ai/blog/trust-and-task-completion/",
+          "kind": "article"
+        },
+        {
+          "url": "https://wajo.ai/blog/unveiling-wajo/",
+          "kind": "article"
+        }
+      ]
+    },
+    "poke": {
+      "pages": [
+        {
+          "url": "https://poke.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "grok-bot": {
+      "pages": [
+        {
+          "url": "https://x.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://docs.x.ai/x-subscription/grok-bot",
+          "kind": "docs"
+        },
+        {
+          "url": "https://x.ai/bot",
+          "kind": "product"
+        },
+        {
+          "url": "https://x.ai/bot/guides/grok-bot-101",
+          "kind": "product"
+        },
+        {
+          "url": "https://x.ai/legal/faq",
+          "kind": "product"
+        },
+        {
+          "url": "https://x.ai/news/grok-bot-more-plans",
+          "kind": "article"
+        },
+        {
+          "url": "https://x.ai/news/introducing-grok-bot",
+          "kind": "article"
+        }
+      ]
+    },
+    "microsoft-copilot": {
+      "pages": [
+        {
+          "url": "https://copilot.microsoft.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://support.microsoft.com/en-us/microsoft-copilot/connecting-microsoft-copilot-to-other-services",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
+          "kind": "product"
+        }
+      ]
+    },
+    "genspark": {
+      "pages": [
+        {
+          "url": "https://www.genspark.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "tab": {
+      "pages": [
+        {
+          "url": "https://tab.bot/",
+          "kind": "home"
+        },
+        {
+          "url": "https://tab.bot/article/a16z-consumer-agent-market-map-explained",
+          "kind": "product"
+        },
+        {
+          "url": "https://tab.bot/article/olivia-ferney-travelwithlivii-tab-ai-assistant",
+          "kind": "product"
+        }
+      ]
+    },
+    "persona": {
+      "pages": [
+        {
+          "url": "https://meetagent.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://meetagent.com/band",
+          "kind": "product"
+        }
+      ]
+    },
+    "tomo": {
+      "pages": [
+        {
+          "url": "https://tomo.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.tomo.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.tomo.ai/blog/dachi-1-0",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomo-x-link",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.tomo.ai/blog/tomobench",
+          "kind": "article"
+        }
+      ]
+    },
+    "simular": {
+      "pages": [
+        {
+          "url": "https://www.sai.work/",
+          "kind": "home"
+        }
+      ]
+    },
+    "yutori": {
+      "pages": [
+        {
+          "url": "https://scouts.yutori.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://yutori.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://yutori.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://yutori.com/delegate",
+          "kind": "product"
+        },
+        {
+          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+          "kind": "article"
+        }
+      ]
+    },
+    "underdog": {
+      "pages": [
+        {
+          "url": "https://loyal.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "wabi": {
+      "pages": [
+        {
+          "url": "https://wabi.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://wabi.ai/download",
+          "kind": "product"
+        },
+        {
+          "url": "https://wabi.ai/terms",
+          "kind": "product"
+        }
+      ]
+    }
+  }
+}
