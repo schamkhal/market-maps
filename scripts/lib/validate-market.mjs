@@ -71,6 +71,12 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
       if (after(r.date)) fail(at, `round dated ${r.date} is after market.asOf`);
       if (after(r.source?.date)) fail(at, `round source dated ${r.source.date} is after market.asOf`);
       if (r.amountUsd != null && !['reported', 'minimum', 'manual', 'estimated', 'rumored'].includes(r.confidence)) fail(at, `a round with an amount cannot be "${r.confidence}"`);
+      // As for the last round (rule 1): a figure entered manually may have no
+      // public source; any other needs one.
+      if (!['undisclosed', 'manual'].includes(r.confidence) && !r.source) fail(at, `the ${r.series} round of ${r.date} is "${r.confidence}" but no source is attached`);
+      const level = r.postMoneyConfidence ?? r.confidence;
+      if (r.postMoneyUsd != null && level !== 'manual' && !r.source) fail(at, `the ${r.series} round of ${r.date} has a valuation with no source`);
+      if (r.postMoneyUsd != null && ['estimated', 'manual'].includes(level) && !r.note) fail(at, `the ${r.series} round of ${r.date} has an ${level} valuation with no note explaining it`);
     }
   };
   // A company that shut down or was acquired keeps its rounds on its judgedExcluded entry.
@@ -88,9 +94,15 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
     ids.add(c.id);
 
     // Rule 1: every figure that is not "undisclosed" must carry a source.
-    // This is the rule the whole product rests on.
-    if (round.confidence !== 'undisclosed' && !round.source) {
+    // This is the rule the whole product rests on. The one exception is a
+    // figure the owner entered by hand from a source that is not public: it is
+    // marked "manual", locked (rule 4c) and labelled so on the profile.
+    if (!['undisclosed', 'manual'].includes(round.confidence) && !round.source) {
       fail(at, `confidence is "${round.confidence}" but no source is attached`);
+    }
+    // Rule 4c: a round amount entered by hand is locked, like a manual valuation.
+    if (round.confidence === 'manual' && round.amountUsd != null && !isLocked(c, 'lastRound.amountUsd')) {
+      fail(at, 'manual round amount must be locked so a refresh cannot replace it');
     }
 
     // The valuation is its own claim: a round can be well reported while the
@@ -207,6 +219,12 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
     if (round.postMoneyBasis === 'acquisition') {
       if (round.postMoneyUsd == null) fail(at, 'postMoneyBasis is "acquisition" but no valuation is stated');
       if (!round.note) fail(at, 'an acquisition price must carry a note saying whose deal it is and whether it has closed');
+    }
+    // Rule 16b: a carried valuation (the last known post-money plus money
+    // raised since) is not this round's price, so its note says where it comes from.
+    if (round.postMoneyBasis === 'carried') {
+      if (round.postMoneyUsd == null) fail(at, 'postMoneyBasis is "carried" but no valuation is stated');
+      if (!round.note) fail(at, 'a carried valuation must carry a note naming the round it comes from');
     }
 
     // Rule 17: "last verified" means a recorded check. The date must be the

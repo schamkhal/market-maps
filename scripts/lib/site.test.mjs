@@ -62,6 +62,36 @@ test('every internal link resolves, in both link modes and with several markets'
   }
 });
 
+test('every page carries the company search, and every result leads to a map that has the company', () => {
+  const total = all.reduce((n, m) => n + m.companies.length, 0);
+  for (const relative of [true, false]) {
+    const { files } = buildSite(all, { templates, relative });
+    const script = files.get('assets/search.js');
+    assert.ok(script, 'the search script is built');
+    assert.doesNotMatch(script, /^\s*(import|export)\s/m, 'a classic script, so file:// builds run it');
+    assert.doesNotThrow(() => new Function(script), 'it parses as a classic script');
+    const index = JSON.parse(script.match(/startSearch\((\{.*\})\);\n\}\)\(\);\n$/)[1]);
+    assert.equal(index.items.length, total, 'every company on every map');
+    const resolve = (from, href) => {
+      const clean = href.split('?')[0];
+      const target = clean.startsWith('/') ? clean.slice(1) : path.posix.normalize(path.posix.join(path.posix.dirname(from), clean));
+      return target === '' || target.endsWith('/') ? target + 'index.html' : target;
+    };
+    const pages = [...files.keys()].filter(file => file.endsWith('.html') && !/^[^/]+\/[^/]+\/index\.html$/.test(file));
+    assert.ok(pages.length >= all.length + 1);
+    for (const file of pages) {
+      const html = files.get(file);
+      const mount = html.match(/<div class="site-search" data-site-search data-root="([^"]*)" data-file="([^"]*)">/);
+      assert.ok(mount, `${file} has the search box`);
+      assert.equal(resolve(file, html.match(/<script src="([^"]*)" defer><\/script>/)[1]), 'assets/search.js', file);
+      for (const item of index.items) {
+        const map = index.maps[item.m];
+        assert.ok(files.has(resolve(file, `${mount[1]}${map.id}/${mount[2]}`)), `${file} → ${map.id}`);
+        assert.ok(all.find(m => m.market.id === map.id).companies.some(c => c.id === item.id), `${item.id} is on ${map.id}`);
+      }
+    }
+  }
+});
 test('the hub owns the root and every market gets its own map', () => {
   const { files, pageCount } = buildSite([third, worldModels, dataset], { templates, relative: true });
   const hub = files.get('index.html');

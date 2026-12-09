@@ -192,6 +192,11 @@
             "x": "middle 25",
             "y": "below 1"
           },
+          "midcentury": {
+            "form": "name",
+            "x": "middle -39",
+            "y": "middle -10"
+          },
           "praxis-robotics": {
             "form": "name",
             "x": "left 0",
@@ -236,8 +241,8 @@
           },
           "doordash-tasks": {
             "form": "stacked",
-            "x": "right 4",
-            "y": "middle -13"
+            "x": "right 1",
+            "y": "middle -3"
           },
           "galaxea-open-world": {
             "form": "stacked",
@@ -323,6 +328,11 @@
             "x": "left 4",
             "y": "middle 5"
           },
+          "hub": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "middle -13"
+          },
           "maxinsights": {
             "form": "name",
             "x": "middle 3",
@@ -381,7 +391,7 @@
             "y": "below 2"
           },
           "midcentury": {
-            "form": "stacked",
+            "form": "inline",
             "x": "right 2",
             "y": "middle 0"
           },
@@ -398,7 +408,7 @@
         }
       }
     },
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1427,7 +1437,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "a16z invested $7M of the $11M. Valuation not disclosed.",
+        "note": "a16z invested $7M of the $11M. Total funding adds $500K from a16z’s Crypto Startup Accelerator (Cohort 4, March 2025), entered manually from a source that is not public. Valuation not disclosed.",
         "source": {
           "url": "https://www.prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding",
           "publisher": "PrismaX",
@@ -1435,13 +1445,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 11000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding",
-          "publisher": "PrismaX",
-          "date": "2025-06-16"
-        }
+        "totalRaisedUsd": 11500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1459,8 +1464,25 @@
           "date": "2026-12-05"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
+      "locked": [
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-05",
+      "earlierRounds": [
+        {
+          "series": "Accelerator",
+          "amountUsd": 500000,
+          "date": "2025-03-31",
+          "leads": [
+            "a16z CSX"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: $500K from a16z’s Crypto Startup Accelerator, Cohort 4.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "mecka",
@@ -2072,7 +2094,7 @@
       "lastRound": {
         "series": "Strategic round",
         "amountUsd": 138000000,
-        "postMoneyUsd": 2000000000,
+        "postMoneyUsd": 2138000000,
         "date": "2026-06-23",
         "leads": [],
         "otherInvestors": [
@@ -2082,7 +2104,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "A RMB 1B (about $138M) strategic round in June 2026, after RMB 1B in March and a May round reported as led by Ant Group (some outlets say Matrix Partners China). The roughly $2B valuation is from Chinese tech press for the May round; totals of about $280M are reported, not audited.",
+        "note": "A RMB 1B (about $138M) strategic round in June 2026, after RMB 1B in March and a May round reported as led by Ant Group (some outlets say Matrix Partners China). This round’s price is not known, so the valuation shown is the last known one plus the money raised since: the roughly $2B that Chinese tech press reported for the May round, plus this round’s $138M. Totals of about $280M are reported, not audited.",
         "source": {
           "url": "https://autonews.gasgoo.com/articles/news/seeds-lightwheel-secures-another-1-billion-yuan-in-strategic-financing-2069405877394952193",
           "publisher": "Gasgoo",
@@ -2092,7 +2114,8 @@
           "url": "https://www.teahose.com/guides/robotics-training-data",
           "publisher": "Teahose",
           "date": "2026-08-24"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "earlierRounds": [
         {

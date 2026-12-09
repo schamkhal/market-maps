@@ -47,6 +47,19 @@ switcher in the masthead jumps straight to another map, listed by name in editio
 Map addresses never change when a map is added, so a link to a map or a company
 keeps working.
 
+Every masthead (hub, maps, 404) also carries a company search. Typing lists
+the best matches across all maps as you type, by the name on the map or any other
+name the data knows (`shortName`, `company`, `brand`, `aliases`: "Gyges" finds
+Halliday, "Perplexity" finds Comet). The whole name ranks first, then its start,
+a later word, the initials, a match inside a word, and last a match with a typo
+(one in queries of 4 letters or more, two from 7, never in the first letter).
+↑/↓ and Enter choose, Esc clears, and `/` jumps to the box from anywhere on a
+page. A company on the map you are on opens in place; any other opens its map at
+its profile. On phones a magnifier in the masthead opens the box over it. The
+code is `templates/site-search.mjs`; the build ships it as `assets/search.js`, a
+classic script (so relative builds work from file://) with the index of every
+company in front of it.
+
 Before the hub, map 01 was served at `/`. Links from then (`/?company=hark`,
 `/?view=map`, `/#methodology`) are forwarded to `/personal-ai-agents/` by a few
 lines in the hub's `<head>`; links without map parameters stay on the hub. The
@@ -297,12 +310,13 @@ Every colour is a token with a light and a dark value; the site follows the
 reader's system setting, or a `data-theme` on the root element.
 
 The map is maintained in `templates/map.html`, `map.css`, `map.js`,
-`map-model.mjs`, `label-layout.mjs` and `profile.mjs`; the build
+`map-model.mjs`, `label-layout.mjs`, `profile.mjs` and `site-search.mjs`; the build
 (`scripts/lib/site.mjs`) inlines them into one portable HTML page. The hub and
 the 404 page share `map.css` as `assets/site.css`. `npm test` checks
 the map's financial encoding, legend, hero figures, saved settings, filters,
-article grouping, label placement, the shared profile renderer, and that every
-link in the built site resolves.
+article grouping, label placement, the shared profile renderer, the company
+search's ranking, and that every link in the built site resolves, the search's
+included.
 
 There is no database and no backend. Data is JSON in git, and **the review queue is a pull request.**
 
@@ -334,11 +348,21 @@ Two details carry the design:
 
 `confidence` is one of `reported | minimum | estimated | rumored | manual | undisclosed`. `minimum` is a lower bound: the source shows at least this much and the full figure is higher or not itemised, such as a total that counts only the one round made public. It is drawn with a plus ("$50M+") on the map, in the list and on the profile, and the profile labels it "At least". In the admin editor, a round size, valuation or funding total you type without attaching a new source is marked `manual` and locked automatically, so the UI never implies a citation that doesn't exist; a manual figure stays manual until a new source comes with it. The editor runs the same rules as `npm run validate` and refuses to save a change that breaks one (a manual valuation still needs its note, for example).
 
-`postMoneyBasis` says what the valuation prices: a funding round (the default) or
-an announced acquisition. The map label shows just the figure; everywhere else
+`postMoneyBasis` says what the valuation prices: a funding round (the default),
+an announced acquisition, or `carried`. For an acquisition the map label shows just the figure; everywhere else
 says what it is ("$8.2B deal" in the tooltip, "Acquisition price" in the list, its
 own wording on the profile), so it is never mistaken for a round valuation. World Labs, which
 AMD bought in a deal valued at $8.2B, is the only one so far.
+
+`carried` is the owner's rule (December 9, 2026) for a latest round with no known
+price: the valuation shown is the last known post-money valuation plus every
+amount raised since. It is a lower bound when a round since has no amount, and
+the note names the round it comes from (rule 16b). The map, list and tooltips
+show it as a plain figure; the profile's "Why this figure?" says how it was
+built. A second owner rule covers a round that mixes debt and equity without
+saying how much of each: all of it is treated as debt, so the round's pre-money
+valuation is shown as its post-money one, and total funding includes the whole
+round (Simular, Autoscience, Crossmint's 2025 round).
 
 `confidence` describes the **round**; `postMoneyConfidence` describes the **valuation**, falling back to `confidence` when absent. They are separate because a round can be well reported while the post-money beside it was typed in by hand — Pally's $5.2M seed is sourced to Dealroom, but its valuation is not. The company page reflects this: the round row cites Dealroom, the valuation row does not.
 
@@ -358,15 +382,19 @@ of them), `allDescription` (the line under the map title when every company is
 shown), `featured` (the map that links from before the hub still open),
 `judgedExcluded` and `excludedNonUS` (both shown under Methodology).
 
-**Earlier rounds** exist only to add up the 12-month figure; the site does not show
-them anywhere else. `earlierRounds` lists a company's other rounds announced in the
-last year (series, amount, the day announced, confidence, source), `judgedExcluded[].rounds`
+**Earlier rounds** add up the 12-month figure and keep a company's funding
+history; the site does not show them anywhere else. `earlierRounds` lists a company's other rounds announced in the
+last year (series, amount, the day announced, confidence, source) and any older
+round worth keeping, such as the round histories the owner supplied on December 9,
+2026, with their investors and, where known, their post-money valuation
+(`postMoneyUsd`, `postMoneyConfidence`). An owner-supplied history is locked
+(`earlierRounds` in `locked`). `judgedExcluded[].rounds`
 keeps the rounds of a company that left the map in that year, and
 `lastRound.newMoneyUsd` gives the fresh money when `amountUsd` is a cumulative
 figure, such as an extension that restates the whole round (only that part counts).
 None of them is shipped to the browser; profiles and total funding are unchanged.
 
-A `manual` figure was entered by hand from a source that is not public. The map, the list and the tooltips show it like any other figure; the company profile says *"entered manually · source not public"* and the note explains it, instead of citing the round's article. Manual figures stay locked, so a refresh never replaces them.
+A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile says *"entered manually · source not public"* and the note explains it, instead of citing the round's article. Manual figures stay locked, so a refresh never replaces them.
 
 ## Validation rules
 
@@ -374,11 +402,12 @@ A `manual` figure was entered by hand from a source that is not public. The map,
 
 | # | Rule |
 |---|------|
-| 1 | Any confidence other than `undisclosed` must carry a source |
+| 1 | Any confidence other than `undisclosed` or `manual` must carry a source |
 | 2 | A stated post-money must carry a source, unless it is openly hand-entered (then rules 4 and 4b apply) |
 | 3 | `platform` companies must not carry a valuation — a parent's market cap is not a bet on one product |
 | 4 | An `estimated` or `manual` valuation must carry a note explaining the basis |
 | 4b | A `manual` valuation must be locked, so a refresh cannot overwrite it |
+| 4c | A `manual` round amount must be locked, like a manual valuation |
 | 5 | Every `locked` path must resolve to a real field |
 | 6 | No date may be later than `market.asOf`, including verification checks |
 | 7 | A platform must carry a `parent` description |
@@ -391,9 +420,10 @@ A `manual` figure was entered by hand from a source that is not public. The map,
 | 14 | An independent's total funding cannot be smaller than its last round |
 | 15 | A reported, estimated or rumored total needs `totalRaisedSource`; a manual total must be locked |
 | 16 | An acquisition price (`postMoneyBasis: "acquisition"`) must state the figure and carry a note saying whose deal it is and whether it has closed |
+| 16b | A carried valuation (`postMoneyBasis: "carried"`) must state the figure and carry a note naming the round it comes from |
 | 17 | `lastVerified` must be the date of the newest entry in `checks`, or null when there are none |
 | 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf`, name a real axis, change something, and the newest entry for each score matches the score shown |
-| 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
+| 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; a round that is not `undisclosed` or `manual` carries a source; a valuation on an earlier round has a source or is `manual`, and an estimated or manual one has a note; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
 | — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique |
 | — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays (30 days when the watch saw every listed page of the company unchanged near the snapshot; past 30 days a full read is due either way) |
@@ -436,7 +466,7 @@ A refresh, for each map:
 8. Keeps every round of the last 12 months: when a new round replaces `lastRound`,
    the old one moves into `earlierRounds`; when a company shuts down or is acquired
    and leaves the map, its rounds go with it to its `judgedExcluded` entry. Rounds
-   older than a year can be dropped from `earlierRounds`.
+   older than a year can be dropped from `earlierRounds`, except a locked history the owner supplied.
 9. Moves `market.asOf` to the refresh date and runs `npm run validate` and
    `npm test`. The 12-month figure is recalculated by the build.
 

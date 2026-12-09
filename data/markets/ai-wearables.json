@@ -385,7 +385,7 @@
         }
       }
     },
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1097,7 +1097,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Reported to bring total funding to $36M after a $13M earlier round. Valuation not disclosed.",
+        "note": "Reported to bring total funding to $36M. Speech Technology Magazine splits the earlier $13M into a $10M seed in early 2025 and a $3M pre-seed in early 2024; the pre-seed is dated February 2, 2024 in a source that is not public. Valuation not disclosed.",
         "source": {
           "url": "https://techcrunch.com/2026/03/10/sandbar-secures-23m-series-a-for-its-ai-note-taking-ring/",
           "publisher": "TechCrunch",
@@ -1139,10 +1139,30 @@
           "url": "https://shop.sandbar.com/",
           "publisher": "Sandbar",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Speech Technology Magazine: $23M Series A after a $10M seed in early 2025 and a $3M pre-seed in early 2024, bringing total funding to $36M",
+          "url": "https://www.speechtechmag.com/Articles/News/Speech-Technology-News/Sandbar-Raises-%2423-Million-to-Build-a-Wearable-Conversational-Interface-173834.aspx",
+          "publisher": "Speech Technology Magazine",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 3000000,
+          "date": "2024-02-02",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Speech Technology Magazine reports a $3M pre-seed in early 2024. Entered manually from a source that is not public: the date, February 2, 2024.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "taya",
@@ -1158,7 +1178,7 @@
       "hq": "San Francisco, United States",
       "website": "https://tayanecklace.com",
       "description": "Maker of TAYA, an AI necklace for capturing passing thoughts: press its button and speak, and directional microphones pick up only the wearer’s voice, which the app turns into lists and cues to revisit.",
-      "founded": null,
+      "founded": 2024,
       "founders": [
         {
           "linkedin": "https://www.linkedin.com/in/elena-wagenmans/",
@@ -1196,7 +1216,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced March 12, 2026. Valuation not disclosed.",
+        "note": "Announced March 12, 2026. Taya went through a16z speedrun’s 005 cohort. Entered manually from a source that is not public: $500K in SAFE notes from a16z speedrun on October 8, 2025, later converted to equity, which total funding adds to the $5M seed. Valuation not disclosed.",
         "source": {
           "url": "https://www.vcaonline.com/news/2026031205/taya-raises-5m-for-ai-jewelry-designed-to-capture-your-thoughts-not-the-room/",
           "publisher": "Venture Capital Access Online (press release)",
@@ -1204,13 +1224,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 5000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.vcaonline.com/news/2026031205/taya-raises-5m-for-ai-jewelry-designed-to-capture-your-thoughts-not-the-room/",
-          "publisher": "Venture Capital Access Online (press release)",
-          "date": "2026-03-12"
-        }
+        "totalRaisedUsd": 5500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1238,10 +1253,33 @@
           "url": "https://tayanecklace.com/faq",
           "publisher": "TAYA",
           "date": "2026-12-07"
+        },
+        {
+          "title": "a16z speedrun company page: Taya, Residency 005, founded 2024",
+          "url": "https://speedrun.a16z.com/companies/taya",
+          "publisher": "a16z speedrun",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Accelerator",
+          "amountUsd": 500000,
+          "date": "2025-10-08",
+          "leads": [
+            "a16z speedrun"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: $500K in SAFE notes from a16z speedrun (cohort SR005), later converted to equity.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "omi",
@@ -2227,10 +2265,16 @@
           "url": "https://brilliant.xyz/products/halo",
           "publisher": "Brilliant Labs",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Brilliant Labs release (October 29, 2026): Halo launch, backed by new funding from Goodwater Capital",
+          "url": "https://venturebeat.com/business/brilliant-labs-launches-halo-glasses-a-new-generation-of-privacy-first-smartglasses",
+          "publisher": "Brilliant Labs via VentureBeat",
+          "date": "2026-12-09"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "halliday",

@@ -153,8 +153,8 @@
           },
           "altrove": {
             "form": "name",
-            "x": "middle 26",
-            "y": "middle -12"
+            "x": "right 0",
+            "y": "middle -6"
           },
           "autolab": {
             "form": "name",
@@ -201,6 +201,11 @@
             "x": "middle -30",
             "y": "middle -9"
           },
+          "labgenius": {
+            "form": "stacked",
+            "x": "left 1",
+            "y": "middle 11"
+          },
           "lila-sciences": {
             "form": "stacked",
             "x": "right 2",
@@ -238,8 +243,8 @@
           },
           "synfini": {
             "form": "name",
-            "x": "middle 23",
-            "y": "middle 9"
+            "x": "right 0",
+            "y": "middle 8"
           },
           "synthetic-sciences": {
             "form": "name",
@@ -255,8 +260,8 @@
         "raised": {
           "aemon": {
             "form": "name",
-            "x": "right 2",
-            "y": "middle 0"
+            "x": "left 2",
+            "y": "middle -2"
           },
           "altrove": {
             "form": "stacked",
@@ -270,8 +275,8 @@
           },
           "autoscience": {
             "form": "stacked",
-            "x": "middle 1",
-            "y": "middle 23"
+            "x": "middle 34",
+            "y": "below 0"
           },
           "chemlex": {
             "form": "stacked",
@@ -367,10 +372,15 @@
             "x": "middle -21",
             "y": "middle -14"
           },
+          "chemlex": {
+            "form": "name",
+            "x": "left 5",
+            "y": "middle -3"
+          },
           "chempilot": {
             "form": "name",
-            "x": "middle 0",
-            "y": "above 2"
+            "x": "middle -25",
+            "y": "above 0"
           },
           "computational-discovery": {
             "form": "stacked",
@@ -382,10 +392,15 @@
             "x": "middle 3",
             "y": "below 0"
           },
+          "dp-technology": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle 19"
+          },
           "drylab": {
             "form": "name",
-            "x": "middle -17",
-            "y": "middle -13"
+            "x": "right 1",
+            "y": "middle -2"
           },
           "insilico-labclaw": {
             "form": "stacked",
@@ -406,6 +421,11 @@
             "form": "name",
             "x": "right 2",
             "y": "middle -2"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 10"
           },
           "periodic-labs": {
             "form": "stacked",
@@ -451,8 +471,8 @@
           },
           "chempilot": {
             "form": "name",
-            "x": "middle -6",
-            "y": "above 0"
+            "x": "middle -26",
+            "y": "middle -13"
           },
           "computational-discovery": {
             "form": "stacked",
@@ -466,13 +486,13 @@
           },
           "dp-technology": {
             "form": "stacked",
-            "x": "left 5",
-            "y": "middle 10"
+            "x": "left 1",
+            "y": "middle 6"
           },
           "drylab": {
             "form": "name",
-            "x": "middle -17",
-            "y": "middle -13"
+            "x": "right 3",
+            "y": "middle 1"
           },
           "insilico-labclaw": {
             "form": "stacked",
@@ -493,6 +513,11 @@
             "form": "name",
             "x": "right 2",
             "y": "middle -3"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle 18"
           },
           "periodic-labs": {
             "form": "stacked",
@@ -517,7 +542,7 @@
         }
       }
     },
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1365,26 +1390,31 @@
         }
       },
       "lastRound": {
-        "series": "Series A extension",
-        "amountUsd": 115000000,
+        "series": "Series B",
+        "amountUsd": null,
         "postMoneyUsd": 1300000000,
-        "date": "2025-10-14",
+        "date": "2026-10-16",
         "leads": [],
         "otherInvestors": [
-          "NVentures (NVIDIA)"
+          "Catalio Capital Management",
+          "J.P. Morgan",
+          "Mint Venture Partners",
+          "EDBI"
         ],
-        "confidence": "reported",
+        "confidence": "undisclosed",
         "postMoneyConfidence": "reported",
-        "note": "The extension valued Lila at more than $1.3B. Bloomberg reported in June 2026 that it was in talks to raise about $2B at roughly $8.5B before the new money; no close has been announced.",
-        "source": {
+        "note": "Entered manually from a source that is not public: a Series B of undisclosed size on October 16, 2026 from Catalio Capital Management, J.P. Morgan, Mint Venture Partners and EDBI; it has not been announced, so the map uses that date. Its price is not known, so the valuation shown is the last known one plus the money raised since: the October 2025 Series A extension, which Reuters reported valued Lila at more than $1.3B, with nothing raised since whose amount is known. Bloomberg reported in June 2026 that Lila was in talks to raise about $2B at roughly $8.5B before the new money.",
+        "source": null,
+        "postMoneySource": {
           "url": "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html",
           "publisher": "Reuters via Yahoo Finance",
           "date": "2025-10-14"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "metrics": {
         "totalRaisedUsd": 550000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html",
           "publisher": "Reuters via Yahoo Finance",
@@ -1473,8 +1503,27 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-07",
+      "earlierRounds": [
+        {
+          "series": "Series A extension",
+          "amountUsd": 115000000,
+          "date": "2025-10-14",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Reuters reported the extension as $115M, bringing the Series A to $350M and valuing Lila at more than $1.3B.",
+          "source": {
+            "url": "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html",
+            "publisher": "Reuters via Yahoo Finance",
+            "date": "2025-10-14"
+          }
+        }
+      ]
     },
     {
       "id": "periodic-labs",
@@ -1664,7 +1713,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced December 11, 2025, led by Human Capital. The full investor list and the $63M total funding were entered manually from a source that is not public; some participants were not named. Valuation not disclosed.",
+        "note": "Announced December 11, 2025, led by Human Capital; Bloomberg Government reports it brings total funding to $63M, including pre-seed and seed. Entered manually from a source that is not public: the full investor list, with some participants not named; and an $11M pre-seed on December 1, 2024 from Human Capital, LDV Partners and Metaplanet Holdings, with NSG Ventures, 515 Ventures, Formulate Ventures, Lux Capital, BoxGroup, Neo, Outset Capital and angels including Nat Friedman and Patrick Hsu. Valuation not disclosed.",
         "source": {
           "url": "https://siliconangle.com/2025/12/11/medra-developer-ai-powered-lab-robots-scientists-advance-drug-discovery-raises-52m/",
           "publisher": "SiliconANGLE",
@@ -1673,7 +1722,12 @@
       },
       "metrics": {
         "totalRaisedUsd": 63000000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://news.bgov.com/private-equity/medra-raises-52-million-to-speed-drug-discovery-with-ai-robots",
+          "publisher": "Bloomberg Government",
+          "date": "2025-12-11"
+        }
       },
       "news": [
         {
@@ -1719,13 +1773,53 @@
           "url": "https://www.medra.ai/ai-experimentalist",
           "publisher": "Medra",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Bloomberg Government: the Series A brings Medra’s total funding to $63M, including pre-seed and seed",
+          "url": "https://news.bgov.com/private-equity/medra-raises-52-million-to-speed-drug-discovery-with-ai-robots",
+          "publisher": "Bloomberg Government",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Medra release (June 24, 2026): founded in 2022; has raised over $60M",
+          "url": "https://www.medra.ai/darpa-collaboration",
+          "publisher": "Medra",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
         "lastRound.otherInvestors",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 11000000,
+          "date": "2024-12-01",
+          "leads": [],
+          "otherInvestors": [
+            "Human Capital",
+            "LDV Partners",
+            "Metaplanet Holdings",
+            "NSG Ventures",
+            "515 Ventures",
+            "Formulate Ventures",
+            "Lux Capital",
+            "BoxGroup",
+            "Neo",
+            "Nat Friedman",
+            "Patrick Hsu",
+            "Nish Bhat",
+            "Frederic Kerrest",
+            "Outset Capital"
+          ],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "radical-ai",
@@ -1775,11 +1869,16 @@
           "Noa",
           "Infinite Capital",
           "Eni",
-          "AlleyCorp"
+          "AlleyCorp",
+          "Working Capital",
+          "Alumni Ventures",
+          "Danu Venture Group",
+          "Tribeca Venture Partners",
+          "Partnership Fund for New York City"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $152M post-money valuation and the $65M total funding were entered manually from a source that is not public. Radical has said it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported but not confirmed.",
+        "note": "The $152M post-money valuation ($55M at a $97M pre-money valuation), the $65M total funding and part of the investor list were entered manually from a source that is not public, which dates the deal July 20, 2025 and records a $10M seed led by AlleyCorp in July 2024 at a $26M pre-money valuation. Radical has said it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported by R&D World but not confirmed.",
         "source": {
           "url": "https://www.radical-ai.com/news/series-seed",
           "publisher": "Radical AI",
@@ -1864,13 +1963,43 @@
           "url": "https://www.radical-ai.com",
           "publisher": "Radical AI",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Radical AI newsroom: no funding announcement listed after the July 2025 Seed+",
+          "url": "https://www.radical-ai.com/news",
+          "publisher": "Radical AI",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "R&D World: $55M Seed+ in July 2025, followed by a reported $60M Series A",
+          "url": "https://www.rdworldonline.com/how-radical-ai-is-building-a-self-driving-materials-lab/",
+          "publisher": "R&D World",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.otherInvestors",
+        "earlierRounds"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 10000000,
+          "date": "2024-07-10",
+          "leads": [
+            "AlleyCorp"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "postMoneyUsd": 36000000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually from a source that is not public: $10M led by AlleyCorp at a $26M pre-money valuation, so $36M post-money.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "chemify",
@@ -1911,7 +2040,7 @@
         "series": "Series B",
         "amountUsd": 70000000,
         "newMoneyUsd": 20000000,
-        "postMoneyUsd": 145730000,
+        "postMoneyUsd": 400000000,
         "date": "2026-09-16",
         "leads": [
           "Wing Venture Capital",
@@ -1926,7 +2055,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "A Series B of more than $50M announced October 22, 2025, extended to £51.9M (about $70M) as announced September 16, 2026; the company puts total funding secured, grants included, above £110M (about $150M). The $145.73M post-money valuation and the $120.65M total funding were entered manually from a source that is not public.",
+        "note": "A Series B of more than $50M announced October 22, 2025, extended to £51.9M (about $70M) as announced September 16, 2026; the company puts total funding secured, grants included, above £110M (about $150M). Entered manually from a source that is not public: the extension’s $20M of new money, from an undisclosed investor, closing on September 30, 2026 at a $380M pre-money valuation, so $400M post-money; and $140.7M of total funding.",
         "source": {
           "url": "https://www.cityam.com/?p=2458046",
           "publisher": "Chemify / Business Wire via City AM",
@@ -1934,7 +2063,7 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 120650000,
+        "totalRaisedUsd": 140650000,
         "totalRaisedConfidence": "manual"
       },
       "news": [
@@ -2104,6 +2233,18 @@
           "url": "https://www.potato.ai/pricing",
           "publisher": "Potato",
           "date": "2026-12-07"
+        },
+        {
+          "title": "GeekWire: $4.5M seed after a $1M pre-seed announced in October 2024",
+          "url": "https://www.geekwire.com/2025/startup-aiming-to-revolutionize-research-with-fully-automated-science-experimentation-lands-4-5m/",
+          "publisher": "GeekWire",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "R&D World: Potato was founded in 2023 by Nick Edwards and Ryan Kosai",
+          "url": "https://www.rdworldonline.com/draper-associates-leads-4-5m-investment-in-startup-potato-to-drive-ai-driven-runaway-knowledge-production/",
+          "publisher": "R&D World",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
@@ -2112,7 +2253,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "edison-scientific",
@@ -2258,8 +2399,8 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 14000000,
-        "postMoneyUsd": null,
+        "amountUsd": 24500000,
+        "postMoneyUsd": 137530000,
         "date": "2026-03-18",
         "leads": [
           "General Catalyst"
@@ -2270,9 +2411,9 @@
           "S32",
           "MaC Ventures"
         ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Valuation not disclosed.",
+        "confidence": "manual",
+        "postMoneyConfidence": "manual",
+        "note": "Announced March 18, 2026 as a $14M seed led by General Catalyst. Entered manually from a source that is not public: the round as $24.5M of seed equity and debt, closing on April 29, 2026, at a $137.5M pre-money valuation. How much of it was debt is not known, so the whole round is treated as debt: the valuation shown is the pre-money valuation, and total funding includes the round.",
         "source": {
           "url": "https://www.businesswire.com/news/home/20260318760407/en",
           "publisher": "Autoscience / Business Wire",
@@ -2280,13 +2421,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 14000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.businesswire.com/news/home/20260318760407/en",
-          "publisher": "Autoscience / Business Wire",
-          "date": "2026-03-18"
-        }
+        "totalRaisedUsd": 24500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -2358,7 +2494,11 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.amountUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-07"
     },
     {
@@ -2608,13 +2748,19 @@
           "url": "https://phylo.bio/blog/biomni-agent-swarm",
           "publisher": "Phylo",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Phylo announcement: $13.5M seed co-led by a16z and Menlo Ventures’ Anthology Fund with Anthropic; Biomni started at Stanford in June 2024",
+          "url": "https://phylo.bio/announcement",
+          "publisher": "Phylo",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "intology",
@@ -2719,6 +2865,12 @@
           "url": "https://intology.ai/blog/automating-ai-rd-for-molecular-discovery",
           "publisher": "Intology",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Intology site: no funding, investors or round named",
+          "url": "https://intology.ai/",
+          "publisher": "Intology",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
@@ -2727,7 +2879,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "autolab",
@@ -3023,7 +3175,7 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Bruker’s minority investment; terms not disclosed. Total funding shows the $5M seed led by AgFunder in September 2023 and leaves out Bruker’s undisclosed amount. Valuation not disclosed.",
+        "note": "Bruker’s minority investment, announced August 11, 2026; terms not disclosed. Entered manually from a source that is not public: the investment dated August 14, 2026; a $2M round on October 31, 2022; a $2M Innosuisse grant on April 28, 2023; SAFE notes in July 2019, later converted to equity; about $3M of other grants, an estimate with no date; and total funding of $12M, which leaves out the undisclosed SAFE and Bruker amounts. Valuation not disclosed.",
         "source": {
           "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Announces-Strategic-Collaboration-with-Atinary-Technologies-to-Advance-Self-Driving-Laboratories/default.aspx",
           "publisher": "Bruker",
@@ -3031,13 +3183,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 5000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
-          "publisher": "AgFunderNews",
-          "date": "2023-09-26"
-        }
+        "totalRaisedUsd": 12000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -3079,8 +3226,63 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-07",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 5000000,
+          "date": "2023-09-26",
+          "leads": [
+            "AgFunder"
+          ],
+          "otherInvestors": [
+            "Cherubic Ventures"
+          ],
+          "confidence": "reported",
+          "note": "Entered manually from a source that is not public: the deal date, August 25, 2023.",
+          "source": {
+            "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
+            "publisher": "AgFunderNews",
+            "date": "2023-09-26"
+          }
+        },
+        {
+          "series": "Grant",
+          "amountUsd": 2000000,
+          "date": "2023-04-28",
+          "leads": [
+            "Innosuisse"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: a $2M grant from Innosuisse.",
+          "source": null
+        },
+        {
+          "series": "Venture round",
+          "amountUsd": 2000000,
+          "date": "2022-10-31",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: $2M from undisclosed investors.",
+          "source": null
+        },
+        {
+          "series": "SAFE",
+          "amountUsd": null,
+          "date": "2019-07-30",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: SAFE notes from undisclosed investors, later converted to equity; the amount is not known.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "orbital-industries",
@@ -3132,11 +3334,12 @@
           "NVentures",
           "Radical Ventures",
           "Compound",
-          "Fly Ventures"
+          "Fly Ventures",
+          "Mustard Seed + Partners"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "NVentures, NVIDIA’s venture arm, made an undisclosed investment in October 2024, and earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
+        "note": "NVentures, NVIDIA’s venture arm, made an undisclosed investment in October 2024. Before it, Orbital raised a $16M Series A led by Radical Ventures, announced February 21, 2024, with Toyota Ventures among the investors. Entered manually from a source that is not public: about $5M raised before the Series A, Mustard Seed + Partners among this round’s investors, and $71M of total funding. Valuation not disclosed.",
         "source": {
           "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
           "publisher": "Fortune",
@@ -3144,13 +3347,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 50000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
-          "publisher": "Fortune",
-          "date": "2026-05-28"
-        }
+        "totalRaisedUsd": 71000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -3226,10 +3424,63 @@
           "url": "https://www.orbitalindustries.com/",
           "publisher": "Orbital Industries",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Toyota Ventures (February 21, 2024): it took part in Orbital Materials’ $16M Series A, led by Radical Ventures",
+          "url": "https://medium.com/toyota-ventures/foundation-models-for-materials-discovery-our-investment-in-orbital-materials-ce5d93847f61",
+          "publisher": "Toyota Ventures",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "metrics.totalRaisedUsd",
+        "lastRound.otherInvestors",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Strategic investment",
+          "amountUsd": null,
+          "date": "2024-10-22",
+          "leads": [
+            "NVentures"
+          ],
+          "otherInvestors": [],
+          "confidence": "undisclosed",
+          "note": "NVentures, NVIDIA’s venture arm; the amount was not disclosed.",
+          "source": {
+            "url": "https://www.orbitalindustries.com/news/announcements/press-release-orbital-materials-to-advance-materials-and-climate-technologies-with-ai-using-investment-from-nventures",
+            "publisher": "Orbital Industries",
+            "date": "2024-10-22"
+          }
+        },
+        {
+          "series": "Series A",
+          "amountUsd": 16000000,
+          "date": "2024-02-21",
+          "leads": [
+            "Radical Ventures"
+          ],
+          "otherInvestors": [
+            "Toyota Ventures",
+            "Compound",
+            "Character",
+            "Flying Fish Partners",
+            "Incite Ventures",
+            "Sequoia Capital",
+            "Maze X",
+            "MSM"
+          ],
+          "confidence": "reported",
+          "note": "Toyota Ventures names Radical Ventures as the lead. Entered manually from a source that is not public: the rest of the investor list.",
+          "source": {
+            "url": "https://medium.com/toyota-ventures/foundation-models-for-materials-discovery-our-investment-in-orbital-materials-ce5d93847f61",
+            "publisher": "Toyota Ventures",
+            "date": "2024-02-21"
+          }
+        }
+      ]
     },
     {
       "id": "altrove",
@@ -3244,7 +3495,7 @@
       "hq": "Paris, France",
       "website": "https://www.altrove.ai",
       "description": "AI-designed alternatives to critical materials, made real in its own automated labs: AI models predict candidate materials, automated synthesis and characterisation test them, and the ones that work are scaled from grams toward industrial volumes.",
-      "founded": null,
+      "founded": 2024,
       "founders": [
         {
           "name": "Thibaud Martin",
@@ -3276,7 +3527,7 @@
       "lastRound": {
         "series": "Seed",
         "amountUsd": 10000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 42820000,
         "date": "2025-10-31",
         "leads": [
           "Alven"
@@ -3284,11 +3535,12 @@
         "otherInvestors": [
           "Bpifrance",
           "Contrarian Ventures",
-          "Emblem"
+          "Emblem",
+          "Entrepreneurs First"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Alven puts total funding at $14M, including a $4M pre-seed in July 2024. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Alven puts total funding at $14M, including a $4M pre-seed in July 2024. Goodwin, which advised Alven, gives the round as €7.7M, with Entrepreneurs First among the investors. Entered manually from a source that is not public: a €29.4M pre-money valuation, so about €37.1M ($42.8M) post-money, converted at the rate when announced.",
         "source": {
           "url": "https://tech.eu/2025/10/31/paris-based-altrove-raises-10-million-to-accelerate-ai-designed-alternatives-to-critical-materials/",
           "publisher": "Tech.eu",
@@ -3342,10 +3594,18 @@
           "url": "https://www.altrove.ai",
           "publisher": "Altrove",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Goodwin: Alven Capital led the €7.7M seed of Altrove Tech, founded in 2024, with Bpifrance, Contrarian Ventures, Emblem and Entrepreneurs First",
+          "url": "https://www.goodwinlaw.com/en/news-and-events/news/2025/11/announcements-technology-vc-alven-capital-invests-altrove-tech-seed-financing",
+          "publisher": "Goodwin",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "owkin",
@@ -3393,22 +3653,21 @@
         }
       },
       "lastRound": {
-        "series": "Strategic investment",
-        "amountUsd": 180000000,
+        "series": "Venture round",
+        "amountUsd": null,
         "postMoneyUsd": 1650000000,
-        "date": "2021-11-18",
-        "leads": [
-          "Sanofi"
+        "date": "2024-12-31",
+        "leads": [],
+        "otherInvestors": [
+          "Top Harvest Capital",
+          "Cathay Innovation",
+          "Bridford Group"
         ],
-        "otherInvestors": [],
-        "confidence": "reported",
+        "confidence": "undisclosed",
         "postMoneyConfidence": "manual",
-        "note": "The $1.65B post-money valuation, which dates from 2022, and the $334M total funding were entered manually from a source that is not public. Sanofi’s $180M investment, announced November 18, 2021, made Owkin a unicorn; the valuation was not disclosed at the time. A December 2024 round is known, but not its size or valuation, so the Sanofi investment remains the last round shown.",
-        "source": {
-          "url": "https://tech.eu/2021/11/18/pharmaceutical-giant-sanofi-invests-180-million-in-french-medical-research-platform-owkin/",
-          "publisher": "Tech.eu",
-          "date": "2021-11-18"
-        }
+        "note": "Entered manually from a source that is not public: a round of undisclosed size on December 31, 2024 from Top Harvest Capital, Cathay Innovation and Bridford Group; it was not announced, so the map uses that date. Its price is not known, so the valuation shown is the last known one plus the money raised since: the Series B-1 led by Bristol Myers Squibb in June 2022, entered manually as a $1.6B pre-money valuation plus about $50M of equity, so $1.65B post-money, with nothing raised since whose amount is known. Total funding of $334M was entered manually; Owkin’s press kit puts it at $304.1M.",
+        "source": null,
+        "postMoneyBasis": "carried"
       },
       "metrics": {
         "totalRaisedUsd": 334000000,
@@ -3458,13 +3717,72 @@
           "url": "https://www.owkin.com/news",
           "publisher": "Owkin",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Owkin release: $80M in aggregate for an upfront payment and the Series B-1 equity investment by Bristol Myers Squibb",
+          "url": "https://www.owkin.com/newsfeed/owkin-announces-multi-year-clinical-data-science-strategic-collaboration-with-bristol-myers-squibb",
+          "publisher": "Owkin",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Owkin press kit: $304.1M raised (seed $2.1M, Series A $72M, Series B $230M)",
+          "url": "https://www.owkin.com/press-kit",
+          "publisher": "Owkin",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Tech.eu: the $80M splits between a Series B-1 equity round led by Bristol Myers Squibb and upfront fees",
+          "url": "https://tech.eu/2022/06/08/french-ai-biotech-startup-owkin-gets-an-80-million-shot-to-accelerate-drug-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.date",
+        "lastRound.otherInvestors",
+        "earlierRounds"
       ],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Series B-1",
+          "amountUsd": 80000000,
+          "date": "2022-06-07",
+          "leads": [
+            "Bristol Myers Squibb"
+          ],
+          "otherInvestors": [
+            "Key Ventures"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 1650000000,
+          "postMoneyConfidence": "manual",
+          "note": "Owkin received $80M in aggregate for an upfront payment and the Series B-1 equity investment by Bristol Myers Squibb. Owkin’s press kit lists $230M for the whole Series B, which after Sanofi’s $180M leaves about $50M of equity. Entered manually from a source that is not public: the deal date, June 9, 2022; Key Ventures among the investors; and a $1.6B pre-money valuation, so $1.65B post-money.",
+          "source": {
+            "url": "https://www.owkin.com/newsfeed/owkin-announces-multi-year-clinical-data-science-strategic-collaboration-with-bristol-myers-squibb",
+            "publisher": "Owkin",
+            "date": "2022-06-07"
+          }
+        },
+        {
+          "series": "Strategic investment",
+          "amountUsd": 180000000,
+          "date": "2021-11-18",
+          "leads": [
+            "Sanofi"
+          ],
+          "otherInvestors": [],
+          "confidence": "reported",
+          "note": "Sanofi’s investment made Owkin a unicorn; the valuation was not disclosed at the time.",
+          "source": {
+            "url": "https://tech.eu/2021/11/18/pharmaceutical-giant-sanofi-invests-180-million-in-french-medical-research-platform-owkin/",
+            "publisher": "Tech.eu",
+            "date": "2021-11-18"
+          }
+        }
+      ]
     },
     {
       "id": "xtalpi-science",
@@ -3685,13 +4003,18 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 16400000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 56950000,
         "date": "2023-03-09",
-        "leads": [],
-        "otherInvestors": [],
+        "leads": [
+          "M Ventures",
+          "Debiopharm Innovation Fund"
+        ],
+        "otherInvestors": [
+          "Omnes Capital"
+        ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "The round was €15.5M, converted at the rate when announced. Earlier funding is not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "The round was €15.5M, converted at the rate when announced, co-led by M Ventures and Debiopharm Innovation Fund with Omnes Capital. Entered manually from a source that is not public: a €38.5M pre-money valuation, so about €54.0M ($57.0M) post-money. Earlier funding is not itemised, so total funding shows this round only, as a lower bound.",
         "source": {
           "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
           "publisher": "Tech.eu",
@@ -3733,10 +4056,18 @@
           "url": "https://iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform",
           "publisher": "Iktos",
           "date": "2026-12-06"
+        },
+        {
+          "title": "M Ventures: €15.5M Series A co-led by M Ventures and Debiopharm Innovation Fund with Omnes Capital",
+          "url": "https://www.m-ventures.com/news/iktos-raises-15-5m-series-a-round",
+          "publisher": "M Ventures",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "synfini",
@@ -3932,38 +4263,27 @@
         }
       },
       "lastRound": {
-        "series": "Series B",
-        "amountUsd": 44500000,
-        "postMoneyUsd": null,
-        "date": "2024-05-21",
-        "leads": [
-          "M Ventures"
-        ],
+        "series": "Series B extension",
+        "amountUsd": null,
+        "postMoneyUsd": 84140000,
+        "date": "2026-02-16",
+        "leads": [],
         "otherInvestors": [
-          "Octopus Ventures",
-          "LG Corp",
-          "Atomico",
-          "Kindred Capital",
-          "Lux Capital",
-          "Obvious Ventures"
+          "Hargreave Hale AIM VCT"
         ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "The round was £35M and brought total funding to £58M, both converted at the rate when announced. M Ventures, Merck KGaA’s venture arm, announced it on May 21, 2024; Tech.eu reported it on May 22. Valuation not disclosed.",
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "manual",
+        "postMoneyBasis": "carried",
+        "note": "Hargreave Hale AIM VCT’s investment in an extension of LabGenius’s £35M Series B was published on February 16, 2026, without an amount. Its price is not known, so the valuation shown is the last known one plus the money raised since: £10M from Octopus Ventures on July 31, 2025 at a £53.6M pre-money valuation, so £63.6M ($84.1M) post-money, entered manually from a source that is not public, with nothing raised since whose amount is known. Total funding of at least $93M was entered manually.",
         "source": {
-          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
-          "publisher": "Tech.eu",
-          "date": "2024-05-22"
+          "url": "https://ifamagazine.com/hargreave-hale-aim-vct-invests-in-labgenius-therapeutics-to-advance-the-next-generation-of-therapeutic-antibodies/",
+          "publisher": "IFA Magazine",
+          "date": "2026-02-16"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 73800000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
-          "publisher": "Tech.eu",
-          "date": "2024-05-22"
-        }
+        "totalRaisedUsd": 93000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -4015,10 +4335,68 @@
           "url": "https://labgeniustx.com/news/",
           "publisher": "LabGenius",
           "date": "2026-12-06"
+        },
+        {
+          "title": "IFA Magazine: Hargreave Hale AIM VCT invests in an extension of LabGenius’s £35M Series B",
+          "url": "https://ifamagazine.com/hargreave-hale-aim-vct-invests-in-labgenius-therapeutics-to-advance-the-next-generation-of-therapeutic-antibodies/",
+          "publisher": "IFA Magazine",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 13230000,
+          "date": "2025-07-31",
+          "leads": [
+            "Octopus Ventures"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "postMoneyUsd": 84140000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually from a source that is not public: £10M from Octopus Ventures at a £53.6M pre-money valuation, so £63.6M post-money. It was not announced, so pounds are converted at the rate on that day.",
+          "source": null
+        },
+        {
+          "series": "Series B",
+          "amountUsd": 44500000,
+          "date": "2024-05-21",
+          "leads": [
+            "M Ventures"
+          ],
+          "otherInvestors": [
+            "LG Corporation",
+            "Inovia Capital",
+            "Providence Investment Company",
+            "Acequia Capital",
+            "Beast Ventures",
+            "Obvious Ventures",
+            "Lux Capital",
+            "Recode Health Ventures",
+            "Octopus Ventures",
+            "Meltwind Advisory",
+            "Kindred Capital",
+            "Atomico",
+            "Berggruen Holdings"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 64840000,
+          "postMoneyConfidence": "manual",
+          "note": "The round was £35M, converted at the rate when announced. Entered manually from a source that is not public: the deal date, April 1, 2024; £25M of equity led by M Ventures at a £26.0M pre-money valuation, so £51.0M ($64.8M) post-money; a £9.97M loan from undisclosed lenders; and the investor list.",
+          "source": {
+            "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
+            "publisher": "Tech.eu",
+            "date": "2024-05-22"
+          }
+        }
+      ]
     },
     {
       "id": "chemlex",
@@ -4056,17 +4434,21 @@
         }
       },
       "lastRound": {
-        "series": "Venture round",
+        "series": "Series A2",
         "amountUsd": 45000000,
         "postMoneyUsd": null,
         "date": "2025-12-08",
         "leads": [
           "Granite Asia"
         ],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "LYFE Capital",
+          "Sinovation Ventures",
+          "Qiming Venture Partners"
+        ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Stage and other investors were not disclosed, and earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
+        "note": "Announced December 8, 2025, with ChemLex’s new headquarters and self-driving lab in Singapore. The Star names Qiming Venture Partners, LYFE Capital and Sinovation Ventures as investors and puts total funding at about $80M, this round included. Entered manually from a source that is not public: the round as a Series A2, closing on January 31, 2026; earlier rounds of $26M in January 2024 and $33.5M in April 2025; and total funding of $104.5M. Valuation not disclosed.",
         "source": {
           "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
           "publisher": "Singapore Economic Development Board",
@@ -4074,13 +4456,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 45000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
-          "publisher": "Singapore Economic Development Board",
-          "date": "2025-12-08"
-        }
+        "totalRaisedUsd": 104500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -4126,10 +4503,42 @@
           "url": "https://www.chemlex.com/news.html",
           "publisher": "ChemLex",
           "date": "2026-12-06"
+        },
+        {
+          "title": "The Star: ChemLex has raised about US$80M including the US$45M round led by Granite Asia; Qiming, LYFE and Sinovation are investors",
+          "url": "https://www.thestar.com.my/business/business-news/2025/12/09/chemlex-unveils-ai-self-driving-discovery-lab",
+          "publisher": "The Star (The Straits Times)",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.series",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Venture round",
+          "amountUsd": 33500000,
+          "date": "2025-04-01",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: $33.5M in April 2025; the day was not given, so the map uses the first of the month.",
+          "source": null
+        },
+        {
+          "series": "Series A",
+          "amountUsd": 26000000,
+          "date": "2024-01-01",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: $26M in January 2024; the day was not given, so the map uses the first of the month.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "insilico-labclaw",
@@ -4460,7 +4869,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Lead investor Threshold Ventures announced the round. Valuation not disclosed.",
+        "note": "Lead investor Threshold Ventures announced the round. Entered manually from a source that is not public: a $3.1M pre-seed on July 1, 2025 led by Informed Ventures, with Alpaca VC, GSR Ventures, VitalStage Ventures, Threshold Ventures, Cross Atlantic Angels and angel investors; total funding of $14.1M counts it. Valuation not disclosed.",
         "source": {
           "url": "https://thresholdvc.medium.com/autopoiesis-toward-autonomous-scientific-discovery-21c9b8c9125f",
           "publisher": "Threshold Ventures",
@@ -4468,13 +4877,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 11000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://thresholdvc.medium.com/autopoiesis-toward-autonomous-scientific-discovery-21c9b8c9125f",
-          "publisher": "Threshold Ventures",
-          "date": "2026-09-30"
-        }
+        "totalRaisedUsd": 14100000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [],
       "checks": [
@@ -4509,8 +4913,37 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-07",
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 3100000,
+          "date": "2025-07-01",
+          "leads": [
+            "Informed Ventures"
+          ],
+          "otherInvestors": [
+            "Alpaca VC",
+            "GSR Ventures",
+            "VitalStage Ventures",
+            "Hiro Mizushima",
+            "Adam Grosser",
+            "Ally Warson",
+            "Mike Mahlkow",
+            "Cross Atlantic Angels",
+            "Threshold Ventures",
+            "Tomas Urena Munoz",
+            "Vanessa Cann"
+          ],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "aemon",
@@ -4655,7 +5088,7 @@
       "lastRound": {
         "series": "Series C",
         "amountUsd": 114000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 718000000,
         "date": "2025-12-24",
         "leads": [
           "Fortune Venture Capital",
@@ -4666,25 +5099,22 @@
           "Beijing Pharmaceutical and Health Industry Investment Fund",
           "Lenovo Capital",
           "Incubator Group",
-          "Oriza Hua"
+          "Oriza Hua",
+          "Shun Xi Fund"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "800 million yuan, about $114M. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "800 million yuan, about $114M. Jiemian reported the previous round, on August 20, 2023, as more than 700 million yuan (about $97M); Yicai reported a round of tens of millions of dollars led by Source Code Capital and Qiming Venture Partners in January 2022. This round’s price is not known, so the valuation shown is the last known one plus the money raised since, a lower bound entered manually from a source that is not public: the 2023 round, entered as $85M at a $520M pre-money valuation, so $605M post-money, plus this round’s new money, at least $718M. Total funding of at least $255M was entered manually, counting the 2023 round at Jiemian’s figure and the January 2022 round as $43.7M; a further round of several hundred million yuan in October 2024, from Shun Xi Fund and ZGC Science City, is not counted. Shun Xi Fund among this round’s investors was also entered manually.",
         "source": {
           "url": "https://siliconangle.com/2025/12/24/dp-technology-raises-114m-accelerate-chinas-ai-science-industry/",
           "publisher": "SiliconANGLE",
           "date": "2025-12-24"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "metrics": {
-        "totalRaisedUsd": 114000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://siliconangle.com/2025/12/24/dp-technology-raises-114m-accelerate-chinas-ai-science-industry/",
-          "publisher": "SiliconANGLE",
-          "date": "2025-12-24"
-        }
+        "totalRaisedUsd": 255000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [],
       "checks": [
@@ -4705,10 +5135,146 @@
           "url": "https://www.dp.tech/en",
           "publisher": "DP Technology",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Jiemian (August 20, 2023): DP Technology completed a new round of more than 700 million yuan",
+          "url": "https://www.jiemian.com/article/9950844.html",
+          "publisher": "Jiemian",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Yicai Global (January 17, 2022): Series B of tens of millions of dollars led by Source Code Capital and Qiming Venture Partners",
+          "url": "https://www.yicaiglobal.com/news/chinese-simulation-firm-dp-finishes-series-b-funding-led-by-source-code-qiming",
+          "publisher": "Yicai Global",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd",
+        "lastRound.otherInvestors",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Series B+",
+          "amountUsd": null,
+          "date": "2024-10-12",
+          "leads": [],
+          "otherInvestors": [
+            "Shun Xi Fund",
+            "ZGC Science City"
+          ],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: several hundred million yuan; the exact amount is not known.",
+          "source": null
+        },
+        {
+          "series": "Venture round",
+          "amountUsd": null,
+          "date": "2024-04-11",
+          "leads": [],
+          "otherInvestors": [
+            "Lanying (Shenzhen) Capital Investment",
+            "Shun Xi Fund"
+          ],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: the amount is not known.",
+          "source": null
+        },
+        {
+          "series": "Series B",
+          "amountUsd": 97240000,
+          "date": "2023-08-20",
+          "leads": [],
+          "otherInvestors": [
+            "Evergreen Scitech Delta",
+            "Hubble Investment",
+            "Zhongyuan Capital",
+            "Loyal Valley Capital",
+            "MSA Capital"
+          ],
+          "confidence": "minimum",
+          "postMoneyUsd": 605000000,
+          "postMoneyConfidence": "manual",
+          "note": "More than 700 million yuan, about $97M at the official rate when announced. Entered manually from a source that is not public: the round as $85M on April 25, 2023, at a $520M pre-money valuation, so $605M post-money; and Hubble Investment and MSA Capital among the investors.",
+          "source": {
+            "url": "https://www.jiemian.com/article/9950844.html",
+            "publisher": "Jiemian",
+            "date": "2023-08-20"
+          }
+        },
+        {
+          "series": "Series B",
+          "amountUsd": 43710000,
+          "date": "2022-01-17",
+          "leads": [
+            "Source Code Capital",
+            "Qiming Venture Partners"
+          ],
+          "otherInvestors": [
+            "MPCi",
+            "Tide Capital",
+            "GL Ventures",
+            "Granite Asia"
+          ],
+          "confidence": "manual",
+          "note": "Yicai reported tens of millions of dollars. Entered manually from a source that is not public: the amount, $43.7M; the round as a Series A+ closing on January 16, 2022; and the investors other than the leads.",
+          "source": {
+            "url": "https://www.yicaiglobal.com/news/chinese-simulation-firm-dp-finishes-series-b-funding-led-by-source-code-qiming",
+            "publisher": "Yicai Global",
+            "date": "2022-01-17"
+          }
+        },
+        {
+          "series": "Series A",
+          "amountUsd": null,
+          "date": "2021-07-01",
+          "leads": [
+            "GL Ventures"
+          ],
+          "otherInvestors": [
+            "Biomap",
+            "Matrix Partners China",
+            "Gisway"
+          ],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: the amount is not known.",
+          "source": null
+        },
+        {
+          "series": "Pre-A",
+          "amountUsd": null,
+          "date": "2021-03-03",
+          "leads": [
+            "Vision Capital (China)"
+          ],
+          "otherInvestors": [
+            "Crystal Stream Capital"
+          ],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: the amount is not known.",
+          "source": null
+        },
+        {
+          "series": "Venture round",
+          "amountUsd": null,
+          "date": "2020-08-05",
+          "leads": [
+            "Baidu Ventures"
+          ],
+          "otherInvestors": [
+            "Beijing Weilie Capital Management Consulting",
+            "SJ Jiacheng Investment Management"
+          ],
+          "confidence": "undisclosed",
+          "postMoneyUsd": 14410000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually from a source that is not public: a post-money valuation of 100 million yuan, about $14.4M at the rate on that day; the amount is not known.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "hiverge",
@@ -4760,7 +5326,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 40000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 57530000,
         "date": "2026-12-03",
         "leads": [
           "Plural"
@@ -4775,13 +5341,14 @@
           "Vela"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Total funding of $45M counts the $5M seed announced in September 2025 and this round (Tech.eu). NVIDIA is also a customer. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Total funding of $45M counts the $5M (£3.7M) seed led by Flying Fish, announced September 17, 2025, and this round (Tech.eu). Sifted reported on November 10, 2026 that company filings showed $19.4M raised as part of the Series A. NVIDIA is also a customer. This round’s price is not known, so the valuation shown is the last known one plus the money raised since, a lower bound. The seed was entered manually from a source that is not public as $3.97M of equity and $1.02M of debt at a £9.94M ($13.6M) pre-money valuation, so $17.5M post-money; with this round’s $40M, $57.5M.",
         "source": {
           "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
           "publisher": "Hiverge",
           "date": "2026-12-03"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "metrics": {
         "totalRaisedUsd": 45000000,
@@ -4872,10 +5439,49 @@
           "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
           "publisher": "Tech.eu",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Sifted (November 10, 2026): company filings show $19.4M raised as part of a larger Series A",
+          "url": "https://sifted.eu/articles/nvidia-bet-hiverge-plural-raise/",
+          "publisher": "Sifted",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 5000000,
+          "date": "2025-09-17",
+          "leads": [
+            "Flying Fish"
+          ],
+          "otherInvestors": [
+            "1st Kind",
+            "Cur8 Capital",
+            "Vela Partners",
+            "Ahren Innovation Capital",
+            "Alpha Intelligence Capital",
+            "Hopper-Dean Investors",
+            "Jeff Dean",
+            "StemAI",
+            "10x Founders"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 17530000,
+          "postMoneyConfidence": "manual",
+          "note": "About £3.7M. Entered manually from a source that is not public: $3.97M of equity and $1.02M of debt at a £9.94M pre-money valuation, converted at the rate when announced, so $17.5M post-money; and the investor list.",
+          "source": {
+            "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+            "publisher": "Tech.eu",
+            "date": "2026-12-03"
+          }
+        }
+      ]
     },
     {
       "id": "discovery-loop",
@@ -4930,7 +5536,7 @@
       "lastRound": {
         "series": "Seed",
         "amountUsd": 1200000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 10200000000,
         "date": "2026-12-02",
         "leads": [
           "Radical Ventures",
@@ -4940,11 +5546,22 @@
           "Lightspeed",
           "Kleiner Perkins",
           "Doerr Capital",
-          "Alphabet"
+          "Alphabet",
+          "Rohati Capital",
+          "Laude Ventures",
+          "Matter Venture Partners",
+          "Override",
+          "Geoffrey Hinton",
+          "Fei-Fei Li",
+          "Yann LeCun",
+          "John Hennessy",
+          "Jennifer Doudna",
+          "Raquel Urtasun",
+          "Vint Cerf"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Discovery Loop named Radical Ventures and Khosla Ventures as its leads when it launched on August 5, 2026, and announced the close and size of the round on December 2; more than 200 individuals also invested. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Discovery Loop named Radical Ventures and Khosla Ventures as its leads when it launched on August 5, 2026, and announced the close and size of the round on December 2; more than 200 individuals also invested. Business Insider reported in August 2026 that it was in talks to raise $1B at a valuation of about $10B. Entered manually from a source that is not public: the round closing on September 14, 2026 at a $9B pre-money valuation, so $10.2B post-money; and part of the investor list.",
         "source": {
           "url": "https://www.discoveryloop.com/blog/our-seed-round/",
           "publisher": "Discovery Loop",
@@ -4998,10 +5615,19 @@
           "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
           "publisher": "TechCrunch",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Dealroom News (August 13, 2026), citing Business Insider: in talks to raise $1B at a valuation of around $10B",
+          "url": "https://dealroom.co/news/144858-jeff-deans-ai-startup-is-in-talks-to-raise-1-billion-at-a-10-billion-val/",
+          "publisher": "Dealroom News",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-09"
     }
   ]
 }

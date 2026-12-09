@@ -42,6 +42,16 @@ test('every published dataset passes every rule', () => {
 test('a reported figure without a source fails (rule 1)', () => {
   assert.match(errorsOf(doc([company({ lastRound: round({ source: null }) })])).join('\n'), /no source is attached/);
 });
+test('a round entered by hand may have no public source, but its amount is locked (rules 1, 4c)', () => {
+  const manual = over => company({ lastRound: round({ confidence: 'manual', source: null, postMoneyUsd: null, ...over }) });
+  assert.match(errorsOf(doc([manual()])).join('\n'), /manual round amount must be locked/);
+  assert.deepEqual(errorsOf(doc([manual({ amountUsd: 3e6 }), ])).filter(e => !/locked/.test(e)), [], 'no source is needed');
+  assert.deepEqual(errorsOf(doc([{ ...manual(), locked: ['lastRound.amountUsd'] }])), []);
+  const earlier = { series: 'Seed', amountUsd: 1e6, date: '2025-06-01', confidence: 'manual', source: null };
+  assert.deepEqual(errorsOf(doc([company({ earlierRounds: [earlier] })])), []);
+  assert.match(errorsOf(doc([company({ earlierRounds: [{ ...earlier, confidence: 'reported' }] })])).join('\n'), /no source is attached/);
+  assert.match(errorsOf(doc([company({ earlierRounds: [{ ...earlier, postMoneyUsd: 9e6 }] })])).join('\n'), /manual valuation with no note/);
+});
 test('a hand-entered valuation must be explained and locked (rules 4, 4b)', () => {
   const manual = company({ lastRound: round({ postMoneyConfidence: 'manual' }) });
   const errs = errorsOf(doc([manual])).join('\n');
@@ -99,6 +109,12 @@ test('an acquisition price must be stated and explained (rule 16)', () => {
   assert.match(errorsOf(doc([deal()])).join('\n'), /acquisition price must carry a note/);
   assert.match(errorsOf(doc([deal({ postMoneyUsd: null, note: 'AMD deal.' })])).join('\n'), /no valuation is stated/);
   assert.deepEqual(errorsOf(doc([deal({ note: 'AMD agreed to buy it; not yet closed.' })])), []);
+});
+test('a carried valuation is stated and says where it comes from (rule 16b)', () => {
+  const carried = over => company({ lastRound: round({ postMoneyBasis: 'carried', postMoneyUsd: 3e7, ...over }) });
+  assert.match(errorsOf(doc([carried()])).join('\n'), /carried valuation must carry a note/);
+  assert.match(errorsOf(doc([carried({ postMoneyUsd: null, note: 'From the seed.' })])).join('\n'), /no valuation is stated/);
+  assert.deepEqual(errorsOf(doc([carried({ note: 'The seed valuation plus this round.' })])), []);
 });
 test('scores are set in steps of 5', () => {
   const fine = company({ axes: { ...company().axes, breadth: { score: 52, rationale: 'Mail and calendar.' } } });

@@ -35,6 +35,8 @@ function valuationBlock(c) {
       ? 'It is the price of an announced acquisition, not the price of a funding round, so it is not comparable with the round valuations beside it. On the map, bubble size grows with it.'
       : level === 'rumored'
       ? 'It is the price reported for a round still being negotiated, so it may change or never close. On the map, bubble size grows with it.'
+      : c.valBasis === 'carried'
+      ? 'The latest round’s price is not known, so this is the post-money valuation of the last round with a known price plus the money raised since then. It is not a current market value. On the map, bubble size grows with it.'
       : 'Post-money valuation is the price implied by the last priced round, not a current market value. On the map, bubble size grows with it.',
     c.cls === 'acquired' && !isDealPrice(c) ? 'For an acquired company this is the last private-round valuation, not the acquisition price.' : null,
   ].filter(Boolean);

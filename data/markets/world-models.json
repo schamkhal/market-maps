@@ -165,6 +165,11 @@
             "x": "middle 0",
             "y": "above 2"
           },
+          "happy-oyster": {
+            "form": "stacked",
+            "x": "middle -27",
+            "y": "middle -15"
+          },
           "matrix-game": {
             "form": "stacked",
             "x": "right 4",
@@ -301,7 +306,7 @@
         }
       }
     },
-    "asOf": "2026-12-07",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2653,11 +2658,22 @@
           "Earlybird Venture Capital"
         ],
         "otherInvestors": [
-          "Speedinvest"
+          "Speedinvest",
+          "Robin Rombach",
+          "Victor Riparbelli",
+          "Steffen Tjerrild",
+          "Christian Stiebner",
+          "Edward Grefenstette",
+          "Maximilian Odendahl",
+          "Jon Barron",
+          "Rahul Garg",
+          "Sergej Epp",
+          "Elias Schneider",
+          "Paul Whitehead"
         ],
         "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "Dated by the public announcement: SpAItial came out of stealth on May 27, 2025, with Tech.eu reporting the seed as €11.4M ($13M), led by Earlybird Venture Capital. Entered manually from a source that is not public: the round as $14.4M on May 26, 2025 and its $59.7M post-money valuation.",
+        "note": "Dated by the public announcement: SpAItial came out of stealth on May 27, 2025, with Tech.eu reporting the seed as €11.4M ($13M), led by Earlybird Venture Capital. Entered manually from a source that is not public: the round as £10.8M ($14.4M) on May 26, 2025, at a £34.0M pre-money valuation, so $59.7M post-money; and the angel investors.",
         "source": {
           "url": "https://tech.eu/2025/05/27/spaitial-emerges-from-stealth-with-13m-seed-for-ai-native-3d-applications/",
           "publisher": "Tech.eu",
@@ -2729,7 +2745,8 @@
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.otherInvestors"
       ],
       "lastVerified": "2026-12-07"
     },
@@ -3053,10 +3070,16 @@
           "url": "https://bfl.ai/blog",
           "publisher": "Black Forest Labs",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Fortune (February 17, 2026): $300M Series B at a $3.25B valuation, co-led by AMP and Salesforce Ventures",
+          "url": "https://fortune.com/2026/02/17/ai-startup-that-has-quietly-become-one-of-europes-most-valuable-companies/",
+          "publisher": "Fortune",
+          "date": "2026-12-09"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "hy-world",

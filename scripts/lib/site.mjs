@@ -29,6 +29,7 @@ export const FONTS_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@
 const TEMPLATE_FILES = {
   page: 'templates/map.html', styles: 'templates/map.css', model: 'templates/map-model.mjs',
   layout: 'templates/label-layout.mjs', profile: 'templates/profile.mjs', app: 'templates/map.js',
+  search: 'templates/site-search.mjs',
 };
 export function loadTemplates(root) {
   return Object.fromEntries(Object.entries(TEMPLATE_FILES).map(([key, file]) => [key, fs.readFileSync(path.join(root, file), 'utf8')]));
@@ -85,7 +86,7 @@ export function toPagePayload(m, { logo = () => null } = {}) {
       valNote: c.lastRound.note ?? null,
       src: src(c.lastRound.source),
       ...(c.lastRound.postMoneySource ? { valSrc: src(c.lastRound.postMoneySource) } : {}),
-      ...(c.lastRound.postMoneyBasis === 'acquisition' ? { valBasis: 'acquisition' } : {}),
+      ...(['acquisition', 'carried'].includes(c.lastRound.postMoneyBasis) ? { valBasis: c.lastRound.postMoneyBasis } : {}),
       ...Object.fromEntries(axes.map(k => [k, c.axes[k]?.score ?? null])),
       ...(Object.keys(rationales).length ? { rationales } : {}),
       news: (c.news ?? []).map(article),
@@ -110,6 +111,29 @@ function linker(relative) {
 const stripImports = source => source.replace(/^import\s[^;]+;\s*$/gm, '');
 const inlineJSON = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const BRAND_ICON = '<span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+const SEARCH_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 10.5 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+
+// The company search every masthead carries (templates/site-search.mjs): the
+// box, and the script that fills it. `root` and `file` say how this page links
+// to a map: "/" and "" in production, "../" and "index.html" in relative builds.
+export function searchBox({ root, file, script }) {
+  return `<div class="site-search" data-site-search data-root="${esc(root)}" data-file="${esc(file)}">
+      <button type="button" class="search-toggle" aria-label="Search companies" aria-expanded="false" aria-controls="siteSearchField">${SEARCH_ICON}</button>
+      <div class="search-field" id="siteSearchField">${SEARCH_ICON}<input type="search" id="siteSearchInput" placeholder="Search companies" aria-label="Search companies on every map" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="siteSearchList"><button type="button" class="search-cancel">Cancel</button><div class="search-results" id="siteSearchList" role="listbox" aria-label="Matching companies" hidden></div></div>
+      <script src="${esc(script)}" defer></script>
+    </div>`;
+}
+
+// Every company on every map, by the names a visitor may know it by.
+export function searchIndex(maps) {
+  return {
+    maps: maps.map(m => ({ id: m.market.id, name: m.market.name })),
+    items: maps.flatMap((m, index) => m.companies.map(c => {
+      const alt = [...new Set([c.shortName, c.company, c.brand, ...(c.aliases ?? [])].filter(name => name && name !== c.name))];
+      return { n: c.name, ...(alt.length ? { a: alt } : {}), m: index, id: c.id };
+    })),
+  };
+}
 
 // A shared link previews as `image` ({ url, alt }, an absolute URL) when the
 // page has one: LinkedIn, Slack and iMessage read og:image, X twitter:image.
@@ -186,6 +210,10 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
     (logoHrefs[m.market.id] ??= {})[id] = { logo: href(variants.light), ...(variants.dark ? { logoDark: href(variants.dark) } : {}) };
   }
 
+  // One search script serves every page, with the company index in front of it.
+  if (templates.search) files.set('assets/search.js', `(function () {\n'use strict';\n${stripImports(templates.search).replace(/^export /gm, '')}\nstartSearch(${inlineJSON(searchIndex(maps))});\n})();\n`);
+  const search = depth => templates.search ? searchBox({ root: link.root(depth, ''), file: relative ? 'index.html' : '', script: link.asset(depth, 'search.js') }) : '';
+
   const mapsFor = depth => maps.map(m => ({ id: m.market.id, name: m.market.name, edition: m.market.edition ?? null, href: link.map(depth, m.market.id) }));
 
   // Static pages share the map's stylesheet, masthead and footer, so a visitor
@@ -196,6 +224,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   <header class="masthead">
     <a class="wordmark" href="${link.home(depth)}">${BRAND_ICON}AI Market maps</a>
     ${nav ? `<nav aria-label="Main navigation">${nav}</nav>` : ''}
+    ${search(depth)}
   </header>
   <main class="${mainClass}">${inner}</main>
   <footer class="site-footer"><span>Educational use only · not investment advice</span></footer>
@@ -230,7 +259,8 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
     // The home link and the title are right in the HTML itself, before any script runs.
     let page = templates.page
       .replaceAll('data-home href="./"', () => `data-home href="${link.home(1)}"`)
-      .replace('<h1 id="pageTitle"></h1>', () => `<h1 id="pageTitle">${esc(m.market.name)}</h1>`);
+      .replace('<h1 id="pageTitle"></h1>', () => `<h1 id="pageTitle">${esc(m.market.name)}</h1>`)
+      .replace('<!--__SEARCH__-->', () => search(1));
     page = page.replace('/*__STYLES__*/', () => templates.styles);
     page = page.replace('/*__MODEL__*/', () => templates.model);
     page = page.replace('/*__LAYOUT__*/', () => stripImports(templates.layout));

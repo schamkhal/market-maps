@@ -307,7 +307,7 @@ th[aria-sort=descending],th[aria-sort=ascending]{color:var(--ink)}
 html.card body{overflow:hidden}
 html.card .page{padding:0 34px}
 html.card .masthead{height:52px;border-bottom:0}
-html.card .masthead nav,html.card .map-switch,html.card .skip-link{display:none}
+html.card .masthead nav,html.card .map-switch,html.card .site-search,html.card .skip-link{display:none}
 html.card .hero{padding:0 0 12px;align-items:flex-end}
 html.card .hero h1{font-size:40px;margin:0}
 html.card .hero .lede,html.card .hero .snapshot{display:none}
@@ -329,3 +329,31 @@ html.card .map-card-body{padding:16px 24px 20px}
 html.card .map-card-tagline{margin:6px 0 0}
 html.card .map-card-body>:not(.map-card-heading):not(.map-card-tagline),html.card .map-card-new,html.card .hub-method{display:none}
 html.card .hub-hero{padding:10px 0 24px}
+/* Company search (templates/site-search.mjs): a box in every masthead; phones get a button that opens it over the masthead. */
+.masthead{position:relative}
+.site-search{position:relative;margin-left:auto;display:flex;align-items:center}
+.search-field{position:relative;display:flex;align-items:center;gap:8px}
+.site-search svg{width:15px;height:15px;flex:none}
+.search-field>svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--muted);pointer-events:none}
+.search-field input{width:210px;height:34px;padding:0 10px 0 32px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:13px;transition:width .15s ease,border-color .15s ease}
+.search-field input:focus{width:270px;border-color:var(--accent-line);outline:none;box-shadow:0 0 0 3px var(--accent-soft)}
+.search-field input::placeholder{color:var(--muted)}
+.search-results{position:absolute;z-index:35;top:calc(100% + 6px);right:0;width:340px;max-height:min(440px,70vh);overflow:auto;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow-card)}
+.search-option{display:flex;flex-direction:column;gap:1px;padding:8px 10px;border-radius:7px;text-decoration:none}
+.search-option b{font-weight:550;color:var(--ink)}
+.search-option span{font-size:12px;color:var(--muted)}
+.search-option[aria-selected="true"]{background:var(--soft)}
+.search-option[aria-selected="true"] b{color:var(--accent)}
+.search-empty{margin:0;padding:10px;color:var(--muted);font-size:13px}
+.search-toggle,.search-cancel{display:none;border:0;background:none;padding:0}
+@media(max-width:1100px){.search-field input{width:170px}.search-field input:focus{width:230px}}
+@media(max-width:700px){
+  .site-search{position:static;margin-left:0}
+  .search-toggle{display:grid;place-items:center;width:36px;height:36px;margin-right:-8px;color:var(--ink)}
+  .search-field{display:none}
+  .site-search.open .search-field{display:flex;position:absolute;z-index:30;inset:0;background:var(--paper)}
+  .site-search.open .search-field input,.site-search.open .search-field input:focus{flex:1;width:auto;font-size:16px}
+  .search-cancel{display:block;color:var(--accent);font-size:14px}
+  .search-results{left:0;right:0;width:auto}
+}
+@media(prefers-reduced-motion:reduce){.search-field input{transition:none}}

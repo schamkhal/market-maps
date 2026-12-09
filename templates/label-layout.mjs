@@ -339,12 +339,15 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [], pinned = new Ma
   const covers = info => info.covers ??= coversMark(info.box, info.node);
   const nearer = info => info.ambiguous ??= ambiguous(info.node, info.box);
   const shown = info => info.shown ??= leaderShown(info.node, info.box, compact);
-  // Its leader through other companies' marks.
+  // Its leader through other companies' marks: through the clearance around
+  // them, as sampled along the line, or through the mark itself, measured
+  // exactly as a pin is (a long leader can step over a small mark between
+  // samples).
   const throughMarks = info => {
     if (info.throughMarks === undefined) {
       const { node, end, long } = info;
       let count = 0;
-      if (long) marks.forEach((mark, index) => { if (nodes[index] !== node && !insideBubble(node, nodes[index]) && hitsBox(node, end, mark)) count++; });
+      if (long) marks.forEach((mark, index) => { const other = nodes[index]; if (other !== node && !insideBubble(node, other) && (hitsBox(node, end, mark) || lineCrossesMark(node, end, other))) count++; });
       info.throughMarks = count;
     }
     return info.throughMarks;

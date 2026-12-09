@@ -208,10 +208,20 @@
             "x": "right 4",
             "y": "middle 0"
           },
+          "antom-agentic": {
+            "form": "inline",
+            "x": "right 0",
+            "y": "middle -1"
+          },
           "cloudflare-pay-per-use": {
             "form": "stacked",
             "x": "left 4",
             "y": "middle 6"
+          },
+          "google-ucp": {
+            "form": "stacked",
+            "x": "left 0",
+            "y": "middle 1"
           },
           "kite": {
             "form": "name",
@@ -247,6 +257,11 @@
             "form": "inline",
             "x": "right 1",
             "y": "middle 6"
+          },
+          "skyfire": {
+            "form": "name",
+            "x": "right 0",
+            "y": "middle 7"
           },
           "snaplii-a2m": {
             "form": "stacked",
@@ -301,7 +316,7 @@
             "y": "above 6"
           },
           "antom-agentic": {
-            "form": "stacked",
+            "form": "inline",
             "x": "right 6",
             "y": "middle 1"
           },
@@ -314,6 +329,11 @@
             "form": "stacked",
             "x": "middle -12",
             "y": "middle -22"
+          },
+          "google-ucp": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle -4"
           },
           "kite": {
             "form": "stacked",
@@ -436,8 +456,8 @@
           },
           "crossmint": {
             "form": "name",
-            "x": "middle -7",
-            "y": "above 3"
+            "x": "middle -38",
+            "y": "above 2"
           },
           "firmly": {
             "form": "name",
@@ -451,8 +471,8 @@
           },
           "kite": {
             "form": "name",
-            "x": "middle -15",
-            "y": "middle 9"
+            "x": "right 3",
+            "y": "middle 5"
           },
           "mastercard": {
             "form": "stacked",
@@ -461,18 +481,18 @@
           },
           "monid": {
             "form": "name",
-            "x": "middle 13",
-            "y": "above 0"
+            "x": "middle 18",
+            "y": "below 39"
           },
           "moonpay-agents": {
             "form": "stacked",
-            "x": "middle -11",
-            "y": "below 0"
+            "x": "middle -32",
+            "y": "below 2"
           },
           "natural": {
             "form": "name",
-            "x": "middle 15",
-            "y": "above 2"
+            "x": "right 5",
+            "y": "middle 6"
           },
           "nevermined": {
             "form": "name",
@@ -511,8 +531,8 @@
           },
           "skyfire": {
             "form": "name",
-            "x": "right 2",
-            "y": "middle 0"
+            "x": "middle 11",
+            "y": "below 4"
           },
           "snaplii-a2m": {
             "form": "stacked",
@@ -526,8 +546,8 @@
           },
           "sponge": {
             "form": "name",
-            "x": "middle 24",
-            "y": "below 2"
+            "x": "middle -2",
+            "y": "above 18"
           },
           "stripe": {
             "form": "stacked",
@@ -553,13 +573,13 @@
           },
           "agentcard": {
             "form": "stacked",
-            "x": "middle -2",
-            "y": "middle -11"
+            "x": "left 1",
+            "y": "middle 6"
           },
           "agentcore-payments": {
             "form": "stacked",
-            "x": "middle -34",
-            "y": "middle -12"
+            "x": "left 0",
+            "y": "middle 6"
           },
           "alchemy-agentcard": {
             "form": "stacked",
@@ -593,8 +613,8 @@
           },
           "coinbase-x402": {
             "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
+            "x": "middle 6",
+            "y": "above 3"
           },
           "crossmint": {
             "form": "stacked",
@@ -612,9 +632,9 @@
             "y": "above 2"
           },
           "kite": {
-            "form": "stacked",
-            "x": "middle 5",
-            "y": "above 2"
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
           },
           "mastercard": {
             "form": "stacked",
@@ -629,8 +649,8 @@
           },
           "moonpay-agents": {
             "form": "stacked",
-            "x": "middle -12",
-            "y": "below 0"
+            "x": "middle -46",
+            "y": "below 2"
           },
           "natural": {
             "form": "stacked",
@@ -639,8 +659,8 @@
           },
           "nevermined": {
             "form": "stacked",
-            "x": "middle 5",
-            "y": "middle 22"
+            "x": "middle -27",
+            "y": "middle 19"
           },
           "paypal": {
             "form": "stacked",
@@ -664,8 +684,8 @@
           },
           "sapiom": {
             "form": "stacked",
-            "x": "middle 42",
-            "y": "middle 31"
+            "x": "middle 0",
+            "y": "below 2"
           },
           "shopify": {
             "form": "stacked",
@@ -674,8 +694,8 @@
           },
           "skyfire": {
             "form": "stacked",
-            "x": "middle 28",
-            "y": "below 15"
+            "x": "middle -1",
+            "y": "below 3"
           },
           "snaplii-a2m": {
             "form": "stacked",
@@ -710,7 +730,7 @@
         }
       }
     },
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2017,7 +2037,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 18000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 156880000,
         "date": "2025-09-02",
         "leads": [
           "PayPal Ventures",
@@ -2028,11 +2048,25 @@
           "Samsung Next",
           "SBI US Gateway Fund",
           "Vertex Ventures",
-          "Coinbase Ventures"
+          "Coinbase Ventures",
+          "Hashkey Capital",
+          "Avalanche",
+          "LayerZero",
+          "Animoca Brands",
+          "Alchemy Insights",
+          "GS Futures",
+          "Essence Venture Capital",
+          "WAGMI Ventures",
+          "RR2 Capital",
+          "GSR",
+          "Dispersion Capital",
+          "Alumni Ventures",
+          "Hashed",
+          "Essence Development"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Coinbase Ventures invested after the round, in October 2025; Kite’s April 30, 2026 launch release puts total funding at $35M. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Coinbase Ventures invested after the round, in October 2025; Kite’s April 30, 2026 launch release puts total funding at $35M. Entered manually from a source that is not public: Series A-1 to A-3 closing on October 27, 2025, $25.9M of equity and $7.1M of debt, at a $131M pre-money valuation, so $156.9M post-money; and most of the investor list.",
         "source": {
           "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
           "publisher": "PayPal",
@@ -2088,7 +2122,10 @@
           "date": "2026-12-05"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors"
+      ],
       "lastVerified": "2026-12-05"
     },
     {
@@ -2132,36 +2169,24 @@
         }
       },
       "lastRound": {
-        "series": "Series A",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": "2025-03-18",
-        "leads": [
-          "Ribbit Capital"
-        ],
+        "series": "Venture round",
+        "amountUsd": 75000,
+        "postMoneyUsd": 166275000,
+        "date": "2026-05-04",
+        "leads": [],
         "otherInvestors": [
-          "Franklin Templeton",
-          "Nyca",
-          "First Round",
-          "Lightspeed Faction"
+          "Sentinel Global",
+          "Flourish Ventures"
         ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Fortune reports the $23.6M as the total across a seed, a Series A led by Ribbit Capital and a strategic round; the Series A amount alone was not disclosed. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.prnewswire.com/news-releases/crossmint-secures-23-6m-to-bring-businesses--ai-agents-onchain-302404384.html",
-          "publisher": "Crossmint / PR Newswire",
-          "date": "2025-03-18"
-        }
+        "confidence": "manual",
+        "postMoneyConfidence": "manual",
+        "note": "Entered manually from a source that is not public: $75K from Sentinel Global and Flourish Ventures on May 4, 2026. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $23.6M round led by Ribbit Capital, announced March 18, 2025, entered manually as debt and Series A-3 and A-4 equity at a $166.2M pre-money valuation. How much of that round was debt is not known, so all of it is treated as debt and its valuation is the pre-money one; with the $75K since, $166.3M.",
+        "source": null,
+        "postMoneyBasis": "carried"
       },
       "metrics": {
-        "totalRaisedUsd": 23600000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.prnewswire.com/news-releases/crossmint-secures-23-6m-to-bring-businesses--ai-agents-onchain-302404384.html",
-          "publisher": "Crossmint / PR Newswire",
-          "date": "2025-03-18"
-        }
+        "totalRaisedUsd": 23675000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -2227,8 +2252,48 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.amountUsd",
+        "lastRound.date",
+        "lastRound.otherInvestors",
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-07",
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 23600000,
+          "date": "2025-03-18",
+          "leads": [
+            "Ribbit Capital"
+          ],
+          "otherInvestors": [
+            "GMO Venture Partners",
+            "Circle",
+            "Alchemy Ventures",
+            "Commerce Ventures",
+            "Endeavor Catalyst",
+            "Nyca Partners",
+            "Pear VC",
+            "First Round Capital",
+            "Faction Ventures",
+            "Abstract Ventures",
+            "Hacker Fellowship Zero",
+            "Franklin Resources"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 166200000,
+          "postMoneyConfidence": "manual",
+          "note": "Fortune reports the $23.6M as the total across a seed, a Series A led by Ribbit Capital and a strategic round. Entered manually from a source that is not public: the round as $23.6M of debt and Series A-3 and A-4 equity, closing on December 30, 2025, at a $166.2M pre-money valuation, and most of the investor list. How much was debt is not known, so its valuation is taken as the pre-money one.",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/crossmint-secures-23-6m-to-bring-businesses--ai-agents-onchain-302404384.html",
+            "publisher": "Crossmint / PR Newswire",
+            "date": "2025-03-18"
+          }
+        }
+      ]
     },
     {
       "id": "skyfire",
@@ -2271,25 +2336,23 @@
         }
       },
       "lastRound": {
-        "series": "Seed",
+        "series": "SAFE",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": null,
+        "date": "2026-03-11",
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Plug and Play Tech Center",
+          "Shore Capital Partners"
+        ],
         "confidence": "undisclosed",
-        "postMoneyConfidence": null,
-        "note": "Two seed rounds in 2024 from investors including a16z CSX, Coinbase Ventures and Neuberger Berman total about $9.5M; no round since.",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Entered manually from a source that is not public: SAFE notes of undisclosed size on March 11, 2026 from Plug and Play Tech Center and Shore Capital Partners; a 2025 round of undisclosed size and date from Experian Ventures, Evolution Equity Partners, Ellipsis Venture and DCVC; and total funding of at least $14.5M. Publicly, Skyfire’s 2024 seed rounds, led by Coinbase Ventures with a16z CSX, bring its funding to about $9.5M. Valuation not disclosed.",
         "source": null
       },
       "metrics": {
-        "totalRaisedUsd": 9500000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://rye.com/blog/agentic-commerce-startups",
-          "publisher": "Rye",
-          "date": "2026-03-12"
-        }
+        "totalRaisedUsd": 14500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -2331,20 +2394,107 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-07",
+      "earlierRounds": [
+        {
+          "series": "Venture round",
+          "amountUsd": null,
+          "date": "2025-01-01",
+          "leads": [],
+          "otherInvestors": [
+            "Experian Ventures",
+            "Evolution Equity Partners",
+            "Ellipsis Venture",
+            "DCVC"
+          ],
+          "confidence": "undisclosed",
+          "note": "Entered manually from a source that is not public: a round of undisclosed size in 2025; only the year was given, so it is dated January 1.",
+          "source": null
+        },
+        {
+          "series": "Seed",
+          "amountUsd": 8500000,
+          "date": "2024-08-21",
+          "leads": [
+            "Coinbase Ventures"
+          ],
+          "otherInvestors": [
+            "DRW Venture Capital",
+            "Gemini",
+            "Everyrealm",
+            "Ripple",
+            "Red Beard Capital",
+            "Andreessen Horowitz",
+            "Blitzscaling Ventures",
+            "Sarah Smith Fund",
+            "Inception Capital",
+            "Draper Associates",
+            "Arrington Capital",
+            "Circle Ventures",
+            "Crossbeam Venture Partners",
+            "Intersection Growth Partners",
+            "Sfermion",
+            "Arca",
+            "Neuberger Berman",
+            "FBG Capital",
+            "Brevan Howard Asset Management"
+          ],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "source": null
+        },
+        {
+          "series": "Seed",
+          "amountUsd": 6000000,
+          "date": "2022-07-14",
+          "leads": [
+            "DRW Venture Capital",
+            "Intersection Growth Partners",
+            "Neuberger Berman"
+          ],
+          "otherInvestors": [
+            "Gemini",
+            "Everyrealm",
+            "BlockFi Ventures",
+            "Ripple Labs",
+            "Gemini Frontier Fund",
+            "Draper Associates",
+            "Outpost Ventures",
+            "Hidden River",
+            "Inception Capital",
+            "Red Beard Ventures",
+            "Circle Ventures",
+            "Crossbeam Venture Partners",
+            "FJ Labs",
+            "Arrington Capital",
+            "Sfermion",
+            "Arca",
+            "FBG Capital"
+          ],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "rye",
       "name": "Rye",
       "company": "Rye",
       "aliases": [],
-      "class": "independent",
+      "class": "acquired",
       "category": "checkout",
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://rye.com",
-      "description": "Universal Checkout API that lets any AI agent buy from an online merchant with only a product URL and a tokenized payment method, with no integration needed from the merchant; a Product Data API returns live product details from any merchant URL. Jolly announced in September 2026 that it will acquire Rye.",
+      "description": "Universal Checkout API that lets any AI agent buy from an online merchant with only a product URL and a tokenized payment method, with no integration needed from the merchant; a Product Data API returns live product details from any merchant URL. Jolly acquired Rye in 2026.",
       "founded": 2021,
       "founders": [
         {
@@ -2375,25 +2525,19 @@
         }
       },
       "lastRound": {
-        "series": "Seed",
-        "amountUsd": 14000000,
+        "series": "Acquired by Jolly",
+        "amountUsd": null,
         "postMoneyUsd": null,
-        "date": "2022-10-11",
-        "leads": [
-          "a16z crypto"
-        ],
-        "otherInvestors": [
-          "Goat Capital",
-          "Solana Ventures",
-          "L Catterton"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Jolly announced on September 14, 2026 that it will acquire Rye, with no closing date or price given; Rye is shown as independent until the deal closes. The company began as a commerce API and repositioned around AI agents. No later round has been confirmed. Valuation not disclosed.",
+        "date": "2026-09-14",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": null,
+        "note": "Jolly announced on September 14, 2026 that it would acquire Rye; the price was not disclosed. Entered manually from a source that is not public: the acquisition, dated August 20, 2026. Rye’s developer documentation now sits on a Jolly domain. Before it, Rye raised a $14M seed led by a16z crypto (CoinDesk, October 11, 2022).",
         "source": {
-          "url": "https://www.coindesk.com/business/2022/10/11/a16z-leads-14m-funding-round-for-new-e-commerce-platform-from-twitch-co-founder",
-          "publisher": "CoinDesk",
-          "date": "2022-10-11"
+          "url": "https://jolly.com/employers/newsroom/jolly-to-acquire-rye",
+          "publisher": "Jolly",
+          "date": "2026-09-14"
         }
       },
       "metrics": {
@@ -2443,10 +2587,24 @@
           "url": "https://www.jolly.com/newsroom",
           "publisher": "Jolly",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Jolly newsroom: Jolly to acquire Rye, an a16z-backed agentic commerce company",
+          "url": "https://jolly.com/employers/newsroom/jolly-to-acquire-rye",
+          "publisher": "Jolly",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Rye’s documentation is now served from a Jolly domain",
+          "url": "https://docs.commerce.jolly.dev/faq",
+          "publisher": "Rye / Jolly",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
+      "locked": [
+        "lastRound.series"
+      ],
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "firmly",
@@ -2605,7 +2763,7 @@
       "lastRound": {
         "series": "Seed",
         "amountUsd": 4000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 32720000,
         "date": "2025-01-09",
         "leads": [
           "Generative Ventures"
@@ -2616,11 +2774,16 @@
           "Halo Capital",
           "Factor Capital",
           "Lyrik Ventures",
-          "Arca"
+          "Arca",
+          "Mentha Partners",
+          "Benjamin Fielding",
+          "David Minarsch",
+          "Richard Blythman",
+          "Mark Schmidt"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Announced January 9, 2025. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Announced January 9, 2025. Entered manually from a source that is not public: the round as €3.8M closing on December 1, 2024, at a €28.0M pre-money valuation, so about €31.8M ($32.7M) post-money, converted at the rate when announced; and part of the investor list.",
         "source": {
           "url": "https://finovate.com/nevermined-raises-4-million-for-decentralized-ai-payments-protocol/",
           "publisher": "Finovate",
@@ -2682,7 +2845,10 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors"
+      ],
       "lastVerified": "2026-12-07"
     },
     {

@@ -59,6 +59,12 @@ test('every dataset string is escaped', () => {
   assert.doesNotMatch(html, /<script>/);
   assert.match(html, /Angel &lt;script&gt;/);
 });
+test('a carried valuation explains that it adds the money raised since the last priced round', () => {
+  const html = renderProfile({ ...base, valBasis: 'carried' });
+  assert.match(html, /Post-money valuation/);
+  assert.match(html, /last round with a known price plus the money raised since then/);
+  assert.doesNotMatch(renderProfile(base), /money raised since then/);
+});
 test('profiles no longer list round investors', () => {
   assert.doesNotMatch(renderProfile(base), /Round investors|Lead Fund/);
 });

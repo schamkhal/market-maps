@@ -342,10 +342,15 @@
             "x": "left 3",
             "y": "middle 15"
           },
+          "persona": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "above 3"
+          },
           "poke": {
             "form": "stacked",
-            "x": "right 3",
-            "y": "middle 12"
+            "x": "middle 19",
+            "y": "middle 28"
           },
           "simular": {
             "form": "inline",
@@ -371,6 +376,11 @@
             "form": "stacked",
             "x": "left 2",
             "y": "middle 10"
+          },
+          "wajo": {
+            "form": "stacked",
+            "x": "middle 1",
+            "y": "below 0"
           }
         }
       },
@@ -423,9 +433,8 @@
           },
           "simular": {
             "form": "name",
-            "x": "right 1",
-            "y": "below 0",
-            "keep": true
+            "x": "middle 24",
+            "y": "below 0"
           },
           "siri": {
             "form": "stacked",
@@ -567,7 +576,7 @@
         }
       }
     },
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2489,7 +2498,7 @@
       },
       "lastRound": {
         "series": "Seed + Series A",
-        "amountUsd": null,
+        "amountUsd": 32700000,
         "postMoneyUsd": 100000000,
         "date": "2023-09-18",
         "leads": [
@@ -2501,11 +2510,12 @@
           "General Catalyst",
           "G9 Ventures",
           "Red Antler",
-          "Offline Ventures"
+          "Offline Ventures",
+          "Future Back Ventures (Bain & Company)"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $100M valuation and the $32.7M total funding were entered manually from a source that cannot be disclosed. The latest public round is the 2023 seed and Series A led by Forerunner Ventures.",
+        "note": "Duckbill announced $33M in seed and Series A funding led by Forerunner Ventures in September 2023. Entered manually from a source that is not public: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
         "source": {
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
@@ -2548,13 +2558,20 @@
           "url": "https://www.getduckbill.com",
           "publisher": "Duckbill",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Duckbill launch post: $33M in seed and Series A funding led by Forerunner Ventures, with Future Back Ventures by Bain & Company",
+          "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
+          "publisher": "Duckbill",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.amountUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "littlebird",
@@ -2716,36 +2733,22 @@
         }
       },
       "lastRound": {
-        "series": "Strategic investment",
-        "amountUsd": null,
-        "postMoneyUsd": 25000000,
-        "date": "2025-08-19",
-        "leads": [
-          "Muse Capital"
-        ],
+        "series": "Seed",
+        "amountUsd": 3000000,
+        "postMoneyUsd": 28000000,
+        "date": "2026-08-31",
+        "leads": [],
         "otherInvestors": [
-          "Wisdom Ventures",
-          "Olivia Munn",
-          "Monique and Melvin Rodriguez",
-          "Mindy Kaling",
-          "Abby Wambach",
-          "Sarah Harden",
-          "Hannah Bronfman",
-          "Jenny Mollen",
-          "Lavinia Errico",
-          "Abby Miller Levy"
+          "Emmeline Ventures"
         ],
-        "confidence": "reported",
+        "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "The $25M valuation and the $6M total funding were entered manually from a source that cannot be disclosed. The latest public news is a strategic investment led by Muse Capital in August 2025, amount undisclosed.",
-        "source": {
-          "url": "https://www.prnewswire.com/news-releases/ohaiai-raises-strategic-investment-led-by-muse-capital-celebrity-and-executive-mothers-to-save-parents-hours-of-mental-load-302533511.html",
-          "publisher": "Ohai.ai / PR Newswire",
-          "date": "2025-08-19"
-        }
+        "note": "Entered manually from a source that is not public: a $3M seed from Emmeline Ventures and others on August 31, 2026, not announced. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $6M seed led by Eniac Ventures and LifeX Ventures, announced in January 2024, entered manually at a $19M pre-money valuation, so $25M post-money; plus this $3M. The August 2025 strategic round led by Muse Capital was not sized. Total funding is at least $9M.",
+        "source": null,
+        "postMoneyBasis": "carried"
       },
       "metrics": {
-        "totalRaisedUsd": 6000000,
+        "totalRaisedUsd": 9000000,
         "totalRaisedConfidence": "manual"
       },
       "news": [
@@ -2796,9 +2799,70 @@
       ],
       "locked": [
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.amountUsd",
+        "lastRound.date",
+        "lastRound.otherInvestors",
+        "earlierRounds"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-05",
+      "earlierRounds": [
+        {
+          "series": "Strategic investment",
+          "amountUsd": null,
+          "date": "2025-08-19",
+          "leads": [
+            "Muse Capital"
+          ],
+          "confidence": "undisclosed",
+          "note": "Amount not disclosed. Entered manually from a source that is not public: the other investors.",
+          "source": {
+            "url": "https://www.prnewswire.com/news-releases/ohaiai-raises-strategic-investment-led-by-muse-capital-celebrity-and-executive-mothers-to-save-parents-hours-of-mental-load-302533511.html",
+            "publisher": "Ohai.ai / PR Newswire",
+            "date": "2025-08-19"
+          },
+          "otherInvestors": [
+            "Wisdom Ventures Fund",
+            "Olivia Munn",
+            "Melvin Rodriguez",
+            "Monique Rodriguez",
+            "Mindy Kaling",
+            "Mary Abigail Wambach",
+            "Sarah Harden",
+            "Hannah Bronfman",
+            "Lavinia Errico",
+            "Abby Levy",
+            "Jenny Mollen",
+            "Offline Ventures",
+            "Suncoast Ventures"
+          ]
+        },
+        {
+          "series": "Seed",
+          "amountUsd": 6000000,
+          "date": "2023-12-05",
+          "leads": [
+            "Eniac Ventures",
+            "LifeX Ventures"
+          ],
+          "otherInvestors": [
+            "Wavemaker Partners",
+            "New Enterprise Associates",
+            "Learn Capital",
+            "K5 Global",
+            "Bright Ventures",
+            "Bad Bitch Empire",
+            "Muse Capital",
+            "Wisdom Ventures",
+            "Rethink Capital Partners"
+          ],
+          "confidence": "manual",
+          "postMoneyUsd": 25000000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually from a source that is not public: $6M closing on December 5, 2023 at a $19M pre-money valuation, so $25M post-money. The round was announced in January 2024.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "pally",
@@ -2991,7 +3055,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": null,
-        "note": "Announced January 30, 2025. VentureBeat calls Martin Y Combinator-backed and names its investors but no lead.",
+        "note": "Announced January 30, 2025. VentureBeat calls Martin Y Combinator-backed and names its investors but no lead. Total funding adds Y Combinator’s $500K from Martin’s Summer 2023 batch, entered manually from a source that is not public.",
         "source": {
           "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
           "publisher": "VentureBeat",
@@ -2999,13 +3063,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 2000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
-          "publisher": "VentureBeat",
-          "date": "2025-01-30"
-        }
+        "totalRaisedUsd": 2500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -3057,10 +3116,24 @@
           "url": "https://www.trymartin.com",
           "publisher": "Martin",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Y Combinator: the company is now Letterbook (Summer 2023 batch); its April 14, 2026 launch calls Martin its last product",
+          "url": "https://www.ycombinator.com/launches/PxF-letterbook-ai-customer-support-built-for-startups",
+          "publisher": "Y Combinator",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Martin site: still offers sign-up and an iOS app; no shutdown notice",
+          "url": "https://www.trymartin.com/",
+          "publisher": "Martin",
+          "date": "2026-12-09"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-06"
+      "locked": [
+        "metrics.totalRaisedUsd"
+      ],
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "comet",
@@ -5198,7 +5271,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 21500000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 82000000,
         "date": "2025-12-02",
         "leads": [
           "Felicis"
@@ -5207,11 +5280,13 @@
           "NVentures",
           "Basis Set Ventures",
           "Flying Fish Ventures",
-          "South Park Commons"
+          "South Park Commons",
+          "Vela Partners",
+          "Lenny Rachitsky"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Lenny Rachitsky also invested. Basis Set led a $5M seed before this round, so total funding is $26.5M, which Basis Set rounds to $27M. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Basis Set led a $5M seed before this round. Entered manually from a source that is not public: the round as a mix of debt and Series A equity at an $82M pre-money valuation, and $27M of total funding, which counts a $500K South Park Commons grant from September 2023. How much of the round was debt is not known, so all of it is treated as debt: the valuation shown is the pre-money one, and total funding includes the round.",
         "source": {
           "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
           "publisher": "Simular",
@@ -5219,13 +5294,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 26500000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://www.basisset.com/insights/human-level-computer-use-agents-have-arrived",
-          "publisher": "Basis Set Ventures",
-          "date": "2025-12-03"
-        }
+        "totalRaisedUsd": 27000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -5291,8 +5361,27 @@
           "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-08"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-08",
+      "earlierRounds": [
+        {
+          "series": "Grant",
+          "amountUsd": 500000,
+          "date": "2023-09-04",
+          "leads": [
+            "South Park Commons"
+          ],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "note": "Entered manually from a source that is not public: a $500K grant from South Park Commons.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "yutori",
@@ -5346,17 +5435,38 @@
       "lastRound": {
         "series": "Seed",
         "amountUsd": 15000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 78000000,
         "date": "2025-03-27",
         "leads": [
           "Radical Ventures"
         ],
         "otherInvestors": [
-          "Felicis"
+          "Felicis",
+          "Fei-Fei Li",
+          "Jeff Dean",
+          "Elad Gil",
+          "Sarah Guo",
+          "Sandhya Venkatachalam",
+          "Amjad Masad",
+          "Akshay Kothari",
+          "Oliver Cameron",
+          "Guillermo Rauch",
+          "Soleio Cuervo",
+          "Logan Kilpatrick",
+          "Scott Belsky",
+          "Julien Chaumond",
+          "Michele Catasta",
+          "Bryan McCann",
+          "Shashank Kumar",
+          "Vladlen Koltun",
+          "Jamie Cuffe",
+          "Jon Turow",
+          "Michael Brown",
+          "Valia Ventures"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Angel investors include Fei-Fei Li and Jeff Dean. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Announced March 27, 2025. Entered manually from a source that is not public: the round as Seed-1 and Seed-2, closing on December 11, 2025, at a $63M pre-money valuation, so $78M post-money; and most of the investor list.",
         "source": {
           "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
           "publisher": "Yutori",
@@ -5394,7 +5504,10 @@
           "date": "2026-11-07"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors"
+      ],
       "lastVerified": "2026-11-07"
     },
     {

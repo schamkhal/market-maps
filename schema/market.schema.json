@@ -229,7 +229,7 @@
 
     "fundingRound": {
       "type": "object",
-      "description": "A funding round other than `lastRound`, kept so the map can add up every round announced in the 12 months to `asOf`.",
+      "description": "A funding round other than `lastRound`: every round announced in the 12 months to `asOf`, so the map can add them up, and any older round kept as the company's funding history. A round entered manually may have no public source.",
       "required": ["series", "date", "confidence", "source"],
       "additionalProperties": false,
       "properties": {
@@ -237,7 +237,14 @@
         "amountUsd": { "type": ["number", "null"], "minimum": 0 },
         "date": { "type": "string", "format": "date", "description": "The day the round was announced." },
         "leads": { "type": "array", "items": { "type": "string" } },
+        "otherInvestors": { "type": "array", "items": { "type": "string" } },
         "confidence": { "$ref": "#/$defs/confidence" },
+        "postMoneyUsd": { "type": ["number", "null"], "minimum": 0, "description": "The round's post-money valuation, where known." },
+        "postMoneyConfidence": {
+          "type": ["string", "null"],
+          "enum": ["reported", "minimum", "estimated", "rumored", "manual", "undisclosed", null],
+          "description": "Confidence in the valuation specifically; falls back to `confidence`."
+        },
         "note": { "type": ["string", "null"] },
         "source": { "$ref": "#/$defs/source" }
       }
@@ -309,8 +316,8 @@
             },
             "postMoneyBasis": {
               "type": ["string", "null"],
-              "enum": ["round", "acquisition", null],
-              "description": "What the valuation prices: a funding round (the default) or an announced acquisition. An acquisition price must carry a note saying whether the deal has closed."
+              "enum": ["round", "acquisition", "carried", null],
+              "description": "What the valuation prices: a funding round (the default), an announced acquisition, or `carried`: the latest round has no known price, so the figure is the last known post-money valuation plus the money raised since. An acquisition price must carry a note saying whether the deal has closed; a carried valuation, a note saying which round it comes from."
             },
             "note": { "type": ["string", "null"] },
             "source": { "$ref": "#/$defs/source" },
@@ -323,7 +330,7 @@
 
         "earlierRounds": {
           "type": "array",
-          "description": "Funding rounds announced before `lastRound`, newest first. Every round announced in the 12 months to `asOf` must be here so the map total adds up; older rounds may be left out.",
+          "description": "Funding rounds announced before `lastRound`, newest first. Every round announced in the 12 months to `asOf` must be here so the map total adds up; older rounds may be kept as the funding history the profile shows.",
           "items": { "$ref": "#/$defs/fundingRound" }
         },
 

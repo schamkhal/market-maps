@@ -177,6 +177,13 @@ function initialize() {
     refocusId = null;
   });
   window.addEventListener('scroll', () => { tooltip.hidden = true; }, { passive: true });
+  // The masthead's company search opens a company on this map in place.
+  window.addEventListener('companysearch', event => {
+    const { map, id } = event.detail ?? {};
+    if (map !== SITE.marketId || !DATA.some(c => c.id === id)) return;
+    event.preventDefault();
+    openProfile(id, null);
+  });
 
   // Map interaction is delegated: the plot's contents are redrawn often.
   plot.addEventListener('click', event => {
