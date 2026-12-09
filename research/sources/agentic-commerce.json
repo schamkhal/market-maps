@@ -137,34 +137,6 @@
         }
       ]
     },
-    "prava": {
-      "pages": [
-        {
-          "url": "https://www.prava.space/",
-          "kind": "home"
-        },
-        {
-          "url": "https://www.prava.space/blog",
-          "kind": "blog"
-        },
-        {
-          "url": "https://docs.prava.space/",
-          "kind": "docs"
-        },
-        {
-          "url": "https://docs.prava.space/changelog.md",
-          "kind": "docs"
-        },
-        {
-          "url": "https://docs.prava.space/guides/go-live-checklist.md",
-          "kind": "docs"
-        },
-        {
-          "url": "https://docs.prava.space/llms.txt",
-          "kind": "docs"
-        }
-      ]
-    },
     "rye": {
       "pages": [
         {
@@ -198,22 +170,6 @@
         {
           "url": "https://www.firmly.ai/blog/holiday-ai-ready",
           "kind": "article"
-        }
-      ]
-    },
-    "henry-labs": {
-      "pages": [
-        {
-          "url": "https://www.henrylabs.ai/",
-          "kind": "home"
-        },
-        {
-          "url": "https://docs.henrylabs.ai/v1/sdk/server/getting-started/introduction",
-          "kind": "docs"
-        },
-        {
-          "url": "https://docs.henrylabs.ai/v1/sdk/server/guides/merchant",
-          "kind": "docs"
         }
       ]
     },
@@ -566,18 +522,6 @@
         {
           "url": "https://paysponge.com/",
           "kind": "home"
-        }
-      ]
-    },
-    "locus": {
-      "pages": [
-        {
-          "url": "https://paywithlocus.com/",
-          "kind": "home"
-        },
-        {
-          "url": "https://docs.paywithlocus.com/",
-          "kind": "docs"
         }
       ]
     },

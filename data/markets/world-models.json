@@ -147,6 +147,160 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
+    "labelPins": {
+      "generality": {
+        "valuation": {
+          "decart": {
+            "form": "stacked",
+            "x": "middle 39",
+            "y": "middle -19"
+          },
+          "general-intuition": {
+            "form": "stacked",
+            "x": "middle -14",
+            "y": "middle -27"
+          },
+          "genie": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 2"
+          },
+          "odyssey": {
+            "form": "stacked",
+            "x": "middle -7",
+            "y": "below 0"
+          },
+          "overworld": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle 7"
+          },
+          "pixverse": {
+            "form": "name",
+            "x": "left 5",
+            "y": "middle -2"
+          },
+          "runway": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -19"
+          }
+        },
+        "raised": {
+          "abot-world": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "below 2"
+          },
+          "cosmos": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "decart": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -15"
+          },
+          "general-intuition": {
+            "form": "stacked",
+            "x": "middle -8",
+            "y": "middle -30"
+          },
+          "happy-oyster": {
+            "form": "stacked",
+            "x": "middle -24",
+            "y": "middle -15"
+          },
+          "matrix-game": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "moonlake": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -13"
+          },
+          "odyssey": {
+            "form": "stacked",
+            "x": "middle -6",
+            "y": "middle 31"
+          }
+        }
+      },
+      "access": {
+        "valuation": {
+          "abot-world": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "below 1"
+          },
+          "cosmos": {
+            "form": "stacked",
+            "x": "left 10",
+            "y": "middle 25"
+          },
+          "decart": {
+            "form": "stacked",
+            "x": "middle -38",
+            "y": "middle -12"
+          },
+          "gigaai": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 20"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "middle 21",
+            "y": "below 0"
+          },
+          "overworld": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle -1"
+          }
+        },
+        "raised": {
+          "abot-world": {
+            "form": "stacked",
+            "x": "middle -31",
+            "y": "below 0"
+          },
+          "cosmos": {
+            "form": "stacked",
+            "x": "middle 23",
+            "y": "middle 25"
+          },
+          "gigaai": {
+            "form": "stacked",
+            "x": "middle 35",
+            "y": "middle 28"
+          },
+          "manifold-ai": {
+            "form": "stacked",
+            "x": "left 5",
+            "y": "middle 7"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "middle 9",
+            "y": "below 1"
+          },
+          "odyssey": {
+            "form": "stacked",
+            "x": "left 1",
+            "y": "middle -6"
+          }
+        }
+      }
+    },
     "asOf": "2026-12-07",
     "scoreLog": [
       {

@@ -171,3 +171,21 @@ test('a company that left the map keeps its rounds on its judged entry (rule 19)
   assert.match(errorsOf(doc([company()], { judgedExcluded: [left] })).join('\n'), /after market.asOf/);
   assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [{ ...left, rounds: [{ ...left.rounds[0], date: '2026-09-01', source: { ...left.rounds[0].source, date: '2026-09-01' } }] }] })), []);
 });
+
+test('labels placed by hand name a vertical axis, a bubble size and a company on the map; a broken one is a warning', () => {
+  const pin = { form: 'name', x: 'right 2', y: 'middle 0' };
+  assert.deepEqual(errorsOf(doc(undefined, { labelPins: { breadth: { valuation: { acme: pin }, raised: { acme: pin } } } })), []);
+  assert.match(errorsOf(doc(undefined, { labelPins: { speed: { valuation: { acme: pin } } } })).join(), /not a vertical axis/);
+  assert.match(errorsOf(doc(undefined, { labelPins: { breadth: { raised: { nobody: pin } } } })).join(), /not on this map/);
+  assert.match(errorsOf(doc(undefined, { labelPins: { breadth: { valuation: { acme: { ...pin, x: 'east 2' } } } } })).join(), /pattern/);
+  // One set per axis, from before positions were kept per bubble size.
+  assert.match(errorsOf(doc(undefined, { labelPins: { breadth: { acme: pin } } })).join(), /labelPins\/breadth property name must be valid/);
+  // Two companies at the same scores; Acme's name pinned onto Beta's mark with
+  // bubbles by valuation only: the funding view has no positions, so nothing breaks there.
+  const beta = company({ id: 'beta', name: 'Beta', company: 'Beta', axes: { autonomy: { score: 60, rationale: 'x' }, breadth: { score: 50, rationale: 'y' } } });
+  const result = validateMarket(doc([company(), beta], { labelPins: { breadth: { valuation: { acme: { form: 'name', x: 'right 100', y: 'middle 0' } } } } }));
+  assert.deepEqual(result.errors, []);
+  const broken = result.warnings.map(w => w.msg).filter(msg => /placed by hand/.test(msg));
+  assert.equal(broken.length, 1);
+  assert.match(broken[0], /placed by hand on breadth breaks with bubbles by post-money valuation: .*covers Beta's mark/);
+});

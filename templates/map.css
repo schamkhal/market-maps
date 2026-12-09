@@ -104,7 +104,6 @@
 .map-card-stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:auto 0 0;padding-top:14px;border-top:1px solid var(--line-soft)}
 .map-card-stats dt{font-size:11px;color:var(--muted)}
 .map-card-stats dd{margin:3px 0 0;font:500 12.5px var(--mono);color:var(--ink)}
-.map-card-cta{margin-top:14px;color:var(--accent);font-size:13px;font-weight:550}
 .hub-method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
 .hub-method h3{font:550 14px var(--sans);margin:0 0 6px}
 .hub-method p{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}

@@ -92,9 +92,181 @@ export function quadrantLabels({ names, W, H, m, compact, measure }) {
     });
 }
 
+// ── Labels placed by hand ───────────────────────────────────────────────
+// On desktop the map is laid out at one design width and scaled to the
+// reader's frame, names included, so every reader sees the same arrangement.
+// Below DESIGN_MIN (a frame of about 1,080px) the text would read too small,
+// so the map is laid out afresh at the frame's own width, automatically.
+//
+// At the design width the owner may place any label by hand, in the local
+// arranging tool (npm run admin). The placer arranges every other label
+// around those pins. A pin is kept relative to its own mark, so the label
+// moves with the mark when a score changes and stays clear of it when the
+// bubble grows:
+//   { form, x, y }
+//   form  'stacked' (the figure under the name), 'inline' (beside it), 'name'
+//   x     'right n'  the label starts n px right of the mark's right edge
+//         'left n'   it ends n px left of the mark's left edge
+//         'middle n' its centre sits n px right of the mark's centre
+//   y     'below n', 'above n', 'middle n', likewise
+// Pins hold for both bubble sizes, since a bubble's size never moves its centre.
+export const DESIGN_WIDTH = 1320, DESIGN_MIN = 1080;
+export const PIN_FORMS = ['stacked', 'inline', 'name'];
+
+// A label's size in each form, as the placer sizes them on desktop. A company
+// with no figure to show has only its name.
+export function labelSize(node, form, measure) {
+  const nameWidth = measure(node.name, 'map-label');
+  if (!node.value || form === 'name') return { w: nameWidth + 4, h: 20, full: false, inline: false, nameWidth };
+  const valueWidth = measure(node.value, 'value-label');
+  return form === 'inline'
+    ? { w: nameWidth + INLINE_GAP + valueWidth + 6, h: 20, full: true, inline: true, valueDx: 3 + nameWidth + INLINE_GAP, nameWidth, valueWidth }
+    : { w: Math.max(nameWidth, valueWidth) + 6, h: 36, full: true, inline: false, nameWidth, valueWidth };
+}
+export const labelForm = label => label.full ? (label.inline ? 'inline' : 'stacked') : 'name';
+// What a reader sees of a label: its lines of text, each drawn with a 2px
+// halo in the page colour. The rest of its box, beside a short line and
+// around the text, is empty, and a name placed by hand may overlap another
+// label there. Each line is set as the page sets it (templates/map.js), its
+// height measured from the page's fonts: a name reaches 10px above its
+// baseline and 3px below (DM Sans 600 12.5px, $ and brackets included), a
+// figure 9px and 2.6px (DM Mono 11px).
+const NAME_UP = 10, NAME_DOWN = 3, VALUE_UP = 9, VALUE_DOWN = 2.6, HALO = 2;
+export function labelInk(box, size) {
+  const line = (x, baseline, w, up, down) => ({ x, y: baseline - up, w, h: up + down });
+  if (!size.full) return [line(box.x + 2, box.y + box.h / 2 + 4, size.nameWidth, NAME_UP, NAME_DOWN)];
+  if (size.inline) return [line(box.x + 3, box.y + box.h / 2 + 4, size.nameWidth, NAME_UP, NAME_DOWN), line(box.x + size.valueDx, box.y + box.h / 2 + 4, size.valueWidth, VALUE_UP, VALUE_DOWN)];
+  return [line(box.x + 3, box.y + 15, size.nameWidth, NAME_UP, NAME_DOWN), line(box.x + 3, box.y + 30, size.valueWidth, VALUE_UP, VALUE_DOWN)];
+}
+const grow = (box, n) => ({ x: box.x - n, y: box.y - n, w: box.w + 2 * n, h: box.h + 2 * n });
+// The pin for a label box beside a mark, and the box a pin gives.
+export function pinFor(node, box, form) {
+  const side = (start, length, centre, r, before, after) => start >= centre + r - .5 ? `${after} ${Math.round(start - centre - r) || 0}`
+    : start + length <= centre - r + .5 ? `${before} ${Math.round(centre - r - start - length) || 0}`
+    : `middle ${Math.round(start + length / 2 - centre) || 0}`;
+  return { form, x: side(box.x, box.w, node.x, node.r, 'left', 'right'), y: side(box.y, box.h, node.y, node.r, 'above', 'below') };
+}
+export function pinBox(node, pin, size) {
+  const at = (value, centre, r, length) => {
+    const [side, n] = String(value).split(' '), gap = Number(n) || 0;
+    return side === 'right' || side === 'below' ? centre + r + gap : side === 'left' || side === 'above' ? centre - r - gap - length : centre + gap - length / 2;
+  };
+  return { x: at(pin.x, node.x, node.r, size.w), y: at(pin.y, node.y, node.r, size.h), w: size.w, h: size.h };
+}
+// Marks as drawn: platform products are squares, every other mark a circle.
+const squareOf = node => ({ x: node.x - node.r, y: node.y - node.r, w: 2 * node.r, h: 2 * node.r });
+const boxCoversMark = (box, node) => node.square
+  ? overlapArea(box, squareOf(node)) > 4
+  : Math.hypot(node.x - clamp(node.x, box.x, box.x + box.w), node.y - clamp(node.y, box.y, box.y + box.h)) < node.r - 1;
+const lineCrossesMark = (p, q, node) => {
+  if (node.square) return hitsBox(p, q, squareOf(node));
+  const dx = q.x - p.x, dy = q.y - p.y, t = clamp(((node.x - p.x) * dx + (node.y - p.y) * dy) / (dx * dx + dy * dy || 1), 0, 1);
+  return Math.hypot(p.x + t * dx - node.x, p.y + t * dy - node.y) < node.r;
+};
+// A label set on its own bubble, where the bubble is tall enough to hold its
+// line (the placer's last-resort spot), sits there on purpose.
+const onOwn = (box, node) => box.h + 4 <= 2 * node.r && Math.hypot(box.x + box.w / 2 - node.x, box.y + box.h / 2 - node.y) < node.r;
+
+/**
+ * What breaks each hand-placed label, judged by its text and halo rather
+ * than its box: leaving the map's frame, hiding its own mark, covering
+ * another company's mark, a leader through another mark or another pinned
+ * label's text, text within 2px of another pinned label's text, or text over
+ * a quadrant name. (Labels placed automatically move out of a pin's way, so
+ * they are not counted.) A pin that breaks one is not drawn where it was put,
+ * and its label is placed automatically, unless the owner saved it anyway
+ * (`keep`): then it stays where it was put, unless it runs off the map.
+ * @param pins    Map<id, { box, ink }> of the pinned labels (ink: labelInk)
+ * @returns {Map<string, string[]>} problems by company, for pins that have any
+ */
+// The one rule a pin kept as placed still answers to: past the map's frame
+// the page would cut its text off.
+export const OFF_MAP = 'runs off the map, where it would be cut off';
+export function pinProblems({ nodes, pins, W, H, m, fixed = [] }) {
+  // A name placed by hand may run past the plot's edges, over the axes and
+  // into the margins around it (the placer itself keeps out of the left and
+  // bottom ones). Only the map's own frame bounds it: beyond that, the page
+  // cuts it off at the sides and runs it into the controls above and the key
+  // below.
+  const byId = new Map(nodes.map(node => [node.id, node])), problems = new Map();
+  for (const [id, { box, ink }] of pins) {
+    const node = byId.get(id), list = [];
+    if (!node) continue;
+    const seen = ink.map(line => grow(line, HALO)), nameOf = otherId => byId.get(otherId)?.name ?? otherId;
+    if (seen.some(b => b.x < -.5 || b.x + b.w > W + .5 || b.y < -.5 || b.y + b.h > H + .5)) list.push(OFF_MAP);
+    if (seen.some(b => hidesOwn(b, node)) && !onOwn(box, node)) list.push('covers its own mark');
+    for (const other of nodes) if (other !== node && seen.some(b => boxCoversMark(b, other))) list.push(`covers ${other.name}'s mark`);
+    if (leaderShown(node, box, false)) {
+      const end = leaderEnd(node, box);
+      for (const other of nodes) if (other !== node && !insideBubble(node, other) && lineCrossesMark(node, end, other)) list.push(`its leader crosses ${other.name}'s mark`);
+      for (const [otherId, other] of pins) if (otherId !== id && other.ink.some(line => hitsBox(node, end, grow(line, 1)))) list.push(`its leader runs through ${nameOf(otherId)}'s text`);
+    }
+    // Letters stay at least 2px apart, so neither halo cuts into the other's text.
+    for (const [otherId, other] of pins) if (otherId !== id && ink.some(a => other.ink.some(b => overlapArea(grow(a, 1), grow(b, 1)) > .5))) list.push(`its text runs into ${nameOf(otherId)}'s`);
+    if (seen.some(b => fixed.some(other => overlapArea(b, other) > 4))) list.push('runs into a quadrant name');
+    if (list.length) problems.set(id, list);
+  }
+  return problems;
+}
+
+/**
+ * What a reader may misread about a hand-placed label, among all the labels
+ * drawn: a leader crossing another label's leader, or a label with no leader
+ * sitting nearer another company's mark than its own. The arranging tool
+ * shows these; they never stop a pin.
+ * @param labels  Map<id, box> of every label drawn
+ * @param ids     the pinned companies to look at
+ */
+export function pinWarnings({ nodes, labels, ids }) {
+  const byId = new Map(nodes.map(node => [node.id, node])), warnings = new Map();
+  for (const id of ids) {
+    const node = byId.get(id), box = labels.get(id), list = [];
+    if (!node || !box) continue;
+    const end = leaderEnd(node, box);
+    if (leaderShown(node, box, false)) {
+      for (const [otherId, otherBox] of labels) {
+        const other = byId.get(otherId);
+        if (otherId !== id && other && leaderShown(other, otherBox, false) && segmentsCross(node, end, other, leaderEnd(other, otherBox))) list.push(`its leader crosses ${other.name}'s leader`);
+      }
+    } else {
+      const own = gapTo(node, box), nearer = nodes.find(other => other !== node && gapTo(other, box) < own - 2);
+      if (nearer) list.push(`with no leader, it sits nearer ${nearer.name}'s mark than its own`);
+    }
+    if (list.length) warnings.set(id, list);
+  }
+  return warnings;
+}
+
+/**
+ * The hand-placed labels for one view, ready for the placer, and the pins
+ * that break a rule there (a score that moved a mark into another's way,
+ * say), which are left to the placer. A pin the owner saved although it broke
+ * a rule (`keep: true`) stays where it was put, unless its text would run off
+ * the map; it is still listed in `broken`.
+ * @param pins        { [companyId]: pin } for this view's vertical axis
+ * @param keepBroken  the arranging tool shows a broken pin where it was put
+ *                    (and flags it) rather than handing it to the placer
+ */
+export function pinnedLabels({ nodes, pins, W, H, m, measure, fixed = [], keepBroken = false }) {
+  const pinned = new Map(), broken = new Map();
+  if (!pins) return { pinned, broken };
+  for (const node of nodes) {
+    const pin = pins[node.id];
+    if (!pin) continue;
+    const size = labelSize(node, pin.form, measure), box = pinBox(node, pin, size);
+    pinned.set(node.id, { box, ink: labelInk(box, size), full: size.full, inline: size.inline, valueDx: size.valueDx, name: node.name, value: node.value, pinned: true });
+  }
+  for (const [id, problems] of pinProblems({ nodes, pins: pinned, W, H, m, fixed })) {
+    if (!keepBroken && !(pins[id].keep && !problems.includes(OFF_MAP))) pinned.delete(id);
+    broken.set(id, problems);
+  }
+  return { pinned, broken };
+}
+
 /**
  * @param nodes   [{ id, x, y, r, name, value }] — `value` is the second line
  * @param fixed   boxes labels must avoid (quadrant names)
+ * @param pinned  Map<id, label> of labels placed by hand (pinnedLabels), which stay put
  * @returns {{ labels: Map<string, {box, full, name, value, score} | null>, hidden: number }}
  */
 export function placeLabels(args) {
@@ -120,7 +292,7 @@ export function placeLabels(args) {
   return { ...result, nameOnly };
 }
 
-function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, memory) {
+function attempt({ nodes, W, H, m, compact, measure, fixed = [], pinned = new Map() }, nameOnly, memory) {
   // Where a label may sit: the plot, plus the empty margin above it and to its
   // right. The left and bottom margins hold ticks and axis titles.
   const area = { left: m.l + 2, right: W - 4, top: 4, bottom: H - m.b - 2 };
@@ -385,8 +557,14 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   // there some labels will not fit. Each label tries its full name + value
   // form; if that only fits by colliding, a name-only form competes with it.
   const crowd = n => nodes.filter(other => other !== n && Math.hypot(other.x - n.x, other.y - n.y) < 120).length;
-  const ordered = [...nodes].sort(compact ? (a, b) => b.r - a.r || crowd(b) - crowd(a) : (a, b) => crowd(b) - crowd(a) || b.r - a.r);
+  // Labels placed by hand go in first and never move: every other label is
+  // placed around them, and no repair below lifts one to make room.
+  const pinnedIds = new Set(pinned.keys());
+  const ordered = [...nodes].filter(node => !pinnedIds.has(node.id)).sort(compact ? (a, b) => b.r - a.r || crowd(b) - crowd(a) : (a, b) => crowd(b) - crowd(a) || b.r - a.r);
   const labels = new Map();
+  for (const [id, label] of pinned) { labels.set(id, label); place(id, label.box); }
+  // A placed label a repair may move: any but a pinned one.
+  const movable = other => !!labels.get(other.id) && !pinnedIds.has(other.id);
   const choose = (node, far = false, shortLeader = false) => {
     const { name, value } = node;
     const nameWidth = measure(name, 'map-label');
@@ -441,7 +619,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   // long as the neighbour then finds another. Either both fit or nothing moves.
   for (const node of ordered) {
     if (labels.get(node.id)) continue;
-    const neighbours = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
+    const neighbours = nodes.filter(other => other !== node && movable(other) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
       .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y));
     for (const other of neighbours) {
       const theirs = labels.get(other.id);
@@ -461,7 +639,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   // moves. This runs only for a label that would otherwise be left off.
   for (const node of ordered) {
     if (labels.get(node.id)) continue;
-    const near = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
+    const near = nodes.filter(other => other !== node && movable(other) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
       .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, 8);
     let done = false;
     for (let i = 0; i < near.length && !done; i++) for (let j = i + 1; j < near.length && !done; j++) {
@@ -513,7 +691,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   };
   for (const node of ordered) {
     if (labels.get(node.id)) continue;
-    const near = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
+    const near = nodes.filter(other => other !== node && movable(other) && Math.hypot(other.x - node.x, other.y - node.y) < (compact ? 140 : 160))
       .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y)).slice(0, compact ? 8 : 6);
     const groups = [...near.map(a => [a]), ...near.flatMap((a, i) => near.slice(i + 1).map(b => [a, b]))];
     let done = false;
@@ -610,12 +788,12 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     }
     return false;
   };
-  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set());
+  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set(pinnedIds));
   // A label still left off tries once more, counting spots within about 24px
   // of each other as one. Its tries are limited, and slides of one spot can
   // use them all up before it reaches a different spot whose labels in the
   // way can move. Labels that already fit are not touched by this pass.
-  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set(), 24);
+  for (const node of ordered) if (!labels.get(node.id)) rescue(node, 1, new Set(pinnedIds), 24);
   // Figures: a label showing only its name may borrow a neighbour's spot for
   // its value, as long as the neighbour finds another spot that costs it
   // neither its own value nor a leader it did not need. Either both labels
@@ -623,7 +801,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
   if (!compact) for (const node of ordered) {
     const mine = labels.get(node.id);
     if (!mine || mine.full || !node.value || nameOnly.has(node.id)) continue;
-    const neighbours = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < 160)
+    const neighbours = nodes.filter(other => other !== node && movable(other) && Math.hypot(other.x - node.x, other.y - node.y) < 160)
       .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y));
     for (const other of neighbours) {
       const theirs = labels.get(other.id);
@@ -650,7 +828,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     const next = choose(node, false, true);
     if (next?.full) { put(node.id, next); continue; }
     let done = false;
-    const neighbours = nodes.filter(other => other !== node && labels.get(other.id) && Math.hypot(other.x - node.x, other.y - node.y) < 160)
+    const neighbours = nodes.filter(other => other !== node && movable(other) && Math.hypot(other.x - node.x, other.y - node.y) < 160)
       .sort((a, b) => Math.hypot(a.x - node.x, a.y - node.y) - Math.hypot(b.x - node.x, b.y - node.y));
     for (const other of neighbours) {
       const theirs = labels.get(other.id);
@@ -697,7 +875,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
     if (!mine || mine.full || !node.value || nameOnly.has(node.id)) continue;
     // The labels in the way are the ones nearest this mark, wherever their own marks are.
     const reachOf = other => gapTo(node, labels.get(other.id).box);
-    const near = nodes.filter(other => other !== node && labels.get(other.id) && reachOf(other) < 120)
+    const near = nodes.filter(other => other !== node && movable(other) && reachOf(other) < 120)
       .sort((a, b) => reachOf(a) - reachOf(b)).slice(0, 6);
     const groups = [...near.map(a => [a]), ...near.flatMap((a, i) => near.slice(i + 1).map(b => [a, b]))];
     let done = false;
@@ -732,7 +910,7 @@ function attempt({ nodes, W, H, m, compact, measure, fixed = [] }, nameOnly, mem
 
   // Untangle: where two leader lines cross, try swapping their labels' places.
   // A swap must leave both labels valid, not merely lower the total cost.
-  const labelled = nodes.filter(node => labels.get(node.id));
+  const labelled = nodes.filter(node => movable(node));
   const total = () => {
     let sum = 0;
     for (const { id, box } of placed.values()) sum += cost(box, nodeById.get(id), id) + collision(box, id) * 20;

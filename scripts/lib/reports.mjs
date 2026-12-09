@@ -153,7 +153,7 @@ export function layoutOnce(doc, { width, axis, size }) {
   const max = Math.max(0, ...rows.filter(c => c.cls !== 'platform').map(c => c[size] || 0)) || 1;
   const nodes = rows.map(c => ({
     id: c.id, name: labelFor(c), value: valueLabel(c, size),
-    x: m.l + c[xKey] / 100 * (W - m.l - m.r), y: H - m.b - c[axis] / 100 * (H - m.t - m.b),
+    x: m.l + c[xKey] / 100 * (W - m.l - m.r), y: H - m.b - c[axis] / 100 * (H - m.t - m.b), xScore: c[xKey], yScore: c[axis],
     r: markRadius(c, size, max, maxRadius), dot: bubbleRadius(c, size, max, maxRadius),
   }));
   separateTies(nodes, { shareCircles: compact });

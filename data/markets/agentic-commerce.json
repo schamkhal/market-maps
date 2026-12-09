@@ -122,6 +122,21 @@
         "name": "Lava",
         "fails": "lets AI agents pay or buy",
         "why": "Formerly Lava Payments, an agent-payments startup; its site, lava.so, now sells an AI teammate for office work."
+      },
+      {
+        "name": "Henry Labs",
+        "fails": "funding",
+        "why": "An embedded checkout SDK for AI shopping apps. Outside funding is not yet shown: its site, docs and careers pages name no investor or round, and a January 2025 round listed by a data provider could not be confirmed with the company or in reporting (checked December 8, 2026). Two named app customers are not material traction. It was on this map until this edition."
+      },
+      {
+        "name": "Prava",
+        "fails": "funding",
+        "why": "A payments API for AI apps. Its only backing shown is a non-dilutive grant, with no equity taken, from WTFund, Nikhil Kamath’s program for founders under 25, announced December 22, 2025. A grant program is not venture investment, and no round, valuation or material revenue is public. It was on this map until this edition."
+      },
+      {
+        "name": "Locus",
+        "fails": "funding",
+        "why": "Payment infrastructure for AI agents. Its only backer shown is Y Combinator, in the Fall 2025 batch; an accelerator does not meet the venture requirement, and no round, valuation or material revenue is public. It was on this map until this edition."
       }
     ],
     "axes": {
@@ -165,7 +180,537 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-07",
+    "labelPins": {
+      "reach": {
+        "valuation": {
+          "adyen-agentic": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 10"
+          },
+          "agentcard": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle -1"
+          },
+          "agentcore-payments": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 15"
+          },
+          "alchemy-agentcard": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -12"
+          },
+          "alipay-ai-pay": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "cloudflare-pay-per-use": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 6"
+          },
+          "kite": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle -10"
+          },
+          "mastercard": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 1"
+          },
+          "monid": {
+            "form": "name",
+            "x": "right 0",
+            "y": "middle 11"
+          },
+          "moonpay-agents": {
+            "form": "stacked",
+            "x": "middle -15",
+            "y": "middle -21"
+          },
+          "paypal": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -9"
+          },
+          "sapiom": {
+            "form": "name",
+            "x": "middle -28",
+            "y": "middle 8"
+          },
+          "shopify": {
+            "form": "inline",
+            "x": "right 1",
+            "y": "middle 6"
+          },
+          "snaplii-a2m": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -13"
+          },
+          "solvapay": {
+            "form": "name",
+            "x": "middle 22",
+            "y": "below 3"
+          },
+          "stripe": {
+            "form": "stacked",
+            "x": "middle -17",
+            "y": "middle -22"
+          },
+          "t54-labs": {
+            "form": "name",
+            "x": "middle 23",
+            "y": "below 0"
+          }
+        },
+        "raised": {
+          "adyen-agentic": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 20"
+          },
+          "agentcard": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 7"
+          },
+          "agentcore-payments": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 20"
+          },
+          "alchemy-agentcard": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -8"
+          },
+          "alipay-ai-pay": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 8"
+          },
+          "amex-ace": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "above 6"
+          },
+          "antom-agentic": {
+            "form": "stacked",
+            "x": "right 6",
+            "y": "middle 1"
+          },
+          "catena-labs": {
+            "form": "stacked",
+            "x": "middle 29",
+            "y": "above 1"
+          },
+          "crossmint": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -22"
+          },
+          "kite": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -5"
+          },
+          "mastercard": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "monid": {
+            "form": "stacked",
+            "x": "middle -19",
+            "y": "middle -12"
+          },
+          "moonpay-agents": {
+            "form": "stacked",
+            "x": "middle -20",
+            "y": "middle -19"
+          },
+          "nevermined": {
+            "form": "stacked",
+            "x": "middle 7",
+            "y": "middle 22"
+          },
+          "paypal": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -3"
+          },
+          "shopify": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 6"
+          },
+          "skyfire": {
+            "form": "stacked",
+            "x": "middle 6",
+            "y": "below 2"
+          },
+          "snaplii-a2m": {
+            "form": "stacked",
+            "x": "middle 27",
+            "y": "above 1"
+          },
+          "solvapay": {
+            "form": "stacked",
+            "x": "middle 19",
+            "y": "below 0"
+          },
+          "stripe": {
+            "form": "stacked",
+            "x": "middle -15",
+            "y": "middle -15"
+          },
+          "t54-labs": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 11"
+          },
+          "visa": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 16"
+          }
+        }
+      },
+      "availability": {
+        "valuation": {
+          "adyen-agentic": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "agentcard": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 4"
+          },
+          "agentcore-payments": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "alchemy-agentcard": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "alipay-ai-pay": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 13"
+          },
+          "amex-ace": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "antom-agentic": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "catena-labs": {
+            "form": "name",
+            "x": "middle -3",
+            "y": "above 8"
+          },
+          "cloudflare-pay-per-use": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 15"
+          },
+          "coinbase-x402": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "crossmint": {
+            "form": "name",
+            "x": "middle -7",
+            "y": "above 3"
+          },
+          "firmly": {
+            "form": "name",
+            "x": "middle 20",
+            "y": "middle 12"
+          },
+          "google-ucp": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "kite": {
+            "form": "name",
+            "x": "middle -15",
+            "y": "middle 9"
+          },
+          "mastercard": {
+            "form": "stacked",
+            "x": "left 10",
+            "y": "middle 0"
+          },
+          "monid": {
+            "form": "name",
+            "x": "middle 13",
+            "y": "above 0"
+          },
+          "moonpay-agents": {
+            "form": "stacked",
+            "x": "middle -11",
+            "y": "below 0"
+          },
+          "natural": {
+            "form": "name",
+            "x": "middle 15",
+            "y": "above 2"
+          },
+          "nevermined": {
+            "form": "name",
+            "x": "middle -4",
+            "y": "below 4"
+          },
+          "paypal": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "ralio": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "razorpay-agentic": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "rye": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "sapiom": {
+            "form": "name",
+            "x": "middle -3",
+            "y": "above 0"
+          },
+          "shopify": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "skyfire": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "snaplii-a2m": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "solvapay": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "below 4"
+          },
+          "sponge": {
+            "form": "name",
+            "x": "middle 24",
+            "y": "below 2"
+          },
+          "stripe": {
+            "form": "stacked",
+            "x": "middle -17",
+            "y": "middle -18"
+          },
+          "t54-labs": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "visa": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          }
+        },
+        "raised": {
+          "adyen-agentic": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 19"
+          },
+          "agentcard": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "middle -11"
+          },
+          "agentcore-payments": {
+            "form": "stacked",
+            "x": "middle -34",
+            "y": "middle -12"
+          },
+          "alchemy-agentcard": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 2"
+          },
+          "alipay-ai-pay": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 15"
+          },
+          "amex-ace": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "antom-agentic": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "catena-labs": {
+            "form": "stacked",
+            "x": "middle 20",
+            "y": "middle -38"
+          },
+          "cloudflare-pay-per-use": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 14"
+          },
+          "coinbase-x402": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "crossmint": {
+            "form": "stacked",
+            "x": "middle -25",
+            "y": "middle -28"
+          },
+          "firmly": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 16"
+          },
+          "google-ucp": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "kite": {
+            "form": "stacked",
+            "x": "middle 5",
+            "y": "above 2"
+          },
+          "mastercard": {
+            "form": "stacked",
+            "x": "middle 36",
+            "y": "above 1"
+          },
+          "monid": {
+            "form": "stacked",
+            "x": "middle 11",
+            "y": "above 55",
+            "keep": true
+          },
+          "moonpay-agents": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "below 0"
+          },
+          "natural": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "nevermined": {
+            "form": "stacked",
+            "x": "middle 5",
+            "y": "middle 22"
+          },
+          "paypal": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 11"
+          },
+          "ralio": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "razorpay-agentic": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "rye": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "sapiom": {
+            "form": "stacked",
+            "x": "middle 42",
+            "y": "middle 31"
+          },
+          "shopify": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 1"
+          },
+          "skyfire": {
+            "form": "stacked",
+            "x": "middle 28",
+            "y": "below 15"
+          },
+          "snaplii-a2m": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 16"
+          },
+          "solvapay": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle -3"
+          },
+          "sponge": {
+            "form": "name",
+            "x": "middle -2",
+            "y": "above 2"
+          },
+          "stripe": {
+            "form": "stacked",
+            "x": "middle -31",
+            "y": "middle -21"
+          },
+          "t54-labs": {
+            "form": "stacked",
+            "x": "middle -4",
+            "y": "below 2"
+          },
+          "visa": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-08",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1790,110 +2335,6 @@
       "lastVerified": "2026-12-07"
     },
     {
-      "id": "prava",
-      "name": "Prava",
-      "company": "Prava",
-      "aliases": [],
-      "class": "independent",
-      "category": "payments",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://www.prava.space",
-      "description": "Payments API for AI apps. A person saves their own Visa or Mastercard once and approves with a passkey such as Face ID, and Prava issues a one-time credential scoped to that merchant and amount, so the agent never sees card details. A person can also approve a spending budget for repeat purchases.",
-      "founded": 2024,
-      "founders": [
-        {
-          "name": "Sushant Pandey",
-          "role": null,
-          "linkedin": "https://www.linkedin.com/in/sushantpandeycv/"
-        },
-        {
-          "name": "Shubham Kukreti",
-          "role": null,
-          "linkedin": "https://www.linkedin.com/in/shubhamkukreti/"
-        }
-      ],
-      "parent": null,
-      "traction": "Visa and Mastercard are live. Prava works on stores that use Google's Universal Commerce Protocol and on those that do not, with any merchant checkout (Stripe, Braintree, Adyen or custom). PCI DSS Level 2 certified.",
-      "axes": {
-        "autonomy": {
-          "score": 20,
-          "rationale": "Prava asks for a passkey before it issues each one-time credential (0), but since October 2026 a person can approve a spending budget, with weekly, monthly or yearly limits, for repeat purchases of one product or at one merchant: the 20 anchor. A new merchant still needs a passkey, so short of 40."
-        },
-        "reach": {
-          "score": 75,
-          "rationale": "Prava's one-time credentials run on a person's own Visa or Mastercard and work with any merchant checkout, whether Stripe, Braintree, Adyen or a custom processor, with no merchant integration: the 75 anchor, as for Alchemy's AgentCard."
-        },
-        "availability": {
-          "score": 50,
-          "rationale": "Prava's sandbox and integration are self-serve, but going live needs Prava's help by email and may need verification of the developer's company: a limited release, the 50 anchor, as for t54 Labs."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": null,
-        "note": "Seed from WTFund in December 2025; amount not disclosed.",
-        "source": null
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [
-        {
-          "title": "Prava release notes: approve a spending budget for repeat purchases",
-          "url": "https://docs.prava.space/changelog.md",
-          "publisher": "Prava",
-          "date": "2026-10-05"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Prava site: Visa and Mastercard, UCP and non-UCP stores",
-          "url": "https://www.prava.space/",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Prava blog",
-          "url": "https://www.prava.space/blog",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Prava docs: one-time merchant-scoped credentials, any merchant checkout",
-          "url": "https://docs.prava.space/",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Prava docs index",
-          "url": "https://docs.prava.space/llms.txt",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Prava release notes: spending budgets (October 5) and recurring limits (October 19)",
-          "url": "https://docs.prava.space/changelog.md",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Prava go-live checklist: production needs Prava's help",
-          "url": "https://docs.prava.space/guides/go-live-checklist.md",
-          "publisher": "Prava",
-          "date": "2026-12-05"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
-    },
-    {
       "id": "rye",
       "name": "Rye",
       "company": "Rye",
@@ -2127,89 +2568,6 @@
       "lastVerified": "2026-12-07"
     },
     {
-      "id": "henry-labs",
-      "name": "Henry Labs",
-      "company": "Henry Labs",
-      "aliases": [
-        "Henry"
-      ],
-      "class": "independent",
-      "category": "checkout",
-      "region": "US",
-      "hq": "United States",
-      "website": "https://www.henrylabs.ai",
-      "description": "Embedded checkout SDK for AI shopping apps: product search across more than 1,300 merchants, a universal cart across merchants, and checkout at the merchants it supports, with no integration by the merchant, so the buyer stays inside the app. Built on Nekuda’s wallet infrastructure.",
-      "founded": null,
-      "founders": [],
-      "parent": null,
-      "traction": "Used by consumer apps such as Aesthetic and Price.com; a founding member of the Agentic Commerce Consortium.",
-      "axes": {
-        "autonomy": {
-          "score": 0,
-          "rationale": "Henry Labs’ one-click checkout inside the app, with the shopper confirming each order: the 0 anchor."
-        },
-        "reach": {
-          "score": 30,
-          "rationale": "Henry’s checkout works at the merchants it supports, such as Best Buy, eBay, Zara and Gap, with no integration by the merchant, and its product search spans more than 1,300 merchants: a set of merchants, the 25 anchor, lifted by 5 because it is larger than a hand-picked few. Checkout coverage is listed merchant by merchant without a count, and unlisted stores are not reached, so short of 50."
-        },
-        "availability": {
-          "score": 75,
-          "rationale": "SDK generally available to platforms, live in an hour by its own account: the 75 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Early-stage VC",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": null,
-        "note": "PitchBook lists an early-stage round in January 2025 with investors including Cohen Circle, Core Innovation Capital and Taisu Ventures; amount not disclosed.",
-        "source": null
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [
-        {
-          "title": "The Agentic Commerce Landscape: Who's Building What in 2026",
-          "url": "https://rye.com/blog/agentic-commerce-startups",
-          "publisher": "Rye",
-          "date": "2026-03-12"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Henry Labs site: embedded agent checkout; no disclosed round amount found",
-          "url": "https://www.henrylabs.ai",
-          "publisher": "Henry Labs",
-          "date": "2026-11-06"
-        },
-        {
-          "title": "Henry Labs home page: embedded checkout, universal cart, live in an hour",
-          "url": "https://www.henrylabs.ai",
-          "publisher": "Henry Labs",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Henry docs: product search across 1,300+ merchants; checkout at supported merchants, no per-merchant integration",
-          "url": "https://docs.henrylabs.ai/v1/sdk/server/getting-started/introduction",
-          "publisher": "Henry Labs",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Henry docs: merchant coverage listed per merchant and method",
-          "url": "https://docs.henrylabs.ai/v1/sdk/server/guides/merchant",
-          "publisher": "Henry Labs",
-          "date": "2026-12-07"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
-    },
-    {
       "id": "nevermined",
       "name": "Nevermined",
       "company": "Nevermined",
@@ -2387,7 +2745,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "€2.4M, about $2.8M. Valuation not disclosed.",
+        "note": "€2.4M, about $2.8M, its only reported round. Valuation not disclosed.",
         "source": {
           "url": "https://fintech.global/2026/04/15/solvapay-raises-e2-4m-for-agentic-payment-layer/",
           "publisher": "FinTech Global",
@@ -2395,7 +2753,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 2800000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://fintech.global/2026/04/15/solvapay-raises-e2-4m-for-agentic-payment-layer/",
+          "publisher": "FinTech Global",
+          "date": "2026-04-15"
+        }
       },
       "news": [
         {
@@ -2423,10 +2787,22 @@
           "url": "https://www.solvapay.com",
           "publisher": "SolvaPay",
           "date": "2026-12-05"
+        },
+        {
+          "title": "FinTech Global: €2.4M ($2.8M) pre-seed led by Redstone and MS&AD Ventures",
+          "url": "https://fintech.global/2026/04/15/solvapay-raises-e2-4m-for-agentic-payment-layer/",
+          "publisher": "FinTech Global",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Tech.eu: €2.4M pre-seed; no earlier round reported",
+          "url": "https://tech.eu/2026/04/15/solvapay-raises-eur24m-to-build-payment-infrastructure-for-agentic-commerce/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "visa",
@@ -4144,20 +4520,23 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
+        "series": "Seed",
         "amountUsd": null,
         "postMoneyUsd": null,
         "date": null,
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "645 Ventures",
+          "Founders Future",
+          "Leonis Capital",
+          "Multimodal Ventures",
+          "Kevin Moore",
+          "Y Combinator"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists Sponge in its Winter 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/sponge",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
+        "note": "Entered manually from a source that is not public: a seed round in May 2026 from 645 Ventures, Founders Future, Leonis Capital, Multimodal Ventures and Kevin Moore; the amount and day are not disclosed. Y Combinator backed Sponge earlier, in its Winter 2026 batch. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
         "totalRaisedUsd": null
@@ -4175,115 +4554,19 @@
           "url": "https://paysponge.com/",
           "publisher": "Sponge",
           "date": "2026-12-05"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
-    },
-    {
-      "id": "locus",
-      "name": "Locus",
-      "company": "Locus",
-      "aliases": [
-        "Pay With Locus",
-        "paywithlocus"
-      ],
-      "class": "independent",
-      "category": "payments",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://paywithlocus.com",
-      "description": "Payment infrastructure for AI agents: Pay With Locus gives an agent a funded balance, in credits or USDC on Base, to pay per call for tools from a catalog of more than 17,900 across 75 reviewed providers, under per-call caps, run budgets and monthly limits its owner sets. Locus Pro lets businesses resell those tools to their own customers’ agents at a markup.",
-      "founded": 2025,
-      "founders": [
-        {
-          "name": "Cole Dermott",
-          "role": "Founder & CEO",
-          "linkedin": "https://www.linkedin.com/in/coledermott/"
         },
         {
-          "name": "Eliot Lee",
-          "role": "Co-founder; not listed among active founders on YC's page; now at Listen Labs",
-          "linkedin": "https://www.linkedin.com/in/eliotlee3/"
-        }
-      ],
-      "parent": null,
-      "traction": "Free plan, with Enterprise tiers from $200 a month; usage billing across its tool catalog launched on August 20, 2026. No customer counts disclosed.",
-      "axes": {
-        "autonomy": {
-          "score": 80,
-          "rationale": "Pay With Locus agents pay per call from a funded balance, with a cap per call, a run budget and a monthly hard limit and no approval for each payment: the 80 anchor, as for Monid."
-        },
-        "reach": {
-          "score": 30,
-          "rationale": "Pay With Locus reaches the tools in Locus’s own catalog, more than 17,900 from 75 providers: a set of partner services, the 25 anchor, lifted by 5 because it numbers more than 50 providers. They are not an opted-in network counted in the thousands, so short of 50."
-        },
-        "availability": {
-          "score": 75,
-          "rationale": "Self-serve from its site, with a free plan: generally available and self-serve, the 75 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Y Combinator",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists Locus in its Fall 2025 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/locus",
+          "title": "Y Combinator page: Winter 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/sponge",
           "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [
-        {
-          "title": "Locus launches one balance for 600 APIs, because agents collect subscriptions too",
-          "url": "https://runtimewire.com/article/locus-launches-api-billing-layer-for-ai-agents",
-          "publisher": "Runtime Wire",
-          "date": "2026-08-20"
+          "date": "2026-12-08"
         }
       ],
-      "checks": [
-        {
-          "title": "Locus docs: Pay With Locus balance, per-call payments, limits the owner sets",
-          "url": "https://docs.paywithlocus.com/",
-          "publisher": "Locus",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Runtime Wire: San Francisco company launched usage billing on August 20, 2026",
-          "url": "https://runtimewire.com/article/locus-launches-api-billing-layer-for-ai-agents",
-          "publisher": "Runtime Wire",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Directory listing: Fall 2025 batch, founded 2025 (third-party)",
-          "url": "https://altss.com/companies/yc/locus",
-          "publisher": "Altss",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Y Combinator company page: Fall 2025, San Francisco, founded 2025, Cole Dermott as founder and CEO",
-          "url": "https://www.ycombinator.com/companies/locus",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        },
-        {
-          "title": "Locus site",
-          "url": "https://paywithlocus.com/",
-          "publisher": "Locus",
-          "date": "2026-12-05"
-        }
+      "locked": [
+        "lastRound.series",
+        "lastRound.otherInvestors"
       ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "agentcard",

@@ -25,7 +25,7 @@ export function mapPreview({ market, companies }, { width = 360, height = 210 } 
   // Tied scores are spread apart as on the map itself, so no mark hides
   // another. Largest first, so the small marks stay visible on top.
   const nodes = separateTies(companies.map(c => ({
-    id: c.id, c, x: x(c.axes[xKey]?.score ?? 0), y: y(c.axes[yKey]?.score ?? 0),
+    id: c.id, c, x: x(c.axes[xKey]?.score ?? 0), y: y(c.axes[yKey]?.score ?? 0), xScore: c.axes[xKey]?.score ?? 0, yScore: c.axes[yKey]?.score ?? 0,
     r: radius(c) + (c.class === 'acquired' ? 2 : 0),
   })));
   const marks = nodes.sort((a, b) => radius(b.c) - radius(a.c)).map(({ c, x: px, y: py }) => {
@@ -68,7 +68,6 @@ export function renderHub(docs, { link }) {
           <div><dt>Companies</dt><dd>${doc.companies.length}</dd></div>
           <div><dt>Axes</dt><dd>${esc(axes)}</dd></div>
         </dl>
-        <span class="map-card-cta" aria-hidden="true">Open map →</span>
       </div>
     </li>`;
   }).join('\n    ');

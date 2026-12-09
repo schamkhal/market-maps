@@ -15,6 +15,11 @@
  * and refuses to write a change that breaks one. A valuation or funding total
  * typed without a new source is marked manual and locked automatically
  * (scripts/lib/edit-company.mjs).
+ *
+ * Arranging labels: http://127.0.0.1:4321/arrange/ opens the real map pages,
+ * built from the working copy, with the arranging tool added
+ * (scripts/arrange-tool.js). Drag a name where it should sit; Save writes the
+ * positions to the map's `market.labelPins`. See README, Arranging labels by hand.
  */
 import http from 'node:http';
 import fs from 'node:fs';
@@ -22,6 +27,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { applyEdits, editableFields } from './lib/edit-company.mjs';
 import { validateMarket } from './lib/validate-market.mjs';
+import { buildSite, loadTemplates, loadLogos } from './lib/site.mjs';
+import { checkPins, verticalAxes } from './lib/label-pins.mjs';
+import { SIZES } from '../templates/map-model.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data/markets');
@@ -31,8 +39,91 @@ const files = () => fs.readdirSync(DATA_DIR).filter(f => f.endsWith('.json'));
 const load = f => JSON.parse(fs.readFileSync(path.join(DATA_DIR, f), 'utf8'));
 const save = (f, doc) => fs.writeFileSync(path.join(DATA_DIR, f), JSON.stringify(doc, null, 2) + '\n');
 
+// The site as it would build now, for the arranging pages. Kept for the
+// requests a page makes (logos), rebuilt for every page.
+let built = null;
+const site = () => (built = buildSite(files().map(load), { templates: loadTemplates(ROOT), logos: loadLogos(ROOT), relative: true }).files);
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.gif': 'image/gif', '.xml': 'application/xml', '.txt': 'text/plain; charset=utf-8' };
+// A map page with the arranging tool: its settings and pins first, then the
+// tool, both before the page's own script, which reads them.
+const arrangePage = (page, file, doc) => page.replace('</head>', () => `<script>window.ARRANGE = ${JSON.stringify({
+  file, id: doc.market.id, name: doc.market.name,
+  axes: verticalAxes(doc.market).map(key => ({ key, label: Object.values(doc.market.axes).find(a => a.key === key)?.label ?? key })),
+  pins: doc.market.labelPins ?? {},
+}).replace(/</g, '\\u003c')};</script><script src="/arrange/tool.js"></script></head>`);
+// Pins sit with the map's other display settings, after defaultSize.
+function withPins(market, pins) {
+  const out = {};
+  const keys = Object.keys(market).filter(key => key !== 'labelPins');
+  const after = keys.includes('defaultSize') ? 'defaultSize' : keys.includes('categories') ? 'categories' : 'axes';
+  for (const key of keys) { out[key] = market[key]; if (key === after && pins) out.labelPins = pins; }
+  return out;
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, `http://${req.headers.host}`);
+
+  if (req.method === 'GET' && url.pathname === '/arrange/tool.js') {
+    res.writeHead(200, { 'content-type': 'text/javascript', 'cache-control': 'no-store' });
+    return res.end(fs.readFileSync(path.join(ROOT, 'scripts/arrange-tool.js')));
+  }
+  if (req.method === 'GET' && (url.pathname === '/arrange' || url.pathname.startsWith('/arrange/'))) {
+    let rel = decodeURIComponent(url.pathname.slice('/arrange'.length)).replace(/^\/+/, '');
+    if (rel === '' || rel.endsWith('/')) rel += 'index.html';
+    if (url.pathname === '/arrange') { res.writeHead(302, { location: '/arrange/' }); return res.end(); }
+    const isPage = rel.endsWith('.html');
+    const all = isPage || !built ? site() : built;
+    let body = all.get(rel);
+    if (body == null) { res.writeHead(404, { 'content-type': 'text/plain' }); return res.end('Not found'); }
+    const mapFile = files().find(f => `${load(f).market.id}/index.html` === rel);
+    if (mapFile) body = arrangePage(String(body), mapFile, load(mapFile));
+    res.writeHead(200, { 'content-type': TYPES[path.extname(rel)] || 'application/octet-stream', 'cache-control': 'no-store' });
+    return res.end(body);
+  }
+
+  if (req.method === 'POST' && url.pathname === '/api/pins') {
+    let body = '';
+    for await (const chunk of req) body += chunk;
+    try {
+      const { file, pins } = JSON.parse(body);
+      if (!files().includes(file)) throw new Error('unknown market file');
+      const doc = load(file);
+      const describe = p => (p.at ? `${p.at}: ` : '') + p.msg;
+      const existing = new Set(validateMarket(doc).errors.map(describe));
+      // A page opened before positions were kept per bubble size sends one set
+      // per axis; saving it would mix the views up.
+      for (const bySize of Object.values(pins ?? {})) for (const [key, value] of Object.entries(bySize ?? {})) {
+        if (!SIZES.includes(key) && value?.form) throw new Error('This page was opened before label positions were kept per bubble size. Reload it and arrange again; its unsaved moves cannot be saved.');
+      }
+      // Only the map's vertical axes, its bubble sizes and its companies; empty views are left out.
+      const axes = verticalAxes(doc.market), ids = new Set(doc.companies.map(c => c.id)), clean = {};
+      for (const axis of axes) {
+        const bySize = {};
+        for (const size of SIZES) {
+          const kept = Object.fromEntries(Object.entries(pins?.[axis]?.[size] ?? {}).filter(([id, pin]) => ids.has(id) && pin)
+            .sort(([a], [b]) => a.localeCompare(b)).map(([id, { form, x, y, keep }]) => [id, keep === true ? { form, x, y, keep } : { form, x, y }]));
+          if (Object.keys(kept).length) bySize[size] = kept;
+        }
+        if (Object.keys(bySize).length) clean[axis] = bySize;
+      }
+      doc.market = withPins(doc.market, Object.keys(clean).length ? clean : null);
+      const result = validateMarket(doc);
+      const introduced = result.errors.map(describe).filter(e => !existing.has(e));
+      if (introduced.length) {
+        res.writeHead(422, { 'content-type': 'application/json' });
+        return res.end(JSON.stringify({ ok: false, error: 'Not saved — these positions break a validation rule', problems: introduced }));
+      }
+      save(file, doc);
+      // The page checked every pin with the real fonts; this re-check uses
+      // estimated text widths, as npm run validate does.
+      const warnings = checkPins(doc).map(p => `${p.name} on ${p.axis}, bubbles by ${p.size}: ${p.problems.join('; ')}`);
+      res.writeHead(200, { 'content-type': 'application/json' });
+      return res.end(JSON.stringify({ ok: true, count: Object.values(clean).flatMap(Object.values).reduce((n, view) => n + Object.keys(view).length, 0), warnings }));
+    } catch (e) {
+      res.writeHead(400, { 'content-type': 'application/json' });
+      return res.end(JSON.stringify({ ok: false, error: e.message }));
+    }
+  }
 
   if (req.method === 'GET' && url.pathname === '/') {
     res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' });
@@ -78,6 +169,7 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, '127.0.0.1', () => {
   console.log(`Admin editor  →  http://127.0.0.1:${PORT}`);
+  console.log(`Arrange labels →  http://127.0.0.1:${PORT}/arrange/`);
   console.log(`Edits write straight to data/markets/. Review with \`git diff\`, then commit.`);
 });
 
@@ -135,6 +227,7 @@ main .sub{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink
 <header>
   <h1>Market map admin</h1>
   <span class="hint">writes to data/markets/ · review with git diff · 🔒 = a refresh may never overwrite</span>
+  <a class="hint" href="/arrange/" style="margin-left:auto;color:var(--accent)">Arrange labels on a map →</a>
 </header>
 <div class="layout"><aside id="list"></aside><main id="pane"></main></div>
 <script>

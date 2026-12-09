@@ -70,6 +70,11 @@
         "name": "X Square Robot",
         "fails": "the data is the product",
         "why": "Builds robots and robot foundation models. Its XRZero-G0-3K upload on Hugging Face (about 10,700 videos, 34 GB) has no dataset card or licence, so there is no data offer to score yet."
+      },
+      {
+        "name": "6thSense",
+        "fails": "funding",
+        "why": "Tactile and egocentric capture hardware, and the data it records, for dexterous robots. Its backers shown are Y Combinator (Summer 2026), Krew Capital, Team Ignite Ventures and Great Wave Ventures. A reported pre-seed of about ₩1B, roughly $0.7M, is below $2M; no valuation or material revenue is public; and none of the venture backers counts as an established investor: Krew Capital began investing in 2023 and Team Ignite raised its first fund in 2025. It was on this map until this edition."
       }
     ],
     "axes": {
@@ -119,7 +124,281 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-07",
+    "labelPins": {
+      "breadth": {
+        "valuation": {
+          "agibot-world": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -6"
+          },
+          "appen-physical-ai": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -14"
+          },
+          "asimov": {
+            "form": "name",
+            "x": "right 1",
+            "y": "middle -10"
+          },
+          "axonnic": {
+            "form": "name",
+            "x": "middle -30",
+            "y": "middle 12"
+          },
+          "build-ai": {
+            "form": "name",
+            "x": "left 1",
+            "y": "middle -8"
+          },
+          "config": {
+            "form": "stacked",
+            "x": "middle -34",
+            "y": "middle -14"
+          },
+          "cortex-ai": {
+            "form": "name",
+            "x": "middle 5",
+            "y": "middle 13"
+          },
+          "galaxea-open-world": {
+            "form": "stacked",
+            "x": "middle -42",
+            "y": "below 0"
+          },
+          "hub": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 3"
+          },
+          "human-archive": {
+            "form": "name",
+            "x": "right 0",
+            "y": "middle -8"
+          },
+          "imerit-physical-ai": {
+            "form": "stacked",
+            "x": "left 5",
+            "y": "middle -12"
+          },
+          "memories-ai": {
+            "form": "name",
+            "x": "middle -35",
+            "y": "middle -13"
+          },
+          "micro1-robotics": {
+            "form": "stacked",
+            "x": "middle 25",
+            "y": "below 1"
+          },
+          "praxis-robotics": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle 6"
+          },
+          "prismax": {
+            "form": "name",
+            "x": "middle 19",
+            "y": "below 5"
+          },
+          "scale-physical-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -4"
+          },
+          "toloka-physical-ai": {
+            "form": "stacked",
+            "x": "right 7",
+            "y": "middle 5"
+          }
+        },
+        "raised": {
+          "agibot-world": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -7"
+          },
+          "asimov": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -1"
+          },
+          "build-ai": {
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle -8"
+          },
+          "cortex-ai": {
+            "form": "name",
+            "x": "middle 22",
+            "y": "below 1"
+          },
+          "doordash-tasks": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -13"
+          },
+          "galaxea-open-world": {
+            "form": "stacked",
+            "x": "middle -40",
+            "y": "below 1"
+          },
+          "hub": {
+            "form": "stacked",
+            "x": "middle -22",
+            "y": "middle -21"
+          },
+          "human-archive": {
+            "form": "stacked",
+            "x": "middle -6",
+            "y": "middle -9"
+          },
+          "imerit-physical-ai": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle -5"
+          },
+          "lightwheel": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 10"
+          },
+          "memories-ai": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "middle -20"
+          },
+          "micro1-robotics": {
+            "form": "stacked",
+            "x": "middle -5",
+            "y": "below 2"
+          },
+          "praxis-robotics": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 1"
+          },
+          "prismax": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "middle 22"
+          },
+          "scale-physical-ai": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 1"
+          },
+          "toloka-physical-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 2"
+          }
+        }
+      },
+      "openness": {
+        "valuation": {
+          "agibot-world": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 4"
+          },
+          "axonnic": {
+            "form": "name",
+            "x": "middle 16",
+            "y": "above 3"
+          },
+          "doordash-tasks": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -3"
+          },
+          "galaxea-open-world": {
+            "form": "stacked",
+            "x": "middle -17",
+            "y": "below 0"
+          },
+          "genrobot": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 5"
+          },
+          "maxinsights": {
+            "form": "name",
+            "x": "middle 3",
+            "y": "below 0"
+          },
+          "midcentury": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle -6"
+          },
+          "praxis-robotics": {
+            "form": "name",
+            "x": "middle 10",
+            "y": "below 2"
+          },
+          "prismax": {
+            "form": "name",
+            "x": "left 2",
+            "y": "middle 6"
+          },
+          "xdof": {
+            "form": "name",
+            "x": "middle 4",
+            "y": "above 3"
+          }
+        },
+        "raised": {
+          "agibot-world": {
+            "form": "stacked",
+            "x": "middle 51",
+            "y": "middle 20"
+          },
+          "doordash-tasks": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -1"
+          },
+          "galaxea-open-world": {
+            "form": "stacked",
+            "x": "middle -17",
+            "y": "middle 26"
+          },
+          "genrobot": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 1"
+          },
+          "hub": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 0"
+          },
+          "maxinsights": {
+            "form": "stacked",
+            "x": "middle 7",
+            "y": "below 2"
+          },
+          "midcentury": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "prismax": {
+            "form": "stacked",
+            "x": "middle -26",
+            "y": "middle 21"
+          },
+          "xdof": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -11"
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-08",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2472,19 +2751,25 @@
         "series": "Seed",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
+        "date": "2026-06-12",
+        "leads": [
+          "Transpose Platform Management"
+        ],
         "otherInvestors": [
+          "Pioneer Fund",
+          "Rebel Fund",
+          "Ventioneers",
+          "Duke Capital Partners",
+          "Multimodal Ventures",
+          "Spot VC",
+          "500 Global",
+          "Taro Fukuyama",
           "Y Combinator"
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Trackers report about $6M raised in late 2025 from Y Combinator, 500 Global and others; no primary source gives the amount. Valuation not disclosed.",
-        "source": {
-          "url": "https://tremendous.blog/2025/12/24/meet-my-latest-investment-cortex-ai",
-          "publisher": "Tremendous (investor blog)",
-          "date": "2025-12-24"
-        }
+        "note": "Entered manually from a source that is not public: a seed round in SAFE notes on June 12, 2026, the day of the deal since none was announced, from Transpose Platform Management, with Pioneer Fund, Rebel Fund, Ventioneers, Duke Capital Partners, Multimodal Ventures, Spot VC, 500 Global and Taro Fukuyama; the amount is not disclosed. Trackers report about $6M raised in late 2025 from Y Combinator, 500 Global and others; no primary source gives that amount. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
         "totalRaisedUsd": null
@@ -2515,10 +2800,33 @@
           "url": "https://cortexrobot.ai/",
           "publisher": "Cortex AI",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Tremendous: angel investor in Cortex AI’s recent seed round; no amount",
+          "url": "https://tremendous.blog/2025/12/24/meet-my-latest-investment-cortex-ai/",
+          "publisher": "Tremendous (investor blog)",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Cortex AI home page: backed by Y Combinator",
+          "url": "https://cortexrobot.ai/",
+          "publisher": "Cortex AI",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Y Combinator page: Fall 2025, active, San Francisco",
+          "url": "https://www.ycombinator.com/companies/cortex-ai",
+          "publisher": "Y Combinator",
+          "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.leads",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "maxinsights",
@@ -3093,10 +3401,22 @@
           "url": "https://tryasimov.ai/",
           "publisher": "Asimov",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Y Combinator page: Winter 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/asimov",
+          "publisher": "Y Combinator",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Bouken Capital: why we invested in Asimov (YC W26), alongside Y Combinator, Robinhood Ventures and other VCs (April 30, 2026)",
+          "url": "https://boukencapital.substack.com/p/the-kinematics-of-intuition-bringing",
+          "publisher": "Bouken Capital",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "praxis-robotics",
@@ -3147,23 +3467,29 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
+        "series": "Venture round",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
+        "date": "2026-09-24",
+        "leads": [
+          "Robinhood Ventures",
+          "World Solver Syndicate",
+          "RA Capital"
+        ],
+        "otherInvestors": [
+          "Great Wave Ventures",
+          "LRSvc",
+          "First Generation Capital",
+          "Y Combinator"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists Praxis Robotics in its Summer 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/praxis-robotics",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
+        "note": "Entered manually from a source that is not public: $6M on September 24, 2026, the day of the deal since none was announced, from Robinhood Ventures, World Solver Syndicate and RA Capital, with Great Wave Ventures, LRSvc, First Generation Capital and undisclosed investors; it is also the total funding shown. Y Combinator lists Praxis Robotics in its Summer 2026 batch. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 6000000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [],
       "checks": [
@@ -3178,10 +3504,22 @@
           "url": "https://www.praxisrobotics.io/",
           "publisher": "Praxis",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Y Combinator page: Summer 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/praxis-robotics",
+          "publisher": "Y Combinator",
+          "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.leads",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd"
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "axonnic",
@@ -3224,20 +3562,21 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
+        "series": "Venture round",
         "amountUsd": null,
         "postMoneyUsd": null,
         "date": null,
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Sterling Road",
+          "Boost VC",
+          "Oxford Saïd Business School",
+          "Y Combinator"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists Axonnic in its Fall 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/axonnic",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
+        "note": "Entered manually from a source that is not public: a round in 2026 from Sterling Road, Boost VC and Oxford Saïd Business School; the amount and day are not disclosed. Y Combinator lists Axonnic in its Fall 2026 batch. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
         "totalRaisedUsd": null
@@ -3249,103 +3588,19 @@
           "url": "https://www.ycombinator.com/companies/axonnic",
           "publisher": "Y Combinator",
           "date": "2026-12-05"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
-    },
-    {
-      "id": "6thsense",
-      "name": "6thSense",
-      "company": "6thSense",
-      "aliases": [],
-      "class": "independent",
-      "category": "human",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://6thsense.dev",
-      "description": "Builds its own wearable capture hardware, the Skin tactile sensor (464 channels) and the Eye2 Pro egocentric stereo camera, and uses it to record what human hands feel while doing real tasks in homes: pressure, contact and grip together with vision, depth, force and 3D hand pose. It sells that data to companies training dexterous robots; its own site leads with the hardware.",
-      "founded": null,
-      "founders": [
-        {
-          "name": "James Baek",
-          "role": "Founder & CEO",
-          "linkedin": "https://www.linkedin.com/in/james-baek1/"
         },
         {
-          "name": "Ronak Agarwal",
-          "role": "Founder & CTO",
-          "linkedin": "https://www.linkedin.com/in/ronak-agarwal9"
-        },
-        {
-          "name": "Alex Hyungwoo Noh",
-          "role": "Founder & COO",
-          "linkedin": "https://www.linkedin.com/in/hyungwoonoh/"
-        },
-        {
-          "name": "Matt Wulff",
-          "role": "Founder & CPO; led tactile data capture at Mecka",
-          "linkedin": "https://www.linkedin.com/in/makeitmatto/"
-        }
-      ],
-      "parent": null,
-      "traction": "Y Combinator Summer 2026. No customers or volumes disclosed.",
-      "axes": {
-        "grounding": {
-          "score": 60,
-          "rationale": "6thSense’s Skin and Eye2 Pro record pressure, contact, grip and force alongside 3D hand pose and first-person video: human demonstrations with measured hand motion, the 60 anchor."
-        },
-        "breadth": {
-          "score": 50,
-          "rationale": "6thSense's tactile data covers real tasks in real homes: many tasks in one kind of setting, the 50 anchor."
-        },
-        "openness": {
-          "score": 25,
-          "rationale": "6thSense sells its tactile data to robotics companies and offers custom collection, with no catalog or public dataset shown: custom collection programs on contract, the 25 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Y Combinator",
-        "amountUsd": null,
-        "postMoneyUsd": null,
-        "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists 6thSense in its Summer 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/6thsense",
+          "title": "Y Combinator page: Fall 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/axonnic",
           "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [],
-      "checks": [
-        {
-          "title": "Y Combinator company page: wearable tactile rigs; sells the multimodal data to companies training dexterous robots",
-          "url": "https://www.ycombinator.com/companies/6thsense",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        },
-        {
-          "title": "6thSense site: Skin tactile sensor and Eye2 Pro camera; collect, synchronize, label, validate and ship",
-          "url": "https://6thsense.dev/products",
-          "publisher": "6thSense",
-          "date": "2026-11-08"
-        },
-        {
-          "title": "6thSense site: tactile capture hardware for dexterous robotics",
-          "url": "https://6thsense.dev/",
-          "publisher": "6thSense",
-          "date": "2026-12-05"
+          "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-05"
+      "locked": [
+        "lastRound.series",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "midcentury",
@@ -3387,22 +3642,31 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 6000000,
+        "amountUsd": 15200000,
         "postMoneyUsd": null,
-        "date": "2026-01-07",
-        "leads": [],
-        "otherInvestors": [],
+        "date": "2026-09-23",
+        "leads": [
+          "Delphi Ventures",
+          "Andreessen Horowitz"
+        ],
+        "otherInvestors": [
+          "NEAR",
+          "BITKRAFT Ventures",
+          "LongHash Ventures",
+          "Ocular VC",
+          "Orange DAO"
+        ],
         "confidence": "manual",
         "postMoneyConfidence": "undisclosed",
-        "note": "The $6M is the seed’s first tranche, the only one received so far, entered manually from a source that is not public; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025, and Dealroom and Ventureburn report a $15M seed when Midcentury came out of stealth on September 23, 2026. Investors and valuation not disclosed.",
+        "note": "Dated by the public announcement: Dealroom and Ventureburn reported a $15M seed when Midcentury came out of stealth on September 23, 2026, without naming investors. Entered manually from a source that is not public: the round as $15.2M, closed on January 6, 2026, led by Delphi Ventures and Andreessen Horowitz with NEAR, BITKRAFT Ventures, LongHash Ventures, Ocular VC and Orange DAO; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Valuation not disclosed.",
         "source": {
-          "url": "https://www.sec.gov/Archives/edgar/data/2101602/000210160226000001/xslFormDX01/primary_doc.xml",
-          "publisher": "SEC EDGAR",
-          "date": "2026-01-07"
+          "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
+          "publisher": "Ventureburn",
+          "date": "2026-09-23"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 6000000,
+        "totalRaisedUsd": 15200000,
         "totalRaisedConfidence": "manual"
       },
       "news": [
@@ -3465,7 +3729,9 @@
       ],
       "locked": [
         "lastRound.amountUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.leads",
+        "lastRound.otherInvestors"
       ],
       "lastVerified": "2026-12-05"
     },

@@ -124,6 +124,18 @@
           "type": "object",
           "description": "Corner labels per vertical-axis key, e.g. quadrants.breadth.topRight.",
           "additionalProperties": { "$ref": "#/$defs/quadrantNames" }
+        },
+        "labelPins": {
+          "type": "object",
+          "description": "Labels the owner placed by hand in the local arranging tool (npm run admin), per vertical-axis key, then bubble size (valuation or raised), then company id. Each view keeps its own positions, each relative to its own mark at the design width; see README, Arranging labels by hand.",
+          "additionalProperties": {
+            "type": "object",
+            "propertyNames": { "enum": ["valuation", "raised"] },
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": { "$ref": "#/$defs/labelPin" }
+            }
+          }
         }
       }
     },
@@ -136,6 +148,18 @@
   },
 
   "$defs": {
+    "labelPin": {
+      "type": "object",
+      "required": ["form", "x", "y"],
+      "additionalProperties": false,
+      "properties": {
+        "form": { "enum": ["stacked", "inline", "name"], "description": "stacked: the figure under the name; inline: the figure beside it; name: the name only." },
+        "x": { "type": "string", "pattern": "^(left|right|middle) -?[0-9]+$", "description": "right n: the label starts n px right of the mark's right edge; left n: it ends n px left of the mark's left edge; middle n: its centre sits n px right of the mark's centre." },
+        "y": { "type": "string", "pattern": "^(above|below|middle) -?[0-9]+$", "description": "below n, above n or middle n, likewise (middle n: n px below the mark's centre)." },
+        "keep": { "const": true, "description": "The owner saved this position although it broke a layout check; the site draws it where it was put unless its text would run off the map." }
+      }
+    },
+
     "quadrantNames": {
       "type": "object",
       "required": ["topLeft", "topRight", "bottomLeft", "bottomRight"],

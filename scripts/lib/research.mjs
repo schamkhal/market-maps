@@ -447,6 +447,9 @@ export function loadResearch(root) {
   return { ledger, sources: byMap('sources'), watch: byMap('watch'), blocked: readJson('blocked.json', { sites: [] }), errors };
 }
 
+// A company that left the map keeps its id in the ledger; its exclusion entry has only a name.
+const nameKey = name => String(name).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 export function checkResearch(research, docs) {
   const errors = [...research.errors, ...research.ledger.errors, ...blockedProblems(research.blocked)];
   const warnings = [];
@@ -465,7 +468,8 @@ export function checkResearch(research, docs) {
     const doc = byId.get(entry.market);
     if (!doc) { errors.push({ at: entry.at, msg: `market "${entry.market}" is not a map` }); continue; }
     const known = doc.companies.some(c => c.id === entry.company)
-      || (doc.market.judgedExcluded ?? []).some(item => item.id === entry.company || item.name === entry.company);
+      || (doc.market.judgedExcluded ?? []).some(item => item.id === entry.company || item.name === entry.company
+        || nameKey(item.name) === entry.company);
     if (!known) warnings.push({ at: entry.at, msg: `"${entry.company}" is neither on ${entry.market} nor on its judged-and-excluded list` });
   }
   return { errors, warnings };

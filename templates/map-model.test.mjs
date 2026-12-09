@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { labelMoney } from './map-model.mjs';
 import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, totalMoney, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
@@ -283,7 +284,26 @@ test('an acquired company says what its figure is, and its ring takes room on th
   assert.equal(markRadius({ ...poke, cls: 'independent' }, 'valuation', 1e10), bubbleRadius(poke, 'valuation', 1e10));
 });
 
-test('companies with identical scores are drawn side by side, never one hidden under the other', () => {
+test('a tied pair on the top or bottom edge sits side by side; on the left or right edge, in a corner or inside, upright', () => {
+  const pair = (xScore, yScore) => {
+    const nodes = [{ id: 'b', x: 100, y: 200, r: 6, xScore, yScore }, { id: 'a', x: 100, y: 200, r: 9, xScore, yScore }];
+    separateTies(nodes);
+    const [b, a] = nodes;
+    return { a: [a.x, a.y], b: [b.x, b.y] };
+  };
+  // Top or bottom edge: side by side, the first by id on the left, both on the edge.
+  for (const y of [0, 100]) assert.deepEqual(pair(60, y), { a: [91.5, 200], b: [108.5, 200] }, `y ${y}`);
+  // Left or right edge, a corner, inside the plot, or no scores given: upright, the first by id on top.
+  for (const [x, y] of [[0, 75], [100, 40], [0, 100], [100, 0], [60, 50], [undefined, undefined]]) {
+    assert.deepEqual(pair(x, y), { a: [100, 191.5], b: [100, 208.5] }, `x ${x}, y ${y}`);
+  }
+  // Three or more tied go round as before, whatever the edge.
+  const three = ['a', 'b', 'c'].map(id => ({ id, x: 100, y: 200, r: 5, xScore: 50, yScore: 100 }));
+  separateTies(three);
+  assert.equal(new Set(three.map(n => `${n.x}|${n.y}`)).size, 3);
+});
+
+test('companies with identical scores are drawn apart, a pair one above the other, never one hidden under the other', () => {
   const nodes = [
     { id: 'b', x: 100, y: 200, r: 6 }, { id: 'a', x: 100, y: 200, r: 9 },
     { id: 'c', x: 300, y: 120, r: 5 },
@@ -292,10 +312,11 @@ test('companies with identical scores are drawn side by side, never one hidden u
   const [b, a, c] = nodes;
   // The lone mark does not move.
   assert.deepEqual([c.x, c.y], [300, 120]);
-  // The tied pair sits level, either side of the shared point, just far enough
-  // apart that each mark clears the other by a pixel on each side.
-  assert.equal(a.y, 200); assert.equal(b.y, 200);
-  assert.equal(a.x, 91.5); assert.equal(b.x, 108.5);
+  // The tied pair sits upright, either side of the shared point, the first by
+  // id on top, just far enough apart that each mark clears the other by a
+  // pixel on each side.
+  assert.equal(a.x, 100); assert.equal(b.x, 100);
+  assert.equal(a.y, 191.5); assert.equal(b.y, 208.5);
   assert.equal(Math.hypot(a.x - b.x, a.y - b.y), a.r + b.r + 2);
   // Three tied marks spread round a circle; every pair clears (positions are
   // rounded to the hundredth of a pixel).
@@ -309,18 +330,24 @@ test('companies with identical scores are drawn side by side, never one hidden u
   assert.ok(Math.hypot(four[0].x, four[0].y) < (9 + 1) / Math.sin(Math.PI / 4) - 1, 'closer than a ring sized for the biggest mark');
 });
 
-test('a tie beside another company\'s mark turns its circle away from it', () => {
-  // The usual circle would set the first tied mark on the neighbour to its left.
-  const nodes = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 90, y: 200, r: 5 }];
+test('a tie beside another company\'s mark clears it: a pair stays upright, a larger tie turns its circle', () => {
+  // A neighbour right above the point: the pair's top mark would sit on it.
+  const nodes = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 100, y: 189, r: 5 }];
   separateTies(nodes);
   const [a, b, n] = nodes;
-  assert.deepEqual([n.x, n.y], [90, 200], 'the neighbour does not move');
+  assert.deepEqual([n.x, n.y], [100, 189], 'the neighbour does not move');
   for (const mark of [a, b]) assert.ok(Math.hypot(mark.x - n.x, mark.y - n.y) >= mark.r + n.r, `${mark.id} clears the neighbour`);
-  assert.ok(Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + 2 - .02);
-  // A tie with room around it keeps the usual level pair.
+  assert.ok(Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + 2 - .06, 'the pair still clears itself (to the step\'s tolerance)');
+  assert.ok(a.y < b.y && Math.abs(a.x - b.x) < Math.abs(a.y - b.y), 'still one above the other');
+  // A pair with room around it sits straight up and down.
   const open = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'n', x: 160, y: 200, r: 5 }];
   separateTies(open);
-  assert.deepEqual([open[0].y, open[1].y], [200, 200]);
+  assert.deepEqual([open[0].x, open[1].x], [100, 100]);
+  // Three tied marks beside a neighbour: the usual circle would set the first on it.
+  const three = [{ id: 'a', x: 100, y: 200, r: 6 }, { id: 'b', x: 100, y: 200, r: 6 }, { id: 'c', x: 100, y: 200, r: 6 }, { id: 'n', x: 88, y: 200, r: 5 }];
+  separateTies(three);
+  assert.deepEqual([three[3].x, three[3].y], [88, 200]);
+  for (const mark of three.slice(0, 3)) assert.ok(Math.hypot(mark.x - 88, mark.y - 200) >= mark.r + 5, `${mark.id} clears the neighbour`);
 });
 
 test('two ties one score step apart never leave a mark on top of another', () => {
@@ -356,4 +383,15 @@ test('a lower-bound figure reads as one everywhere: "$50M+"', () => {
   assert.equal(isCaveat('minimum'), false);
   assert.equal(figure({ ...orbital, raisedConf: 'reported' }, 'raised'), '$50M');
   assert.equal(figure({ cls: 'independent', valuation: 2e9, valConf: 'minimum' }, 'valuation'), '$2B+');
+});
+
+test('the figure under a name: whole numbers below $1B, one decimal from $1B; tooltips keep their precision', () => {
+  const cases = { 500000: '$500K', 2500000: '$3M', 5310000: '$5M', 286000000: '$286M', 999400000: '$999M', 999600000: '$1B',
+    1e9: '$1B', 1250000000: '$1.3B', 8200000000: '$8.2B', 10e9: '$10B', 12440000000: '$12.4B' };
+  for (const [value, text] of Object.entries(cases)) assert.equal(labelMoney(Number(value)), text, value);
+  const friend = { cls: 'independent', valuation: 29310000, valConf: 'manual', raised: 9710000, raisedConf: 'manual' };
+  assert.equal(valueLabel(friend, 'valuation'), '$29M');
+  assert.equal(valueLabel(friend, 'raised'), '$10M');
+  assert.equal(valueLabel(friend, 'raised', { verbose: true }), '$9.7M raised');
+  assert.equal(valueLabel({ ...friend, raisedConf: 'minimum' }, 'raised'), '$10M+', 'a lower bound keeps its plus');
 });

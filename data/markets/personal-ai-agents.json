@@ -247,7 +247,327 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-12-07",
+    "labelPins": {
+      "distribution": {
+        "valuation": {
+          "comet": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 1"
+          },
+          "grok-bot": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle -3"
+          },
+          "hark": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -7"
+          },
+          "ohai": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "pally": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "middle 23"
+          },
+          "persona": {
+            "form": "stacked",
+            "x": "middle -18",
+            "y": "middle -25"
+          },
+          "simular": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -5"
+          },
+          "spark": {
+            "form": "stacked",
+            "x": "middle 54",
+            "y": "middle 26"
+          },
+          "superhuman-go": {
+            "form": "stacked",
+            "x": "middle -38",
+            "y": "middle -14"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 12"
+          },
+          "wajo": {
+            "form": "stacked",
+            "x": "middle 3",
+            "y": "middle 23"
+          }
+        },
+        "raised": {
+          "alexa": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -11"
+          },
+          "comet": {
+            "form": "stacked",
+            "x": "middle -7",
+            "y": "above 5"
+          },
+          "grok-bot": {
+            "form": "stacked",
+            "x": "left 1",
+            "y": "middle -5"
+          },
+          "hark": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -12"
+          },
+          "martin": {
+            "form": "stacked",
+            "x": "middle -9",
+            "y": "middle -17"
+          },
+          "ohai": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -6"
+          },
+          "pally": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 15"
+          },
+          "poke": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 12"
+          },
+          "simular": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -1"
+          },
+          "spark": {
+            "form": "stacked",
+            "x": "middle 56",
+            "y": "middle 26"
+          },
+          "superhuman-go": {
+            "form": "stacked",
+            "x": "middle -37",
+            "y": "middle -16"
+          },
+          "tab": {
+            "form": "name",
+            "x": "left 1",
+            "y": "middle -11"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 10"
+          }
+        }
+      },
+      "breadth": {
+        "valuation": {
+          "comet": {
+            "form": "stacked",
+            "x": "middle -39",
+            "y": "middle 7"
+          },
+          "genspark": {
+            "form": "stacked",
+            "x": "middle -4",
+            "y": "middle 33"
+          },
+          "grok-bot": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "above 1"
+          },
+          "hark": {
+            "form": "stacked",
+            "x": "middle 34",
+            "y": "middle 24"
+          },
+          "littlebird": {
+            "form": "name",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "martin": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "microsoft-copilot": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "above 1"
+          },
+          "persona": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 0"
+          },
+          "poke": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -16"
+          },
+          "simular": {
+            "form": "name",
+            "x": "right 1",
+            "y": "below 0",
+            "keep": true
+          },
+          "siri": {
+            "form": "stacked",
+            "x": "middle -1",
+            "y": "above 3"
+          },
+          "superhuman-go": {
+            "form": "stacked",
+            "x": "middle -14",
+            "y": "below 1"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "middle -21",
+            "y": "middle 29"
+          },
+          "underdog": {
+            "form": "name",
+            "x": "middle 11",
+            "y": "middle 13"
+          },
+          "wabi": {
+            "form": "inline",
+            "x": "right 8",
+            "y": "middle 0"
+          },
+          "wajo": {
+            "form": "inline",
+            "x": "middle 5",
+            "y": "above 4"
+          },
+          "yutori": {
+            "form": "name",
+            "x": "left 6",
+            "y": "middle -3"
+          }
+        },
+        "raised": {
+          "chatgpt": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -10"
+          },
+          "comet": {
+            "form": "stacked",
+            "x": "middle -40",
+            "y": "middle 13"
+          },
+          "duckbill": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle 1"
+          },
+          "genspark": {
+            "form": "stacked",
+            "x": "middle -8",
+            "y": "below 4"
+          },
+          "hark": {
+            "form": "stacked",
+            "x": "middle 34",
+            "y": "middle 24"
+          },
+          "littlebird": {
+            "form": "stacked",
+            "x": "middle 1",
+            "y": "below 3"
+          },
+          "martin": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "microsoft-copilot": {
+            "form": "stacked",
+            "x": "middle 10",
+            "y": "above 3"
+          },
+          "muse": {
+            "form": "stacked",
+            "x": "middle -11",
+            "y": "above 1"
+          },
+          "ohai": {
+            "form": "stacked",
+            "x": "middle 27",
+            "y": "middle 18"
+          },
+          "persona": {
+            "form": "stacked",
+            "x": "middle -24",
+            "y": "middle -5"
+          },
+          "poke": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle -22"
+          },
+          "simular": {
+            "form": "stacked",
+            "x": "middle 29",
+            "y": "below 0"
+          },
+          "siri": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "above 2"
+          },
+          "spark": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 16"
+          },
+          "superhuman-go": {
+            "form": "stacked",
+            "x": "middle -35",
+            "y": "below 0"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "middle -22",
+            "y": "middle 27"
+          },
+          "underdog": {
+            "form": "name",
+            "x": "middle 20",
+            "y": "middle 12"
+          },
+          "wabi": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "wajo": {
+            "form": "inline",
+            "x": "middle 34",
+            "y": "above 4"
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-08",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -3797,10 +4117,14 @@
         "postMoneyUsd": 40000000,
         "date": null,
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Elora Capital",
+          "Premise Ventures",
+          "Geek Ventures"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "manual",
-        "note": "The $40M valuation and the $10M total funding for Wajo, Inc. were entered manually from a source that cannot be disclosed. They are company-wide figures, not for Fo alone; round stage, date and investors are not public.",
+        "note": "The $40M valuation, the $10M total funding and the investors Elora Capital, Premise Ventures and Geek Ventures for Wajo, Inc. were entered manually from a source that is not public. They are company-wide figures, not for Fo alone; round stage and date are not public. TechCrunch reported on October 6, 2026 that Vinod Khosla is betting on Wajo and that Jeff Dean and Gokul Rajaram back it, without an amount.",
         "source": null
       },
       "metrics": {
@@ -3857,13 +4181,20 @@
           "url": "https://wajo.ai",
           "publisher": "Wajo",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: Vinod Khosla bets on Wajo; Jeff Dean and Gokul Rajaram back it; no amount given",
+          "url": "https://techcrunch.com/2026/10/06/vinod-khosla-believes-ex-deepmind-engineers-wajo-will-win-agent-market-on-trust",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
+        "metrics.totalRaisedUsd",
+        "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "poke",
@@ -4880,7 +5211,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Lenny Rachitsky also invested. Earlier funding is not itemised. Valuation not disclosed.",
+        "note": "Lenny Rachitsky also invested. Basis Set led a $5M seed before this round, so total funding is $26.5M, which Basis Set rounds to $27M. Valuation not disclosed.",
         "source": {
           "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
           "publisher": "Simular",
@@ -4888,7 +5219,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 26500000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.basisset.com/insights/human-level-computer-use-agents-have-arrived",
+          "publisher": "Basis Set Ventures",
+          "date": "2025-12-03"
+        }
       },
       "news": [
         {
@@ -4946,10 +5283,16 @@
           "url": "https://www.sai.work",
           "publisher": "Simular",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Basis Set: led Simular’s $5M seed; $21.5M Series A led by Felicis; $27M in total",
+          "url": "https://www.basisset.com/insights/human-level-computer-use-agents-have-arrived",
+          "publisher": "Basis Set Ventures",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "yutori",
@@ -5150,10 +5493,16 @@
           "url": "https://loyal.ai",
           "publisher": "Loyal",
           "date": "2026-12-05"
+        },
+        {
+          "title": "a16z: leads Conway Research’s first round; no amount",
+          "url": "https://a16z.com/announcement/investing-in-conway-the-creator-of-underdog/",
+          "publisher": "Andreessen Horowitz",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "wabi",

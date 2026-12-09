@@ -13,10 +13,20 @@ const color = categoryColor;
 const maximums = { valuation: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.valuation || 0)), raised: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.raised || 0)) };
 const SIZE_NAMES = { valuation: 'Post-money valuation', raised: 'Total funding' };
 let state = readState(location.search);
+// The ownership filter offers only the kinds this map has: no "Acquired" on a
+// map with no acquired company.
+for (const option of [...document.querySelectorAll('#ownership option')]) {
+  if (option.value !== 'all' && !DATA.some(c => c.cls === option.value)) option.remove();
+}
+if (state.ownership !== 'all' && !DATA.some(c => c.cls === state.ownership)) state.ownership = 'all';
 let currentRows = [];
 let selectedTrigger = null;
 let mapSignature = '';
 let layoutWidth = 0;
+// The local arranging tool (npm run admin, never deployed) sets this before
+// the page runs: it supplies hand-placed labels as they are being arranged
+// and reads each layout back. On the live site it is undefined.
+const arrange = window.mapArrange ?? null;
 // A profile opened by the reader adds one history entry, so the Back button
 // (or a phone's back gesture) closes it instead of leaving the page.
 let profilePushed = false;
@@ -286,55 +296,30 @@ function showTooltip(id, left, top) {
   tooltip.style.top = Math.max(8, Math.min(top, innerHeight - bounds.height - 8)) + 'px';
 }
 
-function renderMap(rows) {
-  const frame = $('#plotFrame');
-  layoutWidth = Math.round(frame.clientWidth) || 1160;
-  const { compact, W, H, m, maxRadius } = chartFrame(layoutWidth, MAX_RADIUS, DATA.length);
-  const signature = `${state.axis}|${state.size}|${W}|${rows.map(c => c.id).sort().join(',')}`;
-  if (signature === mapSignature) return;
-  mapSignature = signature;
-  const xKey = AXES.x, yKey = state.axis, xDef = AXES.defs[xKey] || {}, yDef = AXES.defs[yKey] || {};
-  const x = score => m.l + score / 100 * (W - m.l - m.r);
-  const y = score => H - m.b - score / 100 * (H - m.t - m.b);
-  const max = maximums[state.size] || 1;
+// The chart frame the map is laid out in. On desktop that is one design
+// width, scaled to the reader's frame with its names, so every reader sees
+// the same arrangement (and the labels placed by hand). A frame narrower
+// than DESIGN_MIN would shrink the text too far, so there the map is laid
+// out at its real width, automatically.
+const layoutFrame = width => chartFrame(arrange || width >= DESIGN_MIN ? DESIGN_WIDTH : width, MAX_RADIUS, DATA.length);
+// Each company's mark: its place on the chart and its size.
+function layoutNodes(rows, axis, size, { compact, W, H, m, maxRadius }) {
+  const xKey = AXES.x, max = maximums[size] || 1;
   const nodes = rows.map(company => ({
-    id: company.id, company, name: labelFor(company), value: valueLabel(company, state.size),
-    x: x(company[xKey]), y: y(company[yKey]), r: markRadius(company, state.size, max, maxRadius),
-    dot: bubbleRadius(company, state.size, max, maxRadius),
+    id: company.id, company, name: labelFor(company), value: valueLabel(company, size),
+    x: m.l + company[xKey] / 100 * (W - m.l - m.r), y: H - m.b - company[axis] / 100 * (H - m.t - m.b), xScore: company[xKey], yScore: company[axis],
+    r: markRadius(company, size, max, maxRadius), dot: bubbleRadius(company, size, max, maxRadius), square: company.cls === 'platform',
   }));
   separateTies(nodes, { shareCircles: compact });
-  // Gridlines sit on each axis's own rubric steps: 0, 25 … 100 on a five-step
-  // axis, 0, 20 … 100 on a six-step one. Phones thin a five-step axis to 0, 50
-  // and 100; six steps still fit there, and a reader needs them to place a mark.
-  const ticksFor = def => {
-    const steps = rubricSteps(def.rubric).map(step => step.score);
-    const all = steps.length > 1 ? steps : [0, 25, 50, 75, 100];
-    return compact && all.length === 5 ? all.filter((_, i) => i % 2 === 0) : all;
-  };
-  let grid = '';
-  for (const value of ticksFor(xDef)) {
-    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${x(value)}" y1="${m.t}" x2="${x(value)}" y2="${H - m.b}"/><text class="tick" x="${x(value)}" y="${H - m.b + 16}" text-anchor="middle">${value}</text>`;
-  }
-  for (const value of ticksFor(yDef)) {
-    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${m.l}" y1="${y(value)}" x2="${W - m.r}" y2="${y(value)}"/><text class="tick" x="${m.l - (compact ? 8 : 13)}" y="${y(value) + 3}" text-anchor="end">${value}</text>`;
-  }
-  const endY = compact ? H - m.b + 32 : H - 20;
-  grid += `<text class="axis-title" x="${(m.l + W - m.r) / 2}" y="${compact ? H - 8 : H - 20}" text-anchor="middle">${esc(AXIS_NAMES[xKey].toUpperCase())} →</text>`;
-  if (xDef.low) grid += `<text class="tick axis-end" x="${m.l}" y="${endY}">${esc(xDef.low)}</text>`;
-  if (xDef.high) grid += `<text class="tick axis-end" x="${W - m.r}" y="${endY}" text-anchor="end">${esc(xDef.high)}</text>`;
-
-  plot.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  plot.setAttribute('width', W);
-  plot.setAttribute('height', H);
-  plot.classList.toggle('compact', compact);
-  plot.innerHTML = grid;
-
-  // Measure with the SVG's own text engine, so whatever font actually
-  // rendered (web font or fallback) is what the layout accounts for.
+  return nodes;
+}
+// Measure with the SVG's own text engine, so whatever font actually
+// rendered (web font or fallback) is what the layout accounts for.
+// The layout asks for the same few strings many times, so each is measured once.
+function textMeasure() {
   const probe = document.createElementNS(SVG_NS, 'g');
   probe.setAttribute('visibility', 'hidden');
   plot.appendChild(probe);
-  // The layout asks for the same few strings many times, so each is measured once.
   const widths = new Map();
   const measure = (text, className) => {
     const key = `${className}|${text}`;
@@ -348,6 +333,62 @@ function renderMap(rows) {
     widths.set(key, width);
     return width;
   };
+  return { measure, done: () => probe.remove() };
+}
+// The labels placed by hand for a view, where the map is laid out at the design
+// width. They are arranged for the whole map: with a filter or search on, the
+// neighbours a name was placed around may be gone, so every label is placed
+// automatically, right beside its own mark where there is room.
+// Each view keeps its own: a vertical axis at one bubble size.
+const pinsFor = (axis, size, W, filtered) => W !== DESIGN_WIDTH || filtered ? null : arrange ? arrange.pins(axis, size) : SITE.labelPins?.[axis]?.[size] ?? null;
+let lastLegend = null;
+
+function renderMap(rows) {
+  const frame = $('#plotFrame');
+  layoutWidth = Math.round(frame.clientWidth) || 1160;
+  const layout = layoutFrame(layoutWidth), { compact, W, H, m, maxRadius } = layout;
+  // The legend's circles match the bubbles as drawn, scaled with the map.
+  const scale = Math.min(1, layoutWidth / W);
+  const signature = `${state.axis}|${state.size}|${W}|${rows.map(c => c.id).sort().join(',')}`;
+  if (signature === mapSignature) {
+    if (lastLegend && lastLegend.scale !== scale) renderLegend({ ...lastLegend, scale });
+    return;
+  }
+  mapSignature = signature;
+  const xKey = AXES.x, yKey = state.axis, xDef = AXES.defs[xKey] || {}, yDef = AXES.defs[yKey] || {};
+  const x = score => m.l + score / 100 * (W - m.l - m.r);
+  const y = score => H - m.b - score / 100 * (H - m.t - m.b);
+  const max = maximums[state.size] || 1;
+  const nodes = layoutNodes(rows, yKey, state.size, layout);
+  // Gridlines are the owner's choice, the same on every map whatever the
+  // rubric steps (the scores and steps are unchanged, only the lines are): the
+  // horizontal axis at 0, 25, 50, 75 and 100 (0, 50 and 100 on phones), every
+  // vertical axis at 0, 50 and 100.
+  const xTicks = compact ? [0, 50, 100] : [0, 25, 50, 75, 100], yTicks = [0, 50, 100];
+  // The grid numbers are drawn once the labels are placed: a number a name
+  // covers is left out.
+  let grid = '';
+  const ticks = [];
+  for (const value of xTicks) {
+    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${x(value)}" y1="${m.t}" x2="${x(value)}" y2="${H - m.b}"/>`;
+    ticks.push({ text: String(value), x: x(value), y: H - m.b + 16, anchor: 'middle' });
+  }
+  for (const value of yTicks) {
+    grid += `<line class="grid-line ${value === 50 ? 'mid-line' : ''}" x1="${m.l}" y1="${y(value)}" x2="${W - m.r}" y2="${y(value)}"/>`;
+    ticks.push({ text: String(value), x: m.l - (compact ? 8 : 13), y: y(value) + 3, anchor: 'end' });
+  }
+  const endY = compact ? H - m.b + 32 : H - 20;
+  grid += `<text class="axis-title" x="${(m.l + W - m.r) / 2}" y="${compact ? H - 8 : H - 20}" text-anchor="middle">${esc(AXIS_NAMES[xKey].toUpperCase())} →</text>`;
+  if (xDef.low) grid += `<text class="tick axis-end" x="${m.l}" y="${endY}">${esc(xDef.low)}</text>`;
+  if (xDef.high) grid += `<text class="tick axis-end" x="${W - m.r}" y="${endY}" text-anchor="end">${esc(xDef.high)}</text>`;
+
+  plot.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  plot.setAttribute('width', W);
+  plot.setAttribute('height', H);
+  plot.classList.toggle('compact', compact);
+  plot.innerHTML = grid;
+
+  const { measure, done } = textMeasure();
 
   // The vertical title sits mid-axis; the axis ends read along the same line
   // when there is room for them beside it.
@@ -365,10 +406,26 @@ function renderMap(rows) {
   // Quadrant names are data, and they occupy space labels must avoid.
   const quads = quadrantLabels({ names: SITE.quadrants?.[yKey], W, H, m, compact, measure });
   const quadrants = quads.map(q => `<text class="quadrant-label" x="${q.x}" y="${q.y}" text-anchor="${q.anchor}">${esc(q.text)}</text>`).join('');
-  const { labels, hidden } = placeLabels({ nodes, W, H, m, compact, measure, fixed: quads.map(q => q.box) });
+  const fixed = quads.map(q => q.box);
+  // Labels placed by hand go in first; a pin that breaks a rule here is placed
+  // automatically, unless the owner saved it anyway.
+  const filtered = rows.length !== DATA.length;
+  const { pinned, broken } = pinnedLabels({ nodes, pins: pinsFor(yKey, state.size, W, filtered), W, H, m, measure, fixed, keepBroken: !!arrange });
+  const { labels, hidden } = placeLabels({ nodes, W, H, m, compact, measure, fixed, pinned });
   // Labels that had a figure to show but room only for the name.
   const nameOnly = nodes.filter(node => node.value && labels.get(node.company.id) && !labels.get(node.company.id).full).length;
-  probe.remove();
+  // The arranging tool judges a label by its text, so it needs every label's lines.
+  if (arrange) for (const node of nodes) { const label = labels.get(node.id); if (label && !label.ink) label.ink = labelInk(label.box, labelSize(node, labelForm(label), measure)); }
+  // A grid number under a name's text (with its halo) is left out. Names placed
+  // by hand may run over the axes; the placer's own keep inside the plot.
+  const inkOf = (node, label) => label.ink ?? (compact ? [label.box] : labelInk(label.box, labelSize(node, labelForm(label), measure)));
+  const inks = nodes.flatMap(node => { const label = labels.get(node.id); return label ? inkOf(node, label) : []; });
+  const meets = (a, b) => a.x < b.x + b.w + 2 && b.x < a.x + a.w + 2 && a.y < b.y + b.h + 2 && b.y < a.y + a.h + 2;
+  const tickText = ticks.filter(tick => {
+    const w = measure(tick.text, 'tick'), box = { x: tick.anchor === 'end' ? tick.x - w : tick.x - w / 2, y: tick.y - 9, w, h: 12 };
+    return !inks.some(ink => meets(ink, box));
+  }).map(tick => `<text class="tick" x="${tick.x}" y="${tick.y}" text-anchor="${tick.anchor}">${tick.text}</text>`).join('');
+  done();
 
   let markup = '', labelNodes = '';
   for (const node of nodes) {
@@ -384,12 +441,26 @@ function renderMap(rows) {
     labelNodes += `${leaderShown(node, box, compact) ? `<line class="leader-line" data-company="${esc(c.id)}" x1="${node.x}" y1="${node.y}" x2="${end.x}" y2="${end.y}" pointer-events="none"/>` : ''}<g class="map-node map-label-group" data-company="${esc(c.id)}" aria-hidden="true"><rect class="label-bg" x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="4"/><text class="map-label" x="${box.x + (label.full ? 3 : compact ? 4 : 2)}" y="${box.y + (label.full && !label.inline ? 15 : box.h / 2 + 4)}">${esc(label.name)}</text>${label.full ? `<text class="value-label" x="${box.x + (label.inline ? label.valueDx : 3)}" y="${box.y + (label.inline ? box.h / 2 + 4 : 30)}">${esc(label.value)}</text>` : ''}</g>`;
   }
   plot.setAttribute('aria-label', `Companies by ${AXIS_NAMES[xKey].toLowerCase()} and ${AXIS_NAMES[yKey].toLowerCase()}. Use Tab to focus a company and Enter to open it.`);
-  plot.insertAdjacentHTML('beforeend', yAxisText + quadrants + markup + labelNodes);
-  renderLegend(max, maxRadius, compact, hidden, nameOnly);
+  plot.insertAdjacentHTML('beforeend', tickText + yAxisText + quadrants + markup + labelNodes);
+  lastLegend = { max, maxRadius, compact, hiddenLabels: hidden, nameOnly, scale };
+  renderLegend(lastLegend);
+  arrange?.rendered({
+    axis: yKey, size: state.size, W, H, m, nodes, labels, pinned, broken, fixed, filtered,
+    tools: { pinFor, pinBox, labelSize, labelForm, pinProblems, pinWarnings, leaderEnd, leaderShown, OFF_MAP },
+    rerender: () => { mapSignature = ''; renderMap(currentRows); },
+    // The pins that break a rule in a view, with that view's own pins: either vertical axis, either bubble size.
+    check: (axis, size) => {
+      const frame = layoutFrame(DESIGN_WIDTH), all = layoutNodes(DATA, axis, size, frame), text = textMeasure();
+      const fixedThere = quadrantLabels({ names: SITE.quadrants?.[axis], W: frame.W, H: frame.H, m: frame.m, compact: false, measure: text.measure }).map(q => q.box);
+      const result = pinnedLabels({ nodes: all, pins: arrange.pins(axis, size), W: frame.W, H: frame.H, m: frame.m, measure: text.measure, fixed: fixedThere }).broken;
+      text.done();
+      return result;
+    },
+  });
 }
 
 // Reference circles on the map's own scale, one per tenfold step.
-function renderLegend(max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0) {
+function renderLegend({ max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0, scale = 1 }) {
   const legend = $('#sizeLegend'), note = $('#chartNote');
   const labelNote = compact ? 'On small screens labels show names only' + (hiddenLabels ? ` and ${hiddenLabels} ${hiddenLabels === 1 ? 'is' : 'are'} hidden to avoid overlap` : '') + '; tap any mark for its figures. '
     : hiddenLabels ? `${hiddenLabels} ${hiddenLabels === 1 ? 'label is' : 'labels are'} hidden to avoid overlap; hover or focus a mark for its figures. `
@@ -398,7 +469,7 @@ function renderLegend(max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0) {
     ? (DATA.some(isDealPrice) ? 'Estimates, rumored figures and announced acquisition prices' : 'Estimates and rumored figures') + ' say so in their tooltips and profiles. Platform values are excluded. <a href="#methodology">Scoring &amp; data notes ↗</a>'
     : 'Total funding is cumulative capital recorded in the dataset, not a company valuation. Platform parent funding is excluded. <a href="#methodology">Data notes ↗</a>');
   const refs = legendReferences(max);
-  const radii = refs.map(value => bubbleRadius({ [state.size]: value }, state.size, max, maxRadius));
+  const radii = refs.map(value => bubbleRadius({ [state.size]: value }, state.size, max, maxRadius) * scale);
   const R = Math.max(...radii);
   let x = 1, items = '';
   refs.forEach((value, index) => {

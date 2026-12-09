@@ -269,18 +269,6 @@
         }
       ]
     },
-    "6thsense": {
-      "pages": [
-        {
-          "url": "https://6thsense.dev/",
-          "kind": "home"
-        },
-        {
-          "url": "https://6thsense.dev/products",
-          "kind": "product"
-        }
-      ]
-    },
     "midcentury": {
       "pages": [
         {

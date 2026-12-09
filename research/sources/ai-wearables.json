@@ -241,18 +241,6 @@
         }
       ]
     },
-    "looktech": {
-      "pages": [
-        {
-          "url": "https://www.looktech.ai/",
-          "kind": "home"
-        },
-        {
-          "url": "https://www.looktech.ai/products/ai-glasses-v2",
-          "kind": "product"
-        }
-      ]
-    },
     "samsung-intelligent-eyewear": {
       "pages": [
         {

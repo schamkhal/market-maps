@@ -143,7 +143,381 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-07",
+    "labelPins": {
+      "range": {
+        "valuation": {
+          "aemon": {
+            "form": "name",
+            "x": "left 2",
+            "y": "middle -2"
+          },
+          "altrove": {
+            "form": "name",
+            "x": "middle 26",
+            "y": "middle -12"
+          },
+          "autolab": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "middle 13"
+          },
+          "autoscience": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 1"
+          },
+          "chemlex": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "discovery-loop": {
+            "form": "name",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "dp-technology": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 1"
+          },
+          "drylab": {
+            "form": "name",
+            "x": "middle -12",
+            "y": "middle -12"
+          },
+          "iktos": {
+            "form": "name",
+            "x": "middle 20",
+            "y": "above 1"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle 9"
+          },
+          "intology": {
+            "form": "name",
+            "x": "middle -30",
+            "y": "middle -9"
+          },
+          "lila-sciences": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 13"
+          },
+          "medra": {
+            "form": "name",
+            "x": "middle -4",
+            "y": "above 2"
+          },
+          "orbital-industries": {
+            "form": "name",
+            "x": "middle 56",
+            "y": "middle -11"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 25",
+            "y": "middle 27"
+          },
+          "phylo": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle 6"
+          },
+          "potato": {
+            "form": "stacked",
+            "x": "middle 10",
+            "y": "middle 22"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "middle -19",
+            "y": "middle -14"
+          },
+          "synfini": {
+            "form": "name",
+            "x": "middle 23",
+            "y": "middle 9"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -1"
+          },
+          "xtalpi-science": {
+            "form": "stacked",
+            "x": "middle 48",
+            "y": "middle -24"
+          }
+        },
+        "raised": {
+          "aemon": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "altrove": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -9"
+          },
+          "autolab": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "middle 13"
+          },
+          "autoscience": {
+            "form": "stacked",
+            "x": "middle 1",
+            "y": "middle 23"
+          },
+          "chemlex": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 1"
+          },
+          "discovery-loop": {
+            "form": "name",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "drylab": {
+            "form": "name",
+            "x": "middle -12",
+            "y": "middle -13"
+          },
+          "hiverge": {
+            "form": "stacked",
+            "x": "middle -24",
+            "y": "middle -11"
+          },
+          "iktos": {
+            "form": "name",
+            "x": "middle 20",
+            "y": "above 1"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle 9"
+          },
+          "intology": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -12"
+          },
+          "medra": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 3"
+          },
+          "orbital-industries": {
+            "form": "name",
+            "x": "middle 58",
+            "y": "middle -13"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 25",
+            "y": "middle 27"
+          },
+          "phylo": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "middle 23"
+          },
+          "potato": {
+            "form": "stacked",
+            "x": "middle 10",
+            "y": "middle 22"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "middle -19",
+            "y": "middle -14"
+          },
+          "synfini": {
+            "form": "stacked",
+            "x": "middle 25",
+            "y": "middle 22"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -2"
+          },
+          "xtalpi-science": {
+            "form": "stacked",
+            "x": "middle 48",
+            "y": "middle -24"
+          }
+        }
+      },
+      "access": {
+        "valuation": {
+          "autoscience": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle -13"
+          },
+          "chemify": {
+            "form": "stacked",
+            "x": "middle -21",
+            "y": "middle -14"
+          },
+          "chempilot": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "computational-discovery": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle -8"
+          },
+          "discovery-loop": {
+            "form": "name",
+            "x": "middle 3",
+            "y": "below 0"
+          },
+          "drylab": {
+            "form": "name",
+            "x": "middle -17",
+            "y": "middle -13"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "middle 22",
+            "y": "middle -26"
+          },
+          "intology": {
+            "form": "name",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "labgenius": {
+            "form": "name",
+            "x": "right 0",
+            "y": "middle -8"
+          },
+          "orbital-industries": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle -2"
+          },
+          "periodic-labs": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 8"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "middle -25",
+            "y": "middle 26"
+          },
+          "synfini": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle 6"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "below 0"
+          }
+        },
+        "raised": {
+          "atinary": {
+            "form": "stacked",
+            "x": "middle -16",
+            "y": "middle -12"
+          },
+          "autoscience": {
+            "form": "name",
+            "x": "middle -40",
+            "y": "middle -12"
+          },
+          "chemify": {
+            "form": "stacked",
+            "x": "middle -23",
+            "y": "middle -20"
+          },
+          "chemlex": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -1"
+          },
+          "chempilot": {
+            "form": "name",
+            "x": "middle -6",
+            "y": "above 0"
+          },
+          "computational-discovery": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle -8"
+          },
+          "discovery-loop": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "middle 29"
+          },
+          "dp-technology": {
+            "form": "stacked",
+            "x": "left 5",
+            "y": "middle 10"
+          },
+          "drylab": {
+            "form": "name",
+            "x": "middle -17",
+            "y": "middle -13"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "middle 12",
+            "y": "above 0"
+          },
+          "intology": {
+            "form": "name",
+            "x": "middle 2",
+            "y": "below 1"
+          },
+          "labgenius": {
+            "form": "name",
+            "x": "right 0",
+            "y": "middle -8"
+          },
+          "orbital-industries": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle -3"
+          },
+          "periodic-labs": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 7"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "middle -26",
+            "y": "below 4"
+          },
+          "synfini": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 7"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "middle 1",
+            "y": "below 0"
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-08",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -3918,10 +4292,16 @@
           "url": "https://tryascent.ai/",
           "publisher": "Synthetic Sciences",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Synthetic Sciences home page: backed by Y Combinator, Z Fellows, angels and scout funds from Sequoia and a16z",
+          "url": "https://syntheticsciences.ai/",
+          "publisher": "Synthetic Sciences",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "chempilot",
@@ -3971,20 +4351,19 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
+        "series": "Pre-seed",
         "amountUsd": null,
         "postMoneyUsd": null,
         "date": null,
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Fresh.Fund",
+          "Y Combinator"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists ChemPilot in its Fall 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/chempilotai",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
+        "note": "Entered manually from a source that is not public: a pre-seed round from Fresh.Fund around September 2026; the amount and day are not disclosed. Y Combinator lists ChemPilot in its Fall 2026 batch. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
         "totalRaisedUsd": null
@@ -4008,10 +4387,19 @@
           "url": "https://chempilot.ai/",
           "publisher": "ChemPilot",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Y Combinator page: Fall 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/chempilotai",
+          "publisher": "Y Combinator",
+          "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.series",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "autopoiesis",
@@ -4165,20 +4553,23 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
+        "series": "Seed",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": null,
+        "date": "2026-03-18",
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Pioneer Fund",
+          "Ritual Capital",
+          "First Peak Ventures",
+          "Garage Capital",
+          "Nexus Venture Partners",
+          "Y Combinator"
+        ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Y Combinator's company page lists Aemon in its Winter 2026 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
-        "source": {
-          "url": "https://www.ycombinator.com/companies/aemon",
-          "publisher": "Y Combinator",
-          "date": "2026-11-08"
-        }
+        "note": "Entered manually from a source that is not public: a seed round on March 18, 2026, the day of the deal since none was announced, from Pioneer Fund, Ritual Capital, First Peak Ventures, Garage Capital and Nexus Venture Partners; the amount is not disclosed. Y Combinator lists Aemon in its Winter 2026 batch. Valuation not disclosed.",
+        "source": null
       },
       "metrics": {
         "totalRaisedUsd": null
@@ -4202,10 +4593,20 @@
           "url": "https://aemon.ai/",
           "publisher": "Aemon",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Y Combinator page: Winter 2026, active, San Francisco; no round size",
+          "url": "https://www.ycombinator.com/companies/aemon",
+          "publisher": "Y Combinator",
+          "date": "2026-12-08"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "dp-technology",

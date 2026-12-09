@@ -88,11 +88,22 @@ export function raisedConfidence(company) {
   return company.raisedConf || null;
 }
 // A lower bound reads as one wherever the figure appears: "$50M+".
-export function figure(company, size = 'valuation') {
+export function figure(company, size = 'valuation', format = money) {
   const value = company[size];
   if (value == null) return money(value);
   const level = size === 'raised' ? raisedConfidence(company) : valueConfidence(company);
-  return money(value) + (level === 'minimum' ? '+' : '');
+  return format(value) + (level === 'minimum' ? '+' : '');
+}
+// The figure under a name on the map has its own precision, set by the owner:
+// whole numbers below $1B ($5M, $286M, $500K), one decimal from $1B ($1.3B,
+// $10B: a trailing .0 is dropped). Tooltips, the list and profiles keep money().
+export function labelMoney(value) {
+  if (value == null) return money(value);
+  const whole = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', maximumFractionDigits: 0 });
+  // A figure that rounds up to $1,000M reads as $1B.
+  const shown = value < 1e9 && Math.round(value / 1e6) >= 1000 ? 1e9 : value;
+  return shown < 1e9 ? whole.format(shown)
+    : new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', minimumFractionDigits: 0, maximumFractionDigits: 1 }).format(shown);
 }
 // Map labels show the plain figure. Estimates and rumored figures say what they
 // are in their tooltips, list rows and profiles; a figure entered manually says
@@ -109,7 +120,7 @@ export function valueLabel(company, size = 'valuation', { verbose = false } = {}
   // An undisclosed figure has no text anywhere on the map: the empty circle
   // says it, and the legend names it.
   if (company[size] == null) return '';
-  const value = figure(company, size);
+  const value = figure(company, size, verbose ? money : labelMoney);
   if (size === 'raised') return value + (verbose ? ' raised' : '');
   if (!verbose) return value;
   // An acquired company's figure says what it is: the deal price, or the
@@ -181,7 +192,12 @@ export const markRadius = (company, size, maximum, maxRadius = MAX_RADIUS) =>
 // the dataset's largest figure.
 // Companies with identical scores land on the same spot, where the smaller
 // mark would vanish under the larger. Tied marks are spread evenly around the
-// shared point, just far enough apart to tell apart. Scores never change to
+// shared point, just far enough apart to tell apart; two tied marks sit one
+// above the other, the first by id on top, except on the plot's top or bottom
+// edge (0 or 100 on the vertical axis), where they sit side by side, the first
+// by id on the left, so both stay on the edge (the owner's rule). A pair in a
+// corner stays upright. Marks carry their scores as `xScore` and `yScore`;
+// without them a pair stays upright. Scores never change to
 // fix the layout; this is the only adjustment, and it is a few pixels (a
 // little more where two ties sit one score step apart, see below).
 export function separateTies(nodes, { shareCircles = false } = {}) {
@@ -195,6 +211,8 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
   // another mark's leader line to pass between them.
   const room = shareCircles ? 8 : 2;
   const byId = (a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0);
+  const onEdge = score => score === 0 || score === 100;
+  const sideBySide = group => group.every(node => onEdge(node.yScore)) && !group.every(node => onEdge(node.xScore));
   const ties = [...groups.values()].filter(group => group.length > 1).map(group => group.sort(byId));
   // Two marks d places apart on a circle of radius ρ sit 2ρ·sin(πd/k) apart;
   // that must clear both marks (rings included), so a small mark tied with
@@ -230,8 +248,11 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
       group = [...group].sort((a, b) => angle(a) - angle(b) || byId(a, b));
     }
     const spread = spreadOf(group), home = group.map(node => ({ x: node.x, y: node.y }));
+    // A pair starts upright (the first mark straight above the point), or side
+    // by side on the top or bottom edge; larger ties start from the left and go round.
+    const start = group.length === 2 && cluster.length === 1 && !sideBySide(group) ? -Math.PI / 2 : Math.PI;
     const at = (node, i, turn) => {
-      const angle = Math.PI + turn + 2 * Math.PI * i / group.length;
+      const angle = start + turn + 2 * Math.PI * i / group.length;
       return { x: +(cx + spread * Math.cos(angle)).toFixed(2), y: +(cy + spread * Math.sin(angle)).toFixed(2) };
     };
     let best = 0;
@@ -240,10 +261,11 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
       const drift = turn => group.reduce((sum, node, i) => { const p = at(node, i, turn); return sum + (p.x - home[i].x) ** 2 + (p.y - home[i].y) ** 2; }, 0);
       let least = drift(0);
       for (let k = 1; k < 64; k++) { const turn = k * Math.PI / 32, value = drift(turn); if (value < least - 1e-6) { best = turn; least = value; } }
-    } else {
+    } else if (group.length > 2) {
       // A tie right next to another company's mark would set its marks on top
       // of that one. Only then is the circle turned, to the turn that clears
-      // the neighbours most; every other tie keeps the usual turn.
+      // the neighbours most; every other tie keeps the usual turn. (A pair
+      // stays upright; the step below clears any neighbour.)
       const others = nodes.filter(node => !group.includes(node));
       const clearance = turn => Math.min(Infinity, ...group.flatMap((node, i) => {
         const p = at(node, i, turn);
@@ -263,7 +285,12 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
   // already drawn off their exact spot, step apart a little further until
   // each clears every mark it touches. Untied marks never move.
   const tied = new Set(ties.flat());
-  const overlap = (a, b) => a.r + b.r + room - Math.hypot(a.x - b.x, a.y - b.y);
+  // Marks of two different ties keep a gap wide enough for a leader line to
+  // pass between them, as on phones: a pair stands upright, so a tie one score
+  // step above or below another can otherwise close the way out of both.
+  const tieOf = new Map(ties.flatMap((group, i) => group.map(node => [node, i])));
+  const gapBetween = (a, b) => tieOf.has(a) && tieOf.has(b) && tieOf.get(a) !== tieOf.get(b) ? Math.max(room, 8) : room;
+  const overlap = (a, b) => a.r + b.r + gapBetween(a, b) - Math.hypot(a.x - b.x, a.y - b.y);
   const clash = () => nodes.some((a, i) => tied.has(a) && nodes.some((b, j) => j !== i && overlap(a, b) > .05));
   for (let step = 0; step < 120 && clash(); step++) {
     nodes.forEach((a, i) => nodes.forEach((b, j) => {
@@ -271,8 +298,8 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
       const gap = overlap(a, b);
       if (gap <= .05) return;
       const d = Math.hypot(a.x - b.x, a.y - b.y);
-      // Marks at the very same spot part sideways, the lower id to the left.
-      const ux = d > .01 ? (a.x - b.x) / d : (a.id < b.id ? -1 : 1), uy = d > .01 ? (a.y - b.y) / d : 0;
+      // Marks at the very same spot part upright, the lower id on top.
+      const ux = d > .01 ? (a.x - b.x) / d : 0, uy = d > .01 ? (a.y - b.y) / d : (a.id < b.id ? -1 : 1);
       // Half of the overlap per step keeps the crowd from overshooting.
       const shareA = tied.has(a) ? (tied.has(b) ? .25 : .5) : 0, shareB = tied.has(b) ? (tied.has(a) ? .25 : .5) : 0;
       a.x += ux * gap * shareA; a.y += uy * gap * shareA;

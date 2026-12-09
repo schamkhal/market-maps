@@ -98,6 +98,11 @@
         "name": "Lingverse iKairos",
         "fails": "on sale or open for preorder",
         "why": "Singapore ($29M Pre-A); a modular wearable and desk companion shown at IFA 2026, whose preorders were planned for the third quarter of 2026. Its site offers only a waitlist"
+      },
+      {
+        "name": "Looktech",
+        "fails": "funding",
+        "why": "Camera glasses with a Gemini-based assistant, sold from its own site. Its only money shown is HK$9.27M, about $1.2M, of Kickstarter preorders from 4,774 backers between December 2024 and February 2025, which is crowdfunding, not investment; no investor, valuation or material revenue is public. It was on this map until this edition."
       }
     ],
     "axes": {
@@ -141,7 +146,246 @@
       }
     ],
     "defaultSize": "raised",
-    "asOf": "2026-12-07",
+    "labelPins": {
+      "agency": {
+        "valuation": {
+          "even-realities": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 12"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle -9"
+          },
+          "memoket": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle -2"
+          },
+          "neosapien": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle -10"
+          },
+          "omi": {
+            "form": "name",
+            "x": "middle 6",
+            "y": "below 2"
+          },
+          "rayneo-io": {
+            "form": "name",
+            "x": "middle 11",
+            "y": "above 2"
+          },
+          "rokid": {
+            "form": "name",
+            "x": "left 2",
+            "y": "middle -11"
+          },
+          "sandbar": {
+            "form": "name",
+            "x": "middle 26",
+            "y": "above 1"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 3"
+          }
+        },
+        "raised": {
+          "even-realities": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 12"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle -9"
+          },
+          "memoket": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle -2"
+          },
+          "neosapien": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle -10"
+          },
+          "omi": {
+            "form": "name",
+            "x": "middle 6",
+            "y": "below 2"
+          },
+          "rayneo-io": {
+            "form": "name",
+            "x": "middle 11",
+            "y": "above 2"
+          },
+          "rokid": {
+            "form": "name",
+            "x": "left 2",
+            "y": "middle -11"
+          },
+          "sandbar": {
+            "form": "name",
+            "x": "middle 26",
+            "y": "above 1"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 3"
+          }
+        }
+      },
+      "availability": {
+        "valuation": {
+          "bee": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle -3"
+          },
+          "even-realities": {
+            "form": "stacked",
+            "x": "middle -48",
+            "y": "middle -22"
+          },
+          "friend": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "left 0",
+            "y": "above 0"
+          },
+          "memoket": {
+            "form": "name",
+            "x": "right 2",
+            "y": "above 0"
+          },
+          "neosapien": {
+            "form": "name",
+            "x": "middle 5",
+            "y": "below 1"
+          },
+          "omi": {
+            "form": "name",
+            "x": "middle -15",
+            "y": "middle -13"
+          },
+          "qwen-glasses": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -2"
+          },
+          "rayneo-io": {
+            "form": "name",
+            "x": "middle 18",
+            "y": "below 1"
+          },
+          "rokid": {
+            "form": "name",
+            "x": "left 28",
+            "y": "middle 7",
+            "keep": true
+          },
+          "sandbar": {
+            "form": "name",
+            "x": "middle 27",
+            "y": "above 1"
+          },
+          "xiaodu-ai-glasses": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "below 3"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "inline",
+            "x": "middle -63",
+            "y": "middle 13"
+          }
+        },
+        "raised": {
+          "bee": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle -3"
+          },
+          "even-realities": {
+            "form": "stacked",
+            "x": "middle -55",
+            "y": "middle -14"
+          },
+          "friend": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle -12",
+            "keep": true
+          },
+          "memoket": {
+            "form": "name",
+            "x": "middle 25",
+            "y": "above 1",
+            "keep": true
+          },
+          "neosapien": {
+            "form": "name",
+            "x": "middle 5",
+            "y": "below 1"
+          },
+          "omi": {
+            "form": "name",
+            "x": "middle -15",
+            "y": "middle -13"
+          },
+          "qwen-glasses": {
+            "form": "stacked",
+            "x": "right 1",
+            "y": "middle -16",
+            "keep": true
+          },
+          "rayneo-io": {
+            "form": "name",
+            "x": "middle 16",
+            "y": "below 4"
+          },
+          "rokid": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 7"
+          },
+          "sandbar": {
+            "form": "name",
+            "x": "middle 27",
+            "y": "above 1"
+          },
+          "xiaodu-ai-glasses": {
+            "form": "stacked",
+            "x": "middle -2",
+            "y": "below 3"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "inline",
+            "x": "left 3",
+            "y": "middle -1",
+            "keep": true
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-08",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -688,7 +932,7 @@
         }
       },
       "lastRound": {
-        "series": "Convertible note",
+        "series": "Not disclosed",
         "amountUsd": null,
         "postMoneyUsd": null,
         "date": null,
@@ -696,7 +940,7 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": null,
-        "note": "Largely bootstrapped: trackers list about $6M of outside funding, the latest a convertible note in April 2025, and reports of a mid-2025 valuation near $1B are unconfirmed.",
+        "note": "Plaud has not disclosed its funding or a valuation. Trackers list about $6M of outside funding, the latest a convertible note in April 2025; neither that nor reports of a valuation near $1B is confirmed by Plaud or tier-1 reporting.",
         "source": null
       },
       "metrics": {
@@ -788,10 +1032,16 @@
           "url": "https://www.plaud.ai/blogs/news/plaud-intelligence-skills-routines",
           "publisher": "Plaud",
           "date": "2026-12-05"
+        },
+        {
+          "title": "IT Brief: Plaud’s ARR announcement; no funding details or valuation disclosed",
+          "url": "https://itbrief.com.au/story/plaud-says-arr-jumps-to-usd-100-million-in-two-years",
+          "publisher": "IT Brief Australia",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "sandbar",
@@ -1127,31 +1377,22 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 2500000,
-        "postMoneyUsd": 50000000,
-        "date": "2024-07-30",
-        "leads": [],
-        "otherInvestors": [
-          "Founders of Solana and Perplexity",
-          "Z Fellows"
+        "amountUsd": null,
+        "postMoneyUsd": 29310000,
+        "date": "2024-10-22",
+        "leads": [
+          "Abstract Ventures",
+          "Pace Capital"
         ],
-        "confidence": "reported",
-        "postMoneyConfidence": "reported",
-        "note": "No later round has been reported.",
-        "source": {
-          "url": "https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/",
-          "publisher": "TechCrunch",
-          "date": "2024-07-30"
-        }
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "manual",
+        "note": "Entered manually from a source that is not public: a $5.31M seed on October 22, 2024, the day of the deal since none was announced, from Abstract Ventures, Pace Capital and undisclosed investors, at a $24M pre-money valuation ($29.31M post-money); and $9.71M of total funding, which includes a $1.9M seed in January 2024 and a $2.5M angel round in July 2024. TechCrunch reported the July 2024 round, from the founders of Solana and Perplexity and from Z Fellows, at a $50M valuation.",
+        "source": null
       },
       "metrics": {
-        "totalRaisedUsd": 2500000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://techcrunch.com/2024/07/30/friend-is-an-ai-companion-backed-by-founders-of-solana-perplexity-and-zfellows/",
-          "publisher": "TechCrunch",
-          "date": "2024-07-30"
-        }
+        "totalRaisedUsd": 9710000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1193,7 +1434,13 @@
           "date": "2026-12-07"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.series",
+        "lastRound.date",
+        "lastRound.leads",
+        "lastRound.postMoneyUsd",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-07"
     },
     {
@@ -1476,16 +1723,26 @@
         "series": "Acquired by Amazon",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": null,
+        "date": "2025-07-22",
         "leads": [],
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": null,
-        "note": "Amazon acquired Bee in 2025; the price was not disclosed.",
-        "source": null
+        "note": "Announced July 22, 2025 by co-founder Maria de Lourdes Zollo and confirmed by Amazon; the price was not disclosed. Before it, Bee raised $7M, including a $1.5M pre-seed, in a round led by Exor with Greycroft, New Wave VC and Banana Capital (TechCrunch, July 29, 2024).",
+        "source": {
+          "url": "https://techcrunch.com/2025/07/22/amazon-acquires-bee-the-ai-wearable-that-records-everything-you-say/",
+          "publisher": "TechCrunch",
+          "date": "2025-07-22"
+        }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 7000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2024/07/29/former-squad-and-twitter-execs-raise-7m-to-build-a-hardware-ai-assistant/",
+          "publisher": "TechCrunch",
+          "date": "2024-07-29"
+        }
       },
       "news": [
         {
@@ -1513,10 +1770,22 @@
           "url": "https://bee.computer",
           "publisher": "Amazon",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: Bee raised $7M led by Exor, including a $1.5M pre-seed",
+          "url": "https://techcrunch.com/2024/07/29/former-squad-and-twitter-execs-raise-7m-to-build-a-hardware-ai-assistant/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "TechCrunch: Amazon acquires Bee; Amazon confirmed; price not disclosed",
+          "url": "https://techcrunch.com/2025/07/22/amazon-acquires-bee-the-ai-wearable-that-records-everything-you-say/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "meta-ai-glasses",
@@ -1997,20 +2266,26 @@
         }
       },
       "lastRound": {
-        "series": "Not disclosed",
+        "series": "Pre-A+",
         "amountUsd": null,
-        "postMoneyUsd": 45000000,
-        "date": null,
+        "postMoneyUsd": null,
+        "date": "2025-11-19",
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Granite Asia",
+          "Bright Capital"
+        ],
         "confidence": "undisclosed",
-        "postMoneyConfidence": "manual",
-        "note": "The $45M post-money valuation, set at a 2022 round, and the $26M total funding were entered manually from a source that is not public; no later valuation is known. The latest round’s size and date are not public. Kickstarter backers’ $3.3M paid for preorders and is not investment.",
-        "source": null
+        "postMoneyConfidence": "undisclosed",
+        "note": "Gyges Labs closed the round in October 2025, and 36Kr reported its announcement on November 19, 2025; the amount was not disclosed. Its Pre-A, announced November 21, 2024, raised tens of millions of yuan from GSR Ventures and others, exact amount not disclosed. Valuation not disclosed. The $45M valuation and $26M total shown before belonged to a different company named Halliday, a blockchain developer backed by a16z crypto.",
+        "source": {
+          "url": "https://eu.36kr.com/en/p/3559315009092485",
+          "publisher": "36Kr",
+          "date": "2025-11-19"
+        }
       },
       "metrics": {
-        "totalRaisedUsd": 26000000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedUsd": null
       },
       "news": [
         {
@@ -2056,13 +2331,51 @@
           "url": "https://www.hallidayglobal.com/policies/shipping-policy",
           "publisher": "Halliday",
           "date": "2026-12-07"
+        },
+        {
+          "title": "36Kr: Gyges Labs announces a Pre-A of tens of millions of yuan from GSR Ventures, Chen Hao and NYX Ventures (November 21, 2024)",
+          "url": "https://eu.36kr.com/en/p/3043418102451078",
+          "publisher": "36Kr",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "36Kr: Gyges Labs completes a new round from Granite Asia and Brilliant Capital (November 19, 2025)",
+          "url": "https://eu.36kr.com/en/p/3559315009092485",
+          "publisher": "36Kr",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "36Kr: Gyges Labs completed a Pre-A+ in October from Granite Asia and Bright Capital; its 2024 Pre-A was led by Jinshajiang Venture Capital",
+          "url": "https://eu.36kr.com/en/p/3560692626308224",
+          "publisher": "36Kr",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "The Block: a16z crypto leads a $20M Series A for Halliday, a San Francisco web3 workflow protocol, bringing its total to $26M — a different company",
+          "url": "https://www.theblock.co/post/346676/a16z-crypto-leads-20-million-series-a-for-workflow-protocol-developer-halliday",
+          "publisher": "The Block",
+          "date": "2026-12-08"
         }
       ],
-      "locked": [
-        "lastRound.postMoneyUsd",
-        "metrics.totalRaisedUsd"
-      ],
-      "lastVerified": "2026-12-07"
+      "locked": [],
+      "lastVerified": "2026-12-08",
+      "earlierRounds": [
+        {
+          "series": "Pre-A",
+          "amountUsd": null,
+          "date": "2024-11-21",
+          "leads": [
+            "GSR Ventures"
+          ],
+          "confidence": "undisclosed",
+          "note": "36Kr reported tens of millions of yuan from GSR Ventures, Shokz founder Chen Hao and NYX Ventures; the exact amount was not disclosed. A 36Kr article of November 20, 2025 says Jinshajiang Venture Capital, GSR Ventures’ Chinese name, led it.",
+          "source": {
+            "url": "https://eu.36kr.com/en/p/3043418102451078",
+            "publisher": "36Kr",
+            "date": "2024-11-21"
+          }
+        }
+      ]
     },
     {
       "id": "xiaodu-ai-glasses",
@@ -2286,84 +2599,6 @@
       "lastVerified": "2026-12-07"
     },
     {
-      "id": "looktech",
-      "name": "Looktech",
-      "company": "Looktech",
-      "aliases": [],
-      "class": "independent",
-      "category": "glasses",
-      "region": "China",
-      "hq": "Hong Kong",
-      "website": "https://www.looktech.ai",
-      "description": "Camera glasses with an AI assistant, Memo, built on Google's Gemini, that answers questions about what you see and hear, transcribes recordings and remembers your routines, preferences and past conversations; a 13MP camera takes photos and video on a voice command or a press. There is no display.",
-      "founded": null,
-      "founders": [],
-      "parent": null,
-      "traction": "4,774 Kickstarter backers pledged HK$9.27M, about $1.2M; backer shipments began in November 2025 and continued through mid-2026. Sold from its own site for $299, shipping in the contiguous US.",
-      "axes": {
-        "capture": {
-          "score": 20,
-          "rationale": "Looktech AI Glasses wake Memo on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 20 anchor. Memo remembers your past conversations with it, but the glasses are not described recording meetings or listening continuously, so not above 20."
-        },
-        "agency": {
-          "score": 25,
-          "rationale": "Looktech’s Memo, built on Gemini, answers questions and transcribes recordings, remembering routines, preferences and past conversations: the 25 anchor, as for Brilliant Labs. Memory is not a proactive reminder or insight pushed to you, so it does not lift it."
-        },
-        "availability": {
-          "score": 50,
-          "rationale": "Sold from its own site for the contiguous US while Kickstarter shipments that began in November 2025 were still being fulfilled in July 2026: shipping in limited quantities in one market, the 50 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Kickstarter",
-        "amountUsd": 1190000,
-        "postMoneyUsd": null,
-        "date": "2025-02-05",
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "HK$9,265,054 pledged by 4,774 backers between December 11, 2024 and February 5, 2025; crowdfunding, not equity.",
-        "source": {
-          "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
-          "publisher": "Kickstarter",
-          "date": "2026-11-08"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": null
-      },
-      "news": [],
-      "checks": [
-        {
-          "title": "Kickstarter campaign: HK$9.27M from 4,774 backers, Hong Kong; shipping updates from November 2025 to July 2026",
-          "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
-          "publisher": "Kickstarter",
-          "date": "2026-11-08"
-        },
-        {
-          "title": "Looktech store: $299; Memo powered by Gemini, on “Hey Memo” or the AI button, with memory of routines, preferences and past conversations; no display",
-          "url": "https://www.looktech.ai/products/ai-glasses-v2",
-          "publisher": "Looktech",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Looktech home page: Gemini, 13MP camera, open-ear audio; no recording features described",
-          "url": "https://www.looktech.ai/",
-          "publisher": "Looktech",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Looktech AI Glasses: Gemini assistant, 13MP camera, $299 with free US shipping",
-          "url": "https://www.looktech.ai/products/ai-glasses-v2",
-          "publisher": "Looktech",
-          "date": "2026-12-07"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-07"
-    },
-    {
       "id": "samsung-intelligent-eyewear",
       "name": "Samsung Intelligent Eyewear",
       "shortName": "Intelligent Eyewear",
@@ -2552,10 +2787,16 @@
           "url": "https://eu.36kr.com/en/p/4072342767047814",
           "publisher": "36Kr",
           "date": "2026-12-05"
+        },
+        {
+          "title": "36Kr: Pre-A of tens of millions of yuan from NexTide Capital and Alpha Commune",
+          "url": "https://eu.36kr.com/en/p/4072342767047814",
+          "publisher": "36Kr",
+          "date": "2026-12-08"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "neosapien",

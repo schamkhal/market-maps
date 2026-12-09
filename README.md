@@ -63,14 +63,18 @@ anchored to its market: 0 is the least a company must do to be on the map and
 100 the frontier, so the scores use the whole chart (the agents map's autonomy
 and breadth, and World Models' interactivity, were re-anchored this way on
 October 6, 2026, and AI Scientists' autonomy and Agentic Commerce's spending autonomy on December 6, 2026). Every rubric spells out five steps (0, 25, 50, 75 and 100),
-or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step; the chart's
-gridlines follow each axis's own steps. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding, World Models' interactivity, AI Wearables' always-on capture and AI Scientists' research autonomy moved to six steps on December 6, 2026;
+or six (0, 20, 40, 60, 80 and 100) where five left too many companies on the same step. The chart's
+gridlines are the same on every map, whatever the steps: the horizontal axis at 0,
+25, 50, 75 and 100 (0, 50 and 100 on phones) and every vertical axis at 0, 50 and
+100. Only the lines differ, never the scores. A grid number that a company's name covers
+(a name placed by hand may run over the axes) is left out. Personal AI Agents' autonomy, Agentic Commerce's spending autonomy, Robot Training Data's grounding, World Models' interactivity, AI Wearables' always-on capture and AI Scientists' research autonomy moved to six steps on December 6, 2026;
 the agents map's distribution and World Models' generality gained their middle
 steps on October 7, 2026. On November 7, 2026 the agents map's default view
 became autonomy against distribution, World Models' interactivity began counting
 robot control, and AI Scientists' autonomy stopped requiring a physical lab. Map 01 has two
 groups, personal assistants and work and productivity. Ownership is a separate
-filter. Search matches company names, short names, brands, aliases and capability
+filter, offering only the kinds of company the map has (no "Acquired" on a map with
+no acquired company). Search matches company names, short names, brands, aliases and capability
 descriptions; category counts reflect the active search and ownership selection.
 
 Choose either vertical axis the market defines (distribution, the default, or
@@ -123,12 +127,21 @@ recalculates it. It rounds to whole millions under $1B ($386M), two decimals fro
 $1B to $10B ($2.37B) and one above that ($12.4B). On desktop the masthead carries no
 Landscape / News / Methodology links; phones keep them.
 
-The chart is drawn at the width of the screen, so it never scrolls sideways.
+Since December 8, 2026 the desktop chart is laid out once, at a design width of
+1,320 by 560 pixels (`DESIGN_WIDTH` in `templates/label-layout.mjs`), and scaled to
+the reader's frame, names included, so every reader on a laptop or a larger screen
+sees the same arrangement, and the labels placed by hand (below). In a 1,280px
+window it draws at about 88%, its names about 11px. Below a 1,080px frame (a window
+of about 1,200px, `DESIGN_MIN`) the text would read too small, so there the chart is
+laid out afresh at its real width, every label placed automatically. Either way it
+never scrolls sideways, and the size legend's circles match the bubbles as drawn.
 Labels are measured with the browser's own text engine and placed by
 `templates/label-layout.mjs`, a DOM-free module with its own tests. Labels prefer
 to sit right beside their marks. A label shows the value under the name or, where
-two lines do not fit, beside it on one line; where a name and value would only
-fit at the end of a leader line, the label shows the name alone (the value stays
+two lines do not fit, beside it on one line. That value is rounded to a whole
+number below $1B ($5M, $286M, $500K) and to one decimal from $1B ($1.3B, $10B);
+tooltips, the list and profiles keep the fuller figure ($5.3M). Where a name and
+value would only fit at the end of a leader line, the label shows the name alone (the value stays
 in the tooltip and profile). A label left with only its name may still win its
 value by moving a neighbour's label, as long as the neighbour keeps its own value
 and needs no new leader. On every chart a placed label never overlaps another label or a
@@ -157,6 +170,67 @@ compact chart of more than 30 companies is drawn taller (1.8 times its width, up
 760px, rather than 1.4 times, up to 600px), whatever the filter, so its crowded
 rows keep room for their names. `npm test` still checks the compact layout down to
 333px.
+
+### Arranging labels by hand
+
+The owner can place any label by hand in a local tool that is never deployed:
+`npm run admin`, then http://127.0.0.1:4321/arrange/ ("Arrange labels on a map" in
+the editor's header). It opens the real map pages, built from the working copy.
+Drag a name where it should sit: it stays there, and the other names arrange
+themselves around it. Pick its form (figure below, figure beside or name only),
+nudge it with the arrow keys (1px, or 5px with Shift), or release it to the placer
+(Delete). "Place all as shown" turns every label as drawn into a pin, so nothing
+moves but what is dragged; Undo steps back. Save writes the positions to the map's
+`market.labelPins` as an ordinary git diff. Nothing is published until that is
+committed and pushed.
+
+Since December 8, 2026 each view keeps its own positions: each vertical axis at
+each bubble size, `market.labelPins[axis][size][company]` with `size` either
+`valuation` or `raised`. Bubbles differ in size between the two, so one set could
+not suit both. Moving a name in one view never moves it in another, and Save
+touches only the views changed since the last save, so saving one view never
+changes how another is drawn. "Release all in this view" likewise clears only the
+view on screen. (Before that date there was one set per vertical axis; on the
+change it was copied into both bubble sizes.) Each position is relative to its own mark:
+`{ "form": "stacked", "x": "right 2", "y": "middle 0" }` puts the label 2px right of
+the mark's edge, centred on it. `x` is `right n`, `left n` (the label ends n px left
+of the mark's edge) or `middle n` (its centre n px right of the mark's centre); `y`
+is `below n`, `above n` or `middle n`. So when a score changes, the label moves with
+its mark, and when a bubble grows, the label keeps its gap.
+
+These rules look at what a reader sees of a pinned label: each line of text with
+its 2px halo, not the label's box, which is empty beside a short line and around
+the text. So a name may overlap another label wherever that label's box is empty.
+A pinned label may run past the plot's edges, over the axes and into the margins
+around the chart, but not off the map's frame, where the page would cut it off at
+the sides or run it into the controls above and the key below. It may not hide its
+own mark (it may sit on its own bubble where the bubble is tall enough), cover
+another company's mark, come within 2px of another pinned label's text, run into a
+quadrant name, or have a leader line through another mark or another pinned
+label's text. A leader appears once a name sits more than 17px from its mark. The
+tool shows a breaking position in red, with the reason, and checks every view
+(each vertical axis at each bubble size) with the page's own fonts. A breaking
+position can still be saved, since some look right although they fail a check: it
+is saved with `"keep": true`, the site draws it where it was put, and Save lists
+what it breaks. Only a name that would run off the map's frame is refused, since
+the page would cut it off. Saving a position that holds clears `keep`. A broken
+position in a view that was not changed is left as it was. The tool
+also warns when a leader crosses another or a name with no leader sits nearer
+another company's mark.
+
+Pins are the owner's, like locked fields, and are never moved for them.
+`npm run validate` re-checks every view's pins at the design width,
+with text widths estimated from the fonts (`scripts/lib/text-widths.mjs`, within
+about a pixel), and warns about any that break, naming the company and the view: a
+score change that moved a mark into another's way, say. On the site a broken pin
+is placed automatically until the owner moves it, unless it was saved anyway
+(`keep`), when it stays where it was put. A pin for a company no longer on
+the map, for an axis the map does not have, or outside a bubble size (the old
+one-set-per-axis shape) fails validation. Below
+`DESIGN_MIN` every label is placed automatically, and so is every label while a
+filter or search is on: the positions are arranged for the whole map, and with
+neighbours hidden each name can sit right beside its own mark. The arranging tool
+shows a filtered map the same way, and nothing on it can be dragged.
 
 Labels carry a halo in the page colour rather than a box. Hovering or focusing a
 company brings its mark, label and leader forward and dims the rest; a mark keeps
@@ -424,11 +498,21 @@ published with it when pushed.
 
 ## Editorial policy
 
-**Who is included.** An independent company qualifies with disclosed outside
-funding or material traction: reported revenue, users or units shipped. Products
-inside larger companies are shown as platform products and qualify on the map's
-criteria alone. Small products that have not raised money are left off. Each map
-lists the candidates it judged and excluded, with the criterion each one fails.
+**Who is included.** An independent or acquired company qualifies when it has
+raised from venture investors other than accelerators, incubators or similar
+programs (corporate venture arms and strategic or state funds count) and meets at
+least one of three tests: at least $2M raised in total, a valuation of at least $5M,
+or an investment from an established venture investor. An established venture
+investor invests in startups as its business, has done so for at least three years
+and has at least 20 public portfolio companies; individuals, angel syndicates,
+family offices, celebrity funds, accelerators, incubators, fellowships, scout checks
+and partners investing personally do not count. A company that fails these tests
+still qualifies on material traction: revenue above $1M a year, or clear signs of
+fast growth. Each fact must be confirmed by the company, an investor, an official
+filing or tier-1 reporting, or come from figures the owner enters by hand; a data
+provider's listing alone is not enough. Products inside larger companies are shown
+as platform products and qualify on the map's criteria alone. Each map lists the
+candidates it judged and excluded, with the criterion each one fails.
 
 **Round dates.** A round is dated the day it was announced. Where it closed on a
 different day, or was never announced, the profile note says so and gives the
@@ -436,11 +520,17 @@ deal date.
 
 **Scores.** Every score is set in steps of 5 against the rubric anchors shown on the
 map (0, 25, 50, 75, 100), with its reasoning shown under it. Scores are never moved
-to tidy the chart: companies with identical scores are drawn side by side around
-their shared point, and crowded labels are the label placer's problem. Where a tie
-still lands on another company's mark, the tied marks step a little further apart;
-on compact charts (under 700px wide) they keep a wider gap, and two ties one score step apart
-share one circle, so every mark keeps a way out for its label's leader line. A score
+to tidy the chart: companies with identical scores are drawn apart around their
+shared point, two of them one above the other (the first by id on top) and three
+or more round a small circle. A pair on the plot's top or bottom edge (both at 0 or
+100 on the vertical axis) sits side by side instead, the first by id on the left,
+so both stay on the edge; a pair in a corner stays upright (the owner's rule,
+December 8, 2026). Crowded labels are the label placer's problem.
+Where a tie still lands on another company's mark, the tied marks step a little
+further apart, and marks of two different ties keep a gap wide enough for a leader
+line to pass between them; on compact charts (under 700px wide) two ties one score
+step apart share one circle, so every mark keeps a way out for its label's leader
+line. A score
 between two anchors says which anchor the company meets and what lifts it above, or
 holds it below, the next. Since December 7, 2026, written lift criteria set how far
 on every map (see each map's scope section): a company sits on the highest anchor one
@@ -661,13 +751,15 @@ with no person in the loop), **reach** (one merchant → any merchant on any pay
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-35 entries, 26 of them US-based. The edition also covers Shopify and Snaplii A2M
+32 entries, 23 of them US-based. The edition also covers Shopify and Snaplii A2M
 (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore),
 SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Added in November 2026: MoonPay
 Agents, Amazon's AgentCore Payments, American Express ACE, Cloudflare Pay Per Use,
 Antom Agentic Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Nekuda left
 the map on November 8, 2026: its site and docs now offer only WebMCP tools for
-merchants, with no wallet or payment product. Judged and excluded: Basis Theory,
+merchants, with no wallet or payment product. Henry Labs left it on December 8, 2026:
+its site and docs name no investor or round, the round a data provider lists could not
+be confirmed, and two named app customers are not material traction. Judged and excluded: Basis Theory,
 Lithic, Marqeta, Highnote, Forter, Checkout.com, Paymove, Tempo and the Machine
 Payments Protocol (covered on Stripe's row), PayOS and Pliant (built for agents:
 Pliant's business cards are open to agents as one more channel), Payman, and
@@ -675,7 +767,8 @@ Microsoft's Copilot Checkout and ChatGPT's Instant Checkout (offered to others),
 ShopAgentic, Azoma, Klarna, Channel3, Nekuda, AIsa, Nava and Lava (lets agents pay
 or buy: Channel3's checkout is still coming soon, AIsa resells data and APIs to
 agents, Nava checks agents' onchain trades, and Lava now sells an AI assistant for
-office work).
+office work), Henry Labs (funding: not yet shown), and Prava and Locus (funding:
+a grant and an accelerator only).
 
 Changed in December 2026: **Agentcard**, a Y Combinator company that lets agents pay
 with their users' own cards or cards it issues (not Alchemy's AgentCard, which the
@@ -690,7 +783,14 @@ is live with no waitlist. **Ralio**, a London company whose agents pay suppliers
 invoices and payroll from a business's own accounts under rules set for each agent,
 joined on December 6 after its $2.5M pre-seed (April 2026); it is drawn at
 availability 25, pilots with partners, until it shows public sign-up. The map has 35
-entries.
+entries. On December 8 Henry Labs left it, since its outside funding is not yet shown,
+leaving 34. The same day Prava's WTFund backing was corrected from a seed round to a
+non-dilutive grant, with no equity taken and no amount stated, and SolvaPay's €2.4M
+pre-seed, its only reported round, became its total funding. Later on December 8 the
+inclusion rule changed (see Editorial policy): Prava and Locus left the map, since a
+grant program and an accelerator are not venture investment, leaving 32. Sponge's
+May 2026 seed, from 645 Ventures, Founders Future, Leonis Capital, Multimodal
+Ventures and Kevin Moore, amount undisclosed, was entered by hand.
 
 Also on December 6, **spending autonomy moved to six steps** and its 0 was re-anchored. No company on the map only hands off to a person to pay, so 0 is now checkout with each payment approved; 20 pays without approval at one merchant or for one product a person budgeted for, or with any limits left to the app built on it; 40 spends within limits set in advance; 60 also pays per call or from cards or a balance funded in advance; 80 holds its own funded balance or wallet; 100 is unchanged. Razorpay moved from the limits step to 20 alongside Prava, because its UPI Reserve Pay limit is approved for one merchant, and Cloudflare Pay Per Use moved up to 60 with the other per-request payments.
 
@@ -751,15 +851,16 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-29 entries, 20 US-based; the edition also covers Config (South Korea), microagi
+28 entries, 19 US-based; the edition also covers Config (South Korea), microagi
 (Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
 Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
 November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
 6thSense, and the physical-AI data lines of Toloka, Appen, iMerit and AgiBot, and
 Galaxea's Open-World Dataset. Judged and excluded: Sunday Robotics, Tacta Systems,
 Proception, Avatar Robotics, Genesis AI and X Square Robot (the data is the
-product), Encord (produces training data), and Bifrost (built for physical AI:
-synthetic images for perception models).
+product), Encord (produces training data), Bifrost (built for physical AI:
+synthetic images for perception models), and 6thSense (funding: below $2M, with no
+established investor).
 
 Changed in December 2026: **Midcentury**, a New York lab that licenses about
 2 million hours of first-person video plus gripper, glove and teleoperation data,
@@ -771,7 +872,13 @@ breadth rose from 60 to 75 now that its site lists 680+ tasks in 100+ industries
 Lightwheel's EgoSuite-Open100K, egocentric video with 3D hand pose under a licence
 that allows commercial training, lifted its grounding from 30 to 40 and its
 openness from 50 to 70. DoorDash now sells custom data collection to outside
-buyers, so its openness rose from 10 to 25. The map has 29 entries.
+buyers, so its openness rose from 10 to 25. The map has 29 entries. On December 8,
+under the new inclusion rule, 6thSense left it: its reported pre-seed of about
+$0.7M is below $2M, and none of its venture backers counts as established, leaving
+28. The same day Midcentury's seed became the $15.2M round entered by hand, led by
+Delphi Ventures and Andreessen Horowitz and dated to its September 23 announcement;
+Praxis Robotics' $6M round of September 2026, Cortex AI's June 2026 seed and
+Axonnic's 2026 round were entered by hand with their investors.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
@@ -837,15 +944,15 @@ Axes: **always-on capture** (press to record → always-on audio and camera),
 (announced → mainstream retail in many countries). Focus groups: pendants, bands
 and rings, and AI glasses.
 
-20 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
-RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Looktech (Hong Kong), Samsung
-(South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Added in November
+19 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
+RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Samsung (South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Added in November
 2026: Brilliant Labs, Halliday, Baidu's Xiaodu AI Glasses, RayNeo iO and Looktech.
 Judged and excluded: the OpenAI and Hark devices, Limitless Pendant, Humane Ai Pin,
 Nirva and Lingverse's iKairos (on sale or open for preorder), Rabbit r1 (worn on the
 body), Mentra (for a person's own use), XREAL, Legato, RayNeo X3 Pro and Snap Specs
-(the AI is the point), and Pebble Index 01 and Solos AirGo (funding: no outside
-funding or sales figures shown).
+(the AI is the point), Pebble Index 01 and Solos AirGo (funding: no outside
+funding or sales figures shown), and Looktech (funding: Kickstarter preorders
+only).
 
 Changed in December 2026: **Samsung Intelligent Eyewear**, camera glasses with Gemini
 built in, sold in Gentle Monster and Warby Parker frames and on preorder in the US
@@ -855,7 +962,14 @@ an always-listening pendant from Bengaluru, joined the map; Samsung's glasses le
 the judged list. Plaud's agency rose from 30 to 75: Plaud Agent, relaunched in
 November, posts to Slack, Notion, Linear and Google Calendar after you confirm.
 Persona's wristband is now the **Agent Band**, shipping in early January 2027. The
-map has 20 entries.
+map has 20 entries. On December 8, under the new inclusion rule, Looktech left it,
+since Kickstarter preorders are not investment, leaving 19. The same day Halliday's
+funding was corrected: the $45M valuation and $26M total it showed belonged to a
+different Halliday, a blockchain company. It now shows Gyges Labs' own rounds, a
+Pre-A of tens of millions of yuan from GSR Ventures (November 2024) and a Pre-A+
+from Granite Asia and Bright Capital (announced November 2025), neither with a
+disclosed amount. Friend's figures were entered by hand: a $5.31M seed in October
+2024 at a $29.31M post-money valuation, and $9.71M raised in total.
 
 Also on December 6, **always-on capture moved to six steps**: 0 listens or sees only while you press or
 hold it; 20 wakes on a word, tap or gesture for short exchanges; 40 watches or listens continuously through a
@@ -1032,19 +1146,20 @@ updated on December 5 and AI Scientists on December 7.
 
 - **Figures entered by hand.** Twelve valuations across four maps have no public source
   (five on AI Scientists, four on Personal AI Agents, two on AI Wearables, one on
-  World Models), and neither does Midcentury's round on Robot Training Data: the $6M
-  first tranche of its seed, the only one received so far, where its January 2026
-  Form D reports $8.9M of equity sold and Dealroom a $15M seed. They are marked
-  `manual` and locked, and each profile says so.
+  World Models). Some totals, round details and investor lists were also entered
+  by hand, among them Midcentury's $15.2M seed (reported publicly as $15M), Praxis
+  Robotics' $6M round and Friend's $9.71M total, and the rounds of Sponge, ChemPilot,
+  Aemon, Cortex AI and Axonnic, whose amounts are not disclosed. Figures are marked
+  `manual`, everything entered by hand is locked, and each profile says so.
 - **Old figures still size some bubbles.** Duckbill's and Rye's latest public
-  rounds are from 2023 and 2022, and Owkin and Halliday are drawn at valuations set
-  in 2022 ($1.65B and $45M); Owkin's December 2024 round has no known figures.
+  rounds are from 2023 and 2022, and Owkin is drawn at a valuation set in 2022
+  ($1.65B); its December 2024 round has no known figures.
   Bootstrapped companies such as Plaud have no figure and are drawn hollow.
   World Labs is drawn at the $8.2B value of AMD's all-stock purchase, which closed
   on November 16, 2026, beside companies drawn at round valuations.
 - **Figures that disagree with the company's own.** Chemify says it has secured more
-  than £110M (about $150M) including grants; the manual total is $120.65M. Prava's
-  seed may be a non-dilutive grant. Both are left as entered.
+  than £110M (about $150M) including grants; the manual total is $120.65M. It is
+  left as entered.
 - **Genspark's** June 2026 round is cited from its Business Wire release as
   republished by 01net, because Business Wire and Dealroom block automated reading.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
@@ -1062,18 +1177,23 @@ updated on December 5 and AI Scientists on December 7.
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
   latest round shows only Conant Optical's RMB 180M part.
 - **Details not public.** Hub's total is the more than $20M the company states on
-  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. The Y Combinator-backed entries
-  (among them Sponge, Locus, Synthetic Sciences, ChemPilot, Aemon, Asimov, Praxis,
-  Axonnic and 6thSense) have no public round size, so they are drawn hollow.
-  Memoket's Pre-A was reported only as tens of millions of yuan, so it is drawn
-  hollow too.
+  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Synthetic Sciences and Asimov,
+  backed by Y Combinator and others, have no public round size, so they are drawn
+  hollow, as are Sponge, ChemPilot, Aemon, Cortex AI and Axonnic, whose rounds were
+  entered by hand without an amount. Memoket's and Halliday's rounds were reported
+  only as tens of millions of yuan, so they are drawn hollow too, as are Loyal (a
+  first round led by a16z, amount not disclosed) and Plaud (no funding disclosed; it
+  qualifies on revenue). Autolab's investors were entered by hand from a source that
+  is not public. Checked
+  again on December 8, 2026: none of these has a public amount. The same day Bee's
+  total became the $7M TechCrunch reported before Amazon bought it, and Simular's the
+  $26.5M of its $5M seed and $21.5M Series A, from its lead seed investor.
   Insilico Medicine names no headquarters: its site lists offices in Cambridge
   (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed under
-  China, where Insilico is listed in Hong Kong. Looktech, from Hong Kong, is also
-  filed under China in the region filter.
-- **Founders and LinkedIn links are incomplete.** Five independent companies
-  (Henry Labs, Autolab, Halliday, Looktech, GenRobot) list no founders, because
-  their own pages and funding releases name none. 52 of 184 founders have no
+  China, where Insilico is listed in Hong Kong.
+- **Founders and LinkedIn links are incomplete.** Three independent companies
+  (Autolab, Halliday, GenRobot) list no founders, because
+  their own pages and funding releases name none. 61 of 185 founders have no
   LinkedIn link: a link is added only where the profile names the same person,
   company and role.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less

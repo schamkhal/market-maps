@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import Ajv from 'ajv/dist/2020.js';   // the schema is draft 2020-12
 import addFormats from 'ajv-formats';
+import { checkPins, verticalAxes } from './label-pins.mjs';
 
 const SCHEMA_URL = new URL('../../schema/market.schema.json', import.meta.url);
 let compiled = null;
@@ -249,6 +250,24 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
       fail(id, `${axis} is ${company.axes[axis].score}, but the score log's latest entry (${date}) says ${to}; log the change`);
     }
   }
+
+  // Labels the owner placed by hand (README, Arranging labels by hand). Each
+  // view keeps its own: a pin names a vertical axis, a bubble size (the schema
+  // allows only valuation and raised) and a company on the map. One that breaks a rule in its view (a score moved its
+  // mark, say) is a warning: the site places that label automatically until
+  // the owner moves it, unless it was saved anyway. Pins are the owner's; they
+  // are never moved for them.
+  const verticals = verticalAxes(market);
+  for (const [axis, bySize] of Object.entries(market.labelPins ?? {})) {
+    if (!verticals.includes(axis)) { fail('', `label pins for "${axis}", which is not a vertical axis of this map`); continue; }
+    for (const [size, pins] of Object.entries(bySize ?? {})) {
+      for (const id of Object.keys(pins ?? {})) if (!ids.has(id)) fail('', `label pin on ${axis}, bubbles by ${size}, for "${id}", which is not on this map; remove it`);
+    }
+  }
+  const SIZE_NAMES = { valuation: 'post-money valuation', raised: 'total funding' };
+  for (const p of checkPins(doc)) warn(p.id, `label placed by hand on ${p.axis} breaks with bubbles by ${SIZE_NAMES[p.size]}: ${p.problems.join('; ')}. ${p.kept
+    ? 'The owner saved it anyway, so the site draws it where it was put'
+    : 'The site places it automatically until it is moved'}`);
 
   // One line rather than one per company: this is a backlog, not an alarm.
   if (unsourcedTotals.length) {
