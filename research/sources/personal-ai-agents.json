@@ -488,6 +488,42 @@
           "kind": "docs"
         }
       ]
+    },
+    "maple": {
+      "pages": [
+        {
+          "url": "https://maple.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://maple.ai/work",
+          "kind": "product"
+        },
+        {
+          "url": "https://maple.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://maple.ai/changelog",
+          "kind": "docs"
+        }
+      ]
+    },
+    "mistlabs-ambi": {
+      "pages": [
+        {
+          "url": "https://www.ambi.ai/en",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.ambi.ai/en/features",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.ambi.ai/en/privacy",
+          "kind": "docs"
+        }
+      ]
     }
   }
 }

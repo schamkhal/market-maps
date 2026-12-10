@@ -648,7 +648,14 @@ whose Y Combinator page calls Martin “our last product”, and Martin’s app 
 updated around January 1, 2026, leaving 27. On December 10 **Hello Haven** joined
 it: Haven, a personal assistant you call, text, email or use in its apps, books
 restaurants, places orders, handles returns and runs recurring tasks you set, after a
-$15M pre-seed led by Mayfield, making 28.
+$15M pre-seed led by Mayfield, making 28. The same day, at the owner's call, two more
+joined. **Maple**, a private AI whose desktop agent Maple Work finishes tasks across
+your files, computer and 26 connected apps, after a $5.3M seed led by EPIC Ventures;
+it had been held back while its agent was still to come. **Ambi**, from Mistlabs in
+San Francisco, which follows your conversations when you switch listening on and runs
+Tasks and Routines across your mail, calendar and messages, after $26M led by
+Luminous Ventures and Huaqin; it waited until its privacy notice confirmed it is
+based in the United States. That makes 30.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
@@ -1318,8 +1325,8 @@ Models are dated December 10, the other four maps December 9.
 - **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Iktos, RayNeo
   and Ralio, earlier rounds are not itemised, so total funding shows what is public
   and is drawn as a lower bound ("$50M+"). Lila Sciences' Series B and Brilliant
-  Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs, Hello Haven and
-  Axis Robotics show their one public round. Hub's total is the "more than" figure the company
+  Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs, Hello Haven,
+  Axis Robotics and Maple show their one public round. Hub's total is the "more than" figure the company
   states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
   Genspark's total is Dealroom's "more than $645M". Rokid's total is the more than
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
@@ -1339,7 +1346,7 @@ Models are dated December 10, the other four maps December 9.
   under China, where Insilico is listed in Hong Kong.
 - **Founders and LinkedIn links are incomplete.** Four independent companies
   (Autolab, Halliday, GenRobot, Axis Robotics) list no founders, because
-  their own pages and funding releases name none. 65 of 186 founders have no
+  their own pages and funding releases name none. 68 of 189 founders have no
   LinkedIn link: a link is added only where the profile names the same person,
   company and role.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less

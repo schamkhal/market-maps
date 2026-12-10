@@ -83,6 +83,12 @@
     "file": "littlebird.png",
     "fetched": "2026-10-07"
   },
+  "maple": {
+    "page": "https://maple.ai",
+    "light": "https://maple.ai/icon-512.png",
+    "file": "maple.png",
+    "fetched": "2026-12-10"
+  },
   "martin": {
     "page": "https://apps.apple.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/7b/af/157baf76-0a3e-dddf-9418-11ee68acbecc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
@@ -96,6 +102,12 @@
     "file": "microsoft-copilot.jpg",
     "fetched": "2026-10-07",
     "via": "App Store icon, published by Microsoft Corporation"
+  },
+  "mistlabs-ambi": {
+    "page": "https://www.ambi.ai",
+    "light": "https://www.ambi.ai/web-app-manifest-512x512.png",
+    "file": "mistlabs-ambi.png",
+    "fetched": "2026-12-10"
   },
   "muse": {
     "page": "https://static.xx.fbcdn.net",

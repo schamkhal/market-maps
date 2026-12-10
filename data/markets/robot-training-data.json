@@ -1676,7 +1676,7 @@
       "hq": "New York, NY",
       "website": "https://www.mecka.ai",
       "description": "Collects human motion data for humanoid and other robots through custom body-worn sensors and iPhones, capturing hand gestures, walking gaits and full-body kinematics, and positions itself as the data and deployment layer for physical AI rather than a robot maker.",
-      "founded": null,
+      "founded": 2025,
       "founders": [
         {
           "linkedin": "https://www.linkedin.com/in/joshgao/",
@@ -1685,7 +1685,7 @@
         }
       ],
       "parent": null,
-      "traction": "Company-reported run rate above $100M in June 2026, targeting $300M by year end. 1X Technologies is its one publicly named customer. Offices in New York and Toronto; acquired Docula.",
+      "traction": "Told TechCrunch in December 2026 that it had passed $100M in annualized run-rate revenue and is on track for $300M by year end. 1X Technologies is its one publicly named customer. Offices in New York and Toronto; acquired Docula.",
       "axes": {
         "grounding": {
           "score": 60,
@@ -1701,37 +1701,58 @@
         }
       },
       "lastRound": {
-        "series": "Series B",
-        "amountUsd": 60000000,
-        "postMoneyUsd": 500000000,
-        "date": "2026-10-07",
+        "series": "Series C",
+        "amountUsd": 126000000,
+        "postMoneyUsd": 1400000000,
+        "date": "2026-12-08",
         "leads": [
-          "Sequoia Capital"
+          "Lightspeed Venture Partners"
         ],
         "otherInvestors": [
-          "NVIDIA",
-          "Microsoft (M12)",
-          "Qualcomm Ventures",
-          "Samsung",
-          "Kindred Ventures",
-          "Framework Ventures",
-          "Neo"
+          "CapitalG",
+          "Sequoia Capital"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "TechCrunch reported in September that the Sequoia-led round would value Mecka at about $500M; Mecka did not disclose a valuation. Total funding of about $128M counts an $8M seed, a $60M Series A in two parts, and this round.",
+        "note": "Announced on December 8, 2026, about two months after the Series B. Mecka’s site names CapitalG and Sequoia among the other investors, “and more”. Total funding of about $254M counts an $8M seed, a $60M Series A in two parts, the $60M Series B and this round.",
         "source": {
-          "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
-          "publisher": "BetaKit",
-          "date": "2026-10-07"
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
         },
         "postMoneySource": {
-          "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
           "publisher": "TechCrunch",
-          "date": "2026-09-11"
+          "date": "2026-12-08"
         }
       },
       "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 60000000,
+          "date": "2026-10-07",
+          "leads": [
+            "Sequoia Capital"
+          ],
+          "otherInvestors": [
+            "NVIDIA",
+            "Microsoft (M12)",
+            "Qualcomm Ventures",
+            "Samsung",
+            "Kindred Ventures",
+            "Framework Ventures",
+            "Neo"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 500000000,
+          "postMoneyConfidence": "reported",
+          "note": "TechCrunch reported in September that the Sequoia-led round would value Mecka at about $500M; Mecka did not disclose a valuation.",
+          "source": {
+            "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
+            "publisher": "BetaKit",
+            "date": "2026-10-07"
+          }
+        },
         {
           "series": "Series A",
           "amountUsd": 60000000,
@@ -1747,15 +1768,21 @@
         }
       ],
       "metrics": {
-        "totalRaisedUsd": 128000000,
+        "totalRaisedUsd": 254000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
-          "publisher": "BetaKit",
-          "date": "2026-10-07"
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
         }
       },
       "news": [
+        {
+          "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-08"
+        },
         {
           "title": "Mecka AI reveals $60-million USD Series B round backed by Sequoia, Nvidia",
           "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
@@ -1793,10 +1820,28 @@
           "url": "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
           "publisher": "Fortune",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Mecka home page: Series C led by Lightspeed at $1.4B, with CapitalG and Sequoia",
+          "url": "https://www.mecka.ai/",
+          "publisher": "Mecka",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Mecka news: Series C announced December 8, 2026",
+          "url": "https://www.mecka.ai/news",
+          "publisher": "Mecka",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: $126M Series C at $1.4B, founded April 2025, $100M+ run rate",
+          "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-10"
     },
     {
       "id": "microagi",

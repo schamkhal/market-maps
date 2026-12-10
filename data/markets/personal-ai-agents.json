@@ -2772,7 +2772,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://instinct.com",
-      "description": "A personal assistant reached by text or phone that connects to email, messaging and other applications. It uses personal context to manage schedules, bookings and everyday errands.",
+      "description": "A personal assistant you text or call, with nothing new to install: it works in iMessage, SMS, Google Messages over RCS, Signal, Telegram and email, and now also has its own mobile app. It connects to email, messaging and other apps, uses personal context to manage schedules, bookings and everyday errands, and orders from restaurants, grocery stores and shops through DoorDash.",
       "founded": 2025,
       "founders": [
         {
@@ -2782,7 +2782,7 @@
         }
       ],
       "parent": null,
-      "traction": "Invite-only since August 2026. Group chats reached early-access users on October 5, 2026: the agent can join a thread with friends who have no account, to plan trips, buy tickets or coordinate carpools.",
+      "traction": "Invite-only since August 2026. Group chats reached early-access users on October 5, 2026: the agent can join a thread with friends who have no account, to plan trips, buy tickets or coordinate carpools. DoorDash ordering opened to all users on December 7, 2026, and Google Messages over RCS in the US on December 9. From December 14 it stays on WhatsApp only in Europe, Brazil and Turkey, its founder says, as Meta restricts personal assistants there.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -2790,11 +2790,11 @@
         },
         "breadth": {
           "score": 75,
-          "rationale": "Email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets and carpools: work and personal life together with bookings and purchases, the 75 anchor. It has no payments of its own, health or home, so nothing lifts it above."
+          "rationale": "Instinct works across email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets, carpools and, through DoorDash, orders from restaurants, grocery stores and shops: work and personal life together with bookings and purchases, the 75 anchor. It has no payments of its own, health or home, so nothing lifts it above."
         },
         "distribution": {
           "score": 75,
-          "rationale": "Reached by text and phone with no app, and since October 5, 2026 it joins group chats, even with friends who have no account: it lives in the messaging apps you already use, the 75 anchor. Covering several of them is what that anchor describes; it is not built into an operating system or an app billions use, so nothing lifts it."
+          "rationale": "Instinct is reached by text and phone with nothing to install: in iMessage, SMS, Signal, Telegram and email, in Google Messages over RCS in the US since December 9, 2026, and in group chats since October 5, even with friends who have no account: it lives in the messaging apps you already use, the 75 anchor. In Google Messages it is a contact reached through RCS for Business rather than part of the app, and from December 14 it stays on WhatsApp only in Europe, Brazil and Turkey; it is not built into an operating system or an app billions use, so nothing lifts it."
         }
       },
       "lastRound": {
@@ -2845,6 +2845,12 @@
         }
       },
       "news": [
+        {
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
+        },
         {
           "title": "Instinct gets the full financial picture with Plaid",
           "url": "https://plaid.com/blog/plaid-powers-instinct-ai-assistant/",
@@ -2930,10 +2936,40 @@
           "url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/",
           "publisher": "TechCrunch",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Instinct home page: text or call it; errands it runs",
+          "url": "https://instinct.com/",
+          "publisher": "Instinct",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Founder on X: Google Messages via RCS for Business, live in the US",
+          "url": "https://x.com/noahrshinn/status/2130797487413998012",
+          "publisher": "Noah Shinn on X",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Founder on X: WhatsApp limited from December 14; Signal, Telegram, mobile app",
+          "url": "https://x.com/noahrshinn/status/2131117076299579729",
+          "publisher": "Noah Shinn on X",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Founder on X: DoorDash ordering for all users",
+          "url": "https://x.com/noahrshinn/status/2130037682730590613",
+          "publisher": "Noah Shinn on X",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: Instinct in Google Messages with RCS",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-10"
     },
     {
       "id": "town",
@@ -6460,6 +6496,233 @@
           "title": "Utah Business release: Park City, founders, beta use",
           "url": "https://www.utahbusiness.com/press-releases/2026/09/21/hello-haven-launches-personal-ai-digital-twin-15-million-funding-entrepreneur/",
           "publisher": "Utah Business",
+          "date": "2026-12-10"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "company": "Maple Privacy Labs",
+      "aliases": [
+        "Maple AI",
+        "Maple Work",
+        "Maple Chat"
+      ],
+      "class": "independent",
+      "category": "workflow",
+      "region": "US",
+      "hq": "Austin, TX",
+      "website": "https://maple.ai",
+      "description": "A private personal AI. Maple Chat answers on open models that run inside secure enclaves Maple cannot read, on the web, iPhone, Android and desktop. Maple Work, a desktop agent for Mac, Windows and Linux, works through the folders you give it, runs commands, uses the computer and browser, and acts in 26 connected apps from Notion and Todoist to PayPal and Home Assistant. A cloud agent that keeps working with your computer off is planned.",
+      "founded": 2023,
+      "founders": [
+        {
+          "name": "Mark Suman",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Anthony Ronning",
+          "role": "Co-founder & CTO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Told TechCrunch in November 2026 that usage grew 60x over three months; sells subscriptions at $20, $100 and $200 a month and a Team plan. A team of four, based in Austin and San Francisco.",
+      "axes": {
+        "autonomy": {
+          "score": 40,
+          "rationale": "Maple Work lays out a plan and finishes a task you hand it; in Full access it runs everything without asking, and in Auto it asks only before risky steps such as sending something off your computer: a delegated errand run end to end on its own, the 40 anchor. It runs only tasks you start, with no schedules or routines shown, so nothing lifts it toward 60."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Maple Chat on the web, iPhone and Android, and Maple Work on Mac, Windows and Linux: its own apps that you go to, the 25 anchor. Code editors can call Maple Work over ACP, but that is a developer route that still needs the app, not a channel such as email, calls or Slack, so nothing lifts it."
+        },
+        "breadth": {
+          "score": 55,
+          "rationale": "Maple Work uses the computer and browser and works through your folders and connected apps: whatever runs on one person’s computer, the 50 anchor, as for Simular. Its own page puts taxes, health checkups, money and Home Assistant beside client work, the other part of life, one piece of the 75 anchor and a lift of 5. No bookings or purchases are shown."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 5300000,
+        "postMoneyUsd": null,
+        "date": "2026-11-24",
+        "leads": [
+          "EPIC Ventures"
+        ],
+        "otherInvestors": [
+          "Draper Associates",
+          "Planetary VC",
+          "Epoch VC"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "An oversubscribed seed that follows a pre-seed angel round of under $1M. Valuation not disclosed.",
+        "source": {
+          "url": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-24"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 5300000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-24"
+        }
+      },
+      "news": [
+        {
+          "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+          "url": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-24"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Maple home page: Maple Chat and Maple Work, apps on web, iPhone and Android",
+          "url": "https://maple.ai/",
+          "publisher": "Maple",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Maple Work: modes, 26 connected apps, computer use, personal-life examples",
+          "url": "https://maple.ai/work",
+          "publisher": "Maple",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: $5.3M seed led by Epic Ventures; Austin and San Francisco",
+          "url": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "mistlabs-ambi",
+      "name": "Ambi",
+      "company": "Mistlabs",
+      "aliases": [
+        "Mistlabs",
+        "Mistlabs Ambi"
+      ],
+      "class": "independent",
+      "category": "workflow",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://www.ambi.ai",
+      "description": "A personal agent on iPhone, Apple Watch and Mac that, when you switch listening on, follows your conversations and meetings, builds a memory of what matters and starts the work: Action Spotter picks out next steps, Tasks carry single jobs through, and Routines keep longer work going in the background, with anything it cannot undo held for you. It connects to Gmail, Google Calendar, Slack, Outlook, Notion, iMessage, SMS, WhatsApp and more. A wearable of its own is planned.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Peter Mo",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "More than 50 staff across offices in San Francisco, Beijing, Shanghai and Shenzhen, by TechCrunch’s count; its privacy notice says the company is based in the United States.",
+      "axes": {
+        "autonomy": {
+          "score": 65,
+          "rationale": "Ambi’s Routines take a standing brief and keep longer-running work going in the background, bringing back results when ready: the 60 anchor. Action Spotter notices what needs to happen and gets the work moving on its own initiative, one piece of the 80 anchor, a lift of 5. Anything it cannot undo waits for you."
+        },
+        "distribution": {
+          "score": 25,
+          "rationale": "Ambi’s own apps on iPhone, Apple Watch and Mac, which carry a task from one device to the next: its own apps that you go to, the 25 anchor. iMessage, SMS and WhatsApp are connectors it reads, not channels where you reach Ambi, so nothing lifts it."
+        },
+        "breadth": {
+          "score": 55,
+          "rationale": "Ambi connects to Gmail, Outlook, Google Calendar, Google Drive and Docs, Slack, Teams and Zoom, and follows your meetings: all of work, the 50 anchor. Its connectors for personal messages in iMessage, SMS and WhatsApp, with listening through the day, bring in personal life, one piece of the 75 anchor and a lift of 5. No bookings or purchases are shown."
+        }
+      },
+      "lastRound": {
+        "series": "Pre-A",
+        "amountUsd": 26000000,
+        "postMoneyUsd": null,
+        "date": "2026-10-12",
+        "leads": [
+          "Luminous Ventures",
+          "Huaqin Technology"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "TechCrunch says the $26M came across multiple funding rounds; SiliconANGLE calls it a Pre-A round. Huaqin, a Shanghai device maker, co-led. Valuation not disclosed.",
+        "source": {
+          "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-12"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 26000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-12"
+        }
+      },
+      "news": [
+        {
+          "title": "Former Plaud exec raises $26M for AI app that listens to you in the background",
+          "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-12"
+        },
+        {
+          "title": "Mistlabs takes its Ambi AI system out of beta on Apple devices with $26M in funding",
+          "url": "https://siliconangle.com/2026/10/12/mistlabs-takes-its-ambi-ai-system-out-of-beta-on-apple-devices-with-26m-in-funding/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-10-12"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Ambi features: Routines, Tasks, Action Spotter, connectors",
+          "url": "https://www.ambi.ai/en/features",
+          "publisher": "Ambi",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Ambi privacy notice: Mistlabs Limited d/b/a Ambi, based in the United States",
+          "url": "https://www.ambi.ai/en/privacy",
+          "publisher": "Ambi",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Ambi terms of service: Mistlabs Limited",
+          "url": "https://www.ambi.ai/en/terms",
+          "publisher": "Ambi",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Ambi careers: San Francisco roles",
+          "url": "https://www.ambi.ai/careers.html",
+          "publisher": "Ambi",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: $26M led by Luminous Ventures and Huaqin; co-founder Peter Mo; offices",
+          "url": "https://techcrunch.com/2026/10/12/former-plaud-exec-raises-26m-for-ai-app-that-listens-to-you-in-the-background/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "SiliconANGLE: Pre-A round, “the San Francisco company”",
+          "url": "https://siliconangle.com/2026/10/12/mistlabs-takes-its-ambi-ai-system-out-of-beta-on-apple-devices-with-26m-in-funding/",
+          "publisher": "SiliconANGLE",
           "date": "2026-12-10"
         }
       ],
