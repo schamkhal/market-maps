@@ -472,6 +472,22 @@
           "kind": "product"
         }
       ]
+    },
+    "hello-haven": {
+      "pages": [
+        {
+          "url": "https://my.hellohaven.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+          "kind": "article"
+        },
+        {
+          "url": "https://my.hellohaven.ai/support",
+          "kind": "docs"
+        }
+      ]
     }
   }
 }

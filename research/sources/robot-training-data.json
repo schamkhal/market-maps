@@ -328,6 +328,30 @@
           "kind": "article"
         }
       ]
+    },
+    "humyn-labs": {
+      "pages": [
+        {
+          "url": "https://humynlabs.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://humynlabs.ai/datasets",
+          "kind": "product"
+        },
+        {
+          "url": "https://humynlabs.ai/about",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://humynlabs.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://huggingface.co/humyn-labs",
+          "kind": "product"
+        }
+      ]
     }
   }
 }

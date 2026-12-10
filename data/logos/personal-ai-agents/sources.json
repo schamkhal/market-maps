@@ -59,6 +59,12 @@
     "dark": "https://hark.com/images/favicon-light.png",
     "darkFile": "hark-dark.png"
   },
+  "hello-haven": {
+    "page": "https://my.hellohaven.ai",
+    "light": "https://my.hellohaven.ai/pwa-512x512.png",
+    "file": "hello-haven.png",
+    "fetched": "2026-12-10"
+  },
   "instinct": {
     "page": "https://instinct.com",
     "light": "https://instinct.com/apple-touch-icon.png",

@@ -1360,7 +1360,7 @@
         }
       }
     },
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -6363,6 +6363,108 @@
       ],
       "locked": [],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "hello-haven",
+      "name": "Hello Haven",
+      "company": "Hello Haven",
+      "aliases": [
+        "Haven"
+      ],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "Park City, UT",
+      "website": "https://my.hellohaven.ai",
+      "description": "Haven, a personal assistant you call, text or email, or use in its apps on iOS, Android and the web. It books restaurants, places orders and fills Instacart baskets, handles returns, makes calls, triages your inbox and adds dates to your calendar, and it runs recurring tasks you set in plain language, such as calling you before each appointment. It keeps a private memory of your preferences, people and routines.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Frank Addante",
+          "role": "Founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Duc Chau",
+          "role": "Co-founder & CTO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Opened a private beta in August 2026 and launched publicly on September 17, 2026, free during the beta. Says people interacted with their Havens more than 2 million times in the beta’s first month.",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Haven (beta, September 2026) runs errands end to end, such as handling returns, booking a restaurant or filling an Instacart basket, and runs recurring tasks you set up in plain language, such as calling or texting you before every appointment and again afterwards about follow-ups: the 60 anchor. Its launch release says it proactively does what you would do, but it describes no outreach of its own or longer goals, so it is not lifted."
+        },
+        "distribution": {
+          "score": 50,
+          "rationale": "Haven (beta) is reached by phone call, text and email as well as its own apps on iOS, Android and the web: reachable through channels you already use, the 50 anchor. It does not live inside messaging apps."
+        },
+        "breadth": {
+          "score": 60,
+          "rationale": "Haven (beta) covers home and family life: groceries and cooking, school supplies, the calendar, returns and the family holiday card: all of one part of life, the 50 anchor. Restaurant bookings and orders add bookings and purchases, each lifting it by 5. Work is not covered: Hello Haven says Haven is built for your life, not your job."
+        }
+      },
+      "lastRound": {
+        "series": "Pre-seed",
+        "amountUsd": 15000000,
+        "postMoneyUsd": null,
+        "date": "2026-09-17",
+        "leads": [
+          "Mayfield"
+        ],
+        "otherInvestors": [
+          "MVP Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced in Hello Haven’s launch release of September 17, 2026; a release on Utah Business followed on September 21. Valuation not disclosed.",
+        "source": {
+          "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+          "publisher": "Hello Haven",
+          "date": "2026-09-17"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 15000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+          "publisher": "Hello Haven",
+          "date": "2026-09-17"
+        }
+      },
+      "news": [
+        {
+          "title": "Hello Haven: Your Digital Twin, Not Just an Assistant",
+          "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+          "publisher": "Hello Haven",
+          "date": "2026-09-17"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Hello Haven site: call, text, email, apps; free during beta",
+          "url": "https://my.hellohaven.ai/",
+          "publisher": "Hello Haven",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Launch release: what Haven does today, recurring tasks, $15M pre-seed",
+          "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+          "publisher": "Hello Haven",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Utah Business release: Park City, founders, beta use",
+          "url": "https://www.utahbusiness.com/press-releases/2026/09/21/hello-haven-launches-personal-ai-digital-twin-15-million-funding-entrepreneur/",
+          "publisher": "Utah Business",
+          "date": "2026-12-10"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-10"
     }
   ]
 }

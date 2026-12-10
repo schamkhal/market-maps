@@ -609,6 +609,16 @@
           "locked": [],
           "lastVerified": "2026-12-05"
         }
+      },
+      {
+        "name": "Causa Prima",
+        "fails": "offered to others",
+        "why": "An agent-to-agent platform for enterprise finance teams ($20M seed led by Base10, October 2026): its own agents match invoices, settle disputes, negotiate early-payment discounts with suppliers’ agents and pay once the company approves. They run a company’s own invoices; developers and agent builders cannot use it to let their agents pay."
+      },
+      {
+        "name": "Beltic",
+        "fails": "lets AI agents pay or buy",
+        "why": "Know-your-agent verification for businesses that receive AI agent traffic on their sites, APIs and MCP servers: it identifies each agent, applies the business’s rules and flags risky actions ($7.3M seed led by Norwest, 2026). It checks agents rather than letting them pay, like Nava."
       }
     ],
     "axes": {

@@ -77,6 +77,12 @@
     "file": "human-archive.jpg",
     "fetched": "2026-11-05"
   },
+  "humyn-labs": {
+    "page": "https://humynlabs.ai",
+    "light": "https://humynlabs.ai/assets/apple-touch-icon.png",
+    "file": "humyn-labs.png",
+    "fetched": "2026-12-10"
+  },
   "imerit-physical-ai": {
     "page": "https://imerit.net",
     "light": "https://imerit.ai/wp-content/themes/imerit/images/favicon/android-chrome-384x384.png",

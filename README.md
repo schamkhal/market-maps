@@ -645,7 +645,10 @@ corrected basis: Task mode is not built into Gmail or Chrome, but it lives in th
 app, Android's built-in assistant. The map has 28 entries. On December 9, at the owner’s
 call, Martin left it: its founders now run Letterbook, an AI customer-support company
 whose Y Combinator page calls Martin “our last product”, and Martin’s app was last
-updated around January 1, 2026, leaving 27.
+updated around January 1, 2026, leaving 27. On December 10 **Hello Haven** joined
+it: Haven, a personal assistant you call, text, email or use in its apps, books
+restaurants, places orders, handles returns and runs recurring tasks you set, after a
+$15M pre-seed led by Mayfield, making 28.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
@@ -813,11 +816,13 @@ be confirmed, and two named app customers are not material traction. Judged and 
 Lithic, Marqeta, Highnote, Forter, Checkout.com, Paymove, Tempo and the Machine
 Payments Protocol (covered on Stripe's row), PayOS and Pliant (built for agents:
 Pliant's business cards are open to agents as one more channel), Payman, and
-Microsoft's Copilot Checkout and ChatGPT's Instant Checkout (offered to others),
-ShopAgentic, Azoma, Klarna, Channel3, Nekuda, AIsa, Nava and Lava (lets agents pay
-or buy: Channel3's checkout is still coming soon, AIsa resells data and APIs to
-agents, Nava checks agents' onchain trades, and Lava now sells an AI assistant for
-office work), Henry Labs (funding: not yet shown), and Prava and Locus (funding:
+Microsoft's Copilot Checkout and ChatGPT's Instant Checkout, and Causa Prima
+(offered to others: Causa Prima's agents pay a company's own supplier invoices, and
+agent builders cannot use it), ShopAgentic, Azoma, Klarna, Channel3, Nekuda, AIsa,
+Nava, Lava and Beltic (lets agents pay or buy: Channel3's checkout is still coming
+soon, AIsa resells data and APIs to agents, Nava checks agents' onchain trades, Lava
+now sells an AI assistant for office work, and Beltic verifies agents arriving at a
+business's sites rather than letting them pay), Henry Labs (funding: not yet shown), and Prava and Locus (funding:
 a grant and an accelerator only).
 
 Changed in December 2026: **Agentcard**, a Y Combinator company that lets agents pay
@@ -901,8 +906,8 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-27 entries, 18 US-based; the edition also covers Config (South Korea), microagi
-(Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
+28 entries, 18 US-based; the edition also covers Config (South Korea), microagi
+(Germany), Ropedia (Singapore), Humyn Labs (India), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
 Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
 November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
 6thSense, and the physical-AI data lines of Toloka, Appen, iMerit and AgiBot, and
@@ -932,6 +937,11 @@ Praxis Robotics' $6M round of September 2026, Cortex AI's June 2026 seed and
 Axonnic's 2026 round were entered by hand with their investors. On December 9 Asimov
 left it: no amount, valuation or material revenue is public, and none of its backers
 counts as an established investor, Exitfund included by the owner’s ruling, leaving 27.
+On December 10 **Humyn Labs** joined it: a Bengaluru company founded in 2026 that
+records people at work and at home with tracked hands, stereo depth and a wearer IMU,
+and sells the footage as catalogue datasets and custom programs, after a $47M Series A
+($26M of equity led by Accel and $21M of venture debt) and, by its own account, more
+than $50M in annualized revenue. It brings India to the map's regions, making 28.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
@@ -1200,59 +1210,63 @@ same practice on the other five maps; each scope section sets out its criteria.
 
 ## Known gaps
 
-As of the November 8, 2026 pass, with Personal AI Agents, World Models, Agentic Commerce, AI Wearables and Robot Training Data
-updated on December 5 and AI Scientists on December 7.
+As of December 10, 2026: Personal AI Agents and Robot Training Data are dated
+December 10, the other four maps December 9.
 
-- **Figures entered by hand.** Twelve valuations across four maps have no public source
-  (five on AI Scientists, four on Personal AI Agents, two on AI Wearables, one on
-  World Models). Some totals, round details and investor lists were also entered
-  by hand, among them Midcentury's $15.2M seed (reported publicly as $15M), Praxis
-  Robotics' $6M round and Friend's $9.71M total, and the rounds of Sponge, ChemPilot,
-  Aemon, Cortex AI and Axonnic, whose amounts are not disclosed. Figures are marked
-  `manual`, everything entered by hand is locked, and each profile says so.
-- **Old figures still size some bubbles.** Duckbill's and Rye's latest public
-  rounds are from 2023 and 2022, and Owkin is drawn at a valuation set in 2022
-  ($1.65B); its December 2024 round has no known figures.
-  Bootstrapped companies such as Plaud have no figure and are drawn hollow.
-  World Labs is drawn at the $8.2B value of AMD's all-stock purchase, which closed
-  on November 16, 2026, beside companies drawn at round valuations.
+- **Figures entered by hand.** 24 valuations across five maps were entered by hand
+  from sources that are not public: twelve on AI Scientists, six on Personal AI
+  Agents, three on Agentic Commerce, two on AI Wearables and one on World Models.
+  Six of them are carried valuations, the last known valuation plus the money raised
+  since (Owkin, LabGenius, DP Technology, Hiverge, Crossmint and Ohai.ai). 24
+  funding totals were entered by hand too, and six latest rounds are known only from
+  the owner's data (Crossmint, Autoscience, Synthetic Sciences, Ohai.ai, Midcentury
+  and SpAItial). Figures are marked `manual`, everything entered by hand is locked,
+  and each profile labels them "Entered manually".
+- **Old figures still size some bubbles.** Duckbill's latest public round is from
+  2023, Iktos's from March 2023 and Friend's from October 2024. Owkin is drawn at a
+  carried $1.65B built on its 2022 round, because its December 2024 round has no
+  known figures. Rye, bought by Jolly at an undisclosed price, and bootstrapped
+  companies such as Plaud have no figure and are drawn hollow. World Labs is drawn
+  at the $8.2B value of AMD's all-stock purchase, which closed on November 16, 2026,
+  beside companies drawn at round valuations.
 - **Figures that disagree with the company's own.** Chemify says it has secured more
-  than £110M (about $150M) including grants; the manual total is $120.65M. It is
+  than £110M (about $150M) including grants; the manual total is $140.65M. It is
   left as entered.
 - **Genspark's** June 2026 round is cited from its Business Wire release as
-  republished by 01net, because Business Wire and Dealroom block automated reading.
+  republished by 01net, because Business Wire and Dealroom refused automated reading
+  when it was entered.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
   Xiaomi's and Alibaba's glasses joined AI Wearables then; Samsung's glasses,
-  Memoket (China) and NeoSapien (India) joined it in December. The November candidate
-  review added companies from China, Singapore, France, Switzerland, the UK, the
-  Netherlands and Australia to the other worldwide maps; they may still miss
-  non-US players.
-- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Atinary, ChemLex,
-  Orbital Industries, Iktos, Autopoiesis, DP Technology, RayNeo and Ralio, earlier
-  rounds are not itemised, so total funding shows what is public and is drawn as a
-  lower bound ("$50M+"). Hub's total is the "more than" figure the company
+  Memoket (China) and NeoSapien (India) joined it in December, and Humyn Labs
+  (India) joined Robot Training Data on December 10. The November candidate review
+  added companies from China, Singapore, France, Switzerland, the UK, the Netherlands
+  and Australia to the other worldwide maps; they may still miss non-US players.
+  Personal AI Agents covers US companies only.
+- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Iktos, RayNeo
+  and Ralio, earlier rounds are not itemised, so total funding shows what is public
+  and is drawn as a lower bound ("$50M+"). Lila Sciences' Series B and Brilliant
+  Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs and Hello Haven
+  show their one public round. Hub's total is the "more than" figure the company
   states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
   Genspark's total is Dealroom's "more than $645M". Rokid's total is the more than
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
   latest round shows only Conant Optical's RMB 180M part.
 - **Details not public.** Hub's total is the more than $20M the company states on
-  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Sponge, ChemPilot, Aemon,
-  Cortex AI and Axonnic, whose rounds were entered by hand without an amount, are
-  drawn hollow; Synthetic Sciences' $1.4M seed was entered by hand from a source that
-  is not public. Memoket's and Halliday's rounds were reported
-  only as tens of millions of yuan, so they are drawn hollow too, as are Loyal (a
-  first round led by a16z, amount not disclosed) and Plaud (no funding disclosed; it
-  qualifies on revenue). Autolab's investors were entered by hand from a source that
-  is not public. Checked
-  again on December 8, 2026: none of these has a public amount. The same day Bee's
-  total became the $7M TechCrunch reported before Amazon bought it, and Simular's the
-  $26.5M of its $5M seed and $21.5M Series A, from its lead seed investor.
-  Insilico Medicine names no headquarters: its site lists offices in Cambridge
-  (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed under
-  China, where Insilico is listed in Hong Kong.
+  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not
+  stated. Sponge, ChemPilot, Aemon, Cortex AI and Axonnic, whose rounds were entered
+  by hand without an amount, are drawn hollow; Synthetic Sciences' $1.4M seed was
+  entered by hand from a source that is not public. Memoket's and Halliday's rounds
+  were reported only as tens of millions of yuan, so they are drawn hollow too, as
+  are Loyal (a first round led by a16z, amount not disclosed) and Plaud (no funding
+  disclosed; it qualifies on revenue). Autolab's investors were entered by hand from
+  a source that is not public. A Series A of about $60M for Radical AI has been
+  reported by R&D World but not confirmed, so its latest round is still the July 2025
+  Seed+. Insilico Medicine names no headquarters: its site lists offices in
+  Cambridge (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed
+  under China, where Insilico is listed in Hong Kong.
 - **Founders and LinkedIn links are incomplete.** Three independent companies
   (Autolab, Halliday, GenRobot) list no founders, because
-  their own pages and funding releases name none. 61 of 185 founders have no
+  their own pages and funding releases name none. 65 of 186 founders have no
   LinkedIn link: a link is added only where the profile names the same person,
   company and role.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less

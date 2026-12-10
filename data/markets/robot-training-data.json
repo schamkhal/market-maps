@@ -16,7 +16,8 @@
       "Germany",
       "Singapore",
       "Australia",
-      "Netherlands"
+      "Netherlands",
+      "India"
     ],
     "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), AgiBot, Galaxea, GenRobot and Lightwheel (China), microagi (Germany), Toloka (Netherlands), Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
     "inclusion": [
@@ -586,7 +587,7 @@
         }
       }
     },
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-10",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -4093,6 +4094,167 @@
       ],
       "locked": [],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "humyn-labs",
+      "name": "Humyn Labs",
+      "company": "Humyn Labs",
+      "aliases": [],
+      "class": "independent",
+      "category": "human",
+      "region": "India",
+      "hq": "Bengaluru, India",
+      "website": "https://humynlabs.ai",
+      "description": "Records people at work and at home on its own camera rigs and sells the footage as labelled, robot-ready episodes: first-person video with hand keypoints tracked per frame, stereo depth, the wearer’s motion from a 6-axis IMU, and speech. Its catalogue covers electronics assembly, light manufacturing, recycling sorting, homes, gardens and commercial kitchens, and it runs custom collection programs for AI labs, robotics companies and world-model developers. It also sells speech datasets.",
+      "founded": 2026,
+      "founders": [
+        {
+          "name": "Manish Agarwal",
+          "role": "Co-founder & CEO",
+          "linkedin": null
+        },
+        {
+          "name": "Ishank Gupta",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Says it passed $50M in annualized revenue within six months of starting operations. TechCrunch reports $10M of revenue between April and October 2026, 12 paying customers, $20M more in signed contracts and about 90% of revenue from the US. Collects in more than 20 countries across Latin America and Asia, with hubs in Brazil, India and South Korea.",
+      "axes": {
+        "grounding": {
+          "score": 50,
+          "rationale": "Humyn Labs’ catalogue is first-person video with 21-point hand keypoints tracked per frame, stereo depth and the wearer’s IMU trajectory: video of people doing tasks (40). Hand motion is tracked, the 60 anchor in full but for one stated limit, since cameras rather than gloves or body-worn sensors track the hands: a lift of 10, as for Ropedia."
+        },
+        "breadth": {
+          "score": 85,
+          "rationale": "Humyn Labs’ catalogue spans homes, factories (electronics assembly, light manufacturing, recycling sorting) and commercial kitchens: many tasks across three or more kinds of settings, the 75 anchor. Gardens and construction sites add outdoor work to homes and workplaces, and it collects in more than 20 countries across Asia and Latin America: two pieces of the 100 anchor, each lifting it by 5. It shows no whole-body or robot data."
+        },
+        "openness": {
+          "score": 60,
+          "rationale": "Humyn Labs’ catalogue datasets are licensed directly, alongside custom collection programs: the 50 anchor. Its egocentric sample sets on Hugging Face, under CC BY 4.0, are public datasets in full but for one stated limit, their size, small next to the catalogue: a lift of 10, as for Toloka."
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 47000000,
+        "postMoneyUsd": null,
+        "date": "2026-11-18",
+        "leads": [
+          "Accel"
+        ],
+        "otherInvestors": [
+          "Lighthouse Canton",
+          "Prosus Ventures",
+          "BeeGlobal",
+          "Bajaj Finance (Finserv Intelligence)",
+          "Bajaj Alts AI Opportunities Fund",
+          "Dallas Venture Capital",
+          "Jump Trading",
+          "Trifecta Capital"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "$26M of equity led by Accel and $21M of venture debt led by Lighthouse Canton, with Trifecta Capital in the debt; angel investor Anita Pramoda also took part. Its first disclosed round: the company was founded in early 2026. Valuation not disclosed.",
+        "source": {
+          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-18"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 47000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-18"
+        }
+      },
+      "news": [
+        {
+          "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
+          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "publisher": "TechCrunch",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Humyn Labs raises $47M to collect real-world data for robotics",
+          "url": "https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/",
+          "publisher": "The Robot Report",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Humyn Labs raises $47M to bridge the gap between AI training and real-world robotics",
+          "url": "https://siliconangle.com/2026/11/18/humyn-labs-raises-47m-to-bridge-the-gap-between-ai-training-and-real-world-robotics/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Humyn Labs Raises $47 Mn To Collect Training Data For Robots",
+          "url": "https://inc42.com/buzz/humyn-labs-raises-47-mn-to-collect-training-data-for-robots/",
+          "publisher": "Inc42",
+          "date": "2026-11-18"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Humyn Labs site: signal primitives, catalogue, HQ in Bangalore with a US subsidiary",
+          "url": "https://humynlabs.ai/",
+          "publisher": "Humyn Labs",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Humyn Labs catalogue: egocentric collections by setting and region",
+          "url": "https://humynlabs.ai/datasets",
+          "publisher": "Humyn Labs",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Humyn Labs about page: founders, team, HQ",
+          "url": "https://humynlabs.ai/about",
+          "publisher": "Humyn Labs",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Humyn Labs on Hugging Face: egocentric sample sets under CC BY 4.0",
+          "url": "https://huggingface.co/humyn-labs",
+          "publisher": "Hugging Face",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Humyn Labs stereo sample set: 12 clips, CC BY 4.0",
+          "url": "https://huggingface.co/datasets/humyn-labs/APAC-Egocentric-Stereo-Labeled",
+          "publisher": "Hugging Face",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: $47M round, revenue, customers, countries",
+          "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "The Robot Report: round, annualized revenue, custom programs",
+          "url": "https://www.therobotreport.com/humyn-labs-raises-47m-to-collect-real-world-data-for-robotics/",
+          "publisher": "The Robot Report",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "SiliconANGLE: founded in early 2026",
+          "url": "https://siliconangle.com/2026/11/18/humyn-labs-raises-47m-to-bridge-the-gap-between-ai-training-and-real-world-robotics/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Inc42: round investors and annualized revenue",
+          "url": "https://inc42.com/buzz/humyn-labs-raises-47-mn-to-collect-training-data-for-robots/",
+          "publisher": "Inc42",
+          "date": "2026-12-10"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-10"
     }
   ]
 }
