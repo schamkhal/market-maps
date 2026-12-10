@@ -371,13 +371,13 @@
           },
           "orbital-industries": {
             "form": "name",
-            "x": "middle 58",
+            "x": "middle 55",
             "y": "below 4"
           },
           "owkin": {
             "form": "stacked",
-            "x": "middle 25",
-            "y": "middle 27"
+            "x": "middle 14",
+            "y": "middle 30"
           },
           "phylo": {
             "form": "stacked",
