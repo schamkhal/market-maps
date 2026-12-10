@@ -2538,7 +2538,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Coinbase Ventures invested after the round, in October 2025; Kite’s April 30, 2026 launch release puts total funding at $35M. Entered manually from a source that is not public: Series A-1 to A-3 closing on October 27, 2025, $25.9M of equity and $7.1M of debt, at a $131M pre-money valuation, so $156.9M post-money; and most of the investor list.",
+        "note": "Coinbase Ventures invested after the round, in October 2025; Kite’s April 30, 2026 launch release puts total funding at $35M. Entered manually: Series A-1 to A-3 closing on October 27, 2025, $25.9M of equity and $7.1M of debt, at a $131M pre-money valuation, so $156.9M post-money; and most of the investor list.",
         "source": {
           "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
           "publisher": "PayPal",
@@ -2652,7 +2652,7 @@
         ],
         "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "Entered manually from a source that is not public: $75K from Sentinel Global and Flourish Ventures on May 4, 2026. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $23.6M round led by Ribbit Capital, announced March 18, 2025, entered manually as debt and Series A-3 and A-4 equity at a $166.2M pre-money valuation. How much of that round was debt is not known, so all of it is treated as debt and its valuation is the pre-money one; with the $75K since, $166.3M.",
+        "note": "Entered manually: $75K from Sentinel Global and Flourish Ventures on May 4, 2026. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $23.6M round led by Ribbit Capital, announced March 18, 2025, entered manually as debt and Series A-3 and A-4 equity at a $166.2M pre-money valuation. How much of that round was debt is not known, so all of it is treated as debt and its valuation is the pre-money one; with the $75K since, $166.3M.",
         "source": null,
         "postMoneyBasis": "carried"
       },
@@ -2758,7 +2758,7 @@
           "confidence": "reported",
           "postMoneyUsd": 166200000,
           "postMoneyConfidence": "manual",
-          "note": "Fortune reports the $23.6M as the total across a seed, a Series A led by Ribbit Capital and a strategic round. Entered manually from a source that is not public: the round as $23.6M of debt and Series A-3 and A-4 equity, closing on December 30, 2025, at a $166.2M pre-money valuation, and most of the investor list. How much was debt is not known, so its valuation is taken as the pre-money one.",
+          "note": "Fortune reports the $23.6M as the total across a seed, a Series A led by Ribbit Capital and a strategic round. Entered manually: the round as $23.6M of debt and Series A-3 and A-4 equity, closing on December 30, 2025, at a $166.2M pre-money valuation, and most of the investor list. How much was debt is not known, so its valuation is taken as the pre-money one.",
           "source": {
             "url": "https://www.prnewswire.com/news-releases/crossmint-secures-23-6m-to-bring-businesses--ai-agents-onchain-302404384.html",
             "publisher": "Crossmint / PR Newswire",
@@ -2819,7 +2819,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Entered manually from a source that is not public: SAFE notes of undisclosed size on March 11, 2026 from Plug and Play Tech Center and Shore Capital Partners; a 2025 round of undisclosed size and date from Experian Ventures, Evolution Equity Partners, Ellipsis Venture and DCVC; and total funding of at least $14.5M. Publicly, Skyfire’s 2024 seed rounds, led by Coinbase Ventures with a16z CSX, bring its funding to about $9.5M. Valuation not disclosed.",
+        "note": "Entered manually: SAFE notes of undisclosed size on March 11, 2026 from Plug and Play Tech Center and Shore Capital Partners; a 2025 round of undisclosed size and date from Experian Ventures, Evolution Equity Partners, Ellipsis Venture and DCVC; and total funding of at least $14.5M. Publicly, Skyfire’s 2024 seed rounds, led by Coinbase Ventures with a16z CSX, bring its funding to about $9.5M. Valuation not disclosed.",
         "source": null
       },
       "metrics": {
@@ -2887,7 +2887,7 @@
             "DCVC"
           ],
           "confidence": "undisclosed",
-          "note": "Entered manually from a source that is not public: a round of undisclosed size in 2025; only the year was given, so it is dated January 1.",
+          "note": "Entered manually: a round of undisclosed size in 2025; only the year was given, so it is dated January 1.",
           "source": null
         },
         {
@@ -2919,7 +2919,7 @@
             "Brevan Howard Asset Management"
           ],
           "confidence": "manual",
-          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "note": "Entered manually: the round, its date and its investors.",
           "source": null
         },
         {
@@ -2951,7 +2951,7 @@
             "FBG Capital"
           ],
           "confidence": "manual",
-          "note": "Entered manually from a source that is not public: the round, its date and its investors.",
+          "note": "Entered manually: the round, its date and its investors.",
           "source": null
         }
       ]
@@ -3005,7 +3005,7 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": null,
-        "note": "Jolly announced on September 14, 2026 that it would acquire Rye; the price was not disclosed. Entered manually from a source that is not public: the acquisition, dated August 20, 2026. Rye’s developer documentation now sits on a Jolly domain. Before it, Rye raised a $14M seed led by a16z crypto (CoinDesk, October 11, 2022).",
+        "note": "Jolly announced on September 14, 2026 that it would acquire Rye; the price was not disclosed. Entered manually: the acquisition, dated August 20, 2026. Rye’s developer documentation now sits on a Jolly domain. Before it, Rye raised a $14M seed led by a16z crypto (CoinDesk, October 11, 2022).",
         "source": {
           "url": "https://jolly.com/employers/newsroom/jolly-to-acquire-rye",
           "publisher": "Jolly",
@@ -3261,7 +3261,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Announced January 9, 2025. Entered manually from a source that is not public: the round as €3.8M closing on December 1, 2024, at a €28.0M pre-money valuation, so about €31.8M ($32.7M) post-money, converted at the rate when announced; and part of the investor list.",
+        "note": "Announced January 9, 2025. Entered manually: the round as €3.8M closing on December 1, 2024, at a €28.0M pre-money valuation, so about €31.8M ($32.7M) post-money, converted at the rate when announced; and part of the investor list.",
         "source": {
           "url": "https://finovate.com/nevermined-raises-4-million-for-decentralized-ai-payments-protocol/",
           "publisher": "Finovate",
@@ -5179,7 +5179,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Entered manually from a source that is not public: a seed round in May 2026 from 645 Ventures, Founders Future, Leonis Capital, Multimodal Ventures and Kevin Moore; the amount and day are not disclosed. Y Combinator backed Sponge earlier, in its Winter 2026 batch. Valuation not disclosed.",
+        "note": "Entered manually: a seed round in May 2026 from 645 Ventures, Founders Future, Leonis Capital, Multimodal Ventures and Kevin Moore; the amount and day are not disclosed. Y Combinator backed Sponge earlier, in its Winter 2026 batch. Valuation not disclosed.",
         "source": null
       },
       "metrics": {

@@ -396,7 +396,7 @@ keeps the rounds of a company that left the map in that year, and
 figure, such as an extension that restates the whole round (only that part counts).
 None of them is shipped to the browser; profiles and total funding are unchanged.
 
-A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile says *"entered manually · source not public"* and the note explains it, instead of citing the round's article. Manual figures stay locked, so a refresh never replaces them.
+A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile labels it *"Entered manually"* and the note explains it, instead of citing the round's article. Since December 9, 2026 (the owner's request) the label stands alone: no "source not public" line, and the valuation box keeps its usual colours. Manual figures stay locked, so a refresh never replaces them.
 
 ## Validation rules
 
@@ -639,7 +639,8 @@ Changed in December 2026: **Wabi**, Eugenia Kuyda's personal agent that plans, b
 dots alone: dots use the Health and Finances plugins and partner apps such as Instacart,
 so breadth holds at 80, but 1-800-CHATGPT and WhatsApp reach the general ChatGPT, not a
 dot; reached in ChatGPT, in Slack and by text in beta, its distribution moves from 55 to
-60, as for Littlebird and Simular. **Tasks in Gemini** keeps distribution 100 on a
+60, as for Littlebird and Simular. On December 9, at the owner’s request, the row was
+renamed **Dots in ChatGPT** after what it scores. **Tasks in Gemini** keeps distribution 100 on a
 corrected basis: Task mode is not built into Gmail or Chrome, but it lives in the Gemini
 app, Android's built-in assistant. The map has 28 entries. On December 9, at the owner’s
 call, Martin left it: its founders now run Letterbook, an AI customer-support company

@@ -1615,7 +1615,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "a16z invested $7M of the $11M. Total funding adds $500K from a16z’s Crypto Startup Accelerator (Cohort 4, March 2025), entered manually from a source that is not public. Valuation not disclosed.",
+        "note": "a16z invested $7M of the $11M. Total funding adds $500K from a16z’s Crypto Startup Accelerator (Cohort 4, March 2025), entered manually. Valuation not disclosed.",
         "source": {
           "url": "https://www.prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding",
           "publisher": "PrismaX",
@@ -1657,7 +1657,7 @@
           ],
           "otherInvestors": [],
           "confidence": "manual",
-          "note": "Entered manually from a source that is not public: $500K from a16z’s Crypto Startup Accelerator, Cohort 4.",
+          "note": "Entered manually: $500K from a16z’s Crypto Startup Accelerator, Cohort 4.",
           "source": null
         }
       ]
@@ -2981,7 +2981,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Entered manually from a source that is not public: a seed round in SAFE notes on June 12, 2026, the day of the deal since none was announced, from Transpose Platform Management, with Pioneer Fund, Rebel Fund, Ventioneers, Duke Capital Partners, Multimodal Ventures, Spot VC, 500 Global and Taro Fukuyama; the amount is not disclosed. Trackers report about $6M raised in late 2025 from Y Combinator, 500 Global and others; no primary source gives that amount. Valuation not disclosed.",
+        "note": "Entered manually: a seed round in SAFE notes on June 12, 2026, the day of the deal since none was announced, from Transpose Platform Management, with Pioneer Fund, Rebel Fund, Ventioneers, Duke Capital Partners, Multimodal Ventures, Spot VC, 500 Global and Taro Fukuyama; the amount is not disclosed. Trackers report about $6M raised in late 2025 from Y Combinator, 500 Global and others; no primary source gives that amount. Valuation not disclosed.",
         "source": null
       },
       "metrics": {
@@ -3611,7 +3611,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Entered manually from a source that is not public: $6M on September 24, 2026, the day of the deal since none was announced, from Robinhood Ventures, World Solver Syndicate and RA Capital, with Great Wave Ventures, LRSvc, First Generation Capital and undisclosed investors; it is also the total funding shown. Y Combinator lists Praxis Robotics in its Summer 2026 batch. Valuation not disclosed.",
+        "note": "Entered manually: $6M on September 24, 2026, the day of the deal since none was announced, from Robinhood Ventures, World Solver Syndicate and RA Capital, with Great Wave Ventures, LRSvc, First Generation Capital and undisclosed investors; it is also the total funding shown. Y Combinator lists Praxis Robotics in its Summer 2026 batch. Valuation not disclosed.",
         "source": null
       },
       "metrics": {
@@ -3702,7 +3702,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Entered manually from a source that is not public: a round in 2026 from Sterling Road, Boost VC and Oxford Saïd Business School; the amount and day are not disclosed. Y Combinator lists Axonnic in its Fall 2026 batch. Valuation not disclosed.",
+        "note": "Entered manually: a round in 2026 from Sterling Road, Boost VC and Oxford Saïd Business School; the amount and day are not disclosed. Y Combinator lists Axonnic in its Fall 2026 batch. Valuation not disclosed.",
         "source": null
       },
       "metrics": {
@@ -3785,7 +3785,7 @@
         ],
         "confidence": "manual",
         "postMoneyConfidence": "undisclosed",
-        "note": "Dated by the public announcement: Dealroom and Ventureburn reported a $15M seed when Midcentury came out of stealth on September 23, 2026, without naming investors. Entered manually from a source that is not public: the round as $15.2M, closed on January 6, 2026, led by Delphi Ventures and Andreessen Horowitz with NEAR, BITKRAFT Ventures, LongHash Ventures, Ocular VC and Orange DAO; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Valuation not disclosed.",
+        "note": "Dated by the public announcement: Dealroom and Ventureburn reported a $15M seed when Midcentury came out of stealth on September 23, 2026, without naming investors. Entered manually: the round as $15.2M, closed on January 6, 2026, led by Delphi Ventures and Andreessen Horowitz with NEAR, BITKRAFT Ventures, LongHash Ventures, Ocular VC and Orange DAO; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Valuation not disclosed.",
         "source": {
           "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
           "publisher": "Ventureburn",

@@ -43,8 +43,8 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   or the page. Never skip a company because the watch saw no change.
 - **Figures the owner supplies** are their own estimates. Mark them `manual`, lock
   the path and explain them in a note. The map shows them as plain numbers; only the
-  profile says "entered manually · source not public". Do not attribute them to
-  any provider.
+  profile labels them "Entered manually", in the usual colours, with no source line
+  and no "source not public". Do not attribute them to any provider.
 - **Locked fields** are not changed without the owner's say.
 - **Inclusion.** An independent company needs disclosed outside funding or material
   traction. Small products that have not raised money are left off. Platform

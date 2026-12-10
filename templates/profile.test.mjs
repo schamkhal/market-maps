@@ -1,4 +1,5 @@
 import test from 'node:test';
+import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { configureCategories, configureAxes } from './map-model.mjs';
 import { renderProfile } from './profile.mjs';
@@ -22,8 +23,10 @@ const base = {
 
 test('a manual valuation says so and never borrows the round source', () => {
   const html = renderProfile(base);
-  assert.match(html, /<span class="confidence manual">Entered manually<\/span><\/div><div class="source-line">Source not public<\/div>/);
-  assert.match(html, /Entered manually from a source that is not public\./);
+  // The label says it: no source line, no "source not public", and the box keeps its usual colour.
+  assert.match(html, /<span class="confidence manual">Entered manually<\/span><\/div><p class="value-note">/);
+  assert.doesNotMatch(html, /not public/i);
+  assert.doesNotMatch(fs.readFileSync(new URL('./map.css', import.meta.url), 'utf8'), /\.valuation-box\.manual/, 'no colour of its own');
   assert.match(html, /Hand-entered estimate\./);
   // The round row still cites its own source.
   assert.match(html, /Reported · <a href="https:\/\/dealroom\.co\/x"/);
@@ -122,7 +125,7 @@ test('a company with a logo shows it, with its dark-page version when there is o
 });
 test('a manual round is never credited to the public page that dates it', () => {
   const html = renderProfile({ ...base, conf: 'manual', lastAmount: 5e6, src: { p: 'Draper Associates', u: 'https://www.draper.vc/x', d: '2025-04-10' } });
-  assert.match(html, /<small><span class="confidence manual">Entered manually<\/span> · source not public<\/small><small>Public announcement · <a href="https:\/\/www\.draper\.vc\/x"/);
+  assert.match(html, /<small><span class="confidence manual">Entered manually<\/span><\/small><small>Public announcement · <a href="https:\/\/www\.draper\.vc\/x"/);
   assert.doesNotMatch(html, /Entered manually · <a /);
 });
 test('a lower-bound total reads "at least" in the profile', () => {

@@ -22,7 +22,6 @@ export const CONFIDENCE_MEANING = {
   minimum: 'A lower bound: the cited source shows at least this much, and the full figure is higher or not itemised.',
   estimated: 'An estimate published by the cited source, not a disclosed price.',
   rumored: 'Reported as under discussion; not confirmed by the company.',
-  manual: 'Entered manually from a source that is not public.',
   undisclosed: 'No figure has been disclosed publicly.',
 };
 

@@ -1017,7 +1017,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually from a source that is not public. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
+        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
         "source": {
           "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
           "publisher": "Dealroom",
@@ -1277,7 +1277,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Reported to bring total funding to $36M. Speech Technology Magazine splits the earlier $13M into a $10M seed in early 2025 and a $3M pre-seed in early 2024; the pre-seed is dated February 2, 2024 in a source that is not public. Valuation not disclosed.",
+        "note": "Reported to bring total funding to $36M. Speech Technology Magazine splits the earlier $13M into a $10M seed in early 2025 and a $3M pre-seed in early 2024; the pre-seed’s date, February 2, 2024, was entered manually. Valuation not disclosed.",
         "source": {
           "url": "https://techcrunch.com/2026/03/10/sandbar-secures-23m-series-a-for-its-ai-note-taking-ring/",
           "publisher": "TechCrunch",
@@ -1339,7 +1339,7 @@
           "leads": [],
           "otherInvestors": [],
           "confidence": "manual",
-          "note": "Speech Technology Magazine reports a $3M pre-seed in early 2024. Entered manually from a source that is not public: the date, February 2, 2024.",
+          "note": "Speech Technology Magazine reports a $3M pre-seed in early 2024. Entered manually: the date, February 2, 2024.",
           "source": null
         }
       ]
@@ -1396,7 +1396,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced March 12, 2026. Taya went through a16z speedrun’s 005 cohort. Entered manually from a source that is not public: $500K in SAFE notes from a16z speedrun on October 8, 2025, later converted to equity, which total funding adds to the $5M seed. Valuation not disclosed.",
+        "note": "Announced March 12, 2026. Taya went through a16z speedrun’s 005 cohort. Entered manually: $500K in SAFE notes from a16z speedrun on October 8, 2025, later converted to equity, which total funding adds to the $5M seed. Valuation not disclosed.",
         "source": {
           "url": "https://www.vcaonline.com/news/2026031205/taya-raises-5m-for-ai-jewelry-designed-to-capture-your-thoughts-not-the-room/",
           "publisher": "Venture Capital Access Online (press release)",
@@ -1456,7 +1456,7 @@
           ],
           "otherInvestors": [],
           "confidence": "manual",
-          "note": "Entered manually from a source that is not public: $500K in SAFE notes from a16z speedrun (cohort SR005), later converted to equity.",
+          "note": "Entered manually: $500K in SAFE notes from a16z speedrun (cohort SR005), later converted to equity.",
           "source": null
         }
       ]
@@ -1605,7 +1605,7 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "manual",
-        "note": "Entered manually from a source that is not public: a $5.31M seed on October 22, 2024, the day of the deal since none was announced, from Abstract Ventures, Pace Capital and undisclosed investors, at a $24M pre-money valuation ($29.31M post-money); and $9.71M of total funding, which includes a $1.9M seed in January 2024 and a $2.5M angel round in July 2024. TechCrunch reported the July 2024 round, from the founders of Solana and Perplexity and from Z Fellows, at a $50M valuation.",
+        "note": "Entered manually: a $5.31M seed on October 22, 2024, the day of the deal since none was announced, from Abstract Ventures, Pace Capital and undisclosed investors, at a $24M pre-money valuation ($29.31M post-money); and $9.71M of total funding, which includes a $1.9M seed in January 2024 and a $2.5M angel round in July 2024. TechCrunch reported the July 2024 round, from the founders of Solana and Perplexity and from Z Fellows, at a $50M valuation.",
         "source": null
       },
       "metrics": {

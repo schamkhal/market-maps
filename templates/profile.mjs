@@ -26,8 +26,9 @@ function valuationBlock(c) {
   const source = c.src ? externalLink(c.src.u, esc(c.src.p) + ' ↗') : null;
   // The valuation may cite its own source; otherwise it shares the round's.
   const valSrc = c.valSrc ?? c.src;
+  // A figure entered manually carries its label and nothing more: no source line.
   const sourceLine = c.valuation == null ? 'No valuation disclosed in this dataset.'
-    : level === 'manual' ? 'Source not public'
+    : level === 'manual' ? null
     : valSrc ? `${externalLink(valSrc.u, esc(valSrc.p) + ' ↗')} · ${date(valSrc.d)}` : 'No public source recorded';
   const why = [
     CONFIDENCE_MEANING[level],
@@ -42,7 +43,7 @@ function valuationBlock(c) {
   ].filter(Boolean);
   return `<div class="valuation-box ${level}"><span>${isDealPrice(c) ? 'Valuation · announced acquisition price' : 'Post-money valuation'}</span>`
     + `<div class="big-value">${figure(c, 'valuation')}${c.valuation != null ? confidenceChip(c) : ''}</div>`
-    + `<div class="source-line">${sourceLine}</div>`
+    + (sourceLine ? `<div class="source-line">${sourceLine}</div>` : '')
     + (c.valNote ? `<p class="value-note">${esc(c.valNote)}</p>` : '')
     + `<details class="why-figure"><summary>Why this figure?</summary>${why.map(line => `<p>${esc(line)}</p>`).join('')}</details></div>`
     + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) : ''}<small>${date(c.lastDate)}</small>${roundSourceLine(c, source)}</dd></div>`
@@ -54,7 +55,7 @@ function valuationBlock(c) {
 // the public announcement rather than the source of the figure.
 function roundSourceLine(c, source) {
   if (c.conf === 'manual') {
-    return `<small><span class="confidence manual">${esc(CONFIDENCE.manual)}</span> · source not public</small>`
+    return `<small><span class="confidence manual">${esc(CONFIDENCE.manual)}</span></small>`
       + (source ? `<small>Public announcement · ${source}</small>` : '');
   }
   return source ? `<small>${esc(CONFIDENCE[c.conf] || c.conf)} · ${source}</small>` : '';

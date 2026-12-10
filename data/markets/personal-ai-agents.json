@@ -3299,7 +3299,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Duckbill announced $33M in seed and Series A funding led by Forerunner Ventures in September 2023. Entered manually from a source that is not public: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
+        "note": "Duckbill announced $33M in seed and Series A funding led by Forerunner Ventures in September 2023. Entered manually: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
         "source": {
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
@@ -3527,7 +3527,7 @@
         ],
         "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "Entered manually from a source that is not public: a $3M seed from Emmeline Ventures and others on August 31, 2026, not announced. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $6M seed led by Eniac Ventures and LifeX Ventures, announced in January 2024, entered manually at a $19M pre-money valuation, so $25M post-money; plus this $3M. The August 2025 strategic round led by Muse Capital was not sized. Total funding is at least $9M.",
+        "note": "Entered manually: a $3M seed from Emmeline Ventures and others on August 31, 2026, not announced. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $6M seed led by Eniac Ventures and LifeX Ventures, announced in January 2024, entered manually at a $19M pre-money valuation, so $25M post-money; plus this $3M. The August 2025 strategic round led by Muse Capital was not sized. Total funding is at least $9M.",
         "source": null,
         "postMoneyBasis": "carried"
       },
@@ -3599,7 +3599,7 @@
             "Muse Capital"
           ],
           "confidence": "undisclosed",
-          "note": "Amount not disclosed. Entered manually from a source that is not public: the other investors.",
+          "note": "Amount not disclosed. Entered manually: the other investors.",
           "source": {
             "url": "https://www.prnewswire.com/news-releases/ohaiai-raises-strategic-investment-led-by-muse-capital-celebrity-and-executive-mothers-to-save-parents-hours-of-mental-load-302533511.html",
             "publisher": "Ohai.ai / PR Newswire",
@@ -3643,7 +3643,7 @@
           "confidence": "manual",
           "postMoneyUsd": 25000000,
           "postMoneyConfidence": "manual",
-          "note": "Entered manually from a source that is not public: $6M closing on December 5, 2023 at a $19M pre-money valuation, so $25M post-money. The round was announced in January 2024.",
+          "note": "Entered manually: $6M closing on December 5, 2023 at a $19M pre-money valuation, so $25M post-money. The round was announced in January 2024.",
           "source": null
         }
       ]
@@ -4235,9 +4235,10 @@
     },
     {
       "id": "chatgpt",
-      "name": "ChatGPT",
+      "name": "Dots in ChatGPT",
       "company": "OpenAI",
       "aliases": [
+        "ChatGPT",
         "dots",
         "ChatGPT dots"
       ],
@@ -4816,7 +4817,7 @@
         }
       ],
       "parent": null,
-      "traction": "Opened to the public on September 28, 2026 after a month of invite-only alpha: a free Fo Mini plan with a daily task limit, invite-only OG Fo with unlimited tasks, and a Pro plan priced on request. Fo acts with its own phone number, email address and single-use payment cards, and hands a task to a human operator when a business will not deal with AI. Company-wide financing figures are user-provided, not publicly verified.",
+      "traction": "Opened to the public on September 28, 2026 after a month of invite-only alpha: a free Fo Mini plan with a daily task limit, invite-only OG Fo with unlimited tasks, and a Pro plan priced on request. Fo acts with its own phone number, email address and single-use payment cards, and hands a task to a human operator when a business will not deal with AI. Company-wide financing figures were entered manually.",
       "axes": {
         "autonomy": {
           "score": 40,
@@ -4844,7 +4845,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "manual",
-        "note": "The $40M valuation, the $10M total funding and the investors Elora Capital, Premise Ventures and Geek Ventures for Wajo, Inc. were entered manually from a source that is not public. They are company-wide figures, not for Fo alone; round stage and date are not public. TechCrunch reported on October 6, 2026 that Vinod Khosla is betting on Wajo and that Jeff Dean and Gokul Rajaram back it, without an amount.",
+        "note": "The $40M valuation, the $10M total funding and the investors Elora Capital, Premise Ventures and Geek Ventures for Wajo, Inc. were entered manually. They are company-wide figures, not for Fo alone; round stage and date are not public. TechCrunch reported on October 6, 2026 that Vinod Khosla is betting on Wajo and that Jeff Dean and Gokul Rajaram back it, without an amount.",
         "source": null
       },
       "metrics": {
@@ -5643,7 +5644,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually from a source that is not public. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
+        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
         "source": {
           "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
           "publisher": "Dealroom",
@@ -5933,7 +5934,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Basis Set led a $5M seed before this round. Entered manually from a source that is not public: the round as a mix of debt and Series A equity at an $82M pre-money valuation, and $27M of total funding, which counts a $500K South Park Commons grant from September 2023. How much of the round was debt is not known, so all of it is treated as debt: the valuation shown is the pre-money one, and total funding includes the round.",
+        "note": "Basis Set led a $5M seed before this round. Entered manually: the round as a mix of debt and Series A equity at an $82M pre-money valuation, and $27M of total funding, which counts a $500K South Park Commons grant from September 2023. How much of the round was debt is not known, so all of it is treated as debt: the valuation shown is the pre-money one, and total funding includes the round.",
         "source": {
           "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
           "publisher": "Simular",
@@ -6025,7 +6026,7 @@
           ],
           "otherInvestors": [],
           "confidence": "manual",
-          "note": "Entered manually from a source that is not public: a $500K grant from South Park Commons.",
+          "note": "Entered manually: a $500K grant from South Park Commons.",
           "source": null
         }
       ]
@@ -6113,7 +6114,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Announced March 27, 2025. Entered manually from a source that is not public: the round as Seed-1 and Seed-2, closing on December 11, 2025, at a $63M pre-money valuation, so $78M post-money; and most of the investor list.",
+        "note": "Announced March 27, 2025. Entered manually: the round as Seed-1 and Seed-2, closing on December 11, 2025, at a $63M pre-money valuation, so $78M post-money; and most of the investor list.",
         "source": {
           "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
           "publisher": "Yutori",
