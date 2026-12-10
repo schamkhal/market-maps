@@ -1,6 +1,6 @@
 # Market maps
 
-This folder is the live project behind https://shamkhal.vc: six sourced VC market
+This folder is the live project behind https://shamkhal.vc: seven sourced VC market
 maps built by a static Node generator. Data lives in `data/markets/*.json`;
 `README.md` is the handbook (`npm run docs` renders it into `docs.html`).
 

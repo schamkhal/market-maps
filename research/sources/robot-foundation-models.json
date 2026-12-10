@@ -1,0 +1,525 @@
+{
+  "market": "robot-foundation-models",
+  "companies": {
+    "skild-ai": {
+      "pages": [
+        {
+          "url": "https://www.skild.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/omni-bodied",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/reindustrial-revolution",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/s1",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/series-c",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
+          "kind": "product"
+        }
+      ]
+    },
+    "physical-intelligence": {
+      "pages": [
+        {
+          "url": "https://www.pi.website/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.pi.website/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.pi.website/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.pi.website/blog/api-beta",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.pi.website/blog/pi07",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.pi.website/blog/pistar06",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.pi.website/research/memory",
+          "kind": "article"
+        }
+      ]
+    },
+    "fieldai": {
+      "pages": [
+        {
+          "url": "https://www.fieldai.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.fieldai.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.fieldai.com/journey",
+          "kind": "product"
+        }
+      ]
+    },
+    "generalist-ai": {
+      "pages": [
+        {
+          "url": "https://generalistai.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://generalistai.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://generalistai.com/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
+          "kind": "article"
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-0",
+          "kind": "article"
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-1",
+          "kind": "article"
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-1.5",
+          "kind": "article"
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-1.6",
+          "kind": "article"
+        }
+      ]
+    },
+    "dream-labs": {
+      "pages": [
+        {
+          "url": "https://www.dreamlabs.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.dreamlabs.ai/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.dreamlabs.ai/research/dream-1",
+          "kind": "article"
+        }
+      ]
+    },
+    "sereact": {
+      "pages": [
+        {
+          "url": "https://sereact.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://sereact.ai/company",
+          "kind": "product"
+        },
+        {
+          "url": "https://sereact.ai/cortex",
+          "kind": "product"
+        },
+        {
+          "url": "https://sereact.ai/posts/series-b",
+          "kind": "product"
+        }
+      ]
+    },
+    "genesis-ai": {
+      "pages": [
+        {
+          "url": "https://www.genesis.ai/",
+          "kind": "home"
+        }
+      ]
+    },
+    "dyna-robotics": {
+      "pages": [
+        {
+          "url": "https://www.dyna.co/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.dyna.co/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.dyna.co/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.dyna.co/dyna-2",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.dyna.co/dyna-2.1",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.dyna.co/news/robotics-bubble",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.dyna.co/news/series-a",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.dyna.co/research/dyna-1",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.dyna.co/research/scaling-customer-deployments",
+          "kind": "article"
+        }
+      ]
+    },
+    "figure-ai": {
+      "pages": [
+        {
+          "url": "https://www.figure.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.figure.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.figure.ai/news/f-03-at-bmw",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/helix-02",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/production-at-bmw",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/series-c",
+          "kind": "article"
+        }
+      ]
+    },
+    "1x": {
+      "pages": [
+        {
+          "url": "https://www.1x.tech/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.1x.tech/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.1x.tech/ai",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.1x.tech/discover/1x-world-model-lab",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.1x.tech/discover/neo-factory",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.1x.tech/neo",
+          "kind": "product"
+        }
+      ]
+    },
+    "agibot": {
+      "pages": [
+        {
+          "url": "https://www.agibot.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.agibot.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.agibot.com/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/post-133",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/post-134",
+          "kind": "article"
+        }
+      ]
+    },
+    "galbot": {
+      "pages": [
+        {
+          "url": "https://www.galbot.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.galbot.com/about/",
+          "kind": "product"
+        }
+      ]
+    },
+    "galaxea": {
+      "pages": [
+        {
+          "url": "https://www.galaxea-ai.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.galaxea-ai.com/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://galaxea-ai.com/leadership.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://galaxea-ai.com/news/galaxea-jd-three-year-partnership.html",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.galaxea-ai.com/news/galaxea-g07.html",
+          "kind": "article"
+        }
+      ]
+    },
+    "x-square-robot": {
+      "pages": [
+        {
+          "url": "https://x2robot.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://x2robot.com/en",
+          "kind": "product"
+        }
+      ]
+    },
+    "spirit-ai": {
+      "pages": [
+        {
+          "url": "https://www.spirit-ai.com/",
+          "kind": "home"
+        }
+      ]
+    },
+    "rhoda-ai": {
+      "pages": [
+        {
+          "url": "https://www.rhoda.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.rhoda.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.rhoda.ai/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.rhoda.ai/team",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.rhoda.ai/news/press-release",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.rhoda.ai/research/direct-video-action",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.rhoda.ai/research/mobile-dva",
+          "kind": "article"
+        }
+      ]
+    },
+    "gemini-robotics": {
+      "pages": [
+        {
+          "url": "https://deepmind.google/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini-robotics/",
+          "kind": "product"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini-robotics/on-device/",
+          "kind": "product"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini-robotics/vla/",
+          "kind": "product"
+        },
+        {
+          "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "kind": "article"
+        }
+      ]
+    },
+    "nvidia-gr00t": {
+      "pages": [
+        {
+          "url": "https://www.nvidia.com/en-us/industries/robotics/isaac-groot/",
+          "kind": "product"
+        }
+      ]
+    },
+    "lingbot-vla": {
+      "pages": [
+        {
+          "url": "https://technology.robbyant.com/lingbot-vla-v2",
+          "kind": "product"
+        }
+      ]
+    },
+    "smolvla": {
+      "pages": [
+        {
+          "url": "https://huggingface.co/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://huggingface.co/lerobot",
+          "kind": "product"
+        },
+        {
+          "url": "https://huggingface.co/lerobot/smolvla_base",
+          "kind": "product"
+        },
+        {
+          "url": "https://huggingface.co/blog/smolvla",
+          "kind": "article"
+        }
+      ]
+    },
+    "rlwrld": {
+      "pages": [
+        {
+          "url": "https://www.rlwrld.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.rlwrld.ai/en",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.rlwrld.ai/en/insight/blog/14",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.rlwrld.ai/en/news/117",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.rlwrld.ai/en/news/62",
+          "kind": "product"
+        }
+      ]
+    },
+    "delta-intelligence": {
+      "pages": [
+        {
+          "url": "https://x.com/delta_intelli",
+          "kind": "product"
+        },
+        {
+          "url": "https://x.com/delta_intelli/status/2104500691838673242",
+          "kind": "product"
+        }
+      ]
+    },
+    "xiaomi-robotics": {
+      "pages": [
+        {
+          "url": "https://robotics.xiaomi.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+          "kind": "product"
+        },
+        {
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+          "kind": "product"
+        }
+      ]
+    },
+    "flux-3-action": {
+      "pages": [
+        {
+          "url": "https://bfl.ai/models/flux-3-action",
+          "kind": "product"
+        }
+      ]
+    },
+    "tri-lbm": {
+      "pages": [
+        {
+          "url": "https://www.tri.global/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.tri.global/our-work/robotics",
+          "kind": "product"
+        }
+      ]
+    },
+    "tesla-optimus": {
+      "pages": [
+        {
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.tesla.com/SI",
+          "kind": "product"
+        }
+      ]
+    }
+  }
+}

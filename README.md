@@ -1,6 +1,6 @@
 # AI Market Maps
 
-Public, sourced VC market maps, refreshed by hand. Six maps so far: **Personal AI Agents (USA)**, **World Models**, **Agentic Commerce**, **Robot Training Data**, **AI Wearables** and **AI Scientists**. The site is built for up to ten.
+Public, sourced VC market maps, refreshed by hand. Seven maps so far: **Personal AI Agents (USA)**, **World Models**, **Agentic Commerce**, **Robot Training Data**, **AI Wearables**, **AI Scientists** and **Robot Foundation Models**. The site is built for up to ten.
 
 The design rule the whole repo enforces: **every figure carries its source, or it is explicitly marked as having none.** A market map nobody can check is a screenshot.
 
@@ -1213,10 +1213,78 @@ description exactly; most self-driving labs, for instance, choose the next test 
 set target and nothing more, so they stay at 40. On December 7 the owner asked for the
 same practice on the other five maps; each scope section sets out its criteria.
 
+## Scope of map 07: Robot Foundation Models
+
+Companies building general-purpose AI that turns what a robot senses and is told into
+what it does. A company is included if it *builds a robot foundation model* (a learned
+model whose output is the robot's actions), the model is *general-purpose* (trained for
+many tasks or several kinds of robot, not one fixed job), and it is a company or product
+line *showing it on real robots*, not a one-off paper. Robot makers whose robots run
+another company's model, single-application autonomy, world models that do not choose
+actions (see World Models), training-data sellers (see Robot Training Data) and
+academic models with no company behind them are left off.
+
+Axes: **embodiment range** (one robot → any robot body, including ones it never saw),
+**task autonomy** (short skills on command → whole shifts of paid work, unattended) and
+**access** (lab only → open weights for commercial use). Focus groups: models for any
+robot, built for other makers' robots, and robot makers' models, which run the maker's
+own robots.
+
+Embodiment range counts kinds of robot body a model runs: single arms; two-armed
+stations and semi-humanoids on a fixed base; mobile manipulators (arms on a wheeled
+base, wheeled humanoids included); humanoids on legs; legged robots; wheeled or tracked
+bases; drones; and vehicles and heavy machines. Hands and grippers are end effectors,
+not kinds. A model *runs* a kind when its maker shows it controlling one; training data
+from a robot does not count.
+
+26 entries, 14 US-based; the edition also covers AgiBot, Galbot, Galaxea, X Square Robot,
+Spirit AI, Delta Intelligence, Ant Group's LingBot-VLA and Xiaomi-Robotics-1 (China),
+Sereact and Black Forest Labs' FLUX 3 Action (Germany), Genesis AI (France) and RLWRLD
+(South Korea). Eight are platform products: Google DeepMind's Gemini Robotics, NVIDIA's
+Isaac GR00T, LingBot-VLA, Hugging Face's SmolVLA, Xiaomi-Robotics-1, FLUX 3 Action, the
+Toyota Research Institute's Large Behavior Models and Tesla's Optimus. Black Forest Labs is
+a private company whose main business is image and video models, so its robotics model is
+drawn as a product line, as Toloka is on Robot Training Data. Judged and excluded: Apptronik
+and Boston Dynamics (builds a robot foundation model: their robots run Gemini Robotics,
+FieldAI's models and TRI's Large Behavior Models), Carbon6 (shown on real robots: no model
+or results published yet) and Covariant (a company building it: Amazon hired its
+co-founders and licensed its models in August 2024, and nothing has been shown since). The
+map was built on December 10, 2026, with every row read that day.
+
+**Between anchors.** As on the other maps, a company sits on the highest anchor one of
+its shipped models fully meets and is lifted toward the next only by evidence of that
+next anchor, never as far as reaching it. Each piece of the next anchor lifts by 5; where
+the next anchor is one capability, it lifts by 5 when shown in part and by 10 when shown
+in full but for one stated limit. Evidence of a later anchor, more of the anchor already
+met and plans do not lift.
+
+- *Embodiment range* (steps of 20). Each step up to 80 is one more kind of body, so a
+  kind the company names but does not show (LeKiwi for SmolVLA, mobile manipulators for
+  Sereact) lifts by 5, and a kind shown only in simulation (GR00T N1.7's mobile
+  manipulator) lifts by 10. Toward 100, control of robots never seen in training without
+  new data, shown only in simulation, lifts by 10 (Skild AI). Zero-shot control of new
+  robots of a kind already counted (Dream-1) is evidence of the 100 anchor and does not
+  lift a company below 80.
+- *Task autonomy* (steps of 25). Toward 75, three pieces each lift by 5: long multi-step
+  jobs of several minutes or more; doing them end to end in settings never seen; and
+  recovering from its own mistakes. Toward 100, three pieces each lift by 5: whole shifts
+  unattended; at customer sites; doing paid work. A company that has not met 75 is not
+  lifted by shifts of paid work (Dyna-1's 24-hour runs, Figure's BMW shifts, Sereact's
+  24/7 cells), and tests in settings a company calls new without saying what was new
+  show the 50 anchor in part (LingBot-VLA, Galaxea's G0.7), as do new tasks shown only in
+  simulation (RLWRLD's RLDX-1.1).
+- *Access* (steps of 25). An API described on a company's site but not offered
+  self-serve shows the 75 anchor in part, +5 (Skild AI); downloadable weights whose
+  licence is not stated, beside code under a licence that allows commercial use, are the
+  100 anchor in full but for that limit, +10 (X Square Robot). Weights under a company's
+  own licence whose terms sit behind a sign-up gate are self-serve but not shown to allow
+  commercial use, so they stay at 75 (FLUX 3 Action). Waitlists, promised open releases
+  and plans to license do not lift.
+
 ## Known gaps
 
-As of December 10, 2026: Personal AI Agents and Robot Training Data are dated
-December 10, the other four maps December 9.
+As of December 10, 2026: Personal AI Agents, Robot Training Data and Robot Foundation
+Models are dated December 10, the other four maps December 9.
 
 - **Figures entered by hand.** 24 valuations across five maps were entered by hand
   from sources that are not public: twelve on AI Scientists, six on Personal AI

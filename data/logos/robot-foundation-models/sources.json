@@ -1,0 +1,161 @@
+{
+  "1x": {
+    "page": "https://www.1x.tech",
+    "light": "https://www.1x.tech/favicon/android-chrome-512x512.png",
+    "file": "1x.png",
+    "fetched": "2026-12-10"
+  },
+  "agibot": {
+    "page": "https://www.agibot.com",
+    "light": "https://www.agibot.com/favicon.ico",
+    "file": "agibot.ico",
+    "fetched": "2026-12-10"
+  },
+  "delta-intelligence": {
+    "page": "https://pbs.twimg.com",
+    "light": "https://pbs.twimg.com/profile_images/2103739232338706432/w6XLA0Ny_400x400.jpg",
+    "file": "delta-intelligence.jpg",
+    "fetched": "2026-12-10"
+  },
+  "dream-labs": {
+    "page": "https://www.dreamlabs.ai",
+    "light": "https://dreamlabs.ai/brand/favicon.svg",
+    "file": "dream-labs.svg",
+    "fetched": "2026-12-10"
+  },
+  "dyna-robotics": {
+    "page": "https://www.dyna.co",
+    "light": "https://www.dyna.co/apple-icon.png?apple-icon.0nfw9_f0t9tz-.png?dpl=dpl_HQp3fLFsBshyQ9eEE27PLS7x7m51",
+    "file": "dyna-robotics.png",
+    "fetched": "2026-12-10"
+  },
+  "fieldai": {
+    "page": "https://www.fieldai.com",
+    "light": "https://cdn.prod.website-files.com/66f60ba0b55a2bf61129d179/69b5f837f86ed7221ee9a84c_FAI_favicon_256x256.png",
+    "file": "fieldai.png",
+    "fetched": "2026-12-10"
+  },
+  "figure-ai": {
+    "page": "https://www.figure.ai",
+    "light": "https://www.figure.ai/favicon.png",
+    "file": "figure-ai.png",
+    "fetched": "2026-12-10"
+  },
+  "flux-3-action": {
+    "page": "https://bfl.ai/models/flux-3-action",
+    "light": "https://bfl.ai/apple-icon.png?f3e2842f59013de0",
+    "file": "flux-3-action.png",
+    "fetched": "2026-12-10"
+  },
+  "galaxea": {
+    "page": "https://galaxea-ai.com",
+    "light": "https://galaxea-ai.com/favicon.png",
+    "file": "galaxea.png",
+    "fetched": "2026-12-10"
+  },
+  "galbot": {
+    "page": "https://www.galbot.com",
+    "light": "https://www.galbot.com/favicon.ico",
+    "file": "galbot.gif",
+    "fetched": "2026-12-10"
+  },
+  "gemini-robotics": {
+    "page": "https://deepmind.google/models/gemini-robotics/",
+    "light": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/icons/google_deepmind_2x_96dp.png",
+    "file": "gemini-robotics.png",
+    "fetched": "2026-12-10"
+  },
+  "generalist-ai": {
+    "page": "https://generalistai.com",
+    "light": "https://generalistai.com/assets/favicon/apple-touch-icon.png",
+    "file": "generalist-ai.png",
+    "fetched": "2026-12-10",
+    "dark": "https://generalistai.com/assets/favicon/favicon-white.svg",
+    "darkFile": "generalist-ai-dark.svg"
+  },
+  "genesis-ai": {
+    "page": "https://www.genesis.ai",
+    "light": "https://www.genesis.ai/favicon.svg",
+    "file": "genesis-ai.svg",
+    "fetched": "2026-12-10"
+  },
+  "lingbot-vla": {
+    "page": "https://technology.robbyant.com/lingbot-vla-v2",
+    "light": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/xEyrTpmj4LUAAAAAQEAAAAgADkxfAQFr/original",
+    "file": "lingbot-vla.ico",
+    "fetched": "2026-12-10"
+  },
+  "nvidia-gr00t": {
+    "page": "https://www.nvidia.com/en-us/industries/robotics/isaac-groot/",
+    "light": "https://www.nvidia.com/favicon.ico",
+    "file": "nvidia-gr00t.ico",
+    "fetched": "2026-12-10"
+  },
+  "physical-intelligence": {
+    "page": "https://www.pi.website",
+    "light": "https://www.pi.website/icon.png",
+    "file": "physical-intelligence.png",
+    "fetched": "2026-12-10",
+    "note": "Read in the built-in browser: the site refuses scripted reads (HTTP 429)"
+  },
+  "rhoda-ai": {
+    "page": "https://www.rhoda.ai",
+    "light": "https://www.rhoda.ai/assets/images/logo/favicon.svg",
+    "file": "rhoda-ai.svg",
+    "fetched": "2026-12-10"
+  },
+  "rlwrld": {
+    "page": "https://www.rlwrld.ai",
+    "light": "https://www.rlwrld.ai/uploads/meta/69eabef4e838e4.34557471.png",
+    "file": "rlwrld.webp",
+    "fetched": "2026-12-10"
+  },
+  "sereact": {
+    "page": "https://sereact.ai",
+    "light": "https://sereact.ai/favicon.ico",
+    "file": "sereact.ico",
+    "fetched": "2026-12-10"
+  },
+  "skild-ai": {
+    "page": "https://www.skild.ai",
+    "light": "https://www.skild.ai/icon.svg?icon.18z63_83txp8r.svg",
+    "file": "skild-ai.svg",
+    "fetched": "2026-12-10"
+  },
+  "smolvla": {
+    "page": "https://huggingface.co/lerobot/smolvla_base",
+    "light": "https://huggingface.co/favicon.ico",
+    "file": "smolvla.ico",
+    "fetched": "2026-12-10"
+  },
+  "spirit-ai": {
+    "page": "https://www.spirit-ai.com",
+    "light": "https://www.spirit-ai.com/-/icon.png?icon.2nbarlfw_kqyy.png",
+    "file": "spirit-ai.png",
+    "fetched": "2026-12-10"
+  },
+  "tesla-optimus": {
+    "page": "https://www.tesla.com/SI",
+    "light": "https://www.tesla.com/themes/custom/tesla_frontend/assets/favicons/favicon-196x196.png",
+    "file": "tesla-optimus.png",
+    "fetched": "2026-12-10"
+  },
+  "tri-lbm": {
+    "page": "https://www.tri.global/our-work/robotics",
+    "light": "https://www.tri.global/sites/default/files/favicon-32x32.png",
+    "file": "tri-lbm.png",
+    "fetched": "2026-12-10"
+  },
+  "x-square-robot": {
+    "page": "https://x2robot.com",
+    "light": "https://x2robot.com/api/images/file/logo.svg",
+    "file": "x-square-robot.svg",
+    "fetched": "2026-12-10"
+  },
+  "xiaomi-robotics": {
+    "page": "https://robotics.xiaomi.com/",
+    "light": "https://robotics.xiaomi.com/favicon.svg",
+    "file": "xiaomi-robotics.svg",
+    "fetched": "2026-12-10"
+  }
+}
