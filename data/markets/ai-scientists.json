@@ -64,7 +64,81 @@
       {
         "name": "Google AI co-scientist",
         "fails": "runs research steps itself",
-        "why": "Google DeepMind’s multi-agent Gemini system generates, debates and ranks hypotheses for a scientist to test; it does not run experiments itself"
+        "why": "Google DeepMind’s multi-agent Gemini system generates, debates and ranks hypotheses for a scientist to test; it does not run experiments itself",
+        "removedOn": "2026-11-07",
+        "outcome": "excluded",
+        "record": {
+          "id": "google-co-scientist",
+          "name": "Google AI co-scientist",
+          "shortName": "Co-Scientist",
+          "company": "Alphabet",
+          "aliases": [
+            "Co-Scientist",
+            "Hypothesis Generation"
+          ],
+          "class": "platform",
+          "category": "computational",
+          "brand": "Google",
+          "region": "US",
+          "hq": "Mountain View, CA",
+          "website": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+          "description": "Multi-agent Gemini system from Google DeepMind that generates, debates and evolves research hypotheses with a scientist, described in Nature; available as an experimental Hypothesis Generation tool and through Gemini for Science.",
+          "founded": null,
+          "founders": [],
+          "parent": "Alphabet — public (NASDAQ: GOOGL). Co-Scientist is a Google DeepMind research product; the parent's market capitalization is not a standalone product valuation.",
+          "traction": "Opened to individual researchers in May 2026; scientists at all 17 US Department of Energy national laboratories get accelerated access.",
+          "axes": {
+            "autonomy": {
+              "score": 30,
+              "rationale": "Generates and ranks hypotheses for a scientist to test; it does not run the experiments."
+            },
+            "range": {
+              "score": 75,
+              "rationale": "Biomedicine and other sciences."
+            },
+            "access": {
+              "score": 45,
+              "rationale": "Experimental tool for registered researchers and partners, with no public pricing."
+            }
+          },
+          "lastRound": {
+            "series": "Public company",
+            "amountUsd": null,
+            "postMoneyUsd": null,
+            "date": "2026-05-19",
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": "undisclosed",
+            "note": null,
+            "source": {
+              "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+              "publisher": "Google DeepMind",
+              "date": "2026-05-19"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [
+            {
+              "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+              "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+              "publisher": "Google DeepMind",
+              "date": "2026-05-19"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Google DeepMind: Co-Scientist post (May 2026)",
+              "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/",
+              "publisher": "Google DeepMind",
+              "date": "2026-11-06"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-06"
+        }
       },
       {
         "name": "Arctoris",
@@ -89,7 +163,86 @@
       {
         "name": "Chemix",
         "fails": "a company",
-        "why": "Battery-design lab (Series A, 2024) whose site, chemix.ai, now redirects to a parked page. A co-founder’s profile and Simplify’s listing now point to Teserac, Inc. of Sunnyvale, whose site sells Neuron, AI observability for data centers, so a battery discovery lab can no longer be shown."
+        "why": "Battery-design lab (Series A, 2024) whose site, chemix.ai, now redirects to a parked page. A co-founder’s profile and Simplify’s listing now point to Teserac, Inc. of Sunnyvale, whose site sells Neuron, AI observability for data centers, so a battery discovery lab can no longer be shown.",
+        "removedOn": "2026-12-06",
+        "outcome": "shut down",
+        "record": {
+          "id": "chemix",
+          "name": "Chemix",
+          "company": "Chemix",
+          "aliases": [
+            "Chemix AI"
+          ],
+          "class": "independent",
+          "category": "lab",
+          "region": "US",
+          "hq": "Sunnyvale, California",
+          "website": "https://chemix.ai",
+          "description": "A battery lab run by generative AI: its models propose battery chemistries and designs, automated systems build and test them, and the results train the next round, to develop batteries for electric vehicles and other uses.",
+          "founded": null,
+          "founders": [],
+          "parent": null,
+          "traction": null,
+          "axes": {
+            "autonomy": {
+              "score": 75,
+              "rationale": "Closes the loop between AI-proposed designs and automated battery builds and tests, choosing the next round from the results: the 75 anchor."
+            },
+            "range": {
+              "score": 25,
+              "rationale": "Battery materials and cells: one subfield, the 25 anchor."
+            },
+            "access": {
+              "score": 20,
+              "rationale": "Used mainly for its own battery designs, developed with partners: just below the 25 anchor of partnerships by arrangement."
+            }
+          },
+          "lastRound": {
+            "series": "Series A",
+            "amountUsd": 20000000,
+            "postMoneyUsd": null,
+            "date": "2024-04-24",
+            "leads": [
+              "Ibex Investors"
+            ],
+            "otherInvestors": [],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Earlier rounds are not itemised, so total funding shows this round only, as a lower bound. Valuation not disclosed.",
+            "source": {
+              "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+              "publisher": "CITRIS",
+              "date": "2024-04-24"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 20000000,
+            "totalRaisedConfidence": "minimum",
+            "totalRaisedSource": {
+              "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+              "publisher": "CITRIS",
+              "date": "2024-04-24"
+            }
+          },
+          "news": [
+            {
+              "title": "Chemix raises $20M in Series A funding",
+              "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+              "publisher": "CITRIS",
+              "date": "2024-04-24"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Chemix Series A: generative-AI battery lab, Ibex lead",
+              "url": "https://citris-uc.org/chemix-raises-20m-in-series-a-funding/",
+              "publisher": "CITRIS",
+              "date": "2026-11-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-07"
+        }
       },
       {
         "name": "Warp Sciences",
@@ -183,8 +336,8 @@
           },
           "drylab": {
             "form": "name",
-            "x": "middle -12",
-            "y": "middle -12"
+            "x": "right 2",
+            "y": "middle -6"
           },
           "iktos": {
             "form": "name",
@@ -194,7 +347,7 @@
           "insilico-labclaw": {
             "form": "stacked",
             "x": "right 0",
-            "y": "middle 9"
+            "y": "middle -8"
           },
           "intology": {
             "form": "name",
@@ -218,8 +371,8 @@
           },
           "orbital-industries": {
             "form": "name",
-            "x": "middle 56",
-            "y": "middle -11"
+            "x": "middle 58",
+            "y": "below 4"
           },
           "owkin": {
             "form": "stacked",
@@ -243,8 +396,8 @@
           },
           "synfini": {
             "form": "name",
-            "x": "right 0",
-            "y": "middle 8"
+            "x": "right 2",
+            "y": "middle 6"
           },
           "synthetic-sciences": {
             "form": "name",
@@ -266,7 +419,7 @@
           "altrove": {
             "form": "stacked",
             "x": "right 1",
-            "y": "middle -9"
+            "y": "middle -5"
           },
           "autolab": {
             "form": "name",
@@ -290,8 +443,8 @@
           },
           "drylab": {
             "form": "name",
-            "x": "middle -12",
-            "y": "middle -13"
+            "x": "right 1",
+            "y": "middle -6"
           },
           "hiverge": {
             "form": "stacked",
@@ -306,7 +459,7 @@
           "insilico-labclaw": {
             "form": "stacked",
             "x": "right 0",
-            "y": "middle 9"
+            "y": "middle -11"
           },
           "intology": {
             "form": "stacked",
@@ -320,8 +473,8 @@
           },
           "orbital-industries": {
             "form": "name",
-            "x": "middle 58",
-            "y": "middle -13"
+            "x": "middle 56",
+            "y": "middle 19"
           },
           "owkin": {
             "form": "stacked",
@@ -345,8 +498,8 @@
           },
           "synfini": {
             "form": "stacked",
-            "x": "middle 25",
-            "y": "middle 22"
+            "x": "right 2",
+            "y": "middle 17"
           },
           "synthetic-sciences": {
             "form": "name",
@@ -1668,7 +1821,7 @@
       "hq": "San Francisco, CA",
       "website": "https://www.medra.ai",
       "description": "Builds the Physical AI Scientist: robotic workcells that run a lab's own protocols on its own instruments, with AI that turns text into protocols, detects and recovers from errors with computer vision, and optimizes experiments in a closed loop.",
-      "founded": null,
+      "founded": 2022,
       "founders": [
         {
           "name": "Michelle Lee",
@@ -2132,7 +2285,7 @@
       "hq": "Seattle, United States",
       "website": "https://www.potato.ai",
       "description": "Builds AI software that turns a scientist’s goal into lab-ready work: it researches methods, writes protocols, designs plate-based experiments, outputs robot worklists and, in closed-loop mode, recommends each next round from the results.",
-      "founded": null,
+      "founded": 2023,
       "founders": [
         {
           "linkedin": "https://www.linkedin.com/in/nick-edwards-phd-3007051a/",
@@ -2163,8 +2316,8 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 5000000,
-        "postMoneyUsd": 17000000,
+        "amountUsd": 4500000,
+        "postMoneyUsd": 16500000,
         "date": "2025-04-10",
         "leads": [
           "Draper Associates"
@@ -2182,9 +2335,9 @@
           "Actions Capital",
           "Michael Liou"
         ],
-        "confidence": "manual",
+        "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Dated by the public announcement: Draper Associates announced on April 10, 2025 that it led a $4.5M seed with Dolby Family Ventures, Boost VC and Ensemble VC. Entered manually from a source that is not public: the round as $5M closed on April 15, 2025, its $12M pre-money valuation ($17M post-money), the investor list and the $6M total funding.",
+        "note": "Draper Associates announced on April 10, 2025 that it led the $4.5M seed with Dolby Family Ventures, Boost VC and Ensemble VC. Entered manually from a source that is not public: the close on April 15, 2025; a $12M pre-money valuation, so $16.5M post-money with the $4.5M round; and the other investors.",
         "source": {
           "url": "https://www.draper.vc/newsroom/draper-associates-leads-potato-seed",
           "publisher": "Draper Associates",
@@ -2192,8 +2345,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 6000000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedUsd": 5500000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.biopharmatrend.com/post/1213-potato-grows-45m-to-automate-lab-work-with-ai-and-robots",
+          "publisher": "BiopharmaTrend",
+          "date": "2025-04-23"
+        }
       },
       "news": [
         {
@@ -2245,15 +2403,34 @@
           "url": "https://www.rdworldonline.com/draper-associates-leads-4-5m-investment-in-startup-potato-to-drive-ai-driven-runaway-knowledge-production/",
           "publisher": "R&D World",
           "date": "2026-12-09"
+        },
+        {
+          "title": "BiopharmaTrend (April 23, 2025): Draper Associates led a $4.5M seed; Potato had raised a $1M pre-seed in October 2024",
+          "url": "https://www.biopharmatrend.com/post/1213-potato-grows-45m-to-automate-lab-work-with-ai-and-robots",
+          "publisher": "BiopharmaTrend",
+          "date": "2026-12-09"
         }
       ],
       "locked": [
-        "lastRound.amountUsd",
         "lastRound.postMoneyUsd",
-        "lastRound.otherInvestors",
-        "metrics.totalRaisedUsd"
+        "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 1000000,
+          "date": "2024-10-01",
+          "leads": [],
+          "confidence": "reported",
+          "note": "Announced in October 2024, as GeekWire and BiopharmaTrend reported in April 2025; the day was not given, so the map uses the first of the month.",
+          "source": {
+            "url": "https://www.biopharmatrend.com/post/1213-potato-grows-45m-to-automate-lab-work-with-ai-and-robots",
+            "publisher": "BiopharmaTrend",
+            "date": "2025-04-23"
+          }
+        }
+      ]
     },
     {
       "id": "edison-scientific",
@@ -4658,15 +4835,24 @@
         }
       },
       "lastRound": {
-        "series": "Y Combinator",
-        "amountUsd": null,
+        "series": "Seed",
+        "amountUsd": 1400000,
         "postMoneyUsd": null,
         "date": null,
-        "leads": [],
-        "otherInvestors": [],
-        "confidence": "undisclosed",
+        "leads": [
+          "Firestreak Ventures",
+          "Pareto Holdings"
+        ],
+        "otherInvestors": [
+          "Pioneer Fund",
+          "Big Wok Ventures",
+          "Z Fellows",
+          "Charlie Songhurst",
+          "a16z scout fund"
+        ],
+        "confidence": "manual",
         "postMoneyConfidence": "undisclosed",
-        "note": "Synthetic Sciences names Y Combinator, Z Fellows, scout funds from Sequoia and a16z, and angel investors as backers; Y Combinator lists it in the Winter 2026 batch. Round sizes and dates are not public. Valuation not disclosed.",
+        "note": "Entered manually from a source that is not public: a $1.4M seed on an undisclosed date, led by Firestreak Ventures and Pareto Holdings, with Pioneer Fund, Big Wok Ventures, Z Fellows, Charlie Songhurst and an a16z scout check. Synthetic Sciences’ own site names Y Combinator (Winter 2026 batch), Z Fellows, scout funds from Sequoia and a16z, and angel investors. Total funding is that seed, also entered manually; Y Combinator’s investment is not counted. Valuation not disclosed.",
         "source": {
           "url": "https://syntheticsciences.ai/",
           "publisher": "Synthetic Sciences",
@@ -4674,7 +4860,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 1400000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [],
       "checks": [
@@ -4709,7 +4896,12 @@
           "date": "2026-12-08"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.amountUsd",
+        "lastRound.leads",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd"
+      ],
       "lastVerified": "2026-12-08"
     },
     {
@@ -5088,7 +5280,7 @@
       "lastRound": {
         "series": "Series C",
         "amountUsd": 114000000,
-        "postMoneyUsd": 718000000,
+        "postMoneyUsd": 731240000,
         "date": "2025-12-24",
         "leads": [
           "Fortune Venture Capital",
@@ -5104,7 +5296,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "800 million yuan, about $114M. Jiemian reported the previous round, on August 20, 2023, as more than 700 million yuan (about $97M); Yicai reported a round of tens of millions of dollars led by Source Code Capital and Qiming Venture Partners in January 2022. This round’s price is not known, so the valuation shown is the last known one plus the money raised since, a lower bound entered manually from a source that is not public: the 2023 round, entered as $85M at a $520M pre-money valuation, so $605M post-money, plus this round’s new money, at least $718M. Total funding of at least $255M was entered manually, counting the 2023 round at Jiemian’s figure and the January 2022 round as $43.7M; a further round of several hundred million yuan in October 2024, from Shun Xi Fund and ZGC Science City, is not counted. Shun Xi Fund among this round’s investors was also entered manually.",
+        "note": "800 million yuan, about $114M. Jiemian reported the previous round, on August 20, 2023, as more than 700 million yuan (about $97M); Yicai reported a round of tens of millions of dollars led by Source Code Capital and Qiming Venture Partners in January 2022. This round’s price is not known, so the valuation shown is the last known one plus the money raised since, a lower bound: the 2023 round’s $520M pre-money valuation, entered manually from a source that is not public, plus that round at Jiemian’s figure, about $617M post-money, plus this round’s new money, at least $731M. Total funding of at least $255M was entered manually, counting the 2023 round at Jiemian’s figure and the January 2022 round as $43.7M; a further round of several hundred million yuan in October 2024, from Shun Xi Fund and ZGC Science City, is not counted. Shun Xi Fund among this round’s investors was also entered manually.",
         "source": {
           "url": "https://siliconangle.com/2025/12/24/dp-technology-raises-114m-accelerate-chinas-ai-science-industry/",
           "publisher": "SiliconANGLE",
@@ -5196,9 +5388,9 @@
             "MSA Capital"
           ],
           "confidence": "minimum",
-          "postMoneyUsd": 605000000,
+          "postMoneyUsd": 617240000,
           "postMoneyConfidence": "manual",
-          "note": "More than 700 million yuan, about $97M at the official rate when announced. Entered manually from a source that is not public: the round as $85M on April 25, 2023, at a $520M pre-money valuation, so $605M post-money; and Hubble Investment and MSA Capital among the investors.",
+          "note": "More than 700 million yuan, about $97M at the official rate when announced. Entered manually from a source that is not public: the deal date, April 25, 2023; a $520M pre-money valuation, so about $617M post-money at Jiemian’s figure; and Hubble Investment and MSA Capital among the investors.",
           "source": {
             "url": "https://www.jiemian.com/article/9950844.html",
             "publisher": "Jiemian",

@@ -3438,7 +3438,7 @@
         "series": "Series C (with extension)",
         "amountUsd": 439000000,
         "newMoneyUsd": 139000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 2000000000,
         "date": "2026-07-14",
         "leads": [],
         "otherInvestors": [
@@ -3452,12 +3452,17 @@
           "CloudAlpha"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "The July 14, 2026 extension brought the Series C to $439M in total; CDH Investments led the March 2026 Series C, which made PixVerse a unicorn. Valuation not disclosed. Total funding counts this and the $60M Series B led by Alibaba in September 2025; earlier rounds were not itemised, so the total is a lower bound.",
+        "postMoneyConfidence": "minimum",
+        "note": "The July 14, 2026 extension brought the Series C to $439M in total; CDH Investments led the March 2026 Series C, which made PixVerse a unicorn. PixVerse told TechCrunch the extension took its valuation past $2B. Total funding counts this and the $60M Series B led by Alibaba in September 2025; earlier rounds were not itemised, so the total is a lower bound.",
         "source": {
           "url": "https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment",
           "publisher": "PixVerse",
           "date": "2026-07-14"
+        },
+        "postMoneySource": {
+          "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+          "publisher": "TechCrunch",
+          "date": "2026-07-13"
         }
       },
       "earlierRounds": [
@@ -3542,10 +3547,16 @@
           "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
           "publisher": "TechCrunch",
           "date": "2026-12-07"
+        },
+        {
+          "title": "TechCrunch: PixVerse told TechCrunch its valuation crossed $2B with the Series C extension",
+          "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-09"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "lingbot-world",

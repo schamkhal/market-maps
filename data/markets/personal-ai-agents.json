@@ -104,17 +104,238 @@
       {
         "name": "Cora",
         "fails": "two surfaces",
-        "why": "Every's email assistant organizes the inbox and drafts replies, all inside email"
+        "why": "Every's email assistant organizes the inbox and drafts replies, all inside email",
+        "removedOn": "2026-10-07",
+        "outcome": "excluded",
+        "record": {
+          "id": "cora",
+          "name": "Cora",
+          "company": "Every",
+          "aliases": [],
+          "class": "independent",
+          "category": "workflow",
+          "region": "US",
+          "hq": "United States",
+          "website": "https://cora.computer",
+          "description": "Every’s email assistant organizes the inbox, prepares replies and delivers briefs. It drafts but cannot send or delete email; the user reviews and sends replies.",
+          "founded": 2025,
+          "founders": [
+            {
+              "name": "Kieran Klaassen",
+              "role": "GM of Cora; EIR at Every",
+              "linkedin": "https://www.linkedin.com/in/kieran-klaassen/"
+            },
+            {
+              "name": "Dan Shipper",
+              "role": "Co-founder & CEO of Every",
+              "linkedin": "https://www.linkedin.com/in/danshipper/"
+            }
+          ],
+          "parent": null,
+          "traction": "Professional: $20/month billed annually; Unlimited: $39/month billed annually, as displayed on the pricing page. Free trial available.",
+          "axes": {
+            "autonomy": {
+              "score": 48,
+              "rationale": "Automated inbox organization and draft preparation within one surface. Cora explicitly cannot send or delete emails; users make the final send decision."
+            },
+            "breadth": {
+              "score": 20
+            },
+            "distribution": {
+              "score": 40
+            }
+          },
+          "lastRound": {
+            "series": "Undisclosed",
+            "amountUsd": null,
+            "postMoneyUsd": null,
+            "date": null,
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": null,
+            "note": null,
+            "source": null
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [],
+          "checks": [
+            {
+              "title": "Product availability and features",
+              "url": "https://cora.computer/",
+              "publisher": "Cora / Every",
+              "date": "2026-09-26"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-09-26"
+        }
       },
       {
         "name": "Motion",
         "fails": "on behalf of an individual",
-        "why": "Now sells AI employees to small businesses, with over 10,000 business customers; its personal planner sits inside a business work suite"
+        "why": "Now sells AI employees to small businesses, with over 10,000 business customers; its personal planner sits inside a business work suite",
+        "removedOn": "2026-10-07",
+        "outcome": "pivoted",
+        "record": {
+          "id": "motion",
+          "name": "Motion",
+          "company": "Motion",
+          "aliases": [],
+          "class": "independent",
+          "category": "workflow",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://www.usemotion.com",
+          "description": "Work-planning assistant that prioritizes tasks and automatically rebuilds the calendar as priorities change. Its work suite also includes documents, meeting notes and project management; personal and work calendars can be combined.",
+          "founded": 2019,
+          "founders": [
+            {
+              "name": "Harry Qi",
+              "role": "Co-founder & CEO",
+              "linkedin": null
+            }
+          ],
+          "parent": null,
+          "traction": "Personal calendar and task planning remain available within the broader work suite. Historical user, revenue and headcount estimates were not refreshed.",
+          "axes": {
+            "autonomy": {
+              "score": 62,
+              "rationale": "Automatically reschedules work within the calendar and task domain. Documents and meeting notes add context; the retained score is not a whole-life autonomy benchmark."
+            },
+            "breadth": {
+              "score": 28
+            },
+            "distribution": {
+              "score": 44
+            }
+          },
+          "lastRound": {
+            "series": "Series C2",
+            "amountUsd": null,
+            "postMoneyUsd": 550000000,
+            "date": "2025-09-08",
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "reported",
+            "postMoneyConfidence": "reported",
+            "note": "Company announcement covers $60M across Series B, C and C2, including a $38M Series C led by Scale Venture Partners. C2 amount and exact closing date are not disclosed separately; September 8 is the announcement date. Total company funding reported as $75M, with latest valuation $550M.",
+            "source": {
+              "url": "https://www.usemotion.com/blog/motion-raises-60m-to-build-the-agentic-work-suite-for-businesses",
+              "publisher": "Motion",
+              "date": "2025-09-08"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 75000000
+          },
+          "news": [
+            {
+              "title": "Motion reports $75M total funding and latest $550M valuation",
+              "url": "https://www.usemotion.com/blog/motion-raises-60m-to-build-the-agentic-work-suite-for-businesses",
+              "publisher": "Motion",
+              "date": "2025-09-08"
+            },
+            {
+              "title": "Motion — revenue, funding and valuation detail",
+              "url": "https://getlatka.com/companies/motion",
+              "publisher": "Latka",
+              "date": "2026-09-12"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Product availability and features",
+              "url": "https://www.usemotion.com/",
+              "publisher": "Motion",
+              "date": "2026-09-26"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-09-26"
+        }
       },
       {
         "name": "Superhuman Mail",
         "fails": "two surfaces",
-        "why": "The Superhuman email client, now part of the Superhuman suite: email only"
+        "why": "The Superhuman email client, now part of the Superhuman suite: email only",
+        "removedOn": "2026-10-07",
+        "outcome": "excluded",
+        "record": {
+          "id": "superhuman",
+          "name": "Superhuman Mail",
+          "company": "Superhuman (formerly Grammarly)",
+          "aliases": [
+            "Superhuman"
+          ],
+          "class": "acquired",
+          "category": "workflow",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://superhuman.com",
+          "description": "Premium AI email client for inbox triage, drafting and follow-ups. The acquired mail product remains available as Superhuman Mail within the unified Superhuman suite; the former Grammarly parent now uses the Superhuman brand.",
+          "founded": 2014,
+          "founders": [
+            {
+              "name": "Rahul Vohra",
+              "role": "Founder & CEO",
+              "linkedin": "https://www.linkedin.com/in/rahulvohra"
+            }
+          ],
+          "parent": null,
+          "traction": "Active mail product within the Superhuman suite; distinct from the broader Superhuman Go assistant.",
+          "axes": {
+            "autonomy": {
+              "score": 42,
+              "rationale": "Email-focused triage and drafting, rather than a whole-life assistant. The score describes Mail, not the entire Superhuman suite."
+            },
+            "breadth": {
+              "score": 20
+            },
+            "distribution": {
+              "score": 38
+            }
+          },
+          "lastRound": {
+            "series": "Acquired",
+            "amountUsd": null,
+            "postMoneyUsd": 825000000,
+            "date": "2025-07-01",
+            "leads": [
+              "Grammarly"
+            ],
+            "otherInvestors": [],
+            "confidence": "estimated",
+            "postMoneyConfidence": "reported",
+            "note": "Last private valuation: $825M at the $75M Series C led by IVP (Forbes, August 4, 2021). Not the acquisition price or a current valuation of the combined Superhuman business; the consideration in Grammarly's July 2025 acquisition was not disclosed.",
+            "source": {
+              "url": "https://www.crunchbase.com/organization/superhuman",
+              "publisher": "Crunchbase",
+              "date": "2026-09-12"
+            },
+            "postMoneySource": {
+              "url": "https://www.forbes.com/sites/alexkonrad/2021/08/04/superhuman-raises-75-million-for-its-waitlist-only-email-productivity-app/",
+              "publisher": "Forbes",
+              "date": "2021-08-04"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 113000000
+          },
+          "news": [],
+          "checks": [
+            {
+              "title": "Superhuman Mail and parent rebrand",
+              "url": "https://superhuman.com/company/about",
+              "publisher": "Superhuman",
+              "date": "2026-09-26"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-09-28"
+        }
       },
       {
         "name": "Dia",
@@ -181,12 +402,212 @@
               "date": "2026-09-03"
             }
           }
-        ]
+        ],
+        "removedOn": "2026-11-07",
+        "outcome": "shut down",
+        "record": {
+          "id": "ollie",
+          "name": "Ollie",
+          "company": "Ollie AI",
+          "aliases": [],
+          "class": "independent",
+          "category": "executive",
+          "region": "US",
+          "hq": "San Diego, CA",
+          "website": "https://ollie.ai",
+          "description": "Family-focused assistant accessed by text, connecting calendars and email with shared lists, reminders, meal planning and household coordination. It works across family group conversations rather than requiring a separate assistant app.",
+          "founded": null,
+          "founders": [
+            {
+              "name": "Bill Lennon",
+              "role": "Co-founder & CEO",
+              "linkedin": "https://www.linkedin.com/in/blennon/"
+            },
+            {
+              "name": "Christine Shannon",
+              "role": "Co-founder & CMO",
+              "linkedin": null
+            },
+            {
+              "name": "Rushabh Doshi",
+              "role": "Co-founder & CPTO",
+              "linkedin": null
+            }
+          ],
+          "parent": null,
+          "traction": "Free plan with 50 messages a month; Everyday $25/month with 150 messages for the whole family group chat; Always-On $100/month with 1,000 messages. Top-ups cost $0.30 or $0.25 a message (ollie.ai pricing, October 2026). The earlier meal-planning app also remains available.",
+          "axes": {
+            "autonomy": {
+              "score": 45,
+              "rationale": "Editorial estimate: keeps the family’s calendars, email, lists and meal plans in sync and reports by text; it coordinates more than it executes."
+            },
+            "breadth": {
+              "score": 55,
+              "rationale": "Family calendars and email, shared lists, meal planning, groceries, appointments and payments."
+            },
+            "distribution": {
+              "score": 80,
+              "rationale": "Works by text and in family group chats, with no app to install."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 7500000,
+            "postMoneyUsd": null,
+            "date": "2026-09-04",
+            "leads": [
+              "Khosla Ventures"
+            ],
+            "otherInvestors": [
+              "AI House"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "A $7.5M seed led by Khosla Ventures, with AI House participating; sources date the announcement between September 3 and 5, 2026. Valuation undisclosed.",
+            "source": {
+              "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
+              "publisher": "Dealroom",
+              "date": "2026-09-05"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 7500000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
+              "publisher": "Dealroom",
+              "date": "2026-09-05"
+            }
+          },
+          "news": [
+            {
+              "title": "Family AI assistant: features and availability",
+              "url": "https://ollie.ai/2026/03/10/family-assistant-faq/",
+              "publisher": "Ollie",
+              "date": "2026-03-10"
+            },
+            {
+              "title": "Ollie seed financing and San Diego company profile",
+              "url": "https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/",
+              "publisher": "Dealroom",
+              "date": "2026-09-05"
+            },
+            {
+              "title": "All the AI agents that can live in your text messages",
+              "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-03"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Ollie founding team",
+              "url": "https://ollie.ai/about/",
+              "publisher": "Ollie",
+              "date": "2026-09-26"
+            },
+            {
+              "title": "Ollie site; no round since September 2026 found",
+              "url": "https://ollie.ai",
+              "publisher": "Ollie",
+              "date": "2026-11-06"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-06"
+        }
       },
       {
         "name": "Lindy",
         "fails": "on behalf of an individual",
-        "why": "Now sold as an AI employee that “knows everything about your company” and does work for the whole team, such as chasing invoices, answering leads, client reports and CRM updates. It was on the map until December 5, 2026."
+        "why": "Now sold as an AI employee that “knows everything about your company” and does work for the whole team, such as chasing invoices, answering leads, client reports and CRM updates. It was on the map until December 5, 2026.",
+        "removedOn": "2026-12-05",
+        "outcome": "pivoted",
+        "record": {
+          "id": "lindy",
+          "name": "Lindy",
+          "company": "Lindy",
+          "aliases": [],
+          "class": "independent",
+          "category": "workflow",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://www.lindy.ai",
+          "description": "AI assistant for individual work and team workflows, connecting email, calendars, meetings and other tools. Personal conversations and connected context remain separate from shared team sources.",
+          "founded": 2021,
+          "founders": [
+            {
+              "name": "Flo Crivello",
+              "role": "Founder & CEO; previously founded Teamflow",
+              "linkedin": "https://www.linkedin.com/in/florentcrivello"
+            }
+          ],
+          "parent": null,
+          "traction": "Plans advertised from $29.99 per user per month; seven-day free trial. Usage and connected-inbox limits vary by plan.",
+          "axes": {
+            "autonomy": {
+              "score": 75,
+              "rationale": "Runs delegated workflows in the background, started by triggers such as a new email, a meeting or a schedule, within the permissions you set; you still define each workflow."
+            },
+            "breadth": {
+              "score": 50,
+              "rationale": "Work-shaped: email, calendar, meetings, Slack and other work tools cover the whole of work life; it does not reach payments, health or home."
+            },
+            "distribution": {
+              "score": 50,
+              "rationale": "Works through email, Slack and phone as well as its own web app."
+            }
+          },
+          "lastRound": {
+            "series": "Venture round",
+            "amountUsd": 4000000,
+            "postMoneyUsd": 235000000,
+            "date": "2023-08-01",
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": "manual",
+            "note": "Entered manually: total funding of $53.6M, the latest raise of $4M on August 1, 2023, and a $235M valuation after a $35M Series B on July 26, 2021. That Series B is the round reported in July 2021 for Teamflow, the virtual-office company Lindy's founder Flo Crivello ran before Lindy (reported then at a $225M valuation, led by Coatue); funding databases list it under Lindy. No later round has been reported.",
+            "source": null
+          },
+          "metrics": {
+            "totalRaisedUsd": 53620000,
+            "totalRaisedConfidence": "manual"
+          },
+          "news": [
+            {
+              "title": "Lindy — valuation, funding rounds and secondary pricing",
+              "url": "https://www.caplight.com/company/lindy-businessproductivity-software",
+              "publisher": "Caplight",
+              "date": "2026-09-12"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Lindy plans and personal-assistant availability",
+              "url": "https://www.lindy.ai/",
+              "publisher": "Lindy",
+              "date": "2026-09-26"
+            },
+            {
+              "title": "Funding records: no round after 2023",
+              "url": "https://www.clay.com/dossier/lindy-funding",
+              "publisher": "Clay",
+              "date": "2026-10-06"
+            },
+            {
+              "title": "Lindy site; no new round found",
+              "url": "https://www.lindy.ai",
+              "publisher": "Lindy",
+              "date": "2026-11-06"
+            }
+          ],
+          "locked": [
+            "lastRound.postMoneyUsd",
+            "metrics.totalRaisedUsd"
+          ],
+          "lastVerified": "2026-11-06"
+        }
       },
       {
         "name": "Photon",
@@ -201,12 +622,390 @@
       {
         "name": "folk",
         "fails": "scope",
-        "why": "Now a feed of AI characters that text you first, made by Nozomio Labs: companionship AI, explicitly out of scope. It was on the map until December 5, 2026."
+        "why": "Now a feed of AI characters that text you first, made by Nozomio Labs: companionship AI, explicitly out of scope. It was on the map until December 5, 2026.",
+        "removedOn": "2026-12-05",
+        "outcome": "pivoted",
+        "record": {
+          "id": "folk",
+          "name": "folk",
+          "company": "Nozomio Labs",
+          "aliases": [
+            "Nozomio"
+          ],
+          "class": "independent",
+          "category": "executive",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://www.folk.com",
+          "description": "Personal assistant that lives in iMessage, Telegram and WhatsApp, with an optional iOS app and web, and texts you first. It books tables, watches flights and prices, handles email, runs background watchers and works through multi-step tasks from its own cloud computer. On a connected store account it completes purchases, checking with you first on big-ticket items; with read-only bank access it drafts emails to recover money lost to forgotten subscriptions, double charges and fees, sending them once you approve.",
+          "founded": 2025,
+          "founders": [
+            {
+              "name": "Arlan Rakhmetzhanov",
+              "role": "Founder",
+              "linkedin": "https://www.linkedin.com/in/arlan-rakhmetzhanov/"
+            }
+          ],
+          "parent": null,
+          "traction": "Free with 100 messages a day and three background watchers; Pro adds unlimited watchers (folk.com, November 7, 2026).",
+          "axes": {
+            "autonomy": {
+              "score": 75,
+              "rationale": "folk texts you first, runs background watchers on flights, prices and habits, and completes purchases on connected store accounts, checking with you only on big-ticket items: background work that follows up and reaches out first, the 75 anchor."
+            },
+            "breadth": {
+              "score": 75,
+              "rationale": "Messaging, email, calendar, restaurant bookings, flight and price watching, purchases on connected store accounts and money recovery from read-only bank access: work and personal life together, including bookings and purchases, the 75 anchor, as for Tab; health and home are not covered."
+            },
+            "distribution": {
+              "score": 80,
+              "rationale": "folk lives inside iMessage, Telegram and WhatsApp, where its app is optional: inside the messaging apps you already use (75), lifted because it spans several of them, as for Martin and Wajo."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 6200000,
+            "postMoneyUsd": null,
+            "date": "2025-09-01",
+            "leads": [
+              "CRV"
+            ],
+            "otherInvestors": [
+              "BoxGroup",
+              "LocalGlobe",
+              "Y Combinator",
+              "Paul Graham"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": null,
+            "note": "Company-level seed for Nozomio Labs, which also builds Nia, a context tool for coding agents, so it is not a folk-only round; announced September 1, 2025 per startup press. An aggregator lists a further $62M round in February 2026 that no company statement or reporting confirms, so it is not counted.",
+            "source": {
+              "url": "https://www.nozomio.com/about",
+              "publisher": "Nozomio Labs",
+              "date": "2026-10-05"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 6200000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://www.nozomio.com/about",
+              "publisher": "Nozomio Labs",
+              "date": "2026-10-05"
+            }
+          },
+          "news": [
+            {
+              "title": "All the AI agents that can live in your text messages",
+              "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-03"
+            }
+          ],
+          "checks": [
+            {
+              "title": "folk product, channels and pricing",
+              "url": "https://www.folk.com/",
+              "publisher": "Nozomio Labs",
+              "date": "2026-10-05"
+            },
+            {
+              "title": "Nozomio Labs location and seed round",
+              "url": "https://www.nozomio.com/about",
+              "publisher": "Nozomio Labs",
+              "date": "2026-10-05"
+            },
+            {
+              "title": "folk site; no new round found",
+              "url": "https://www.folk.com",
+              "publisher": "Nozomio",
+              "date": "2026-11-06"
+            },
+            {
+              "title": "folk Money: drafts money-recovery emails after your yes, read-only bank access, never moves money",
+              "url": "https://www.folk.com/money",
+              "publisher": "folk",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "folk AI shopping agent: completes purchases on connected store accounts, confirms big-ticket items",
+              "url": "https://www.folk.com/use-cases/ai-shopping-agent.md",
+              "publisher": "folk",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "folk FAQ: optional iOS app, free with 100 messages a day",
+              "url": "https://www.folk.com/faq.md",
+              "publisher": "folk",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "folk site: iMessage, Telegram and WhatsApp; background watchers; texts first",
+              "url": "https://www.folk.com/",
+              "publisher": "folk",
+              "date": "2026-11-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-07"
+        }
       },
       {
         "name": "Pine",
         "fails": "on behalf of an individual",
-        "why": "Pine Assistant (pine.im) is now sold to owner-led businesses to handle their calls, customers and revenue tasks, alongside Pine Work and Pine Computer for businesses. It was on the map until December 5, 2026."
+        "why": "Pine Assistant (pine.im) is now sold to owner-led businesses to handle their calls, customers and revenue tasks, alongside Pine Work and Pine Computer for businesses. It was on the map until December 5, 2026.",
+        "removedOn": "2026-12-05",
+        "outcome": "pivoted",
+        "record": {
+          "id": "pine",
+          "name": "Pine",
+          "company": "Pine AI",
+          "aliases": [
+            "Pine AI",
+            "PineAI",
+            "Pine Computer"
+          ],
+          "class": "independent",
+          "category": "executive",
+          "region": "US",
+          "hq": "Palo Alto, California",
+          "website": "https://pine.im",
+          "description": "Pine Assistant, a personal agent for the calls and customer-service chores people put off: it phones companies, waits on hold, negotiates bills for insurance, cable, phone and internet within limits you set, chases refunds, sends emails and books appointments, then reports the result. The company now leads with Pine Work, an AI operator for owner-led businesses; Pine Computer, a cloud computer for AI agents, is in private beta for developers.",
+          "founded": 2024,
+          "founders": [
+            {
+              "name": "Stanley Wei",
+              "role": "Co-founder & CEO",
+              "linkedin": null
+            },
+            {
+              "name": "Vincent Sun",
+              "role": "Co-founder & CTO",
+              "linkedin": null
+            }
+          ],
+          "parent": null,
+          "traction": "Pine Computer entered private beta for developers in October 2026.",
+          "axes": {
+            "autonomy": {
+              "score": 50,
+              "rationale": "Takes a task, such as lowering a bill, and carries it through by phone and on the web within the boundaries you set, returning the new rate or an escalation: a delegated errand end to end, the 50 anchor."
+            },
+            "distribution": {
+              "score": 25,
+              "rationale": "Its own app: you go to Pine to hand over each task, the 25 anchor."
+            },
+            "breadth": {
+              "score": 45,
+              "rationale": "Pine Assistant handles bills, subscriptions, refunds, insurance, service providers and appointments by phone, email and on the web: several surfaces of home life (25), lifted because it covers most household admin; calendar and shopping are not described, so it is short of all of home life (50)."
+            }
+          },
+          "lastRound": {
+            "series": "Series A",
+            "amountUsd": 25000000,
+            "postMoneyUsd": null,
+            "date": null,
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Pine states $30M raised in total, including a $25M Series A; the round’s date and investors are not public. Valuation not disclosed.",
+            "source": {
+              "url": "https://pine.im/about",
+              "publisher": "Pine AI",
+              "date": "2026-11-07"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 30000000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://pine.im/about",
+              "publisher": "Pine AI",
+              "date": "2026-11-07"
+            }
+          },
+          "news": [
+            {
+              "title": "Pine AI Introduces Pine Computer, a Computer Built for AI",
+              "url": "https://www.prnewswire.com/news-releases/pine-ai-introduces-pine-computer-a-computer-built-for-ai-302903667.html",
+              "publisher": "Pine AI / PR Newswire",
+              "date": "2026-10-10"
+            },
+            {
+              "title": "Pine AI aims consumer AI agent at complex customer service interactions",
+              "url": "https://siliconangle.com/2026/05/06/pine-ai-aims-consumer-ai-agent-complex-customer-service-interactions/",
+              "publisher": "SiliconANGLE",
+              "date": "2026-05-06"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Pine phone agent: calls, negotiation within your boundaries",
+              "url": "https://pine.im/features/phone",
+              "publisher": "Pine AI",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Pine site: leads with Pine Work for owner-led businesses; phone, email and computer",
+              "url": "https://pine.im/",
+              "publisher": "Pine AI",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "About Pine: Pine Assistant for individuals and Pine Work for businesses; makes calls and sends emails",
+              "url": "https://pine.im/about",
+              "publisher": "Pine AI",
+              "date": "2026-11-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-07"
+        }
+      },
+      {
+        "name": "Martin",
+        "fails": "an active product",
+        "why": "A personal assistant reached by text, email and voice that its company no longer develops: its founders now run Letterbook, an AI customer-support company whose Y Combinator page lists a team of two and calls Martin “our last product”. Martin is still sold, but its app was last updated around January 1, 2026 and its blog last posted on April 23, 2025. It was on the map until December 9, 2026.",
+        "removedOn": "2026-12-09",
+        "outcome": "shut down",
+        "record": {
+          "id": "martin",
+          "name": "Martin",
+          "company": "Martin",
+          "aliases": [],
+          "class": "independent",
+          "category": "executive",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://www.trymartin.com",
+          "description": "Proactive personal assistant for inboxes, calendars and to-do lists, reachable by text, phone, email and Slack, with an iOS app. It offers delegated tasks, reminders and scheduling help.",
+          "founded": 2024,
+          "founders": [
+            {
+              "name": "Ethan Hou",
+              "role": "Co-founder & CTO; UC Berkeley dropout",
+              "linkedin": "https://www.linkedin.com/in/ethan-hou10/"
+            },
+            {
+              "name": "Dawson Chen",
+              "role": "Co-founder & CEO; former Yale student",
+              "linkedin": "https://www.linkedin.com/in/dawson-chen-martin/"
+            }
+          ],
+          "parent": null,
+          "traction": "Basic $35/month or $21/month billed annually; Pro $49/month or $30/month billed annually. Seven-day trial advertised. Martin’s founders now run Letterbook, an AI customer-support company; its April 14, 2026 launch calls Martin “our last product”. Martin is still sold and shows no shutdown notice.",
+          "axes": {
+            "autonomy": {
+              "score": 65,
+              "rationale": "Martin runs scheduled work such as wake-up calls, calendar scheduling and inbox drafts and labels: the 60 anchor. It reaches out first with what it found or what needs your attention, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative and following up are not described, so short of 80."
+            },
+            "breadth": {
+              "score": 50,
+              "rationale": "Inbox, calendar, to-do lists, calls and texts: the everyday admin cluster."
+            },
+            "distribution": {
+              "score": 75,
+              "rationale": "Reachable by phone, SMS, WhatsApp, email and Slack, with an optional iOS app: it lives in the channels you already use, the 75 anchor. Covering several of them is what that anchor describes; you add it as a contact rather than finding it built in, so nothing lifts it."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 2000000,
+            "postMoneyUsd": null,
+            "date": "2025-01-30",
+            "leads": [],
+            "otherInvestors": [
+              "Y Combinator",
+              "Pioneer Fund",
+              "FoundersX Ventures",
+              "Eight Capital",
+              "SV Tech Ventures",
+              "Sandhill Markets",
+              "Splash Capital"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": null,
+            "note": "Announced January 30, 2025. VentureBeat calls Martin Y Combinator-backed and names its investors but no lead. Total funding adds Y Combinator’s $500K from Martin’s Summer 2023 batch, entered manually from a source that is not public.",
+            "source": {
+              "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
+              "publisher": "VentureBeat",
+              "date": "2025-01-30"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 2500000,
+            "totalRaisedConfidence": "manual"
+          },
+          "news": [
+            {
+              "title": "These Yale and Berkeley dropouts just raised $2 million to build an AI assistant that could rival OpenAI",
+              "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
+              "publisher": "VentureBeat",
+              "date": "2025-01-30"
+            },
+            {
+              "title": "19-year-old UC Berkeley dropout receives $2M for AI startup",
+              "url": "https://www.dailycal.org/news/campus/19-year-old-uc-berkeley-dropout-receives-2m-for-ai-startup/article_cafbb8b0-e9d1-11ef-bba1-371944ef4e87.html",
+              "publisher": "The Daily Californian",
+              "date": "2025-02-20"
+            },
+            {
+              "title": "All the AI agents that can live in your text messages",
+              "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-03"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Martin pricing: Basic $21 and Pro $30 a month billed yearly; no shutdown notice",
+              "url": "https://www.trymartin.com/pricing",
+              "publisher": "Martin",
+              "date": "2026-12-09"
+            },
+            {
+              "title": "Product availability and features",
+              "url": "https://www.trymartin.com/",
+              "publisher": "Martin",
+              "date": "2026-09-26"
+            },
+            {
+              "title": "Martin docs: reachable by phone, SMS, WhatsApp, email and Slack",
+              "url": "https://docs.trymartin.com/introduction",
+              "publisher": "Martin",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Seed round: $2M announced January 30, 2025; investors named, no lead",
+              "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
+              "publisher": "VentureBeat",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Martin site: Cc to Schedule, wake-up calls, auto drafts and labels, reaches out first",
+              "url": "https://www.trymartin.com",
+              "publisher": "Martin",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Y Combinator: the company is now Letterbook (Summer 2023 batch); its April 14, 2026 launch calls Martin its last product",
+              "url": "https://www.ycombinator.com/launches/PxF-letterbook-ai-customer-support-built-for-startups",
+              "publisher": "Y Combinator",
+              "date": "2026-12-09"
+            },
+            {
+              "title": "Martin site: still offers sign-up and an iOS app; no shutdown notice",
+              "url": "https://www.trymartin.com/",
+              "publisher": "Martin",
+              "date": "2026-12-09"
+            }
+          ],
+          "locked": [
+            "metrics.totalRaisedUsd"
+          ],
+          "lastVerified": "2026-12-09"
+        }
       }
     ],
     "axes": {
@@ -327,11 +1126,6 @@
             "x": "right 3",
             "y": "middle -12"
           },
-          "martin": {
-            "form": "stacked",
-            "x": "middle -9",
-            "y": "middle -17"
-          },
           "ohai": {
             "form": "inline",
             "x": "right 3",
@@ -410,11 +1204,6 @@
             "form": "name",
             "x": "middle 2",
             "y": "below 1"
-          },
-          "martin": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle 0"
           },
           "microsoft-copilot": {
             "form": "stacked",
@@ -502,11 +1291,6 @@
             "form": "stacked",
             "x": "middle 1",
             "y": "below 3"
-          },
-          "martin": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle 0"
           },
           "microsoft-copilot": {
             "form": "stacked",
@@ -2997,143 +3781,6 @@
         "lastRound.postMoneyUsd"
       ],
       "lastVerified": "2026-12-05"
-    },
-    {
-      "id": "martin",
-      "name": "Martin",
-      "company": "Martin",
-      "aliases": [],
-      "class": "independent",
-      "category": "executive",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://www.trymartin.com",
-      "description": "Proactive personal assistant for inboxes, calendars and to-do lists, reachable by text, phone, email and Slack, with an iOS app. It offers delegated tasks, reminders and scheduling help.",
-      "founded": 2024,
-      "founders": [
-        {
-          "name": "Ethan Hou",
-          "role": "Co-founder & CTO; UC Berkeley dropout",
-          "linkedin": "https://www.linkedin.com/in/ethan-hou10/"
-        },
-        {
-          "name": "Dawson Chen",
-          "role": "Co-founder & CEO; former Yale student",
-          "linkedin": "https://www.linkedin.com/in/dawson-chen-martin/"
-        }
-      ],
-      "parent": null,
-      "traction": "Basic $35/month or $21/month billed annually; Pro $49/month or $30/month billed annually. Seven-day trial advertised.",
-      "axes": {
-        "autonomy": {
-          "score": 65,
-          "rationale": "Martin runs scheduled work such as wake-up calls, calendar scheduling and inbox drafts and labels: the 60 anchor. It reaches out first with what it found or what needs your attention, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative and following up are not described, so short of 80."
-        },
-        "breadth": {
-          "score": 50,
-          "rationale": "Inbox, calendar, to-do lists, calls and texts: the everyday admin cluster."
-        },
-        "distribution": {
-          "score": 75,
-          "rationale": "Reachable by phone, SMS, WhatsApp, email and Slack, with an optional iOS app: it lives in the channels you already use, the 75 anchor. Covering several of them is what that anchor describes; you add it as a contact rather than finding it built in, so nothing lifts it."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 2000000,
-        "postMoneyUsd": null,
-        "date": "2025-01-30",
-        "leads": [],
-        "otherInvestors": [
-          "Y Combinator",
-          "Pioneer Fund",
-          "FoundersX Ventures",
-          "Eight Capital",
-          "SV Tech Ventures",
-          "Sandhill Markets",
-          "Splash Capital"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": null,
-        "note": "Announced January 30, 2025. VentureBeat calls Martin Y Combinator-backed and names its investors but no lead. Total funding adds Y Combinator’s $500K from Martin’s Summer 2023 batch, entered manually from a source that is not public.",
-        "source": {
-          "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
-          "publisher": "VentureBeat",
-          "date": "2025-01-30"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 2500000,
-        "totalRaisedConfidence": "manual"
-      },
-      "news": [
-        {
-          "title": "These Yale and Berkeley dropouts just raised $2 million to build an AI assistant that could rival OpenAI",
-          "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
-          "publisher": "VentureBeat",
-          "date": "2025-01-30"
-        },
-        {
-          "title": "19-year-old UC Berkeley dropout receives $2M for AI startup",
-          "url": "https://www.dailycal.org/news/campus/19-year-old-uc-berkeley-dropout-receives-2m-for-ai-startup/article_cafbb8b0-e9d1-11ef-bba1-371944ef4e87.html",
-          "publisher": "The Daily Californian",
-          "date": "2025-02-20"
-        },
-        {
-          "title": "All the AI agents that can live in your text messages",
-          "url": "https://techcrunch.com/2026/10/03/all-the-ai-agents-that-can-live-in-your-text-messages/",
-          "publisher": "TechCrunch",
-          "date": "2026-10-03"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Martin pricing",
-          "url": "https://www.trymartin.com/pricing",
-          "publisher": "Martin",
-          "date": "2026-09-26"
-        },
-        {
-          "title": "Product availability and features",
-          "url": "https://www.trymartin.com/",
-          "publisher": "Martin",
-          "date": "2026-09-26"
-        },
-        {
-          "title": "Martin docs: reachable by phone, SMS, WhatsApp, email and Slack",
-          "url": "https://docs.trymartin.com/introduction",
-          "publisher": "Martin",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Seed round: $2M announced January 30, 2025; investors named, no lead",
-          "url": "https://venturebeat.com/ai/these-yale-and-berkeley-dropouts-just-raised-2-million-to-build-an-ai-assistant-that-could-rival-openai",
-          "publisher": "VentureBeat",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Martin site: Cc to Schedule, wake-up calls, auto drafts and labels, reaches out first",
-          "url": "https://www.trymartin.com",
-          "publisher": "Martin",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Y Combinator: the company is now Letterbook (Summer 2023 batch); its April 14, 2026 launch calls Martin its last product",
-          "url": "https://www.ycombinator.com/launches/PxF-letterbook-ai-customer-support-built-for-startups",
-          "publisher": "Y Combinator",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Martin site: still offers sign-up and an iOS app; no shutdown notice",
-          "url": "https://www.trymartin.com/",
-          "publisher": "Martin",
-          "date": "2026-12-09"
-        }
-      ],
-      "locked": [
-        "metrics.totalRaisedUsd"
-      ],
-      "lastVerified": "2026-12-09"
     },
     {
       "id": "comet",

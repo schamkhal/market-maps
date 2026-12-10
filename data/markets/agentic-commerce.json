@@ -81,12 +81,186 @@
       {
         "name": "Channel3",
         "fails": "lets AI agents pay or buy",
-        "why": "New York product graph for agents ($6M seed, December 2025) that searches more than 100 million products; checkout is still listed as coming soon, so it does not yet complete a purchase. It comes back when checkout ships"
+        "why": "New York product graph for agents ($6M seed, December 2025) that searches more than 100 million products; checkout is still listed as coming soon, so it does not yet complete a purchase. It comes back when checkout ships",
+        "removedOn": "2026-11-07",
+        "outcome": "excluded",
+        "record": {
+          "id": "channel3",
+          "name": "Channel3",
+          "company": "Channel3",
+          "aliases": [],
+          "class": "independent",
+          "category": "checkout",
+          "region": "US",
+          "hq": "New York, NY",
+          "website": "https://trychannel3.com",
+          "description": "Product graph for AI agents: one API to search and recommend from more than 100 million products across thousands of brands, matched across merchants with variants and attributes, with affiliate earnings built in; checkout is listed as coming soon.",
+          "founded": null,
+          "founders": [
+            {
+              "linkedin": null,
+              "name": "Alexander Schiff",
+              "role": "Co-founder & CEO"
+            }
+          ],
+          "parent": null,
+          "traction": "Powers hundreds of developers building AI stylists and shopping tools; more than 5,000 brands joined, company-reported.",
+          "axes": {
+            "autonomy": {
+              "score": 10,
+              "rationale": "Agents find and recommend products and earn on sales through links; buying is still done by the shopper."
+            },
+            "reach": {
+              "score": 60,
+              "rationale": "More than 100 million products across thousands of brands."
+            },
+            "availability": {
+              "score": 75,
+              "rationale": "Self-serve API keys for developers."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 6000000,
+            "postMoneyUsd": null,
+            "date": "2025-12-10",
+            "leads": [
+              "Matrix"
+            ],
+            "otherInvestors": [
+              "Ludlow Ventures",
+              "Paul Graham"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Valuation not disclosed.",
+            "source": {
+              "url": "https://www.prnewswire.com/news-releases/channel3-secures-6m-seed-funding-to-build-the-infrastructure-behind-agentic-commerce-302637193.html",
+              "publisher": "Channel3 / PR Newswire",
+              "date": "2025-12-10"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 6000000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://www.prnewswire.com/news-releases/channel3-secures-6m-seed-funding-to-build-the-infrastructure-behind-agentic-commerce-302637193.html",
+              "publisher": "Channel3 / PR Newswire",
+              "date": "2025-12-10"
+            }
+          },
+          "news": [
+            {
+              "title": "Channel3 Raises $6M to Make Every Product on the Internet Discoverable with AI",
+              "url": "https://www.alleywatch.com/2025/12/channel3-agentic-commerce-infrastructure-universal-product-database-shopping-api-alexander-schiff/",
+              "publisher": "AlleyWatch",
+              "date": "2025-12-11"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Channel3 site: product graph for agents; no round since December 2025 found",
+              "url": "https://trychannel3.com",
+              "publisher": "Channel3",
+              "date": "2026-11-06"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-06"
+        }
       },
       {
         "name": "Nekuda",
         "fails": "lets AI agents pay or buy",
-        "why": "Its site and docs now offer only WebMCP tools that help merchants expose their sites’ actions to agents, with no wallet or payment product (checked November 8, 2026). It began with an agent wallet, raised a $5M seed led by Madrona in May 2025, and was on this map until this edition."
+        "why": "Its site and docs now offer only WebMCP tools that help merchants expose their sites’ actions to agents, with no wallet or payment product (checked November 8, 2026). It began with an agent wallet, raised a $5M seed led by Madrona in May 2025, and was on this map until this edition.",
+        "removedOn": "2026-12-05",
+        "outcome": "pivoted",
+        "record": {
+          "id": "nekuda",
+          "name": "Nekuda",
+          "company": "Nekuda",
+          "aliases": [
+            "nekuda"
+          ],
+          "class": "independent",
+          "category": "checkout",
+          "region": "US",
+          "hq": "United States",
+          "website": "https://nekuda.ai",
+          "description": "Tools that help merchants serve AI agents through WebMCP, the standard for exposing a site's actions to agents: a directory, a protocol tracker, an SDK and a benchmark showing whether agents can complete tasks such as checkout on a site. It began with an agent wallet and mandates SDK and was a launch partner of Visa Intelligent Commerce.",
+          "founded": null,
+          "founders": [],
+          "parent": null,
+          "traction": "Its wallet infrastructure powers Henry Labs' checkout; now focused on WebMCP tooling for merchants.",
+          "axes": {
+            "autonomy": {
+              "score": 30,
+              "rationale": "Helps agents act on merchant sites; spending authority stays with the site's own checkout and the shopper."
+            },
+            "reach": {
+              "score": 30,
+              "rationale": "Sites that adopt WebMCP tools."
+            },
+            "availability": {
+              "score": 55,
+              "rationale": "Free tools and SDK available; tool management is marked coming soon."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 5000000,
+            "postMoneyUsd": null,
+            "date": "2025-05-14",
+            "leads": [
+              "Madrona"
+            ],
+            "otherInvestors": [
+              "Amex Ventures",
+              "Visa Ventures"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Some trackers label the round a Series A. Valuation not disclosed.",
+            "source": {
+              "url": "https://www.businesswire.com/news/home/20250514808097/en/Nekuda-Raises-$5M-Led-by-Madrona-Together-with-Amex-Ventures-and-Visa-Ventures-to-Power-Agentic-Payments",
+              "publisher": "Nekuda / Business Wire",
+              "date": "2025-05-14"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 5000000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://www.businesswire.com/news/home/20250514808097/en/Nekuda-Raises-$5M-Led-by-Madrona-Together-with-Amex-Ventures-and-Visa-Ventures-to-Power-Agentic-Payments",
+              "publisher": "Nekuda / Business Wire",
+              "date": "2025-05-14"
+            }
+          },
+          "news": [
+            {
+              "title": "The Agentic Commerce Landscape: Who's Building What in 2026",
+              "url": "https://rye.com/blog/agentic-commerce-startups",
+              "publisher": "Rye",
+              "date": "2026-03-12"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Current product: WebMCP tools for merchants",
+              "url": "https://nekuda.ai/",
+              "publisher": "Nekuda",
+              "date": "2026-11-05"
+            },
+            {
+              "title": "Nekuda site leads with WebMCP tools; the agentic-wallet page now opens the homepage",
+              "url": "https://nekuda.ai",
+              "publisher": "Nekuda",
+              "date": "2026-11-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-07"
+        }
       },
       {
         "name": "Tempo and the Machine Payments Protocol",
@@ -126,17 +300,315 @@
       {
         "name": "Henry Labs",
         "fails": "funding",
-        "why": "An embedded checkout SDK for AI shopping apps. Outside funding is not yet shown: its site, docs and careers pages name no investor or round, and a January 2025 round listed by a data provider could not be confirmed with the company or in reporting (checked December 8, 2026). Two named app customers are not material traction. It was on this map until this edition."
+        "why": "An embedded checkout SDK for AI shopping apps. Outside funding is not yet shown: its site, docs and careers pages name no investor or round, and a January 2025 round listed by a data provider could not be confirmed with the company or in reporting (checked December 8, 2026). Two named app customers are not material traction. It was on this map until this edition.",
+        "removedOn": "2026-12-08",
+        "outcome": "excluded",
+        "record": {
+          "id": "henry-labs",
+          "name": "Henry Labs",
+          "company": "Henry Labs",
+          "aliases": [
+            "Henry"
+          ],
+          "class": "independent",
+          "category": "checkout",
+          "region": "US",
+          "hq": "United States",
+          "website": "https://www.henrylabs.ai",
+          "description": "Embedded checkout SDK for AI shopping apps: product search across more than 1,300 merchants, a universal cart across merchants, and checkout at the merchants it supports, with no integration by the merchant, so the buyer stays inside the app. Built on Nekuda’s wallet infrastructure.",
+          "founded": null,
+          "founders": [],
+          "parent": null,
+          "traction": "Used by consumer apps such as Aesthetic and Price.com; a founding member of the Agentic Commerce Consortium.",
+          "axes": {
+            "autonomy": {
+              "score": 0,
+              "rationale": "Henry Labs’ one-click checkout inside the app, with the shopper confirming each order: the 0 anchor."
+            },
+            "reach": {
+              "score": 30,
+              "rationale": "Henry’s checkout works at the merchants it supports, such as Best Buy, eBay, Zara and Gap, with no integration by the merchant, and its product search spans more than 1,300 merchants: a set of merchants, the 25 anchor, lifted by 5 because it is larger than a hand-picked few. Checkout coverage is listed merchant by merchant without a count, and unlisted stores are not reached, so short of 50."
+            },
+            "availability": {
+              "score": 75,
+              "rationale": "SDK generally available to platforms, live in an hour by its own account: the 75 anchor."
+            }
+          },
+          "lastRound": {
+            "series": "Early-stage VC",
+            "amountUsd": null,
+            "postMoneyUsd": null,
+            "date": null,
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": null,
+            "note": "PitchBook lists an early-stage round in January 2025 with investors including Cohen Circle, Core Innovation Capital and Taisu Ventures; amount not disclosed.",
+            "source": null
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [
+            {
+              "title": "The Agentic Commerce Landscape: Who's Building What in 2026",
+              "url": "https://rye.com/blog/agentic-commerce-startups",
+              "publisher": "Rye",
+              "date": "2026-03-12"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Henry Labs site: embedded agent checkout; no disclosed round amount found",
+              "url": "https://www.henrylabs.ai",
+              "publisher": "Henry Labs",
+              "date": "2026-11-06"
+            },
+            {
+              "title": "Henry Labs home page: embedded checkout, universal cart, live in an hour",
+              "url": "https://www.henrylabs.ai",
+              "publisher": "Henry Labs",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "Henry docs: product search across 1,300+ merchants; checkout at supported merchants, no per-merchant integration",
+              "url": "https://docs.henrylabs.ai/v1/sdk/server/getting-started/introduction",
+              "publisher": "Henry Labs",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "Henry docs: merchant coverage listed per merchant and method",
+              "url": "https://docs.henrylabs.ai/v1/sdk/server/guides/merchant",
+              "publisher": "Henry Labs",
+              "date": "2026-12-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-12-07"
+        }
       },
       {
         "name": "Prava",
         "fails": "funding",
-        "why": "A payments API for AI apps. Its only backing shown is a non-dilutive grant, with no equity taken, from WTFund, Nikhil Kamath’s program for founders under 25, announced December 22, 2025. A grant program is not venture investment, and no round, valuation or material revenue is public. It was on this map until this edition."
+        "why": "A payments API for AI apps. Its only backing shown is a non-dilutive grant, with no equity taken, from WTFund, Nikhil Kamath’s program for founders under 25, announced December 22, 2025. A grant program is not venture investment, and no round, valuation or material revenue is public. It was on this map until this edition.",
+        "removedOn": "2026-12-08",
+        "outcome": "excluded",
+        "record": {
+          "id": "prava",
+          "name": "Prava",
+          "company": "Prava",
+          "aliases": [],
+          "class": "independent",
+          "category": "payments",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://www.prava.space",
+          "description": "Payments API for AI apps. A person saves their own Visa or Mastercard once and approves with a passkey such as Face ID, and Prava issues a one-time credential scoped to that merchant and amount, so the agent never sees card details. A person can also approve a spending budget for repeat purchases.",
+          "founded": 2024,
+          "founders": [
+            {
+              "name": "Sushant Pandey",
+              "role": null,
+              "linkedin": "https://www.linkedin.com/in/sushantpandeycv/"
+            },
+            {
+              "name": "Shubham Kukreti",
+              "role": null,
+              "linkedin": "https://www.linkedin.com/in/shubhamkukreti/"
+            }
+          ],
+          "parent": null,
+          "traction": "Visa and Mastercard are live. Prava works on stores that use Google's Universal Commerce Protocol and on those that do not, with any merchant checkout (Stripe, Braintree, Adyen or custom). PCI DSS Level 2 certified.",
+          "axes": {
+            "autonomy": {
+              "score": 20,
+              "rationale": "Prava asks for a passkey before it issues each one-time credential (0), but since October 2026 a person can approve a spending budget, with weekly, monthly or yearly limits, for repeat purchases of one product or at one merchant: the 20 anchor. A new merchant still needs a passkey, so short of 40."
+            },
+            "reach": {
+              "score": 75,
+              "rationale": "Prava's one-time credentials run on a person's own Visa or Mastercard and work with any merchant checkout, whether Stripe, Braintree, Adyen or a custom processor, with no merchant integration: the 75 anchor, as for Alchemy's AgentCard."
+            },
+            "availability": {
+              "score": 50,
+              "rationale": "Prava's sandbox and integration are self-serve, but going live needs Prava's help by email and may need verification of the developer's company: a limited release, the 50 anchor, as for t54 Labs."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": null,
+            "postMoneyUsd": null,
+            "date": null,
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": null,
+            "note": "Seed from WTFund in December 2025; amount not disclosed.",
+            "source": null
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [
+            {
+              "title": "Prava release notes: approve a spending budget for repeat purchases",
+              "url": "https://docs.prava.space/changelog.md",
+              "publisher": "Prava",
+              "date": "2026-10-05"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Prava site: Visa and Mastercard, UCP and non-UCP stores",
+              "url": "https://www.prava.space/",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Prava blog",
+              "url": "https://www.prava.space/blog",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Prava docs: one-time merchant-scoped credentials, any merchant checkout",
+              "url": "https://docs.prava.space/",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Prava docs index",
+              "url": "https://docs.prava.space/llms.txt",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Prava release notes: spending budgets (October 5) and recurring limits (October 19)",
+              "url": "https://docs.prava.space/changelog.md",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Prava go-live checklist: production needs Prava's help",
+              "url": "https://docs.prava.space/guides/go-live-checklist.md",
+              "publisher": "Prava",
+              "date": "2026-12-05"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-12-05"
+        }
       },
       {
         "name": "Locus",
         "fails": "funding",
-        "why": "Payment infrastructure for AI agents. Its only backer shown is Y Combinator, in the Fall 2025 batch; an accelerator does not meet the venture requirement, and no round, valuation or material revenue is public. It was on this map until this edition."
+        "why": "Payment infrastructure for AI agents. Its only backer shown is Y Combinator, in the Fall 2025 batch; an accelerator does not meet the venture requirement, and no round, valuation or material revenue is public. It was on this map until this edition.",
+        "removedOn": "2026-12-08",
+        "outcome": "excluded",
+        "record": {
+          "id": "locus",
+          "name": "Locus",
+          "company": "Locus",
+          "aliases": [
+            "Pay With Locus",
+            "paywithlocus"
+          ],
+          "class": "independent",
+          "category": "payments",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://paywithlocus.com",
+          "description": "Payment infrastructure for AI agents: Pay With Locus gives an agent a funded balance, in credits or USDC on Base, to pay per call for tools from a catalog of more than 17,900 across 75 reviewed providers, under per-call caps, run budgets and monthly limits its owner sets. Locus Pro lets businesses resell those tools to their own customers’ agents at a markup.",
+          "founded": 2025,
+          "founders": [
+            {
+              "name": "Cole Dermott",
+              "role": "Founder & CEO",
+              "linkedin": "https://www.linkedin.com/in/coledermott/"
+            },
+            {
+              "name": "Eliot Lee",
+              "role": "Co-founder; not listed among active founders on YC's page; now at Listen Labs",
+              "linkedin": "https://www.linkedin.com/in/eliotlee3/"
+            }
+          ],
+          "parent": null,
+          "traction": "Free plan, with Enterprise tiers from $200 a month; usage billing across its tool catalog launched on August 20, 2026. No customer counts disclosed.",
+          "axes": {
+            "autonomy": {
+              "score": 80,
+              "rationale": "Pay With Locus agents pay per call from a funded balance, with a cap per call, a run budget and a monthly hard limit and no approval for each payment: the 80 anchor, as for Monid."
+            },
+            "reach": {
+              "score": 30,
+              "rationale": "Pay With Locus reaches the tools in Locus’s own catalog, more than 17,900 from 75 providers: a set of partner services, the 25 anchor, lifted by 5 because it numbers more than 50 providers. They are not an opted-in network counted in the thousands, so short of 50."
+            },
+            "availability": {
+              "score": 75,
+              "rationale": "Self-serve from its site, with a free plan: generally available and self-serve, the 75 anchor."
+            }
+          },
+          "lastRound": {
+            "series": "Y Combinator",
+            "amountUsd": null,
+            "postMoneyUsd": null,
+            "date": null,
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "undisclosed",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Y Combinator's company page lists Locus in its Fall 2025 batch, based in San Francisco. Round size, date and other investors are not public. Valuation not disclosed.",
+            "source": {
+              "url": "https://www.ycombinator.com/companies/locus",
+              "publisher": "Y Combinator",
+              "date": "2026-11-08"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [
+            {
+              "title": "Locus launches one balance for 600 APIs, because agents collect subscriptions too",
+              "url": "https://runtimewire.com/article/locus-launches-api-billing-layer-for-ai-agents",
+              "publisher": "Runtime Wire",
+              "date": "2026-08-20"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Locus docs: Pay With Locus balance, per-call payments, limits the owner sets",
+              "url": "https://docs.paywithlocus.com/",
+              "publisher": "Locus",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Runtime Wire: San Francisco company launched usage billing on August 20, 2026",
+              "url": "https://runtimewire.com/article/locus-launches-api-billing-layer-for-ai-agents",
+              "publisher": "Runtime Wire",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Directory listing: Fall 2025 batch, founded 2025 (third-party)",
+              "url": "https://altss.com/companies/yc/locus",
+              "publisher": "Altss",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Y Combinator company page: Fall 2025, San Francisco, founded 2025, Cole Dermott as founder and CEO",
+              "url": "https://www.ycombinator.com/companies/locus",
+              "publisher": "Y Combinator",
+              "date": "2026-11-08"
+            },
+            {
+              "title": "Locus site",
+              "url": "https://paywithlocus.com/",
+              "publisher": "Locus",
+              "date": "2026-12-05"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-12-05"
+        }
       }
     ],
     "axes": {
@@ -2720,10 +3192,16 @@
           "url": "https://www.firmly.ai",
           "publisher": "firmly",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Firmly About page: executive team lists Kumar N Senthil (Co-founder & CEO), Damien Balsan (Co-founder & President) and Murali Krishnamurthy (Co-founder & CTO)",
+          "url": "https://www.firmly.ai/about",
+          "publisher": "Firmly",
+          "date": "2026-12-09"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "nevermined",

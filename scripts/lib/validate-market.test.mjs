@@ -182,6 +182,14 @@ test('an extension names its new money within the round and explains it (rule 19
   assert.match(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: null }) })])).join('\n'), /needs a note/);
   assert.deepEqual(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: 'Extension of a round opened earlier.' }) })])), []);
 });
+test('a company that left the map keeps its record, the day it left and its outcome together (rule 20)', () => {
+  const gone = { name: 'Gone', fails: 'funding', why: 'No venture backing shown.', removedOn: '2026-09-01', outcome: 'excluded', record: { id: 'gone', name: 'Gone' } };
+  assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [gone] })), []);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, outcome: undefined }] })).join('\n'), /record, removedOn and outcome together; outcome missing/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, removedOn: '2027-01-01' }] })).join('\n'), /after market.asOf/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, record: { ...company() } }] })).join('\n'), /still on the map/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, outcome: 'vanished' }] })).join('\n'), /outcome/);
+});
 test('a company that left the map keeps its rounds on its judged entry (rule 19)', () => {
   const left = { name: 'Gone', fails: 'still operating', why: 'Shut down.', rounds: [{ series: 'Seed', amountUsd: 7.5e6, date: '2026-10-01', confidence: 'reported', source: { url: 'https://news.test/gone', publisher: 'Wire', date: '2026-10-01' } }] };
   assert.match(errorsOf(doc([company()], { judgedExcluded: [left] })).join('\n'), /after market.asOf/);

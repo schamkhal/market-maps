@@ -245,14 +245,6 @@
         }
       ]
     },
-    "asimov": {
-      "pages": [
-        {
-          "url": "https://tryasimov.ai/",
-          "kind": "home"
-        }
-      ]
-    },
     "praxis-robotics": {
       "pages": [
         {

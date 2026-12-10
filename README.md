@@ -380,7 +380,9 @@ The market itself carries its presentation facts: `edition` (the map's number,
 which orders the maps), `author`, `regions` (every company's `region` must be one
 of them), `allDescription` (the line under the map title when every company is
 shown), `featured` (the map that links from before the hub still open),
-`judgedExcluded` and `excludedNonUS` (both shown under Methodology).
+`judgedExcluded` and `excludedNonUS` (both shown under Methodology). A judged entry
+for a company that was on the map also keeps `record`, `removedOn` and `outcome`
+(see Who is included); none of the three is shipped to the browser.
 
 **Earlier rounds** add up the 12-month figure and keep a company's funding
 history; the site does not show them anywhere else. `earlierRounds` lists a company's other rounds announced in the
@@ -424,6 +426,7 @@ A `manual` figure was entered by hand from a source that is not public. A round 
 | 17 | `lastVerified` must be the date of the newest entry in `checks`, or null when there are none |
 | 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf`, name a real axis, change something, and the newest entry for each score matches the score shown |
 | 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; a round that is not `undisclosed` or `manual` carries a source; a valuation on an earlier round has a source or is `manual`, and an estimated or manual one has a note; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
+| 20 | A judged entry for a company that left the map has `record`, `removedOn` and `outcome` together; the record names its company id, that company is no longer on the map, and `removedOn` is on or before `asOf` |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
 | — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique |
 | — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays (30 days when the watch saw every listed page of the company unchanged near the snapshot; past 30 days a full read is due either way) |
@@ -465,7 +468,8 @@ A refresh, for each map:
 7. Leaves locked fields alone and reports any conflict with them.
 8. Keeps every round of the last 12 months: when a new round replaces `lastRound`,
    the old one moves into `earlierRounds`; when a company shuts down or is acquired
-   and leaves the map, its rounds go with it to its `judgedExcluded` entry. Rounds
+   and leaves the map, its rounds go with it to its `judgedExcluded` entry. Any company
+   that leaves keeps its full row there too (`record`, with `removedOn` and `outcome`). Rounds
    older than a year can be dropped from `earlierRounds`, except a locked history the owner supplied.
 9. Moves `market.asOf` to the refresh date and runs `npm run validate` and
    `npm test`. The 12-month figure is recalculated by the build.
@@ -536,13 +540,20 @@ or an investment from an established venture investor. An established venture
 investor invests in startups as its business, has done so for at least three years
 and has at least 20 public portfolio companies; individuals, angel syndicates,
 family offices, celebrity funds, accelerators, incubators, fellowships, scout checks
-and partners investing personally do not count. A company that fails these tests
+and partners investing personally do not count. By the owner’s rulings, Pioneer Fund counts as established; Team Ignite Ventures, Pareto Holdings, Exitfund (mainly an angel syndicate) and scout funds do not. A company that fails these tests
 still qualifies on material traction: revenue above $1M a year, or clear signs of
 fast growth. Each fact must be confirmed by the company, an investor, an official
 filing or tier-1 reporting, or come from figures the owner enters by hand; a data
 provider's listing alone is not enough. Products inside larger companies are shown
 as platform products and qualify on the map's criteria alone. Each map lists the
-candidates it judged and excluded, with the criterion each one fails.
+candidates it judged and excluded, with the criterion each one fails. A company that
+leaves a map goes on that list with its full row saved (`record`), the day it left
+(`removedOn`) and what became of it (`outcome`: shut down, pivoted, acquired, or
+excluded while still operating), so its funding and history are never lost; the site
+shows only the name and reason. A company whose team now works on another project
+under a new brand counts as shut down, even if the old product is still sold;
+one that changed its business under its own name counts as pivoted (the owner's
+rule, December 9, 2026).
 
 **Round dates.** A round is dated the day it was announced. Where it closed on a
 different day, or was never announced, the profile note says so and gives the
@@ -555,7 +566,11 @@ shared point, two of them one above the other (the first by id on top) and three
 or more round a small circle. A pair on the plot's top or bottom edge (both at 0 or
 100 on the vertical axis) sits side by side instead, the first by id on the left,
 so both stay on the edge; a pair in a corner stays upright (the owner's rule,
-December 8, 2026). Crowded labels are the label placer's problem.
+December 8, 2026). Three or more tied on any edge of the plot go round a half
+circle that opens into the plot, a quarter circle in a corner: the first and last
+sit on the edge itself, half in and half out like any single company scored 0 or
+100, and the rest inside, so no tied mark is drawn outside the plot over the axis
+numbers (approved December 9, 2026). Crowded labels are the label placer's problem.
 Where a tie still lands on another company's mark, the tied marks step a little
 further apart, and marks of two different ties keep a gap wide enough for a leader
 line to pass between them; on compact charts (under 700px wide) two ties one score
@@ -614,7 +629,7 @@ Out of scope: coding agents, enterprise and vertical copilots, companionship AI,
 
 ### Judged and excluded
 
-Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy and Pine (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, and Pine its assistant to owner-led businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), and Ollie (still operating: it shut down on November 6, 2026).
+Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy and Pine (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, and Pine its assistant to owner-led businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), Ollie (still operating: it shut down on November 6, 2026), and Martin (an active product: its founders now run Letterbook, and Martin, though still sold, is no longer developed).
 
 Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman (formerly Grammarly) that drafts, sorts, schedules and updates across work apps, each action on your approval; **Microsoft Copilot**, the consumer assistant that books and buys through partner sites with your confirmation; and **Genspark**, a general agent that makes calls, handles email and produces documents. **Comet (Perplexity)** was judged *in* and added earlier: it acts across every authenticated site. Cora and Motion were on the map and moved to the judged list. **Manus** qualified on the criteria but is Singapore-based, so it falls to the US-only scope rule. **Muse** was already on the map.
 
@@ -626,7 +641,10 @@ so breadth holds at 80, but 1-800-CHATGPT and WhatsApp reach the general ChatGPT
 dot; reached in ChatGPT, in Slack and by text in beta, its distribution moves from 55 to
 60, as for Littlebird and Simular. **Tasks in Gemini** keeps distribution 100 on a
 corrected basis: Task mode is not built into Gmail or Chrome, but it lives in the Gemini
-app, Android's built-in assistant. The map has 28 entries.
+app, Android's built-in assistant. The map has 28 entries. On December 9, at the owner’s
+call, Martin left it: its founders now run Letterbook, an AI customer-support company
+whose Y Combinator page calls Martin “our last product”, and Martin’s app was last
+updated around January 1, 2026, leaving 27.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 
@@ -720,7 +738,8 @@ GigaWorld-0 and GigaWorld-1 are scored as the Apache 2.0 open weights they are. 
 LingBot-World row now scores version 2.0, whose weights bar commercial use. AMD
 completed its purchase of World Labs on November 16, 2026, and on November 23 Amazon
 agreed to buy the technology behind Decart's chip-optimization software and hire its
-founders; Decart still offers Lucy and Oasis. The map has 21 entries.
+founders; Decart still offers Lucy and Oasis. The map has 21 entries. On December 9
+PixVerse's valuation became $2B+, the figure it gave TechCrunch for its July extension.
 
 Also on December 6, **interactivity moved to six steps**: 0 renders ahead of time; 20 is a persistent world that does not react, or a planner too slow for the robot; 40 reacts step by step below real time; 60 reacts in real time for a minute or two; 80 does so through sessions of several minutes (three or more); 100 is unchanged. Happy Oyster, whose Directing Mode runs up to three minutes, is at 80. Genie 4 is at 65: Google DeepMind says it supports around a minute of continuous interaction, not the few minutes the map had said.
 
@@ -881,7 +900,7 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-28 entries, 19 US-based; the edition also covers Config (South Korea), microagi
+27 entries, 18 US-based; the edition also covers Config (South Korea), microagi
 (Germany), Ropedia (Singapore), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
 Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
 November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
@@ -889,8 +908,9 @@ November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic
 Galaxea's Open-World Dataset. Judged and excluded: Sunday Robotics, Tacta Systems,
 Proception, Avatar Robotics, Genesis AI and X Square Robot (the data is the
 product), Encord (produces training data), Bifrost (built for physical AI:
-synthetic images for perception models), and 6thSense (funding: below $2M, with no
-established investor).
+synthetic images for perception models), 6thSense (funding: below $2M, with no
+established investor) and Asimov (funding: no amount shown, and none of its backers
+counts as established).
 
 Changed in December 2026: **Midcentury**, a New York lab that licenses about
 2 million hours of first-person video plus gripper, glove and teleoperation data,
@@ -908,7 +928,9 @@ $0.7M is below $2M, and none of its venture backers counts as established, leavi
 28. The same day Midcentury's seed became the $15.2M round entered by hand, led by
 Delphi Ventures and Andreessen Horowitz and dated to its September 23 announcement;
 Praxis Robotics' $6M round of September 2026, Cortex AI's June 2026 seed and
-Axonnic's 2026 round were entered by hand with their investors.
+Axonnic's 2026 round were entered by hand with their investors. On December 9 Asimov
+left it: no amount, valuation or material revenue is public, and none of its backers
+counts as an established investor, Exitfund included by the owner’s ruling, leaving 27.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
@@ -974,8 +996,8 @@ Axes: **always-on capture** (press to record → always-on audio and camera),
 (announced → mainstream retail in many countries). Focus groups: pendants, bands
 and rings, and AI glasses.
 
-19 entries, 8 US-based; the edition also covers Even Realities, Halliday, Rokid,
-RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Samsung (South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Added in November
+19 entries, 8 US-based; the edition also covers Even Realities, Rokid, RayNeo,
+Memoket, Xiaomi, Alibaba and Baidu (China), Samsung (South Korea), NeoSapien (India), and Brilliant Labs and Halliday (Singapore). Added in November
 2026: Brilliant Labs, Halliday, Baidu's Xiaodu AI Glasses, RayNeo iO and Looktech.
 Judged and excluded: the OpenAI and Hark devices, Limitless Pendant, Humane Ai Pin,
 Nirva and Lingverse's iKairos (on sale or open for preorder), Rabbit r1 (worn on the
@@ -1000,6 +1022,10 @@ Pre-A of tens of millions of yuan from GSR Ventures (November 2024) and a Pre-A+
 from Granite Asia and Bright Capital (announced November 2025), neither with a
 disclosed amount. Friend's figures were entered by hand: a $5.31M seed in October
 2024 at a $29.31M post-money valuation, and $9.71M raised in total.
+On December 9, Halliday moved from Shenzhen to Singapore, the headquarters 36Kr gives
+for Gyges Labs (its software and AI teams are in Silicon Valley), and Brilliant Labs’
+latest round became the new funding from Goodwater Capital announced with Halo on
+October 29, 2026, amount not disclosed.
 
 Also on December 6, **always-on capture moved to six steps**: 0 listens or sees only while you press or
 hold it; 20 wakes on a word, tap or gesture for short exchanges; 40 watches or listens continuously through a
@@ -1110,7 +1136,9 @@ Discovery Loop, Jeff Dean's public benefit corporation, raised a $1.2B seed led 
 Radical Ventures and Khosla Ventures and has shipped nothing publicly; it is scored on
 what it has shown of its in-house system, more than 5,000 automated improvement loops
 on its own machine-learning work (autonomy 50, range 25, access 10). The map has 31
-entries.
+entries. On December 9 Synthetic Sciences stayed, since Pioneer Fund, in its seed, counts
+as an established investor; that $1.4M seed was entered by hand from a source that is
+not public.
 
 Later on December 6, **research autonomy moved to six steps**: 0 is one full research cycle for people
 to review; 20 is cycle after cycle with people directing each round; 40 is a closed loop toward a target or
@@ -1207,10 +1235,10 @@ updated on December 5 and AI Scientists on December 7.
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
   latest round shows only Conant Optical's RMB 180M part.
 - **Details not public.** Hub's total is the more than $20M the company states on
-  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Synthetic Sciences and Asimov,
-  backed by Y Combinator and others, have no public round size, so they are drawn
-  hollow, as are Sponge, ChemPilot, Aemon, Cortex AI and Axonnic, whose rounds were
-  entered by hand without an amount. Memoket's and Halliday's rounds were reported
+  its Y Combinator page; Loyal's (formerly Underdog's) headquarters city is not stated. Sponge, ChemPilot, Aemon,
+  Cortex AI and Axonnic, whose rounds were entered by hand without an amount, are
+  drawn hollow; Synthetic Sciences' $1.4M seed was entered by hand from a source that
+  is not public. Memoket's and Halliday's rounds were reported
   only as tens of millions of yuan, so they are drawn hollow too, as are Loyal (a
   first round led by a16z, amount not disclosed) and Plaud (no funding disclosed; it
   qualifies on revenue). Autolab's investors were entered by hand from a source that

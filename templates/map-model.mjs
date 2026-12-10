@@ -196,9 +196,12 @@ export const markRadius = (company, size, maximum, maxRadius = MAX_RADIUS) =>
 // above the other, the first by id on top, except on the plot's top or bottom
 // edge (0 or 100 on the vertical axis), where they sit side by side, the first
 // by id on the left, so both stay on the edge (the owner's rule). A pair in a
-// corner stays upright. Marks carry their scores as `xScore` and `yScore`;
-// without them a pair stays upright. Scores never change to
-// fix the layout; this is the only adjustment, and it is a few pixels (a
+// corner stays upright. Three or more tied on an edge go round a half circle
+// that opens into the plot, a quarter circle in a corner, so none is drawn
+// outside it (see `arcOf`). Marks carry their scores as `xScore` and `yScore`;
+// without them a pair stays upright and a larger tie goes round a full
+// circle. Scores never change to fix the layout; this is the only
+// adjustment, and it is a few pixels (a
 // little more where two ties sit one score step apart, see below).
 export function separateTies(nodes, { shareCircles = false } = {}) {
   const groups = new Map();
@@ -214,15 +217,36 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
   const onEdge = score => score === 0 || score === 100;
   const sideBySide = group => group.every(node => onEdge(node.yScore)) && !group.every(node => onEdge(node.xScore));
   const ties = [...groups.values()].filter(group => group.length > 1).map(group => group.sort(byId));
-  // Two marks d places apart on a circle of radius ρ sit 2ρ·sin(πd/k) apart;
-  // that must clear both marks (rings included), so a small mark tied with
-  // a big one sits just beside it rather than a big bubble's width away.
-  const spreadOf = group => {
+  // Two marks d places apart on a circle of radius ρ, a step of θ between
+  // neighbours (2π/k round a full circle), sit 2ρ·sin(θd/2) apart; that must
+  // clear both marks (rings included), so a small mark tied with a big one
+  // sits just beside it rather than a big bubble's width away.
+  const spreadOf = (group, step = 2 * Math.PI / group.length) => {
     let spread = 0;
     group.forEach((a, i) => group.forEach((b, j) => {
-      if (j > i) spread = Math.max(spread, (a.r + b.r + room) / (2 * Math.sin(Math.PI * (j - i) / group.length)));
+      if (j > i) spread = Math.max(spread, (a.r + b.r + room) / (2 * Math.sin(step * (j - i) / 2)));
     }));
     return spread;
+  };
+  // Three or more tied on the plot's edge (0 or 100 on either axis) would go
+  // round a full circle, and the circle's outer half would sit outside the
+  // plot, over the axis numbers (Drylab, Orbital Industries and Owkin on AI
+  // Scientists' range view, December 2026). They go round the half circle that
+  // opens into the plot instead, a quarter circle in a corner: the first and
+  // last sit on the edge, half in and half out like any single mark scored 0
+  // or 100, and the rest inside. The first by id takes the higher end, or the
+  // left end when both are level, as a pair puts its first on top or on the
+  // left. Returns [first angle, sweep] (y grows downward, so -π/2 is up), or
+  // null off the edges.
+  const arcOf = group => {
+    const { xScore: x, yScore: y } = group[0];
+    if (!group.every(node => node.xScore === x && node.yScore === y)) return null;
+    const side = x === 0 ? 'left' : x === 100 ? 'right' : '', end = y === 0 ? 'bottom' : y === 100 ? 'top' : '';
+    const half = Math.PI, quarter = Math.PI / 2;
+    return {
+      left: [-quarter, half], right: [-quarter, -half], bottom: [-half, half], top: [half, -half],
+      'left bottom': [-quarter, quarter], 'left top': [0, quarter], 'right bottom': [-quarter, -quarter], 'right top': [half, -quarter],
+    }[[side, end].filter(Boolean).join(' ')] ?? null;
   };
   // On a phone-width chart (`shareCircles`), two ties one score step apart can
   // sit so close that their circles cross, and one tie's marks would land
@@ -247,12 +271,14 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
       const angle = node => Math.atan2(node.y - cy, node.x - cx);
       group = [...group].sort((a, b) => angle(a) - angle(b) || byId(a, b));
     }
-    const spread = spreadOf(group), home = group.map(node => ({ x: node.x, y: node.y }));
+    const arc = cluster.length === 1 && group.length > 2 ? arcOf(group) : null;
+    const spread = arc ? spreadOf(group, Math.abs(arc[1]) / (group.length - 1)) : spreadOf(group), home = group.map(node => ({ x: node.x, y: node.y }));
     // A pair starts upright (the first mark straight above the point), or side
-    // by side on the top or bottom edge; larger ties start from the left and go round.
+    // by side on the top or bottom edge; larger ties start from the left and go
+    // round, or along their arc on an edge.
     const start = group.length === 2 && cluster.length === 1 && !sideBySide(group) ? -Math.PI / 2 : Math.PI;
     const at = (node, i, turn) => {
-      const angle = start + turn + 2 * Math.PI * i / group.length;
+      const angle = arc ? arc[0] + arc[1] * i / (group.length - 1) : start + turn + 2 * Math.PI * i / group.length;
       return { x: +(cx + spread * Math.cos(angle)).toFixed(2), y: +(cy + spread * Math.sin(angle)).toFixed(2) };
     };
     let best = 0;
@@ -261,11 +287,12 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
       const drift = turn => group.reduce((sum, node, i) => { const p = at(node, i, turn); return sum + (p.x - home[i].x) ** 2 + (p.y - home[i].y) ** 2; }, 0);
       let least = drift(0);
       for (let k = 1; k < 64; k++) { const turn = k * Math.PI / 32, value = drift(turn); if (value < least - 1e-6) { best = turn; least = value; } }
-    } else if (group.length > 2) {
+    } else if (group.length > 2 && !arc) {
       // A tie right next to another company's mark would set its marks on top
       // of that one. Only then is the circle turned, to the turn that clears
       // the neighbours most; every other tie keeps the usual turn. (A pair
-      // stays upright; the step below clears any neighbour.)
+      // stays upright, and an arc on the edge keeps its place; the step below
+      // clears any neighbour.)
       const others = nodes.filter(node => !group.includes(node));
       const clearance = turn => Math.min(Infinity, ...group.flatMap((node, i) => {
         const p = at(node, i, turn);

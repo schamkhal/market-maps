@@ -279,8 +279,9 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
       inclusion: m.market.inclusion,
       exclusions: m.market.exclusions ?? [],
       excludedNonUS: m.market.excludedNonUS ?? [],
-      // The list shows each name and reason; rounds stay in the data, behind the total.
-      judgedExcluded: (m.market.judgedExcluded ?? []).map(({ rounds, ...item }) => item),
+      // The list shows each name and reason; rounds stay in the data, behind the
+      // total, and a departed company's saved record and outcome stay in the data too.
+      judgedExcluded: (m.market.judgedExcluded ?? []).map(({ rounds, record, removedOn, outcome, ...item }) => item),
       // The score log stays in the data as the record of every change; the site does not show it.
       raisedLastYear: (({ since, totalUsd, companies, rounds }) => ({ since, totalUsd, companies, rounds: rounds.length }))(raisedInLastYear(m)),
       axes: m.market.axes,

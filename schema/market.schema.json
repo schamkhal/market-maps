@@ -84,6 +84,16 @@
                 "type": "array",
                 "description": "For a company that left the map because it shut down or was acquired: its funding rounds, so the 12-month total still counts them.",
                 "items": { "$ref": "#/$defs/fundingRound" }
+              },
+              "removedOn": { "type": "string", "format": "date", "description": "For a company that was on the map: the day it left." },
+              "outcome": {
+                "type": "string",
+                "enum": ["shut down", "pivoted", "acquired", "excluded"],
+                "description": "For a company that was on the map, what became of it: `shut down` (out of business, or its team now works on another project under a new brand: the owner's rule, December 9, 2026), `pivoted` (the same company, under its own name, now pursues another business), `acquired`, or `excluded` (still operating, but it no longer meets the map's criteria)."
+              },
+              "record": {
+                "type": "object",
+                "description": "For a company that was on the map: its full row as it stood when it left, kept so its funding and history are not lost. Never shipped to the site."
               }
             }
           }

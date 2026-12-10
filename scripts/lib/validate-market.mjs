@@ -81,6 +81,15 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
   };
   // A company that shut down or was acquired keeps its rounds on its judgedExcluded entry.
   for (const item of market.judgedExcluded ?? []) checkRounds(item.name, item.rounds);
+  // Rule 20: a company that leaves the map keeps its full row (`record`) with the
+  // day it left and what became of it, so its funding is never lost.
+  for (const item of market.judgedExcluded ?? []) {
+    const parts = ['record', 'removedOn', 'outcome'].filter(key => item[key] != null);
+    if (parts.length && parts.length < 3) fail(item.name, `a company that left the map needs record, removedOn and outcome together; ${['record', 'removedOn', 'outcome'].filter(key => !parts.includes(key)).join(' and ')} missing`);
+    if (item.record && !item.record.id) fail(item.name, 'its saved record has no company id');
+    if (after(item.removedOn)) fail(item.name, `removedOn ${item.removedOn} is after market.asOf`);
+    if (item.record && doc.companies.some(c => c.id === item.record.id)) fail(item.name, `"${item.record.id}" is still on the map, so it cannot also be a company that left it`);
+  }
 
   const ids = new Set();
   const unsourcedTotals = [];

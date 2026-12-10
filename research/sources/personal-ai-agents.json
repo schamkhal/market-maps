@@ -129,22 +129,6 @@
         }
       ]
     },
-    "martin": {
-      "pages": [
-        {
-          "url": "https://www.trymartin.com/",
-          "kind": "home"
-        },
-        {
-          "url": "https://docs.trymartin.com/introduction",
-          "kind": "docs"
-        },
-        {
-          "url": "https://www.trymartin.com/pricing",
-          "kind": "pricing"
-        }
-      ]
-    },
     "comet": {
       "pages": [
         {

@@ -302,6 +302,7 @@ test('each map shows money publicly raised in the last 12 months, and no score l
     assert.ok(site.raisedLastYear.totalUsd > 0 && site.raisedLastYear.since, 'the figure and the first day of its window travel to the page');
     assert.equal(site.scoreLog, undefined, 'the score log stays in the data');
     assert.ok(site.judgedExcluded.every(item => item.rounds === undefined), 'departed companies\' rounds stay behind the total');
+    assert.ok(site.judgedExcluded.every(item => item.record === undefined && item.removedOn === undefined && item.outcome === undefined), 'a departed company\'s saved record stays in the data');
     assert.doesNotMatch(page, /How have scores changed|scoreLogPanel|researchSummary|Positions reflect editorial judgment|latest rounds announced/);
     assert.match(page, /'publicly raised in the last 12 months'/);
     assert.doesNotMatch(page, /statsNote|Adds up every funding round/, 'no note sits under the hero figures');

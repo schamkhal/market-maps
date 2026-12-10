@@ -72,7 +72,107 @@
       {
         "name": "Nirva",
         "fails": "on sale or open for preorder",
-        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer. Reports said orders would open in November 2026 at $249, but Nirva's own site is empty and no report confirms that orders opened; it comes back when its preorders are confirmed"
+        "why": "Raised $33M (October 2026) for an eight-gram pendant that listens only to its wearer. Reports said orders would open in November 2026 at $249, but Nirva's own site is empty and no report confirms that orders opened; it comes back when its preorders are confirmed",
+        "removedOn": "2026-11-07",
+        "outcome": "excluded",
+        "record": {
+          "id": "nirva",
+          "name": "Nirva",
+          "company": "Nirva Labs",
+          "aliases": [],
+          "class": "independent",
+          "category": "audio",
+          "region": "US",
+          "hq": "California",
+          "website": "https://www.nirva.life",
+          "description": "Eight-gram AI pendant, also worn as a bracelet, that passively listens all day but only to its wearer's voice, filtering out others, and turns it into a journal with mood and relationship patterns in a companion app.",
+          "founded": 2025,
+          "founders": [
+            {
+              "linkedin": null,
+              "name": "Wei Lyu",
+              "role": "Co-founder & CEO; former Meta Reality Labs product leader"
+            },
+            {
+              "linkedin": null,
+              "name": "Jason Chen",
+              "role": "Co-founder; former Meta Reality Labs"
+            },
+            {
+              "linkedin": null,
+              "name": "Hanying Hu",
+              "role": "Co-founder; founded a fashion and jewelry brand"
+            }
+          ],
+          "parent": null,
+          "traction": "Orders open in November 2026 at $249, with first shipments expected by year end; battery lasts up to three days.",
+          "axes": {
+            "capture": {
+              "score": 75,
+              "rationale": "Always on, listening to the wearer's own speech and filtering out other voices."
+            },
+            "agency": {
+              "score": 30,
+              "rationale": "Journals the day and surfaces mood and relationship insights; it does not act in other apps."
+            },
+            "availability": {
+              "score": 25,
+              "rationale": "Preorders open in November 2026."
+            }
+          },
+          "lastRound": {
+            "series": "Pre-Series A",
+            "amountUsd": 25000000,
+            "postMoneyUsd": null,
+            "date": "2026-10-22",
+            "leads": [],
+            "otherInvestors": [
+              "Lightspeed Venture Partners",
+              "South Park Commons"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Follows an $8M seed earlier in 2026 from investors including Lightspeed and South Park Commons; sources differ on the new round's lead. Valuation not disclosed.",
+            "source": {
+              "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-22"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 33000000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-22"
+            }
+          },
+          "news": [
+            {
+              "title": "Nirva raises $33M for a pendant that only listens to you",
+              "url": "https://techcrunch.com/2026/10/22/nirva-raises-33m-for-a-pendant-that-only-listens-to-you/",
+              "publisher": "TechCrunch",
+              "date": "2026-10-22"
+            },
+            {
+              "title": "Nirva raises $8M seed for AI jewellery that tracks your mind",
+              "url": "https://dealroom.co/news/142480-nirva-raises-8m-seed-for-ai-jewellery-that-tracks-your-mind/",
+              "publisher": "Dealroom",
+              "date": "2026-07-31"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Nirva site: AI jewelry, orders open",
+              "url": "https://www.nirva.life",
+              "publisher": "Nirva",
+              "date": "2026-11-06"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-11-06"
+        }
       },
       {
         "name": "RayNeo X3 Pro",
@@ -102,7 +202,87 @@
       {
         "name": "Looktech",
         "fails": "funding",
-        "why": "Camera glasses with a Gemini-based assistant, sold from its own site. Its only money shown is HK$9.27M, about $1.2M, of Kickstarter preorders from 4,774 backers between December 2024 and February 2025, which is crowdfunding, not investment; no investor, valuation or material revenue is public. It was on this map until this edition."
+        "why": "Camera glasses with a Gemini-based assistant, sold from its own site. Its only money shown is HK$9.27M, about $1.2M, of Kickstarter preorders from 4,774 backers between December 2024 and February 2025, which is crowdfunding, not investment; no investor, valuation or material revenue is public. It was on this map until this edition.",
+        "removedOn": "2026-12-08",
+        "outcome": "excluded",
+        "record": {
+          "id": "looktech",
+          "name": "Looktech",
+          "company": "Looktech",
+          "aliases": [],
+          "class": "independent",
+          "category": "glasses",
+          "region": "China",
+          "hq": "Hong Kong",
+          "website": "https://www.looktech.ai",
+          "description": "Camera glasses with an AI assistant, Memo, built on Google's Gemini, that answers questions about what you see and hear, transcribes recordings and remembers your routines, preferences and past conversations; a 13MP camera takes photos and video on a voice command or a press. There is no display.",
+          "founded": null,
+          "founders": [],
+          "parent": null,
+          "traction": "4,774 Kickstarter backers pledged HK$9.27M, about $1.2M; backer shipments began in November 2025 and continued through mid-2026. Sold from its own site for $299, shipping in the contiguous US.",
+          "axes": {
+            "capture": {
+              "score": 20,
+              "rationale": "Looktech AI Glasses wake Memo on “Hey Memo” or the AI button for short exchanges, with the camera on request: the 20 anchor. Memo remembers your past conversations with it, but the glasses are not described recording meetings or listening continuously, so not above 20."
+            },
+            "agency": {
+              "score": 25,
+              "rationale": "Looktech’s Memo, built on Gemini, answers questions and transcribes recordings, remembering routines, preferences and past conversations: the 25 anchor, as for Brilliant Labs. Memory is not a proactive reminder or insight pushed to you, so it does not lift it."
+            },
+            "availability": {
+              "score": 50,
+              "rationale": "Sold from its own site for the contiguous US while Kickstarter shipments that began in November 2025 were still being fulfilled in July 2026: shipping in limited quantities in one market, the 50 anchor."
+            }
+          },
+          "lastRound": {
+            "series": "Kickstarter",
+            "amountUsd": 1190000,
+            "postMoneyUsd": null,
+            "date": "2025-02-05",
+            "leads": [],
+            "otherInvestors": [],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "HK$9,265,054 pledged by 4,774 backers between December 11, 2024 and February 5, 2025; crowdfunding, not equity.",
+            "source": {
+              "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
+              "publisher": "Kickstarter",
+              "date": "2026-11-08"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": null
+          },
+          "news": [],
+          "checks": [
+            {
+              "title": "Kickstarter campaign: HK$9.27M from 4,774 backers, Hong Kong; shipping updates from November 2025 to July 2026",
+              "url": "https://www.kickstarter.com/projects/looktech/looktech-smart-ai-glasses-and-hands-free-hd-camera",
+              "publisher": "Kickstarter",
+              "date": "2026-11-08"
+            },
+            {
+              "title": "Looktech store: $299; Memo powered by Gemini, on “Hey Memo” or the AI button, with memory of routines, preferences and past conversations; no display",
+              "url": "https://www.looktech.ai/products/ai-glasses-v2",
+              "publisher": "Looktech",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Looktech home page: Gemini, 13MP camera, open-ear audio; no recording features described",
+              "url": "https://www.looktech.ai/",
+              "publisher": "Looktech",
+              "date": "2026-12-06"
+            },
+            {
+              "title": "Looktech AI Glasses: Gemini assistant, 13MP camera, $299 with free US shipping",
+              "url": "https://www.looktech.ai/products/ai-glasses-v2",
+              "publisher": "Looktech",
+              "date": "2026-12-07"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-12-07"
+        }
       }
     ],
     "axes": {
@@ -2190,31 +2370,27 @@
         }
       },
       "lastRound": {
-        "series": "Seed",
-        "amountUsd": 3000000,
+        "series": "Venture round",
+        "amountUsd": null,
         "postMoneyUsd": null,
-        "date": "2023-06-01",
-        "leads": [
-          "Brendan Iribe",
-          "Adam Cheyer",
-          "Eric Migicovsky"
-        ],
+        "date": "2026-10-29",
+        "leads": [],
         "otherInvestors": [
-          "Plug and Play Ventures",
-          "Steve Sarowitz"
+          "Goodwater Capital",
+          "Brendan Iribe"
         ],
-        "confidence": "reported",
+        "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Later funding is not itemised; GamesBeat reports about $6M raised in total. Valuation not disclosed.",
+        "note": "Announced October 29, 2026 with the Halo launch: new funding from Goodwater Capital, with Brendan Iribe taking part. No lead was named and the amount was not disclosed. Valuation not disclosed. The $3M seed of June 2023 was led by Brendan Iribe, Adam Cheyer and Eric Migicovsky.",
         "source": {
-          "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
-          "publisher": "Road to VR",
-          "date": "2023-06-01"
+          "url": "https://venturebeat.com/business/brilliant-labs-launches-halo-glasses-a-new-generation-of-privacy-first-smartglasses",
+          "publisher": "Brilliant Labs via VentureBeat",
+          "date": "2026-10-29"
         }
       },
       "metrics": {
         "totalRaisedUsd": 6000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
           "publisher": "GamesBeat",
@@ -2222,6 +2398,12 @@
         }
       },
       "news": [
+        {
+          "title": "Brilliant Labs launches Halo glasses, backed by new funding from Goodwater Capital",
+          "url": "https://venturebeat.com/business/brilliant-labs-launches-halo-glasses-a-new-generation-of-privacy-first-smartglasses",
+          "publisher": "Brilliant Labs via VentureBeat",
+          "date": "2026-10-29"
+        },
         {
           "title": "Brilliant Labs is betting on gamification to bring smart glasses to the masses",
           "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
@@ -2274,7 +2456,30 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-09",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 3000000,
+          "date": "2023-06-01",
+          "leads": [
+            "Brendan Iribe",
+            "Adam Cheyer",
+            "Eric Migicovsky"
+          ],
+          "otherInvestors": [
+            "Plug and Play Ventures",
+            "Steve Sarowitz"
+          ],
+          "confidence": "reported",
+          "note": "Valuation not disclosed.",
+          "source": {
+            "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
+            "publisher": "Road to VR",
+            "date": "2023-06-01"
+          }
+        }
+      ]
     },
     {
       "id": "halliday",
@@ -2287,8 +2492,8 @@
       ],
       "class": "independent",
       "category": "glasses",
-      "region": "China",
-      "hq": "Shenzhen, China",
+      "region": "Singapore",
+      "hq": "Singapore",
       "website": "https://hallidayglobal.com",
       "description": "Halliday G2, camera-free AI glasses that project a small display into your view: Meeting Flow follows live conversations with translation, captions, research lookups and decision tracking, and offers an answer when someone in the room asks a question; transcripts follow the meeting.",
       "founded": null,

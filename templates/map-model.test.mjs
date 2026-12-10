@@ -297,10 +297,51 @@ test('a tied pair on the top or bottom edge sits side by side; on the left or ri
   for (const [x, y] of [[0, 75], [100, 40], [0, 100], [100, 0], [60, 50], [undefined, undefined]]) {
     assert.deepEqual(pair(x, y), { a: [100, 191.5], b: [100, 208.5] }, `x ${x}, y ${y}`);
   }
-  // Three or more tied go round as before, whatever the edge.
+  // Three or more tied are spread apart, whatever the edge.
   const three = ['a', 'b', 'c'].map(id => ({ id, x: 100, y: 200, r: 5, xScore: 50, yScore: 100 }));
   separateTies(three);
   assert.equal(new Set(three.map(n => `${n.x}|${n.y}`)).size, 3);
+});
+
+test('three or more tied on an edge go round a half circle into the plot, a quarter circle in a corner, never outside it', () => {
+  // The plot's point (100, 200); x grows to the right, y downward.
+  const tie = (xScore, yScore, radii = [5, 5, 5]) => {
+    const nodes = radii.map((r, i) => ({ id: 'abcd'[i], x: 100, y: 200, r, xScore, yScore }));
+    separateTies(nodes);
+    return nodes;
+  };
+  const clears = nodes => nodes.every((a, i) => nodes.every((b, j) => j <= i || Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + 2 - .02));
+  const near = (value, expected) => Math.abs(value - expected) < .02;
+  // Left edge (Drylab, Orbital Industries and Owkin on AI Scientists' range
+  // view): the first by id on the edge above the point, the second inside,
+  // the last on the edge below. None is left of the edge.
+  const [a, b, c] = tie(0, 50);
+  assert.ok(near(a.x, 100) && a.y < 200, 'first: on the edge, above');
+  assert.ok(b.x > 100 && near(b.y, 200), 'second: inside, level with the point');
+  assert.ok(near(c.x, 100) && c.y > 200, 'last: on the edge, below');
+  assert.ok(clears([a, b, c]));
+  // Four of mixed sizes on the right edge: above, upper left, lower left, below.
+  const right = tie(100, 40, [4, 9, 6, 5]);
+  assert.ok(right.every(node => node.x <= 100.02), 'none right of the edge');
+  assert.ok(near(right[0].x, 100) && near(right[3].x, 100), 'the first and last on the edge');
+  assert.ok(right[0].y < right[1].y && right[1].y < right[2].y && right[2].y < right[3].y, 'top to bottom in id order');
+  assert.ok(clears(right));
+  // Top and bottom edges: left to right, the middle one inside.
+  for (const [yScore, inside] of [[100, 1], [0, -1]]) {
+    const row = tie(60, yScore);
+    assert.ok(row.every(node => (node.y - 200) * inside >= -.02), `y ${yScore}: none outside`);
+    assert.ok(row[0].x < row[1].x && row[1].x < row[2].x && near(row[0].y, 200) && near(row[2].y, 200), `y ${yScore}: left to right, ends on the edge`);
+    assert.ok(clears(row));
+  }
+  // A corner: a quarter circle, both ends on its two edges.
+  const corner = tie(0, 0);
+  assert.ok(corner.every(node => node.x >= 99.98 && node.y <= 200.02), 'none outside the corner');
+  assert.ok(near(corner[0].x, 100) && corner[0].y < 200, 'first: up the left edge');
+  assert.ok(near(corner[2].y, 200) && corner[2].x > 100, 'last: along the bottom edge');
+  assert.ok(clears(corner));
+  // Off the edges a tie still goes round a full circle, starting on the left.
+  const middle = tie(50, 50);
+  assert.ok(middle[0].x < 100 && near(middle[0].y, 200));
 });
 
 test('companies with identical scores are drawn apart, a pair one above the other, never one hidden under the other', () => {

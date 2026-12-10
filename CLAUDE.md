@@ -51,7 +51,11 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   products qualify on the map's criteria. Excluded candidates go in
   `market.judgedExcluded` with the criterion they fail. When a company's funding
   cannot be found, say "not yet shown", not "unfunded". A company that shuts
-  down leaves the map and goes on that list.
+  down leaves the map and goes on that list. Any company that leaves keeps its
+  full row on its entry (`record`, `removedOn`, `outcome`); the owner will later
+  count startups that went out of business and the money they raised. A company
+  whose team moved to another project under a new brand counts as `shut down`; one
+  that changed its business under its own name, `pivoted`.
 - **Dates.** A round is dated the day it was announced; the deal date, if different,
   goes in the note.
 - **Scores.** Whole numbers in steps of 5, set against the rubric anchors, each with
