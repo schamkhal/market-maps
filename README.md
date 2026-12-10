@@ -253,8 +253,8 @@ same figures a mouse hover does.
 On screens wider than 700px the map is the default view and the sortable company
 list is one click away (`?view=table`). Since December 7, 2026 phones (700px and
 narrower) show the list only, since the map needs more room than a phone has: the
-Map / List switch and the chart options are gone there, and a line above the list
-says to open the page on a computer to see the map. A shared `?view=map` link opens
+Map / List switch and the chart options are gone there, and a line above the list,
+in red since December 10, says to open the page on a computer to see the map. A shared `?view=map` link opens
 the list on a phone and the map on a wider screen.
 The list has one column per axis plus valuation and total funding, and its headers
 sort. A click anywhere on a row opens its profile. A coloured dot marks each company's focus beside a short ownership tag, and a
