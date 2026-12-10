@@ -906,8 +906,8 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-28 entries, 18 US-based; the edition also covers Config (South Korea), microagi
-(Germany), Ropedia (Singapore), Humyn Labs (India), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
+29 entries, 18 US-based; the edition also covers Config (South Korea), microagi
+(Germany), Ropedia and Axis Robotics (Singapore), Humyn Labs (India), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
 Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
 November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
 6thSense, and the physical-AI data lines of Toloka, Appen, iMerit and AgiBot, and
@@ -942,6 +942,11 @@ records people at work and at home with tracked hands, stereo depth and a wearer
 and sells the footage as catalogue datasets and custom programs, after a $47M Series A
 ($26M of equity led by Accel and $21M of venture debt) and, by its own account, more
 than $50M in annualized revenue. It brings India to the map's regions, making 28.
+The same day, at the owner's call, **Axis Robotics** joined it: a Singapore company
+whose contributors teleoperate robots in a browser simulator, across 11,000+ tasks and
+7 robot types, and which also sells first-person video of real work, after a $12M seed
+led by Hack VC, making 29. Its profile notes that contributors sign each run on the
+Base blockchain and earn points the company plans to count toward a future airdrop.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
@@ -1238,15 +1243,15 @@ December 10, the other four maps December 9.
 - **Non-US coverage** was researched for Agentic Commerce in November 2026, and
   Xiaomi's and Alibaba's glasses joined AI Wearables then; Samsung's glasses,
   Memoket (China) and NeoSapien (India) joined it in December, and Humyn Labs
-  (India) joined Robot Training Data on December 10. The November candidate review
+  (India) and Axis Robotics (Singapore) joined Robot Training Data on December 10. The November candidate review
   added companies from China, Singapore, France, Switzerland, the UK, the Netherlands
   and Australia to the other worldwide maps; they may still miss non-US players.
   Personal AI Agents covers US companies only.
 - **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Iktos, RayNeo
   and Ralio, earlier rounds are not itemised, so total funding shows what is public
   and is drawn as a lower bound ("$50M+"). Lila Sciences' Series B and Brilliant
-  Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs and Hello Haven
-  show their one public round. Hub's total is the "more than" figure the company
+  Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs, Hello Haven and
+  Axis Robotics show their one public round. Hub's total is the "more than" figure the company
   states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
   Genspark's total is Dealroom's "more than $645M". Rokid's total is the more than
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
@@ -1264,8 +1269,8 @@ December 10, the other four maps December 9.
   Seed+. Insilico Medicine names no headquarters: its site lists offices in
   Cambridge (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed
   under China, where Insilico is listed in Hong Kong.
-- **Founders and LinkedIn links are incomplete.** Three independent companies
-  (Autolab, Halliday, GenRobot) list no founders, because
+- **Founders and LinkedIn links are incomplete.** Four independent companies
+  (Autolab, Halliday, GenRobot, Axis Robotics) list no founders, because
   their own pages and funding releases name none. 65 of 186 founders have no
   LinkedIn link: a link is added only where the profile names the same person,
   company and role.

@@ -4255,6 +4255,125 @@
       ],
       "locked": [],
       "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "axis-robotics",
+      "name": "Axis Robotics",
+      "company": "Anima Technology (Axis Robotics)",
+      "aliases": [
+        "AXIS",
+        "AXIS Robotics",
+        "Anima Technology"
+      ],
+      "class": "independent",
+      "category": "sim",
+      "region": "Singapore",
+      "hq": "Singapore",
+      "website": "https://axisrobotics.ai",
+      "description": "Sells robot training data built in simulation: demonstrations that contributors teleoperate in a browser simulator and trained policies scale up, across 11,000+ tasks and 7 robot types from single arms to a humanoid, delivered in LeRobot format. It also builds tasks for customers’ own robots, converts its tasks into their simulators, and sells first-person video of real work across 14 industries. Contributors sign each run on the Base blockchain and earn Axis Points, which the company plans to use as one input to a future contributor airdrop.",
+      "founded": 2025,
+      "founders": [],
+      "parent": null,
+      "traction": "Built 35 simulation tasks to Feagine’s skill list as training data for its Fi0 model, and converted 200 of its Franka tasks, with scenes and success checks, into SomaStacks’ RoboVerse / MuJoCo stack.",
+      "axes": {
+        "grounding": {
+          "score": 40,
+          "rationale": "Axis Ego, first-person video of real work across 14 industries with event-level annotation but no measured hand or body motion: video of people doing tasks, the 40 anchor. Its main corpus, demonstrations teleoperated in a browser simulator, is simulated data and does not hold it below."
+        },
+        "breadth": {
+          "score": 80,
+          "rationale": "Axis Ego spans 14 industry domains, from offices, warehouses and shops to homes, classrooms and clinics: many tasks across three or more kinds of settings, the 75 anchor. Its simulated demonstrations cover 7 robot types, from single arms to a humanoid: robot data on more than one kind of robot, one piece of the 100 anchor, a lift of 5."
+        },
+        "openness": {
+          "score": 75,
+          "rationale": "Axis sells off-the-shelf and custom simulation data and puts 10.9 TB of it, from 1,092 tasks, on Hugging Face: a large public dataset alongside paid programs, the 75 anchor. Its main open dataset, Franka-Datasets-v2, states no licence and refers users to Axis, and only the 14-minute Axis Ego sample is offered for commercial training, so its main corpus is not openly licensed and it is not lifted, as for Mecka."
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 12000000,
+        "postMoneyUsd": null,
+        "date": "2026-07-27",
+        "leads": [
+          "Hack VC"
+        ],
+        "otherInvestors": [
+          "Nomad Capital",
+          "Pi Network Ventures",
+          "10K Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced on July 27, 2026 in a company post on X, as The AI Insider reports; angel investors also took part. The AI Insider names the Pi investor Pi Core Team Ventures and calls Axis a California company; Axis’s own site gives Anima Technology Pte. Ltd., Singapore, and names the investor Pi Network Ventures. Valuation not disclosed.",
+        "source": {
+          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
+          "publisher": "The AI Insider",
+          "date": "2026-07-27"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 12000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
+          "publisher": "The AI Insider",
+          "date": "2026-07-27"
+        }
+      },
+      "news": [
+        {
+          "title": "Axis Robotics Raises $12M in Seed Funding to Develop Physical AI Data Engine",
+          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
+          "publisher": "The AI Insider",
+          "date": "2026-07-27"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Axis Robotics site: data stack; Anima Technology Pte. Ltd., Singapore, founded 2025, investors",
+          "url": "https://axisrobotics.ai/",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Simulation data: 11,000+ tasks, 7 robot types, 10.9 TB open, Feagine and SomaStacks",
+          "url": "https://axisrobotics.ai/data/simulation",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Axis Ego: 14-clip sample across 14 industries, open for commercial training",
+          "url": "https://ego.axisrobotics.ai/",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Contributor FAQ: runs signed on Base, Axis Points, planned airdrop",
+          "url": "https://axisrobotics.ai/education/faq",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Franka-Datasets-v2 on Hugging Face: no licence stated",
+          "url": "https://huggingface.co/datasets/axisrobotics/Franka-Datasets-v2",
+          "publisher": "Hugging Face",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Axis Robotics on Hugging Face: 15 datasets",
+          "url": "https://huggingface.co/axisrobotics",
+          "publisher": "Hugging Face",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "The AI Insider: $12M seed led by Hack VC, from a company post on X",
+          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
+          "publisher": "The AI Insider",
+          "date": "2026-12-10"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-10"
     }
   ]
 }

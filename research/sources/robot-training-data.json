@@ -352,6 +352,34 @@
           "kind": "product"
         }
       ]
+    },
+    "axis-robotics": {
+      "pages": [
+        {
+          "url": "https://axisrobotics.ai/",
+          "kind": "home"
+        },
+        {
+          "url": "https://axisrobotics.ai/data/simulation",
+          "kind": "product"
+        },
+        {
+          "url": "https://ego.axisrobotics.ai/",
+          "kind": "product"
+        },
+        {
+          "url": "https://axisrobotics.ai/blogs",
+          "kind": "blog"
+        },
+        {
+          "url": "https://axisrobotics.ai/education/faq",
+          "kind": "docs"
+        },
+        {
+          "url": "https://huggingface.co/axisrobotics",
+          "kind": "product"
+        }
+      ]
     }
   }
 }
