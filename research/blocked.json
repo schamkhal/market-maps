@@ -1,5 +1,5 @@
 {
-  "note": "Sites that refuse automated reading. The watch skips them and a refresh does not work around them: it uses another source or keeps the older date.",
+  "note": "Sites that refuse scripted reading. The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. No CAPTCHA solving and no disguised browsers.",
   "sites": [
     { "host": "businesswire.com", "reason": "answers automated requests with 403", "since": "2026-12-06" },
     { "host": "yicai.com", "reason": "browser access was not approved; read the story through another outlet", "since": "2026-12-06" },

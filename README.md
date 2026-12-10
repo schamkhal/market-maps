@@ -489,7 +489,7 @@ what it found.
 | File | What it holds |
 |------|---------------|
 | `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `facts` may list short quotes the watch should always find. |
-| `research/blocked.json` | Sites that refuse automated reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them and a refresh does not work around them. |
+| `research/blocked.json` | Sites that refuse scripted reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. Claude does not solve CAPTCHAs or disguise itself to pass bot checks; the owner can clear a check in the browser pane. Until December 10, 2026, when the owner lifted the rule, a refresh did not work around these sites. |
 | `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. |
 | `research/watch/<map>.json` | What the watch saw for each page: status, a hash of its text, its length, the day it last changed, feeds found. No page text. |
 

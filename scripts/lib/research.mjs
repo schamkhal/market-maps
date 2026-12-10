@@ -373,7 +373,7 @@ export const WATCH_ACTIONS = {
   unanchored: 'no quote recorded for this page: read it once and record one',
   'fact-missing': 'a recorded quote is no longer on the page: read it',
   thin: 'little or no text (drawn by script, or walled): read it in a browser',
-  blocked: 'refused automated reading: do not work around it; use another source',
+  blocked: 'refused scripted reading: read it in the browser, a subscription, or a syndicated or archived copy',
   error: 'did not load: fix the link or retry',
 };
 

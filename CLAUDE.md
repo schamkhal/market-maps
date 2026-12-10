@@ -28,9 +28,11 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   before changing a figure. Describe a company by its main business as its own
   site shows it.
 - **Checks.** Record every page visited to verify a fact in `checks`, dated the day
-  it was read. `lastVerified` is the newest check's date (rule 17). Pages that block
-  automated access are not worked around; use another source or leave the older
-  date.
+  it was read. `lastVerified` is the newest check's date (rule 17). A page that refuses
+  scripted reading is read another way: in the built-in browser, in the owner's Chrome
+  with their subscriptions, or through a syndicated copy, an archived copy or a filing.
+  Claude does not solve CAPTCHAs or disguise itself to pass bot checks; the owner can
+  clear a check in the browser pane.
 - **Research files** (README, Research tooling). Start a refresh with
   `npm run watch -- --map <map>` and `npm run report -- plan <map>`: read the pages it
   lists and every company due its monthly full read, and run the 90-day news search
