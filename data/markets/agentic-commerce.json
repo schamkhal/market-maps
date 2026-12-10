@@ -1125,8 +1125,8 @@
           },
           "monid": {
             "form": "stacked",
-            "x": "middle 11",
-            "y": "above 55",
+            "x": "middle 12",
+            "y": "above 51",
             "keep": true
           },
           "moonpay-agents": {

@@ -432,8 +432,8 @@
           },
           "even-realities": {
             "form": "stacked",
-            "x": "middle -48",
-            "y": "middle -22"
+            "x": "middle -57",
+            "y": "middle -19"
           },
           "friend": {
             "form": "inline",
@@ -532,8 +532,8 @@
           },
           "qwen-glasses": {
             "form": "stacked",
-            "x": "right 1",
-            "y": "middle -16",
+            "x": "middle 54",
+            "y": "middle -15",
             "keep": true
           },
           "rayneo-io": {

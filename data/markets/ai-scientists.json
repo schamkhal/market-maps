@@ -432,14 +432,19 @@
             "y": "below 0"
           },
           "chemlex": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 1"
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle -2"
           },
           "discovery-loop": {
             "form": "name",
-            "x": "middle 2",
-            "y": "below 1"
+            "x": "middle 1",
+            "y": "above 3"
+          },
+          "dp-technology": {
+            "form": "stacked",
+            "x": "middle -10",
+            "y": "middle -25"
           },
           "drylab": {
             "form": "name",
@@ -465,6 +470,11 @@
             "form": "stacked",
             "x": "middle -12",
             "y": "middle -12"
+          },
+          "labgenius": {
+            "form": "inline",
+            "x": "right 1",
+            "y": "middle 5"
           },
           "medra": {
             "form": "name",

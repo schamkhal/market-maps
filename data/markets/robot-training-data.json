@@ -326,6 +326,11 @@
             "x": "right 3",
             "y": "middle -14"
           },
+          "axis-robotics": {
+            "form": "name",
+            "x": "right 1",
+            "y": "middle 4"
+          },
           "axonnic": {
             "form": "name",
             "x": "middle -30",
@@ -360,6 +365,11 @@
             "form": "name",
             "x": "right 0",
             "y": "middle -8"
+          },
+          "humyn-labs": {
+            "form": "name",
+            "x": "middle 16",
+            "y": "above 2"
           },
           "imerit-physical-ai": {
             "form": "stacked",
@@ -407,6 +417,11 @@
             "form": "stacked",
             "x": "right 4",
             "y": "middle -7"
+          },
+          "axis-robotics": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 10"
           },
           "build-ai": {
             "form": "inline",
@@ -493,9 +508,9 @@
             "y": "above 3"
           },
           "doordash-tasks": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle -3"
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle 0"
           },
           "galaxea-open-world": {
             "form": "stacked",
@@ -532,6 +547,11 @@
             "x": "left 2",
             "y": "middle 6"
           },
+          "ropedia": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 10"
+          },
           "xdof": {
             "form": "name",
             "x": "middle 4",
@@ -545,8 +565,8 @@
             "y": "middle 20"
           },
           "doordash-tasks": {
-            "form": "stacked",
-            "x": "right 3",
+            "form": "inline",
+            "x": "left 1",
             "y": "middle -1"
           },
           "galaxea-open-world": {
@@ -578,6 +598,11 @@
             "form": "stacked",
             "x": "middle -26",
             "y": "middle 21"
+          },
+          "ropedia": {
+            "form": "stacked",
+            "x": "middle 15",
+            "y": "below 0"
           },
           "xdof": {
             "form": "stacked",

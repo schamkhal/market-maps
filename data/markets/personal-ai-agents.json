@@ -1096,8 +1096,13 @@
           },
           "town": {
             "form": "stacked",
-            "x": "left 3",
-            "y": "middle 12"
+            "x": "middle 29",
+            "y": "middle 27"
+          },
+          "wabi": {
+            "form": "stacked",
+            "x": "middle 6",
+            "y": "below 1"
           },
           "wajo": {
             "form": "stacked",
@@ -1126,6 +1131,11 @@
             "x": "right 3",
             "y": "middle -12"
           },
+          "hello-haven": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 7"
+          },
           "ohai": {
             "form": "inline",
             "x": "right 3",
@@ -1133,8 +1143,8 @@
           },
           "pally": {
             "form": "stacked",
-            "x": "left 3",
-            "y": "middle 15"
+            "x": "middle -2",
+            "y": "below 1"
           },
           "persona": {
             "form": "stacked",
@@ -1168,8 +1178,13 @@
           },
           "town": {
             "form": "stacked",
-            "x": "left 2",
-            "y": "middle 10"
+            "x": "right 1",
+            "y": "middle 29"
+          },
+          "wabi": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
           },
           "wajo": {
             "form": "stacked",
@@ -1185,20 +1200,30 @@
             "x": "middle -39",
             "y": "middle 7"
           },
-          "genspark": {
-            "form": "stacked",
-            "x": "middle -4",
-            "y": "middle 33"
-          },
-          "grok-bot": {
+          "duckbill": {
             "form": "stacked",
             "x": "middle 2",
-            "y": "above 1"
+            "y": "middle -25"
+          },
+          "genspark": {
+            "form": "stacked",
+            "x": "left 1",
+            "y": "middle 7"
+          },
+          "grok-bot": {
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle -6"
           },
           "hark": {
             "form": "stacked",
-            "x": "middle 34",
-            "y": "middle 24"
+            "x": "right 4",
+            "y": "middle 12"
+          },
+          "hello-haven": {
+            "form": "name",
+            "x": "middle 14",
+            "y": "above 1"
           },
           "littlebird": {
             "form": "name",
@@ -1210,6 +1235,11 @@
             "x": "middle 13",
             "y": "above 1"
           },
+          "mistlabs-ambi": {
+            "form": "name",
+            "x": "right 1",
+            "y": "middle -11"
+          },
           "persona": {
             "form": "stacked",
             "x": "left 4",
@@ -1217,13 +1247,13 @@
           },
           "poke": {
             "form": "stacked",
-            "x": "right 1",
-            "y": "middle -16"
+            "x": "right 2",
+            "y": "middle 9"
           },
           "simular": {
             "form": "name",
-            "x": "middle 24",
-            "y": "below 0"
+            "x": "middle 28",
+            "y": "middle 14"
           },
           "siri": {
             "form": "stacked",
@@ -1235,10 +1265,15 @@
             "x": "middle -14",
             "y": "below 1"
           },
+          "tomo": {
+            "form": "name",
+            "x": "middle 6",
+            "y": "middle 13"
+          },
           "town": {
             "form": "stacked",
-            "x": "middle -21",
-            "y": "middle 29"
+            "x": "middle 4",
+            "y": "below 4"
           },
           "underdog": {
             "form": "name",
@@ -1257,8 +1292,8 @@
           },
           "yutori": {
             "form": "name",
-            "x": "left 6",
-            "y": "middle -3"
+            "x": "left 1",
+            "y": "middle 7"
           }
         },
         "raised": {
@@ -1274,28 +1309,48 @@
           },
           "duckbill": {
             "form": "stacked",
-            "x": "right 1",
-            "y": "middle 1"
+            "x": "middle -12",
+            "y": "middle -11"
           },
           "genspark": {
             "form": "stacked",
-            "x": "middle -8",
-            "y": "below 4"
+            "x": "middle -41",
+            "y": "middle -14"
+          },
+          "grok-bot": {
+            "form": "inline",
+            "x": "left 3",
+            "y": "middle -8"
           },
           "hark": {
             "form": "stacked",
             "x": "middle 34",
             "y": "middle 24"
           },
+          "hello-haven": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -6"
+          },
           "littlebird": {
             "form": "stacked",
             "x": "middle 1",
             "y": "below 3"
           },
+          "maple": {
+            "form": "stacked",
+            "x": "middle -13",
+            "y": "middle 22"
+          },
           "microsoft-copilot": {
             "form": "stacked",
             "x": "middle 10",
             "y": "above 3"
+          },
+          "mistlabs-ambi": {
+            "form": "inline",
+            "x": "right 5",
+            "y": "middle 1"
           },
           "muse": {
             "form": "stacked",
@@ -1313,14 +1368,14 @@
             "y": "middle -5"
           },
           "poke": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle -22"
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 6"
           },
           "simular": {
             "form": "stacked",
-            "x": "middle 29",
-            "y": "below 0"
+            "x": "middle 30",
+            "y": "middle 20"
           },
           "siri": {
             "form": "stacked",
@@ -1337,10 +1392,15 @@
             "x": "middle -35",
             "y": "below 0"
           },
+          "tomo": {
+            "form": "stacked",
+            "x": "middle 3",
+            "y": "middle 22"
+          },
           "town": {
             "form": "stacked",
-            "x": "middle -22",
-            "y": "middle 27"
+            "x": "middle -5",
+            "y": "below 6"
           },
           "underdog": {
             "form": "name",
@@ -1356,6 +1416,11 @@
             "form": "inline",
             "x": "middle 34",
             "y": "above 4"
+          },
+          "yutori": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 13"
           }
         }
       }

@@ -98,6 +98,11 @@
             "x": "middle -38",
             "y": "middle -15"
           },
+          "delta-intelligence": {
+            "form": "name",
+            "x": "middle -6",
+            "y": "middle 13"
+          },
           "dream-labs": {
             "form": "name",
             "x": "right 2",
@@ -127,6 +132,11 @@
             "form": "stacked",
             "x": "right 2",
             "y": "middle -11"
+          },
+          "genesis-ai": {
+            "form": "stacked",
+            "x": "middle 45",
+            "y": "middle -20"
           },
           "lingbot-vla": {
             "form": "stacked",
@@ -182,8 +192,8 @@
           },
           "flux-3-action": {
             "form": "stacked",
-            "x": "middle 57",
-            "y": "below 5"
+            "x": "middle 52",
+            "y": "middle 24"
           },
           "galaxea": {
             "form": "stacked",
@@ -212,17 +222,22 @@
           },
           "rlwrld": {
             "form": "stacked",
-            "x": "left 0",
-            "y": "middle -5"
+            "x": "middle -28",
+            "y": "middle -8"
+          },
+          "spirit-ai": {
+            "form": "name",
+            "x": "left 6",
+            "y": "middle 8"
           },
           "tri-lbm": {
             "form": "stacked",
-            "x": "middle 50",
-            "y": "below 1"
+            "x": "middle 54",
+            "y": "below 3"
           },
           "x-square-robot": {
             "form": "name",
-            "x": "right 4",
+            "x": "right 0",
             "y": "middle 1"
           },
           "xiaomi-robotics": {
@@ -276,11 +291,31 @@
           },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "middle 64",
-            "y": "below 3"
+            "x": "middle 62",
+            "y": "middle 25"
           }
         },
         "raised": {
+          "1x": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle -11"
+          },
+          "delta-intelligence": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -17"
+          },
+          "dream-labs": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -1"
+          },
+          "flux-3-action": {
+            "form": "stacked",
+            "x": "middle 42",
+            "y": "below 1"
+          },
           "lingbot-vla": {
             "form": "stacked",
             "x": "left 5",
@@ -301,10 +336,20 @@
             "x": "right 1",
             "y": "middle -20"
           },
+          "tri-lbm": {
+            "form": "stacked",
+            "x": "middle -54",
+            "y": "middle -18"
+          },
+          "x-square-robot": {
+            "form": "name",
+            "x": "middle -45",
+            "y": "above 1"
+          },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "right 0",
-            "y": "middle 26"
+            "x": "middle 66",
+            "y": "middle 25"
           }
         }
       }
