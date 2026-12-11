@@ -254,6 +254,11 @@
             "x": "left 3",
             "y": "middle -10"
           },
+          "dream-labs": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 2"
+          },
           "flux-3-action": {
             "form": "stacked",
             "x": "middle 50",
@@ -354,7 +359,7 @@
         }
       }
     },
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-11",
     "scoreLog": []
   },
   "companies": [
@@ -1025,7 +1030,7 @@
       "lastRound": {
         "series": "Seed",
         "amountUsd": 90000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 300000000,
         "date": "2026-10-19",
         "leads": [
           "B Capital",
@@ -1036,14 +1041,17 @@
           "Unusual Ventures",
           "SV Angel",
           "Wing VC",
-          "Scribble Ventures"
+          "Scribble Ventures",
+          "500 Global",
+          "Transpose Platform Management",
+          "Addin Ventures"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": null,
-        "note": "Dream Labs came out of stealth with the seed round in October 2026, alongside Dream-1; its page gives the month, and the round is dated to The AI Insider’s report. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Dream Labs came out of stealth with the seed round in October 2026, alongside Dream-1; its page gives the month, and the round is dated to the day it was reported. Entered manually: an estimated $85M of seed convertible debt and equity, closing on July 31, 2026, at a $300M pre-money valuation, and three of the investors. How much of it was debt is not known, so its valuation is taken as the pre-money one. The amount shown is the $90M Dream Labs announced.",
         "source": {
-          "url": "https://theaiinsider.tech/2026/10/19/dream-labs-raises-90m-in-seed-funding-to-build-foundation-models-for-any-robot/",
-          "publisher": "The AI Insider",
+          "url": "https://www.dreamlabs.ai/research/dream-1/",
+          "publisher": "Dream Labs",
           "date": "2026-10-19"
         }
       },
@@ -1051,8 +1059,8 @@
         "totalRaisedUsd": 90000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://theaiinsider.tech/2026/10/19/dream-labs-raises-90m-in-seed-funding-to-build-foundation-models-for-any-robot/",
-          "publisher": "The AI Insider",
+          "url": "https://www.dreamlabs.ai/research/dream-1/",
+          "publisher": "Dream Labs",
           "date": "2026-10-19"
         }
       },
@@ -1082,10 +1090,31 @@
           "url": "https://theaiinsider.tech/2026/10/19/dream-labs-raises-90m-in-seed-funding-to-build-foundation-models-for-any-robot/",
           "publisher": "The AI Insider",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Dream-1: out of stealth with $90M in seed funding",
+          "url": "https://www.dreamlabs.ai/research/dream-1/",
+          "publisher": "Dream Labs",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Seed jointly led by B Capital and Kindred Ventures; other investors",
+          "url": "https://siliconangle.com/2026/10/19/dream-labs-raises-90m-to-help-build-more-intelligent-robots-with-simple-video-feeds/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Team: a small team in San Francisco",
+          "url": "https://www.dreamlabs.ai/team/",
+          "publisher": "Dream Labs",
+          "date": "2026-12-11"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-10"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "sereact",
@@ -1362,7 +1391,7 @@
       "class": "independent",
       "category": "own-robots",
       "region": "US",
-      "hq": null,
+      "hq": "Redwood City, California",
       "website": "https://www.dyna.co",
       "description": "Builds robots that run its own foundation models and rents them to businesses as a subscription, starting with folding laundry and napkins for hotels, laundries and restaurants. Dyna-2.1 (September 2026) adds Taku, a semi-humanoid on four steerable wheels, which ran a one-hour hotel-laundry workflow end to end.",
       "founded": 2024,
@@ -1391,7 +1420,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 120000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 624000000,
         "date": "2025-09-15",
         "leads": [
           "Robostrategy",
@@ -1400,14 +1429,21 @@
         ],
         "otherInvestors": [
           "NVentures",
+          "NVIDIA",
           "Amazon Industrial Innovation Fund",
           "Salesforce Ventures",
           "Samsung Next",
-          "LG Technology Ventures"
+          "LG Technology Ventures",
+          "INCE Capital",
+          "Big Brain Holdings",
+          "Trajectory Ventures",
+          "Top Harvest Capital",
+          "Mana Ventures",
+          "ZhenFund"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": null,
-        "note": "Dyna announced the round on September 15, 2025, when it turned one; the valuation was not disclosed. Business Insider reported on December 2, 2026 that Dyna was seeking about $300M at a $3B valuation, led by DCVC; Dyna declined to comment, and no round has been announced. Total funding shown is this round, a lower bound.",
+        "postMoneyConfidence": "manual",
+        "note": "Dyna announced the round on September 15, 2025, when it turned one; Bloomberg reported a valuation of more than $600 million. Business Insider reported on December 2, 2026 that Dyna was seeking about $300M at a $3B valuation, led by DCVC; Dyna declined to comment. Entered manually: the round as $112.9M of Series A equity and $7.2M of debt, closing on July 25, 2025, at a $511.2M pre-money valuation, so $624M post-money; most of the investor list; and a planned $300M round led by DCVC at an estimated $2.7B pre-money valuation, which has not closed and is not counted.",
         "source": {
           "url": "https://www.dyna.co/news/series-a",
           "publisher": "Dyna Robotics",
@@ -1415,13 +1451,8 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 120000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://www.dyna.co/news/series-a",
-          "publisher": "Dyna Robotics",
-          "date": "2025-09-15"
-        }
+        "totalRaisedUsd": 143500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1491,10 +1522,57 @@
           "url": "https://www.therobotreport.com/dyna-robotics-closes-120m-funding-round-to-scale-robotics-foundation-model/",
           "publisher": "The Robot Report",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Careers: based in Redwood City, California",
+          "url": "https://www.dyna.co/careers",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Series A: valuation of more than $600 million",
+          "url": "https://news.bloomberglaw.com/private-equity/dyna-robotics-raises-120-million-in-funding-from-nvidia-amazon",
+          "publisher": "Bloomberg via Bloomberg Law",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Newsroom: no post after May 2026",
+          "url": "https://www.dyna.co/news",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-11"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-10"
+      "locked": [
+        "lastRound.postMoneyUsd",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-11",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 23500000,
+          "date": "2025-03-25",
+          "leads": [
+            "First Round Capital",
+            "CRV"
+          ],
+          "otherInvestors": [
+            "HCVC",
+            "Neman Ventures",
+            "Sancus Ventures",
+            "Alumni Ventures",
+            "Plug and Play",
+            "Fellows Fund"
+          ],
+          "confidence": "manual",
+          "postMoneyUsd": 89000000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually: a $23.5M seed led by First Round Capital and CRV on March 25, 2025, at a $65.5M pre-money valuation, so $89M post-money.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "figure-ai",
