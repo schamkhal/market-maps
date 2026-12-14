@@ -11,7 +11,6 @@
  *   assets/build/site.<hash>.css        the shared stylesheet (map.css), named by its content
  *   assets/build/map.<hash>.js          the map page's script (map.js and the modules it imports)
  *   assets/build/search.<hash>.js       the company search, with the index of every company
- *   _headers                            lets browsers keep assets/build/ files for a year
  *   assets/logos/<market>/<file>        company logos for the list and profiles
  *   assets/previews/<name>.png          link-preview images (og:image), see scripts/lib/previews.mjs
  *   favicon.svg, favicon.ico, apple-touch-icon.png   the site icon
@@ -191,7 +190,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   const link = linker(relative);
   const files = new Map();
   // Shared files are named by their content, so a browser keeps each one until it
-  // changes, and a deploy that changes one gives it a new name (_headers).
+  // changes, and a deploy that changes one gives it a new name.
   const shared = (name, ext, text) => { const file = `build/${name}.${contentHash(text)}.${ext}`; files.set(`assets/${file}`, text); return file; };
   const cssFile = shared('site', 'css', templates.styles);
   const stylesheet = depth => `<link rel="stylesheet" href="${link.asset(depth, cssFile)}">\n`;
@@ -199,7 +198,9 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   const appFile = shared('map', 'js', bundle({
     'map-model.mjs': templates.model, 'label-layout.mjs': templates.layout, 'profile.mjs': templates.profile, 'map.js': templates.app,
   }, 'map.js'));
-  files.set('_headers', '/assets/build/*\n  Cache-Control: public, max-age=31536000, immutable\n');
+  // No long cache on these files: a deploy can reach a reader before its files
+  // do, and a missing file kept for a year would break the page for that reader.
+  // Named by content, an unchanged file costs a short "not modified" answer.
   // Link-preview images and the site icon, where scripts/previews.mjs has made them.
   const { previews: images = {}, brand = {} } = previews;
   for (const [name, bytes] of Object.entries(images)) files.set(`assets/previews/${name}.png`, bytes);

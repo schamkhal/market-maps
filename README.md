@@ -326,7 +326,7 @@ The map is maintained in `templates/map.html`, `map.css`, `map.js`,
 `map-model.mjs`, `label-layout.mjs`, `profile.mjs` and `site-search.mjs`; the build
 (`scripts/lib/site.mjs`) writes each map's data into its page and builds the rest
 into files every page shares, named by their content so a browser keeps each one
-until it changes (`_headers` lets it keep them for a year): `map.js` and the modules
+until it changes: `map.js` and the modules
 it imports, joined by `scripts/lib/bundle.mjs` into one script that still loads
 from `file://` (`assets/build/map.<hash>.js`), and `map.css`, the stylesheet of
 every page (`assets/build/site.<hash>.css`). Each module imports by name what it

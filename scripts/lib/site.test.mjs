@@ -225,7 +225,7 @@ test('the shared files are named by their content, and browsers may keep them', 
   assert.notEqual(sharedFile(one, 'search'), sharedFile(two, 'search'), 'the search script carries the index, so new companies rename it');
   const changed = buildSite(published, { templates: { ...templates, styles: templates.styles + '\n/* changed */' } }).files;
   assert.notEqual(sharedFile(changed, 'site'), sharedFile(one, 'site'), 'a changed stylesheet gets a new name');
-  assert.match(one.get('_headers'), /^\/assets\/build\/\*\n {2}Cache-Control: public, max-age=31536000, immutable\n$/);
+  assert.equal(one.get('_headers'), undefined, 'no long cache: a file missing for a moment during a deploy must not be kept');
 });
 
 test('the title, tagline and byline are in the page before any script runs', () => {
