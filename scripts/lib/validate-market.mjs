@@ -72,6 +72,9 @@ export function recordedRounds(company) {
     .reduce((sum, round) => sum + freshAmount(round), 0);
 }
 
+// Scores changed from this day on carry structured evidence (rule 8).
+export const STRUCTURED_FROM = '2026-12-15';
+
 export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLocaleDateString('en-CA') } = {}) {
   const errors = [], warnings = [];
   const validate = schemaValidator();
@@ -88,6 +91,8 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
   const categoryIds = new Set((market.categories ?? []).map(k => k.id));
   if (categoryIds.size !== (market.categories ?? []).length) fail('', 'duplicate id in market.categories');
   const axes = axisKeys(market);
+  // Each axis's anchors, from its rubric ("0 = …; 25 = …; …").
+  const anchors = Object.fromEntries(Object.values(market.axes ?? {}).filter(a => a?.key).map(a => [a.key, [...String(a.rubric ?? '').matchAll(/(?:^|;\s*)(\d+)\s*=/g)].map(m => Number(m[1]))]));
   if (new Set(axes).size !== axes.length) fail('', 'market.axes reuses an axis key');
   for (const key of axes) if (RESERVED_AXIS_KEYS.includes(key)) fail('', `axis key "${key}" collides with a page field; rename the axis`);
   const after = d => d && new Date(d) > new Date(market.asOf);
@@ -98,9 +103,19 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
     if (r.amountUsd == null || r.newMoneyUsd > r.amountUsd) fail(at, `${label}.newMoneyUsd must be part of ${label}.amountUsd`);
     if (!r.note) fail(at, `${label}.newMoneyUsd needs a note explaining the extension`);
   };
+  // Rule 21: a round's other dates, the day it closed and the day it
+  // was first reported, where either differs from the day it was announced.
+  const checkRoundDates = (at, label, r) => {
+    if (!r) return;
+    for (const key of ['closedOn', 'reportedOn']) if (after(r[key])) fail(at, `${label}.${key} ${r[key]} is after market.asOf`);
+    if (r.closedOn && r.closedOn === r.date) fail(at, `${label}.closedOn is the day it was announced; leave it out`);
+    if (r.reportedOn && !r.date) fail(at, `${label}.reportedOn needs the announcement date; a round never announced is dated the day it was first reported`);
+    else if (r.reportedOn && r.reportedOn >= r.date) fail(at, `${label}.reportedOn (${r.reportedOn}) must be before the day it was announced (${r.date}); a round first reported when it was announced needs none`);
+  };
   const checkRounds = (at, rounds, label = 'earlier round') => {
     for (const r of rounds ?? []) {
       if (after(r.date)) fail(at, `round dated ${r.date} is after market.asOf`);
+      checkRoundDates(at, `the ${r.series} ${label} of ${r.date}`, r);
       if (after(r.source?.date)) fail(at, `round source dated ${r.source.date} is after market.asOf`);
       if (after(r.postMoneySource?.date)) fail(at, `valuation source dated ${r.postMoneySource.date} is after market.asOf`);
       if (r.amountUsd != null && !STATED.includes(r.confidence)) fail(at, `a round with an amount cannot be "${r.confidence}"`);
@@ -132,6 +147,7 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
       const { lastRound: last, earlierRounds: earlier } = item.record;
       if (last?.amountUsd != null && !STATED.includes(last.confidence)) fail(item.name, `saved record: a round with an amount cannot be "${last.confidence}"`);
       checkNewMoney(item.name, 'saved record lastRound', last);
+      checkRoundDates(item.name, 'saved record lastRound', last);
       checkRounds(item.name, earlier);
       if (item.removedOn && last?.date > item.removedOn) fail(item.name, `saved record's last round (${last.date}) is after the day it left the map (${item.removedOn})`);
     }
@@ -217,6 +233,7 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
       if (round?.date && r.date > round.date) fail(at, `earlier round dated ${r.date} is after lastRound.date ${round.date}`);
     }
     checkNewMoney(at, 'lastRound', round);
+    checkRoundDates(at, 'lastRound', round);
 
     // Rule 7: a platform has no founders of its own — it needs a parent description
     // instead, so its page is as informative as an independent's.
@@ -224,7 +241,24 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
     if (c.class !== 'platform' && c.parent) warn(at, 'non-platform carries a parent description');
 
     // Rule 8: every score carries its reasoning; the profile shows it under the score.
-    for (const key of axes) if (c.axes[key] && !String(c.axes[key].rationale ?? '').trim()) fail(at, `no rationale on the ${key} score`);
+    // A score between two anchors names the anchor it meets (the highest at or
+    // below it). The structured evidence, where given: `product` (the product and
+    // version scored, which the reasoning names) and `evidence` (pages in the
+    // company's checks that the score rests on).
+    const checked = new Set((c.checks ?? []).map(k => String(k.url ?? '').replace(/\/$/, '')));
+    for (const key of axes) {
+      const s = c.axes[key];
+      if (!s) continue;
+      const reason = String(s.rationale ?? '');
+      if (!reason.trim()) { fail(at, `no rationale on the ${key} score`); continue; }
+      const steps = anchors[key] ?? [];
+      if (steps.length > 2 && !steps.includes(s.score)) {
+        const met = Math.max(...steps.filter(a => a <= s.score));
+        if (!new RegExp(`(^|[^\\d$.])${met}(?![\\d%])`).test(reason)) fail(at, `the ${key} score of ${s.score} sits between anchors, but its reasoning does not name the anchor it meets (${met})`);
+      }
+      if (s.product != null && !reason.toLowerCase().includes(String(s.product).toLowerCase())) fail(at, `the ${key} score's reasoning does not name the product it scores (${s.product})`);
+      for (const url of s.evidence ?? []) if (!checked.has(String(url).replace(/\/$/, ''))) fail(at, `the ${key} score's evidence ${url} is not one of the company's checks`);
+    }
 
     // Rule 9: categories are data, so a typo would silently drop a company
     // from every filter tab, and the page names each company's category.
@@ -330,6 +364,13 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
       if (before && before.to !== ch.from) fail(ch.id, `score log: ${ch.axis} went to ${before.to} on ${before.date}, but the entry of ${entry.date} starts from ${ch.from}`);
       latestLogged.set(key, { to: ch.to, date: entry.date });
     }
+  }
+  // Rule 8: a score changed from STRUCTURED_FROM on carries its evidence in
+  // structured form (`product` and `evidence`).
+  for (const [key, { to, date }] of latestLogged) {
+    if (date < STRUCTURED_FROM) continue;
+    const [id, axis] = key.split('|'), score = doc.companies.find(c => c.id === id)?.axes?.[axis];
+    if (score?.score === to && (!score.product || !score.evidence?.length)) fail(id, `the ${axis} score changed on ${date}, so it names its product and lists its evidence (\`product\`, \`evidence\`)`);
   }
   for (const [key, { to, date }] of latestLogged) {
     const [id, axis] = key.split('|');

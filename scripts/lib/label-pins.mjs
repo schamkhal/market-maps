@@ -5,30 +5,22 @@
 // (text-widths.mjs), and lists every pin that breaks a rule in some view.
 // On the site such a pin is placed automatically until it is moved, unless
 // the owner saved it anyway (`keep`).
-import { markRadius, bubbleRadius, labelFor, valueLabel, MAX_RADIUS, SIZES, separateTies } from '../../templates/map-model.mjs';
-import { chartFrame, quadrantLabels, pinnedLabels, DESIGN_WIDTH, DESIGN_MIN, OFF_MAP } from '../../templates/label-layout.mjs';
+import { SIZES } from '../../templates/map-model.mjs';
+import { viewFrame, viewNodes, viewQuadrants, sizeMaximum, pinnedLabels, DESIGN_WIDTH, OFF_MAP } from '../../templates/label-layout.mjs';
 import { toPagePayload } from './site.mjs';
 import { measureText } from './text-widths.mjs';
 
 export const verticalAxes = market => [market.axes?.y?.key, market.axes?.yAlt?.key].filter(Boolean);
 
-// The marks in a frame of the given width, as templates/map.js lays them out
-// (layoutFrame, layoutNodes): from DESIGN_MIN up, every frame shows the one
-// layout at DESIGN_WIDTH, scaled; a narrower frame is laid out at its width.
+// The marks in a frame of the given width, laid out by the same functions the
+// page uses (templates/label-layout.mjs: viewFrame, viewNodes, viewQuadrants).
 // `pinned`: whether the owner's hand-placed labels apply there (they belong
 // to the design layout only).
 export function layoutAt(doc, axis, size, width = DESIGN_WIDTH) {
-  const rows = toPagePayload(doc), xKey = doc.market.axes.x.key;
-  const frame = chartFrame(width >= DESIGN_MIN ? DESIGN_WIDTH : width, MAX_RADIUS, rows.length), { W, H, m, compact, maxRadius } = frame;
-  const max = Math.max(0, ...rows.filter(c => c.cls !== 'platform').map(c => c[size] || 0)) || 1;
-  const nodes = rows.map(c => ({
-    id: c.id, name: labelFor(c), value: valueLabel(c, size),
-    x: m.l + c[xKey] / 100 * (W - m.l - m.r), y: H - m.b - c[axis] / 100 * (H - m.t - m.b), xScore: c[xKey], yScore: c[axis],
-    r: markRadius(c, size, max, maxRadius), dot: bubbleRadius(c, size, max, maxRadius), square: c.cls === 'platform',
-  }));
-  separateTies(nodes, { shareCircles: compact });
-  const fixed = quadrantLabels({ names: doc.market.quadrants?.[axis], W, H, m, compact, measure: measureText }).map(q => q.box);
-  return { frame, nodes, fixed, pinned: W === DESIGN_WIDTH };
+  const rows = toPagePayload(doc), frame = viewFrame(width, rows.length);
+  const nodes = viewNodes(rows, { xKey: doc.market.axes.x.key, axis, size, frame, max: sizeMaximum(rows, size) });
+  const fixed = viewQuadrants(doc.market.quadrants?.[axis], frame, measureText).map(q => q.box);
+  return { frame, nodes, fixed, pinned: frame.W === DESIGN_WIDTH };
 }
 // The marks at the design width, where the hand-placed labels apply.
 export const designLayout = (doc, axis, size) => layoutAt(doc, axis, size, DESIGN_WIDTH);

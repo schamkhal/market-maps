@@ -23,6 +23,8 @@
 // cannot meet the rules is left off (`null`); its mark keeps its tooltip,
 // accessible name and profile.
 
+import { MAX_RADIUS, markRadius, bubbleRadius, labelFor, valueLabel, separateTies } from './map-model.mjs';
+
 const overlapArea = (a, b) => Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y));
 const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
 // The leader runs from the mark's centre to the nearest point of its label box.
@@ -290,6 +292,37 @@ export function pinnedLabels({ nodes, pins, W, H, m, measure, fixed = [], keepBr
  * @param pinned  Map<id, label> of labels placed by hand (pinnedLabels), which stay put
  * @returns {{ labels: Map<string, {box, full, name, value, score} | null>, hidden: number }}
  */
+// One view of the map (a vertical axis at a bubble size), laid out the same
+// way wherever it is measured: on the page (templates/map.js), by the pin
+// checks (scripts/lib/label-pins.mjs) and by the layout report
+// (scripts/lib/reports.mjs). Change it here and all three follow.
+//
+// The frame a chart of `width` is laid out in. From DESIGN_MIN up, every
+// frame shows the one design layout at DESIGN_WIDTH, scaled; a narrower frame
+// is laid out at its own width. `design` forces the design layout (the
+// arranging tool).
+export const viewFrame = (width, count, design = false) =>
+  chartFrame(design || width >= DESIGN_MIN ? DESIGN_WIDTH : width, MAX_RADIUS, count);
+// The largest figure of a bubble size on the whole map, which sets the biggest
+// bubble. Platform products are drawn as squares and do not count.
+export const sizeMaximum = (rows, size) =>
+  Math.max(0, ...rows.filter(c => c.cls !== 'platform').map(c => c[size] || 0)) || 1;
+// Every mark of a view: its place, its size and its label's text. `max` is
+// the map's sizeMaximum, so filtering the list never resizes the bubbles.
+export function viewNodes(rows, { xKey, axis, size, frame, max }) {
+  const { compact, W, H, m, maxRadius } = frame;
+  const nodes = rows.map(company => ({
+    id: company.id, company, name: labelFor(company), value: valueLabel(company, size),
+    x: m.l + company[xKey] / 100 * (W - m.l - m.r), y: H - m.b - company[axis] / 100 * (H - m.t - m.b), xScore: company[xKey], yScore: company[axis],
+    r: markRadius(company, size, max, maxRadius), dot: bubbleRadius(company, size, max, maxRadius), square: company.cls === 'platform',
+  }));
+  separateTies(nodes, { shareCircles: compact });
+  return nodes;
+}
+// The quadrant names of a view and the boxes labels must keep clear of.
+export const viewQuadrants = (names, frame, measure) =>
+  quadrantLabels({ names, W: frame.W, H: frame.H, m: frame.m, compact: frame.compact, measure });
+
 export function placeLabels(args) {
   // Names come before values. When a name cannot be placed, the labels around
   // it give up their value line (it stays in the tooltip and profile) and the

@@ -1,8 +1,8 @@
 // One company profile, rendered from the compact page payload into the map's
 // profile drawer. It is the whole profile: every figure, caveat and source.
 //
-// The build strips these import lines when it inlines this file after
-// map-model.mjs in the page's single module script.
+// The build joins it into the map's shared script (scripts/lib/bundle.mjs),
+// where it sees only the names it imports here.
 import { CATEGORIES, OWNERSHIP, CONFIDENCE, CONFIDENCE_MEANING, AXES, AXIS_NAMES, esc, date, money, figure, initials, valueConfidence, raisedConfidence, isDealPrice, safeUrl } from './map-model.mjs';
 
 export const categoryColor = company => CATEGORIES[company.cat]?.color || CATEGORIES.all.color;

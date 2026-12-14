@@ -223,7 +223,9 @@
       "required": ["score"],
       "properties": {
         "score": { "type": "integer", "minimum": 0, "maximum": 100, "multipleOf": 5 },
-        "rationale": { "type": "string" }
+        "rationale": { "type": "string" },
+        "product": { "type": "string", "minLength": 1, "description": "The product and version the score rests on, as the reasoning names it (Genie 4, not \"Genie\")." },
+        "evidence": { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" }, "description": "The pages the score rests on, each one of the company's `checks`. Required for a score changed from 2026-12-15 on." }
       }
     },
 
@@ -250,7 +252,9 @@
           "description": "When `amountUsd` restates a round that opened earlier (an extension), the new money announced on `date`. The 12-month total counts this instead of `amountUsd`."
         },
         "postMoneyUsd": { "type": ["number", "null"], "minimum": 0, "description": "The round's post-money valuation, where known." },
-        "date": { "type": ["string", "null"], "format": "date", "description": "The day the round was announced." },
+        "date": { "type": ["string", "null"], "format": "date", "description": "The day the round was announced, by the company or its investors. A round never announced is dated the day it was first reported." },
+        "closedOn": { "type": ["string", "null"], "format": "date", "description": "The day the deal closed, where the company, an investor or a filing gives one that differs from `date`. Before or after the announcement." },
+        "reportedOn": { "type": ["string", "null"], "format": "date", "description": "The day the press first reported the round, where that was before it was announced (`date`)." },
         "leads": { "type": "array", "items": { "type": "string" } },
         "otherInvestors": { "type": "array", "items": { "type": "string" } },
         "confidence": { "$ref": "#/$defs/confidence" },

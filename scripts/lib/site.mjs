@@ -8,7 +8,10 @@
  *   <market>/index.html                 each market's interactive map
  *   <market>/<company>/index.html       a forward to that company's profile on its map
  *   404.html                            not-found page (production builds only)
- *   assets/site.css                     the shared stylesheet (map.css)
+ *   assets/build/site.<hash>.css        the shared stylesheet (map.css), named by its content
+ *   assets/build/map.<hash>.js          the map page's script (map.js and the modules it imports)
+ *   assets/build/search.<hash>.js       the company search, with the index of every company
+ *   _headers                            lets browsers keep assets/build/ files for a year
  *   assets/logos/<market>/<file>        company logos for the list and profiles
  *   assets/previews/<name>.png          link-preview images (og:image), see scripts/lib/previews.mjs
  *   favicon.svg, favicon.ico, apple-touch-icon.png   the site icon
@@ -23,6 +26,7 @@ import { configureCategories, configureAxes, esc } from '../../templates/map-mod
 import { renderHub } from './hub.mjs';
 import { PREVIEW } from './previews.mjs';
 import { raisedInLastYear, recentRounds } from './funding.mjs';
+import { bundle, parseModule, contentHash } from './bundle.mjs';
 
 export const FONTS_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap';
 
@@ -108,7 +112,6 @@ function linker(relative) {
   };
 }
 
-const stripImports = source => source.replace(/^import\s[^;]+;\s*$/gm, '');
 const inlineJSON = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const BRAND_ICON = '<span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
 const SEARCH_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10.5 10.5 3.6 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
@@ -187,7 +190,16 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   const legacy = orderMarkets(markets)[0];
   const link = linker(relative);
   const files = new Map();
-  files.set('assets/site.css', templates.styles);
+  // Shared files are named by their content, so a browser keeps each one until it
+  // changes, and a deploy that changes one gives it a new name (_headers).
+  const shared = (name, ext, text) => { const file = `build/${name}.${contentHash(text)}.${ext}`; files.set(`assets/${file}`, text); return file; };
+  const cssFile = shared('site', 'css', templates.styles);
+  const stylesheet = depth => `<link rel="stylesheet" href="${link.asset(depth, cssFile)}">\n`;
+  // The map page's script: map.js and the modules it imports, each in its own scope (bundle.mjs).
+  const appFile = shared('map', 'js', bundle({
+    'map-model.mjs': templates.model, 'label-layout.mjs': templates.layout, 'profile.mjs': templates.profile, 'map.js': templates.app,
+  }, 'map.js'));
+  files.set('_headers', '/assets/build/*\n  Cache-Control: public, max-age=31536000, immutable\n');
   // Link-preview images and the site icon, where scripts/previews.mjs has made them.
   const { previews: images = {}, brand = {} } = previews;
   for (const [name, bytes] of Object.entries(images)) files.set(`assets/previews/${name}.png`, bytes);
@@ -211,16 +223,15 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   }
 
   // One search script serves every page, with the company index in front of it.
-  if (templates.search) files.set('assets/search.js', `(function () {\n'use strict';\n${stripImports(templates.search).replace(/^export /gm, '')}\nstartSearch(${inlineJSON(searchIndex(maps))});\n})();\n`);
-  const search = depth => templates.search ? searchBox({ root: link.root(depth, ''), file: relative ? 'index.html' : '', script: link.asset(depth, 'search.js') }) : '';
+  const searchFile = templates.search && shared('search', 'js', `(function () {\n'use strict';\n${parseModule('site-search.mjs', templates.search).body.trim()}\nstartSearch(${inlineJSON(searchIndex(maps))});\n})();\n`);
+  const search = depth => templates.search ? searchBox({ root: link.root(depth, ''), file: relative ? 'index.html' : '', script: link.asset(depth, searchFile) }) : '';
 
   const mapsFor = depth => maps.map(m => ({ id: m.market.id, name: m.market.name, edition: m.market.edition ?? null, href: link.map(depth, m.market.id) }));
 
   // Static pages share the map's stylesheet, masthead and footer, so a visitor
   // arriving from search sees the same product as one arriving from the map.
   // The wordmark always leads to the hub.
-  const shell = (inner, { depth, title, desc, url, nav = '', mainClass = 'doc-page', head = '', image = null }) => wrapDoc(`<link rel="stylesheet" href="${link.asset(depth, 'site.css')}">
-<div class="page">
+  const shell = (inner, { depth, title, desc, url, nav = '', mainClass = 'doc-page', head = '', image = null }) => wrapDoc(`<div class="page">
   <header class="masthead">
     <a class="wordmark" href="${link.home(depth)}">${BRAND_ICON}AI Market maps</a>
     ${nav ? `<nav aria-label="Main navigation">${nav}</nav>` : ''}
@@ -228,7 +239,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   </header>
   <main class="${mainClass}">${inner}</main>
   <footer class="site-footer"><span>Educational use only · not investment advice</span></footer>
-</div>`, { title, desc, url, head: icons(depth) + head, image });
+</div>`, { title, desc, url, head: stylesheet(depth) + icons(depth) + head, image });
   const backToMaps = depth => `<a href="${link.home(depth)}">← All maps</a>`;
 
   /* ---------- 1. the hub ------------------------------------------------- */
@@ -256,18 +267,17 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   for (const m of maps) {
     configureCategories(m.market.categories, m.market.allDescription);
     configureAxes(m.market.axes);
-    // The home link and the title are right in the HTML itself, before any script runs.
+    // The home link, title, tagline and byline are in the HTML itself, so the top
+    // of the page has its final size before any script runs.
+    const { tagline, author } = m.market;
     let page = templates.page
       .replaceAll('data-home href="./"', () => `data-home href="${link.home(1)}"`)
       .replace('<h1 id="pageTitle"></h1>', () => `<h1 id="pageTitle">${esc(m.market.name)}</h1>`)
-      .replace('<!--__SEARCH__-->', () => search(1));
-    page = page.replace('/*__STYLES__*/', () => templates.styles);
-    page = page.replace('/*__MODEL__*/', () => templates.model);
-    page = page.replace('/*__LAYOUT__*/', () => stripImports(templates.layout));
-    page = page.replace('/*__PROFILE__*/', () => stripImports(templates.profile));
-    page = page.replace('/*__APP__*/', () => templates.app);
-    page = page.replace('/*__DATA__*/[]', () => inlineJSON(toPagePayload(m, { logo: id => logoHrefs[m.market.id]?.[id] ?? null })));
-    page = page.replace('/*__SITE__*/null', () => inlineJSON({
+      .replace('<p class="lede" id="tagline"></p>', () => tagline ? `<p class="lede" id="tagline">${esc(tagline)}</p>` : '')
+      .replace('<p class="byline" id="byline"></p>', () => author ? `<p class="byline" id="byline">By <strong>${esc(author)}</strong></p>` : '')
+      .replace('<!--__SEARCH__-->', () => search(1))
+      .replace('/*__APP_SRC__*/', () => link.asset(1, appFile));
+    page = page.replace('/*__PAGE__*/', () => inlineJSON({ data: toPagePayload(m, { logo: id => logoHrefs[m.market.id]?.[id] ?? null }), site: {
       marketId: m.market.id,
       asOf: m.market.asOf,
       name: m.market.name,
@@ -293,12 +303,12 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
       defaultSize: m.market.defaultSize ?? 'valuation',
       home: link.home(1),
       maps: maps.length > 1 ? mapsFor(1) : [],
-    }));
+    } }));
     files.set(`${m.market.id}/index.html`, wrapDoc(page, {
       title: `${m.market.name} Market Map`,
       desc: m.market.definition,
       url: `${siteUrl}/${m.market.id}/`,
-      head: icons(1),
+      head: stylesheet(1) + icons(1),
       image: preview(m.market.id, mapAlt(m)),
     }));
   }

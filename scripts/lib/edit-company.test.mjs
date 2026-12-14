@@ -80,8 +80,18 @@ test('score fields follow the market axes', () => {
 });
 test('a score change needs a reason and is logged, and the map date stays put', () => {
   assert.throws(() => save('hark', { 'axes.autonomy.score': '60' }), /say why/);
-  const { doc, notes, errors } = save('hark', { 'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.' });
+  const hark = dataset.companies.find(c => c.id === 'hark');
+  // From December 15, 2026 a changed score also names its product and evidence (rule 8).
+  assert.match(save('hark', { 'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.' }).errors.map(e => e.msg).join(), /names its product and lists its evidence/);
+  const product = hark.axes.autonomy.rationale.match(/\b(Hark)\b/i)?.[1] ?? 'Hark';
+  const { doc, notes, errors } = save('hark', {
+    'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.',
+    'axes.autonomy.rationale': `${product} now works unprompted. ${hark.axes.autonomy.rationale}`,
+    'axes.autonomy.product': product, 'axes.autonomy.evidence': `${hark.checks[0].url}\n\n`,
+  });
   assert.deepEqual(errors, [], 'an ordinary logged score edit passes validation');
+  assert.deepEqual(doc.companies.find(c => c.id === 'hark').axes.autonomy.evidence, [hark.checks[0].url], 'one URL per line, blank lines dropped');
+  assert.equal(save('hark', { 'axes.autonomy.product': '', 'axes.autonomy.evidence': '' }).doc.companies.find(c => c.id === 'hark').axes.autonomy.product, undefined, 'left empty, the fields stay absent');
   const entry = doc.market.scoreLog.at(-1);
   assert.equal(entry.date, TODAY);
   assert.deepEqual(entry.changes, [{ id: 'hark', axis: 'autonomy', from: dataset.companies.find(c => c.id === 'hark').axes.autonomy.score, to: 60, why: 'Shows unprompted work now.' }]);

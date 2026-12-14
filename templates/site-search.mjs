@@ -2,7 +2,7 @@
 // matches across all maps as you type; choosing one opens that company's
 // profile on its map (on the same map without a reload).
 //
-// The build (scripts/lib/site.mjs) ships this file as assets/search.js: a
+// The build (scripts/lib/site.mjs) ships this file as assets/build/search.<hash>.js: a
 // classic script, so relative builds work from file://, with the company
 // index written in front of it and every `export` dropped. Keep it free of
 // imports.

@@ -1,4 +1,4 @@
-// Pure, DOM-free helpers shared by the map (inlined into the page), the
+// Pure, DOM-free helpers shared by the map (its shared script), the
 // profile renderer, the build, and the node:test suite.
 
 // Focus categories come from market.categories in the dataset. `all` is the

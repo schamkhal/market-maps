@@ -1685,7 +1685,7 @@
           "date": "2025-10-14",
           "leads": [],
           "confidence": "reported",
-          "note": "Reuters reported the extension as $115M, bringing the Series A to $350M and valuing Lila at more than $1.3B.",
+          "note": "Reuters reported the extension as $115M, bringing the Series A to $350M and valuing Lila at more than $1.3B. Lila's own post on closing the Series A is dated October 10, 2025; its earliest archived copy is from October 14, the day of Reuters' report, so the map keeps October 14 (the owner's call, December 14, 2026).",
           "source": {
             "url": "https://finance.yahoo.com/news/exclusive-ai-lab-lila-sciences-101645837.html",
             "publisher": "Reuters via Yahoo Finance",

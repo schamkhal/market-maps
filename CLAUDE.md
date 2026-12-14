@@ -31,8 +31,6 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   it was read. `lastVerified` is the newest check's date (rule 17). A page that refuses
   scripted reading is read another way: in the built-in browser, in the owner's Chrome
   with their subscriptions, or through a syndicated copy, an archived copy or a filing.
-  Claude does not solve CAPTCHAs or disguise itself to pass bot checks; the owner can
-  clear a check in the browser pane.
 - **Research files** (README, Research tooling). Start a refresh with
   `npm run watch -- --map <map>` and `npm run report -- plan <map>`: read the pages it
   lists and every company due its monthly full read, and run the 90-day news search
@@ -58,8 +56,9 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   count startups that went out of business and the money they raised. A company
   whose team moved to another project under a new brand counts as `shut down`; one
   that changed its business under its own name, `pivoted`.
-- **Dates.** A round is dated the day it was announced; the deal date, if different,
-  goes in the note.
+- **Dates.** A round is dated the day it was announced (`date`). A different closing
+  day goes in `closedOn`, an earlier press report in `reportedOn`, and the note says
+  so too (the site shows neither field).
 - **Scores.** Whole numbers in steps of 5, set against the rubric anchors, each with
   a rationale. Never change a score to fix the layout; fix the label placer
   instead. Log every change in `market.scoreLog` with its reason (rule 18).
@@ -68,5 +67,26 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   - A score between anchors names, in its rationale, the anchor the company meets
     and what lifts it above that anchor or holds it below the next.
   - Each rationale names the product and version it scores (Genie 4, not "Genie").
+    A score you set or change also records them as `product`, and lists in `evidence`
+    the `checks` pages it rests on (rule 8).
   - What counts: shipped features, including invite-only betas and research
     previews. Announced features are mentioned but not scored.
+
+## Reading the handbook
+
+The README is about 29K tokens; don't read it whole. `npm run handbook` lists its
+sections with their sizes, and `npm run handbook -- "<title>"` prints one (several
+titles print several). Read the sections the task needs:
+
+| Task | Sections |
+|---|---|
+| Refresh a map | "Refreshing a map" (includes "Research tooling"), "Scope of map <NN>", "Editorial policy" |
+| Judge a candidate or an exclusion | "Editorial policy", "Scope of map <NN>" |
+| Score or reassess | "Scope of map <NN>", "Editorial policy" |
+| Add or edit a round or figure | "The data model", "Validation rules" |
+| A validate error or warning | "Validation rules" |
+| Labels or the map page | "Exploring the map", "Arranging labels by hand" |
+| Site, build or link previews | "The site", "Link previews and the site icon" |
+| Before a push | "Seeing it before you push" |
+| A new map | "Adding a market", "The data model", "Validation rules" |
+| Limits and open problems | "Known gaps" |

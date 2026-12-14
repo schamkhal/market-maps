@@ -28,7 +28,17 @@ const all = [dataset, worldModels, third];
 // covered without anyone adding it here.
 const everyMap = fs.readdirSync(path.join(ROOT, 'data/markets')).filter(f => f.endsWith('.json')).sort().map(load);
 
-const siteJSON = html => JSON.parse(html.match(/const SITE = (\{.*?\});\n/)[1]);
+// A map page's data and settings, from the JSON block the build writes into it.
+const pageJSON = html => JSON.parse(html.match(/<script type="application\/json" id="mapData">(.*?)<\/script>/)[1]);
+const siteJSON = html => pageJSON(html).site;
+// The file a page's <script src> or stylesheet <link> names, resolved against the page.
+const linked = (files, page, pattern) => {
+  const href = files.get(page).match(pattern)[1];
+  return href.startsWith('/') ? href.slice(1) : path.posix.normalize(path.posix.join(path.posix.dirname(page), href));
+};
+// A map page as the browser runs it: its HTML, the shared script and the stylesheet.
+const asRun = (files, page) => files.get(page) + files.get(linked(files, page, /<script src="([^"]*map\.[0-9a-f]+\.js)" defer>/)) + files.get(linked(files, page, /<link rel="stylesheet" href="([^"]*site\.[0-9a-f]+\.css)">/));
+const sharedFile = (files, name) => [...files.keys()].find(file => new RegExp(`^assets/build/${name}\\.[0-9a-f]{10}\\.(js|css)$`).test(file));
 // Every internal href/src in every page must name a file the build emitted.
 function brokenLinks(files, relative) {
   const broken = [];
@@ -72,7 +82,7 @@ test('every page carries the company search, and every result leads to a map tha
   const total = all.reduce((n, m) => n + m.companies.length, 0);
   for (const relative of [true, false]) {
     const { files } = buildSite(all, { templates, relative });
-    const script = files.get('assets/search.js');
+    const script = files.get(sharedFile(files, 'search'));
     assert.ok(script, 'the search script is built');
     assert.doesNotMatch(script, /^\s*(import|export)\s/m, 'a classic script, so file:// builds run it');
     assert.doesNotThrow(() => new Function(script), 'it parses as a classic script');
@@ -89,7 +99,7 @@ test('every page carries the company search, and every result leads to a map tha
       const html = files.get(file);
       const mount = html.match(/<div class="site-search" data-site-search data-root="([^"]*)" data-file="([^"]*)">/);
       assert.ok(mount, `${file} has the search box`);
-      assert.equal(resolve(file, html.match(/<script src="([^"]*)" defer><\/script>/)[1]), 'assets/search.js', file);
+      assert.equal(resolve(file, html.match(/<script src="([^"]*)" defer><\/script>/)[1]), sharedFile(files, 'search'), file);
       for (const item of index.items) {
         const map = index.maps[item.m];
         assert.ok(files.has(resolve(file, `${mount[1]}${map.id}/${mount[2]}`)), `${file} → ${map.id}`);
@@ -187,15 +197,47 @@ test('verification checks stay in the data and never reach the page', () => {
   }
 });
 
-test('every inlined module shares one scope without redeclaring a name', () => {
-  const { files } = buildSite(everyMap, { templates, relative: true });
-  for (const doc of everyMap) {
-    const script = files.get(`${doc.market.id}/index.html`).match(/<script type="module">([\s\S]*?)<\/script>/)[1];
-    const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'market-maps-')), 'page.mjs');
-    fs.writeFileSync(file, script);
+test('every map page runs one shared script, built from map.js and the modules it imports', () => {
+  for (const relative of [true, false]) {
+    const { files } = buildSite(everyMap, { templates, relative });
+    const app = sharedFile(files, 'map'), css = sharedFile(files, 'site');
+    assert.ok(app && css, 'the script and the stylesheet are built under assets/build/');
+    for (const doc of everyMap) {
+      const page = `${doc.market.id}/index.html`;
+      assert.equal(linked(files, page, /<script src="([^"]*map\.[0-9a-f]+\.js)" defer><\/script>/), app, `${page} runs the shared script`);
+      assert.equal(linked(files, page, /<link rel="stylesheet" href="([^"]*site\.[0-9a-f]+\.css)">/), css, `${page} uses the shared stylesheet`);
+      assert.doesNotMatch(files.get(page), /<script type="module">|<style>[^<]{200}/, `${page} carries no code or styles of its own`);
+      assert.ok(Array.isArray(pageJSON(files.get(page)).data), `${page} carries its data`);
+    }
+    // A classic script (so the relative build runs from file://) that parses on its own.
+    const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'market-maps-')), 'map.cjs');
+    fs.writeFileSync(file, files.get(app));
     const check = spawnSync(process.execPath, ['--check', file], { encoding: 'utf8' });
-    assert.equal(check.status, 0, `${doc.market.id}: ${check.stderr}`);
+    assert.equal(check.status, 0, check.stderr);
+    assert.doesNotMatch(files.get(app), /^\s*(import|export)\s/m);
   }
+});
+
+test('the shared files are named by their content, and browsers may keep them', () => {
+  const one = buildSite(published, { templates }).files, two = buildSite(all, { templates }).files;
+  assert.equal(sharedFile(one, 'map'), sharedFile(two, 'map'), 'new data alone does not rename the script');
+  assert.equal(sharedFile(one, 'site'), sharedFile(two, 'site'));
+  assert.notEqual(sharedFile(one, 'search'), sharedFile(two, 'search'), 'the search script carries the index, so new companies rename it');
+  const changed = buildSite(published, { templates: { ...templates, styles: templates.styles + '\n/* changed */' } }).files;
+  assert.notEqual(sharedFile(changed, 'site'), sharedFile(one, 'site'), 'a changed stylesheet gets a new name');
+  assert.match(one.get('_headers'), /^\/assets\/build\/\*\n {2}Cache-Control: public, max-age=31536000, immutable\n$/);
+});
+
+test('the title, tagline and byline are in the page before any script runs', () => {
+  const doc = structuredClone(worldModels);
+  doc.market.author = 'A. <Writer>';
+  const files = buildSite([doc], { templates }).files, page = files.get(`${doc.market.id}/index.html`);
+  assert.ok(page.includes(`<h1 id="pageTitle">${doc.market.name.replace(/&/g, '&amp;')}</h1>`));
+  assert.ok(page.includes(`<p class="lede" id="tagline">${doc.market.tagline}</p>`));
+  assert.ok(page.includes('<p class="byline" id="byline">By <strong>A. &lt;Writer&gt;</strong></p>'));
+  delete doc.market.tagline; delete doc.market.author;
+  const bare = buildSite([doc], { templates }).files.get(`${doc.market.id}/index.html`);
+  assert.doesNotMatch(bare, /id="tagline"|id="byline"/, 'with none, the empty lines are left out');
 });
 
 test('each map carries its own copy, so no map borrows another one\'s words', () => {
@@ -233,7 +275,7 @@ test('pages carry their own titles', () => {
   assert.match(files.get('world-models/index.html'), /<title>World Models \(Global\) Market Map<\/title>/);
   assert.match(files.get('index.html'), /<title>AI Market Maps<\/title>/);
   assert.match(files.get('index.html'), /<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com/);
-  assert.doesNotMatch(files.get('assets/site.css'), /@import/);
+  assert.doesNotMatch(files.get(sharedFile(files, 'site')), /@import/);
 });
 
 test('every company has a logo, and every logo the pages link to is emitted', () => {
@@ -244,7 +286,7 @@ test('every company has a logo, and every logo the pages link to is emitted', ()
     const { files } = buildSite(everyMap, { templates, logos, relative });
     for (const doc of everyMap) {
       const page = files.get(`${doc.market.id}/index.html`);
-      const data = JSON.parse(page.match(/const DATA = (\[.*?\]);\n/)[1]);
+      const { data } = pageJSON(page);
       for (const c of data) for (const href of [c.logo, c.logoDark].filter(Boolean)) {
         const target = href.startsWith('/') ? href.slice(1) : path.posix.normalize(path.posix.join(doc.market.id, href));
         assert.ok(files.has(target) && Buffer.isBuffer(files.get(target)), `${doc.market.id}/${c.id}: ${href}`);
@@ -303,7 +345,7 @@ test('front-page previews spread tied scores apart, so no mark hides another', a
 test('each map shows money publicly raised in the last 12 months, and no score log or reading notes', () => {
   const { files } = buildSite(everyMap, { templates, relative: true });
   for (const doc of everyMap) {
-    const page = files.get(`${doc.market.id}/index.html`), site = siteJSON(page);
+    const page = asRun(files, `${doc.market.id}/index.html`), site = siteJSON(page);
     assert.equal(site.raisedLastYear.totalUsd, raisedInLastYear(doc).totalUsd);
     assert.equal(site.recentRounds, recentRounds(doc));
     assert.ok(site.raisedLastYear.totalUsd > 0 && site.raisedLastYear.since, 'the figure and the first day of its window travel to the page');
@@ -319,7 +361,7 @@ test('each map shows money publicly raised in the last 12 months, and no score l
 test('phones get the company list and a pointer to the map on a computer', () => {
   const { files } = buildSite(everyMap, { templates, relative: true });
   for (const doc of everyMap) {
-    const page = files.get(`${doc.market.id}/index.html`);
+    const page = asRun(files, `${doc.market.id}/index.html`);
     assert.match(page, /<p class="desktop-note">The interactive map needs a wider screen\. Open this page on a computer to see it\.<\/p>/);
     assert.match(page, /const currentView = \(\) => mobile\.matches \? 'table' : state\.view;/, 'phones always show the list');
     assert.match(page, /@media\(max-width:700px\)\{[^@]*\.view-switch\{display:none\}/, 'phones have no Map / List switch');

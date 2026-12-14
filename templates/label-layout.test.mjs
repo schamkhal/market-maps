@@ -270,3 +270,11 @@ test('a pin that breaks a rule is handed to the placer, unless the arranging too
   const tool = pinnedLabels({ nodes, pins, W, H, m, measure, fixed, keepBroken: true });
   assert.ok(tool.pinned.has(first.id) && tool.broken.has(first.id));
 });
+
+test('the page and the pin checks lay out marks only through the shared view functions', () => {
+  for (const file of ['../templates/map.js', '../scripts/lib/label-pins.mjs']) {
+    const source = fs.readFileSync(new URL(file, import.meta.url), 'utf8');
+    assert.ok(source.includes('viewNodes(') && source.includes('viewFrame('), `${file} uses viewFrame and viewNodes`);
+    assert.ok(!/\b(chartFrame|markRadius|separateTies|quadrantLabels)\(/.test(source), `${file} lays out marks by itself`); // (the size key draws its own circles with bubbleRadius)
+  }
+});

@@ -6,7 +6,8 @@
  *   dist/<market>/index.html               each market's interactive map
  *   dist/<market>/<company>/index.html     a forward to the company's profile on its map
  *   dist/404.html                          not-found page (production builds)
- *   dist/assets/site.css                   the shared stylesheet (map.css)
+ *   dist/assets/build/…                    the shared stylesheet, map script and search, named by content
+ *   dist/_headers                          lets browsers keep assets/build/ files for a year
  *   dist/assets/logos/<market>/…           company logos (data/logos)
  *   dist/assets/previews/…, dist/favicon.*  link-preview images and the site icon (npm run previews)
  *

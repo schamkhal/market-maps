@@ -1,3 +1,13 @@
+import { CATEGORIES, configureCategories, OWNERSHIP, CONFIDENCE, AXIS_NAMES, AXES, configureAxes, configureDefaults, SIZES,
+  esc, date, money, totalMoney, labelFor, valueConfidence, raisedConfidence, figure, isDealPrice, isCaveat, rubricSteps,
+  spokenFigure, tooltipLines, bubbleRadius, RING_GAP, legendReferences, legendCaption, heroStats, readState, stateQuery, filterCompanies,
+  sortCompanies, sortLabel, researchFeed } from './map-model.mjs';
+import { leaderEnd, leaderShown, hitRadius, markAt, DESIGN_WIDTH, labelSize, labelForm, labelInk, pinFor, pinBox, OFF_MAP, pinProblems,
+  pinWarnings, pinnedLabels, placeLabels, viewFrame, sizeMaximum, viewNodes, viewQuadrants } from './label-layout.mjs';
+import { categoryColor, avatar, externalLink, confidenceChip, renderProfile } from './profile.mjs';
+
+// The map's data and settings, written into the page by the build (scripts/lib/site.mjs).
+const { data: DATA, site: SITE } = JSON.parse(document.getElementById('mapData').textContent);
 const $ = selector => document.querySelector(selector);
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const MOBILE = '(max-width:700px)';
@@ -10,7 +20,7 @@ configureAxes(SITE.axes);
 configureDefaults({ size: SITE.defaultSize });
 const color = categoryColor;
 // Fixed dataset-wide maxima: a filter never rescales the bubbles.
-const maximums = { valuation: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.valuation || 0)), raised: Math.max(0, ...DATA.filter(c => c.cls !== 'platform').map(c => c.raised || 0)) };
+const maximums = Object.fromEntries(SIZES.map(size => [size, sizeMaximum(DATA, size)]));
 const SIZE_NAMES = { valuation: 'Post-money valuation', raised: 'Total funding' };
 let state = readState(location.search);
 // The ownership filter offers only the kinds this map has: no "Acquired" on a
@@ -80,10 +90,7 @@ const columns = () => [
 ];
 
 function initialize() {
-  const { author } = SITE;
-  $('#pageTitle').textContent = SITE.name;
-  if (SITE.tagline) $('#tagline').textContent = SITE.tagline; else $('#tagline').remove();
-  if (author) $('#byline').innerHTML = `By <strong>${esc(author)}</strong>`; else $('#byline').remove();
+  // The title, tagline and byline are in the page already (scripts/lib/site.mjs).
   const stats = heroStats(DATA, SITE);
   const raised = SITE.raisedLastYear;
   $('#marketStats').innerHTML = [
@@ -392,7 +399,7 @@ function hideTooltipSoon() {
 // the same arrangement (and the labels placed by hand). A frame narrower
 // than DESIGN_MIN would shrink the text too far, so there the map is laid
 // out at its real width, automatically.
-const layoutFrame = width => chartFrame(arrange || width >= DESIGN_MIN ? DESIGN_WIDTH : width, MAX_RADIUS, DATA.length);
+const layoutFrame = width => viewFrame(width, DATA.length, !!arrange);
 // The marks as last drawn, for pointers that land on a hit area only.
 let drawnNodes = [];
 // The company element a pointer event is on: a mark, a label, or, on a hit
@@ -410,16 +417,7 @@ function companyAt(event) {
   return plot.querySelector(`.map-node[role="button"][data-company="${CSS.escape(id)}"]`) ?? target;
 }
 // Each company's mark: its place on the chart and its size.
-function layoutNodes(rows, axis, size, { compact, W, H, m, maxRadius }) {
-  const xKey = AXES.x, max = maximums[size] || 1;
-  const nodes = rows.map(company => ({
-    id: company.id, company, name: labelFor(company), value: valueLabel(company, size),
-    x: m.l + company[xKey] / 100 * (W - m.l - m.r), y: H - m.b - company[axis] / 100 * (H - m.t - m.b), xScore: company[xKey], yScore: company[axis],
-    r: markRadius(company, size, max, maxRadius), dot: bubbleRadius(company, size, max, maxRadius), square: company.cls === 'platform',
-  }));
-  separateTies(nodes, { shareCircles: compact });
-  return nodes;
-}
+const layoutNodes = (rows, axis, size, frame) => viewNodes(rows, { xKey: AXES.x, axis, size, frame, max: maximums[size] });
 // Measure with the SVG's own text engine, so whatever font actually
 // rendered (web font or fallback) is what the layout accounts for.
 // The layout asks for the same few strings many times, so each is measured once.
@@ -511,7 +509,7 @@ function renderMap(rows) {
   if (yDef.low && measure(yDef.low, endClass) <= room) yAxisText += `<text class="${endClass}" transform="translate(${titleX} ${H - m.b - endInset}) rotate(-90)" text-anchor="start">${esc(yDef.low)}</text>`;
 
   // Quadrant names are data, and they occupy space labels must avoid.
-  const quads = quadrantLabels({ names: SITE.quadrants?.[yKey], W, H, m, compact, measure });
+  const quads = viewQuadrants(SITE.quadrants?.[yKey], layout, measure);
   const quadrants = quads.map(q => `<text class="quadrant-label" x="${q.x}" y="${q.y}" text-anchor="${q.anchor}">${esc(q.text)}</text>`).join('');
   const fixed = quads.map(q => q.box);
   // Labels placed by hand go in first; a pin that breaks a rule here is placed
@@ -565,7 +563,7 @@ function renderMap(rows) {
     // The pins that break a rule in a view, with that view's own pins: either vertical axis, either bubble size.
     check: (axis, size) => {
       const frame = layoutFrame(DESIGN_WIDTH), all = layoutNodes(DATA, axis, size, frame), text = textMeasure();
-      const fixedThere = quadrantLabels({ names: SITE.quadrants?.[axis], W: frame.W, H: frame.H, m: frame.m, compact: false, measure: text.measure }).map(q => q.box);
+      const fixedThere = viewQuadrants(SITE.quadrants?.[axis], frame, text.measure).map(q => q.box);
       const result = pinnedLabels({ nodes: all, pins: arrange.pins(axis, size), W: frame.W, H: frame.H, m: frame.m, measure: text.measure, fixed: fixedThere }).broken;
       text.done();
       return result;

@@ -13,6 +13,7 @@ npm run preview      # → http://127.0.0.1:5173  see the whole site locally
 npm run admin        # → http://127.0.0.1:4321  edit data by hand
 npm run logos        # fetch logos for companies that lack one
 npm run previews     # link-preview images and the site icon (on a Mac)
+npm run handbook     # this handbook's sections and sizes; -- "<title>" prints one
 ```
 
 ## Seeing it before you push
@@ -56,8 +57,8 @@ a later word, the initials, a match inside a word, and last a match with a typo
 ↑/↓ and Enter choose, Esc clears, and `/` jumps to the box from anywhere on a
 page. A company on the map you are on opens in place; any other opens its map at
 its profile. On phones a magnifier in the masthead opens the box over it. The
-code is `templates/site-search.mjs`; the build ships it as `assets/search.js`, a
-classic script (so relative builds work from file://) with the index of every
+code is `templates/site-search.mjs`; the build ships it as
+`assets/build/search.<hash>.js`, a classic script (so relative builds work from file://) with the index of every
 company in front of it.
 
 Before the hub, map 01 was served at `/`. Links from then (`/?company=hark`,
@@ -323,8 +324,15 @@ reader's system setting, or a `data-theme` on the root element.
 
 The map is maintained in `templates/map.html`, `map.css`, `map.js`,
 `map-model.mjs`, `label-layout.mjs`, `profile.mjs` and `site-search.mjs`; the build
-(`scripts/lib/site.mjs`) inlines them into one portable HTML page. The hub and
-the 404 page share `map.css` as `assets/site.css`. `npm test` checks
+(`scripts/lib/site.mjs`) writes each map's data into its page and builds the rest
+into files every page shares, named by their content so a browser keeps each one
+until it changes (`_headers` lets it keep them for a year): `map.js` and the modules
+it imports, joined by `scripts/lib/bundle.mjs` into one script that still loads
+from `file://` (`assets/build/map.<hash>.js`), and `map.css`, the stylesheet of
+every page (`assets/build/site.<hash>.css`). Each module imports by name what it
+uses from another, and the joiner gives it only that. The title, tagline and
+byline are written into the page, so its top does not move as the script runs.
+`npm test` checks
 the map's financial encoding, legend, hero figures, saved settings, filters,
 article grouping, label placement, the shared profile renderer, the company
 search's ranking, and that every link in the built site resolves, the search's
@@ -422,6 +430,18 @@ None of them is shipped to the browser; profiles and total funding are unchanged
 
 A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile labels it *"Entered manually"* and the note explains it, instead of citing the round's article. Since December 9, 2026 (the owner's request) the label stands alone: no "source not public" line, and the valuation box keeps its usual colours. Manual figures stay locked, so a refresh never replaces them.
 
+**Scores** live in `axes.<axis key>`: the `score`, its `rationale` (shown on the
+profile), and its structured evidence: `product`, the product and version scored
+("Genie 4"), and `evidence`, the pages from the company's `checks` the score rests
+on. Neither of the last two is shown on the site. They are required for every score
+changed from December 15, 2026 on and are added to the others as each map is
+reassessed; a rationale must still name its product, and the anchor it meets when it
+sits between two (rule 8).
+
+**Round dates**: `date` is the day a round was announced; `closedOn` and
+`reportedOn` give the day the deal closed and the day the press first reported it,
+where those differ (rule 21; see Round dates under Editorial policy).
+
 ## Validation rules
 
 `npm run validate` enforces the JSON Schema plus the editorial rules it can't express:
@@ -437,7 +457,7 @@ A `manual` figure was entered by hand from a source that is not public. A round 
 | 5 | Every `locked` path must resolve to a real field |
 | 6 | No date may be later than `market.asOf`, including verification checks |
 | 7 | A platform must carry a `parent` description |
-| 8 | Every score carries a rationale, shown under it on the profile |
+| 8 | Every score carries a rationale, shown under it on the profile. A score between two anchors names in its rationale the anchor it meets (the highest at or below it). A score's `product`, where given, is named in its rationale, and each `evidence` page is one of the company's `checks`. A score changed from December 15, 2026 on (by its `scoreLog` entry) has both |
 | 9 | Every `category` must be one of `market.categories` |
 | 10 | A news title that reads like a verification check (“… checked September 26, 2026”) belongs in `checks` |
 | 11 | *(warning)* A platform should carry a `brand` for its map label |
@@ -451,6 +471,7 @@ A `manual` figure was entered by hand from a source that is not public. A round 
 | 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf` and never in the future, run oldest first, name a real axis, change something, follow on from the entry before (each entry's old score is the previous entry's new one), are never repeated, and the newest entry for each score matches the score shown |
 | 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed` (nor can `lastRound`); a round that is not `undisclosed` or `manual` carries a source; a valuation on an earlier round has a source or is `manual`, and an estimated or manual one has a note; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
 | 20 | A judged entry for a company that left the map has `record`, `removedOn` and `outcome` together; the record names its company id, that company is no longer on the map, `removedOn` is on or before `asOf`, and the record passes the same schema as a company on the map |
+| 21 | A round's `closedOn` and `reportedOn` (any round, wherever it is kept) are on or before `asOf`; `closedOn` is not the announcement day itself, and `reportedOn` is before the announcement (`date`) |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
 | — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique; every market defines `categories` |
 | — | Against the published site (`origin/main`, or `VALIDATE_BASE`): a locked value may not change unless the run says the owner approved it (`npm run validate -- --owner-approved`, or `OWNER_APPROVED=1`), and a changed score needs a new `scoreLog` entry that starts from the published score. *(warning)* A company whose recorded rounds add up to less than before |
@@ -508,7 +529,9 @@ on a gridline) reads the evidence for every company it scores, from ledger quote
 the page itself. It never skips a company because the watch saw no change.
 `npm run report -- peers <map> <axis> [score]` lists the companies on each anchor
 with their rationales, and `npm run report -- company <map> <id>` shows one
-company's scores against its anchors beside its ledger quotes.
+company's funding (every round with its dates, investors, sources, note and locks)
+and its scores against their anchors, with each score's product and evidence,
+beside its ledger quotes.
 
 ### Research tooling
 
@@ -518,7 +541,7 @@ what it found.
 | File | What it holds |
 |------|---------------|
 | `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `facts` may list short quotes the watch should always find. |
-| `research/blocked.json` | Sites that refuse scripted reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. Claude does not solve CAPTCHAs or disguise itself to pass bot checks; the owner can clear a check in the browser pane. Until December 10, 2026, when the owner lifted the rule, a refresh did not work around these sites. |
+| `research/blocked.json` | Sites that refuse scripted reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. Until December 10, 2026, when the owner lifted the rule, a refresh did not work around these sites. |
 | `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, optional `time` (UTC, added when the page is read the day it is recorded), `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. An exclusion reason that states a figure, date or status gets a ledger line like any company's fact, under the excluded company's name in lower case, since `judgedExcluded` entries have no source field. |
 | `research/watch/<map>.json` | What the watch saw for each page: status, a hash of its text, its length, the day it last changed, feeds found. No page text. |
 
@@ -540,7 +563,7 @@ Commands:
   checking each hop against robots.txt, the blocked list and private or local
   addresses, and reads at most 5 MB of a page.
 - `npm run report -- company | peers | rounds | layout | plan …` prints short
-  reports (`--json` for data): one company against its rubric; the companies on
+  reports (`--json` for data): one company's funding and its scores against the rubric; the companies on
   each anchor with their rationales; the rounds in each map's 12-month window and
   those left out, with the reason; a count of hidden labels, overlapping marks,
   labels over other marks and marks outside the plot at the design width with the
@@ -588,9 +611,11 @@ under a new brand counts as shut down, even if the old product is still sold;
 one that changed its business under its own name counts as pivoted (the owner's
 rule, December 9, 2026).
 
-**Round dates.** A round is dated the day it was announced. Where it closed on a
-different day, or was never announced, the profile note says so and gives the
-deal date.
+**Round dates.** A round is dated the day it was announced (`date`). A round
+never announced is dated the day it was first reported. Where the deal closed on a
+different day, `closedOn` gives that day, and where the press reported the round
+before it was announced, `reportedOn` gives the first report; the profile note
+says so as well, since the site does not show either field.
 
 **Scores.** Every score is set in steps of 5 against the rubric anchors shown on the
 map (0, 25, 50, 75 and 100 on each vertical axis; 0, 20, 40, 60, 80 and 100 on each

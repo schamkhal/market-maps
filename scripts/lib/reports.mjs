@@ -53,7 +53,7 @@ export function companyReport(doc, id, research = {}, { quotes = 12 } = {}) {
     .map(page => ({ ...page, watch: state?.pages?.[urlKey(page.url)]?.status ?? (page.watch === false ? 'off' : 'not watched') }));
   const scores = axes.map(axis => {
     const s = c.axes[axis.key], { met, next } = anchorsAround(axis.rubric, s.score);
-    return { axis: axis.key, label: axis.label, score: s.score, meets: met, next, rationale: s.rationale };
+    return { axis: axis.key, label: axis.label, score: s.score, meets: met, next, rationale: s.rationale, product: s.product ?? null, evidence: s.evidence ?? [] };
   });
   const lines = [
     `${c.name} — ${market} › ${c.id}`,
@@ -66,6 +66,7 @@ export function companyReport(doc, id, research = {}, { quotes = 12 } = {}) {
     if (s.meets) lines.push(`  meets ${s.meets.score}: ${s.meets.text}`);
     if (s.next) lines.push(`  next  ${s.next.score}: ${s.next.text}`);
     lines.push(`  rationale: ${s.rationale}`);
+    lines.push(s.product || s.evidence.length ? `  product: ${s.product ?? '—'} · evidence: ${s.evidence.join(', ') || '—'}` : '  product and evidence: not recorded yet');
   }
   lines.push('', `Evidence in the ledger (${evidence.length}${evidence.length > quotes ? `, newest ${quotes}` : ''}):`);
   if (!evidence.length) lines.push('  none recorded yet');
@@ -97,6 +98,7 @@ function fundingLines(c) {
     const out = [`${head}${prefix ? lock(...['series', 'amountUsd', 'date', 'postMoneyUsd'].map(f => `${prefix}.${f}`)) : ''}`,
       `  leads: ${names(r.leads)}${prefix ? lock(`${prefix}.leads`) : ''} · others: ${names(r.otherInvestors)}${prefix ? lock(`${prefix}.otherInvestors`) : ''}`,
       `  source: ${cite(r.source)}`];
+    if (r.closedOn || r.reportedOn) out.push(`  ${[r.closedOn && `closed ${r.closedOn}`, r.reportedOn && `first reported ${r.reportedOn}`].filter(Boolean).join(' · ')}`);
     if (r.postMoneySource) out.push(`  valuation source: ${cite(r.postMoneySource)}`);
     if (r.note) out.push(`  note: ${r.note}`);
     return out;

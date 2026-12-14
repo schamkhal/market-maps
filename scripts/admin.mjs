@@ -305,9 +305,9 @@ function renderPane(){
 }
 function field(f,c){
   const v = get(c,f.path);
-  const val = v==null?'':String(v);
+  const val = v==null?'':Array.isArray(v)?v.join('\\n'):String(v);
   let input;
-  if(f.type==='textarea') input=\`<textarea data-p="\${esc(f.path)}">\${esc(val)}</textarea>\`;
+  if(f.type==='textarea'||f.type==='lines') input=\`<textarea data-p="\${esc(f.path)}">\${esc(val)}</textarea>\`;
   else if(f.type==='select') {
     // Category choices come from the market's own categories list; an option
     // is a value, or a [value, label] pair when the label differs.

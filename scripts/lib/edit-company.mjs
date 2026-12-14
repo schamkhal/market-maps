@@ -43,7 +43,9 @@ const ROUND = [
   { path: 'lastRound.series', label: 'Round', type: 'text' },
   { path: 'lastRound.amountUsd', label: 'Round size (USD)', type: 'number' },
   { path: 'lastRound.postMoneyUsd', label: 'Post-money (USD)', type: 'number' },
-  { path: 'lastRound.date', label: 'Round date', type: 'date' },
+  { path: 'lastRound.date', label: 'Round date (the day it was announced)', type: 'date' },
+  { path: 'lastRound.closedOn', label: 'Closed on (if not the day it was announced)', type: 'date' },
+  { path: 'lastRound.reportedOn', label: 'First reported on (if before it was announced)', type: 'date' },
   { path: 'lastRound.confidence', label: 'Round confidence', type: 'select', options: CONFIDENCE },
   { path: 'lastRound.postMoneyConfidence', label: 'Valuation confidence', type: 'select', options: [['', '— same as the round'], ...CONFIDENCE] },
   { path: 'lastRound.note', label: 'Valuation note', type: 'textarea' },
@@ -72,6 +74,8 @@ export function editableFields(market) {
   const scores = axes.flatMap(axis => [
     { path: `axes.${axis.key}.score`, label: axis.short || axis.label, type: 'range' },
     { path: `axes.${axis.key}.rationale`, label: `${axis.short || axis.label} — why`, type: 'textarea' },
+    { path: `axes.${axis.key}.product`, label: `${axis.short || axis.label} — product and version scored`, type: 'text', optional: true },
+    { path: `axes.${axis.key}.evidence`, label: `${axis.short || axis.label} — evidence (check URLs, one per line)`, type: 'lines', optional: true },
   ]);
   const reason = { path: SCORE_REASON, label: 'Why the score changed (logged; needed when a score moves)', type: 'textarea' };
   return [...IDENTITY, ...scores, reason, ...ROUND, ...METRICS];
@@ -140,7 +144,10 @@ export function applyEdits(doc, { id, values = {}, locked, newRound = false }, {
     if (!field || p === SCORE_REASON) continue;
     let v = raw;
     if (field.type === 'number' || field.type === 'range') v = raw === '' || raw == null ? null : Number(raw);
+    else if (field.type === 'lines') { v = String(raw ?? '').split(/\n+/).map(line => line.trim()).filter(Boolean); if (!v.length) v = null; }
     else if (v === '' || v == null) v = null;
+    // An optional field left empty is no field at all, not a null.
+    if (v == null && field.optional) { if (get(c, p) !== undefined) remove(c, p); continue; }
     // Leave absent what was absent: an untouched empty input is not a new null field.
     if (v == null && get(before, p) === undefined) continue;
     set(c, p, v);

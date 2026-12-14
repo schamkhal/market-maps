@@ -12,6 +12,7 @@
     "preview": "node scripts/preview.mjs",
     "build:relative": "RELATIVE=1 node scripts/build.mjs",
     "docs": "node scripts/docs.mjs",
+    "handbook": "node scripts/handbook.mjs",
     "logos": "node scripts/fetch-logos.mjs",
     "previews": "node scripts/previews.mjs",
     "research": "node scripts/research.mjs",

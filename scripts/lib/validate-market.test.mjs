@@ -302,3 +302,43 @@ test('labels placed by hand name a vertical axis, a bubble size and a company on
   assert.equal(broken.length, 1);
   assert.match(broken[0], /placed by hand on breadth breaks with bubbles by post-money valuation: .*covers Beta's mark/);
 });
+
+test('a round may give the day it closed and the day it was first reported, besides the day it was announced (rule 21)', () => {
+  const ok = { lastRound: round({ date: '2026-03-10', closedOn: '2026-02-01', reportedOn: '2026-03-02' }) };
+  assert.deepEqual(errorsOf(doc([company(ok)])), []);
+  assert.deepEqual(errorsOf(doc([company({ lastRound: round({ date: '2026-03-10', closedOn: '2026-04-15' }) })])), [], 'a deal may close after it is announced');
+  const bad = (over, pattern) => assert.match(errorsOf(doc([company({ lastRound: round(over) })])).join('\n'), pattern);
+  bad({ closedOn: '2026-10-01' }, /lastRound\.closedOn 2026-10-01 is after market\.asOf/);
+  bad({ date: '2026-03-10', closedOn: '2026-03-10' }, /closedOn is the day it was announced/);
+  bad({ date: '2026-03-10', reportedOn: '2026-03-10' }, /reportedOn \(2026-03-10\) must be before the day it was announced/);
+  bad({ date: '2026-03-10', reportedOn: '2026-03-12' }, /must be before the day it was announced/);
+  bad({ date: null, confidence: 'undisclosed', amountUsd: null, postMoneyUsd: null, reportedOn: '2026-03-12' }, /reportedOn needs the announcement date/);
+  // The same wherever a round is kept: the history, a judged entry's rounds and a saved record.
+  const history = company({ earlierRounds: [round({ series: 'Pre-seed', date: '2025-11-01', closedOn: '2025-11-01' })] });
+  assert.match(errorsOf(doc([history])).join('\n'), /the Pre-seed earlier round of 2025-11-01\.closedOn is the day it was announced/);
+  const judged = { name: 'Gone', fails: 'Inclusion', why: 'Too small.', rounds: [round({ series: 'Seed', date: '2026-02-01', reportedOn: '2026-02-05' })] };
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [judged] })).join('\n'), /reportedOn \(2026-02-05\) must be before/);
+});
+
+test('a score between anchors names the anchor it meets, and structured evidence points at checks (rule 8)', () => {
+  const scored = (score, rationale, more = {}) => company({ axes: { autonomy: { score, rationale, ...more }, breadth: { score: 50, rationale: 'Mail and calendar.' } } });
+  // A rubric with anchors at 0, 50 and 100 (a rubric of two anchors has nothing between them to name).
+  const axes = { x: { key: 'autonomy', label: 'Autonomy', rubric: '0 = prompted every time; 50 = acts on a schedule; 100 = acts unprompted' }, y: doc().market.axes.y };
+  const mapOf = (companies, market = {}) => doc(companies, { axes, ...market });
+  assert.deepEqual(errorsOf(mapOf([scored(100, 'Acts unprompted.')])), [], 'a score on an anchor names none');
+  assert.deepEqual(errorsOf(mapOf([scored(15, 'Meets the 0 anchor; scheduled runs lift it.')])), []);
+  assert.match(errorsOf(mapOf([scored(15, 'Some autonomy, with $0 cost and 0% errors.')])).join('\n'), /sits between anchors, but its reasoning does not name the anchor it meets \(0\)/);
+  const check = company().checks[0].url;
+  assert.deepEqual(errorsOf(mapOf([scored(15, 'Acme Agent 2 meets the 0 anchor.', { product: 'Acme Agent 2', evidence: [check] })])), []);
+  assert.match(errorsOf(mapOf([scored(15, 'Acme meets the 0 anchor.', { product: 'Acme Agent 2', evidence: [check] })])).join('\n'), /does not name the product it scores \(Acme Agent 2\)/);
+  assert.match(errorsOf(mapOf([scored(15, 'Acme Agent 2 meets the 0 anchor.', { product: 'Acme Agent 2', evidence: ['https://elsewhere.test/'] })])).join('\n'), /evidence https:\/\/elsewhere\.test\/ is not one of the company's checks/);
+  // A score changed from December 15, 2026 on carries both.
+  const log = date => ({ scoreLog: [{ date, note: 'Reassessed.', changes: [{ id: 'acme', axis: 'autonomy', from: 10, to: 15, why: 'Scheduled runs.' }] }] });
+  const asOf = { asOf: '2026-12-20' }, now = { now: '2026-12-20' };
+  const plain = mapOf([scored(15, 'Meets the 0 anchor; scheduled runs lift it.', { })]);
+  const at = (d, date) => validateMarket({ ...d, market: { ...d.market, ...asOf, ...log(date) } }, now).errors.map(e => e.msg).join('\n');
+  assert.doesNotMatch(at(plain, '2026-12-14'), /names its product/, 'earlier changes are filled in at the next reassessment');
+  assert.match(at(plain, '2026-12-15'), /the autonomy score changed on 2026-12-15, so it names its product and lists its evidence/);
+  const full = mapOf([scored(15, 'Acme Agent 2 meets the 0 anchor; scheduled runs lift it.', { product: 'Acme Agent 2', evidence: [check] })]);
+  assert.doesNotMatch(at(full, '2026-12-15'), /names its product/);
+});
