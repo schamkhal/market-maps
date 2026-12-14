@@ -87,7 +87,7 @@
       {
         "name": "Embo",
         "fails": "the model is the product",
-        "why": "Danijar Hafner's robot world-model startup came out of stealth on November 23, 2026 with a $110M seed led by a16z, but has not released a model"
+        "why": "Danijar Hafner's humanoid-robot startup came out of stealth on November 23, 2026 with a $110M seed led by a16z. Its first model, Cortex (announced November 30), is both the humanoid brain and a world model, but it runs on Embo's own humanoid fleet and has not been offered to users or developers"
       },
       {
         "name": "Baidu Apollo World",
@@ -306,7 +306,7 @@
         }
       }
     },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1106,7 +1106,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.worldlabs.ai",
-      "description": "Spatial-intelligence lab, now part of AMD, behind Marble and Atlas. Atlas, an omni world model trained on text, images, video and 3D, was released publicly on November 12, 2026: it reconstructs scenes from photos or generated images, generates camera-controlled video, and lets you shape worlds in tools such as Viewfinder and Chisel or through a developer API. Marble turns text, images or video into persistent 3D worlds you can walk through, edit and export.",
+      "description": "Spatial-intelligence lab, now part of AMD, behind Atlas, an omni world model trained on text, images, video and 3D and released publicly on November 12, 2026: it reconstructs scenes from photos or generated images, generates camera-controlled video, and lets you shape worlds in tools such as Viewfinder and Chisel or through a developer API. Its earlier product, Marble, which turns text, images or video into persistent 3D worlds, takes no new accounts and closes with its API on January 8, 2027.",
       "founded": 2024,
       "founders": [
         {
@@ -1143,7 +1143,7 @@
         },
         "access": {
           "score": 75,
-          "rationale": "Atlas is public in the Viewfinder web app and through a self-serve developer API with a Blender integration, alongside Marble's free and paid tiers: a self-serve API, the 75 anchor."
+          "rationale": "Atlas is public in the Viewfinder web app and through a self-serve developer API with a Blender integration: a self-serve API, the 75 anchor. Marble, which closes on January 8, 2027, no longer takes new accounts."
         }
       },
       "lastRound": {
@@ -1270,12 +1270,18 @@
           "url": "https://www.worldlabs.ai/",
           "publisher": "World Labs",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Marble discontinuation: Marble and its API close January 8, 2027; no new accounts; Atlas is the new product",
+          "url": "https://docs.worldlabs.ai/discontinuation",
+          "publisher": "World Labs",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "odyssey",

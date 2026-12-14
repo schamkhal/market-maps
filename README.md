@@ -803,8 +803,9 @@ Huawei CloudRobo-WM1.2 (builds a world model: Genesis AI trains its robots in a 
 engine; Huawei's model, released November 30, runs as a robot policy that outputs
 actions without showing the scene); Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI, Third
 Dimension, One Robot, Embo and Baidu Apollo World (the model is the product: AMI Labs,
-Veeda AI, One Robot and Embo have not released a model yet; Rhoda AI's, Tesla's, Wayve's
-and Baidu's world models serve their own robots and driving software); and PAN 2 (scope: it comes from MBZUAI, a
+Veeda AI and One Robot have not released a model yet; Embo's Cortex (announced November 30)
+and Rhoda AI's, Tesla's, Wayve's and Baidu's world models serve their own robots and driving
+software); and PAN 2 (scope: it comes from MBZUAI, a
 university rather than a company).
 
 Changed in December 2026: **Manifold AI**, a Beijing company whose open-weight

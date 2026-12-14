@@ -1212,7 +1212,7 @@
         }
       }
     },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2402,7 +2402,7 @@
         }
       ],
       "parent": null,
-      "traction": "Its site lists more than 4,300 tools from over 110 providers (December 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
+      "traction": "Its site lists more than 4,500 tools from over 113 providers (December 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -2490,10 +2490,22 @@
           "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
           "publisher": "Dealroom",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Monid site: 4,500+ tools across 113+ providers; no funding post on the site or blog",
+          "url": "https://monid.ai",
+          "publisher": "Monid",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Forkast: $7.7M seed led by Long Journey Ventures, announced October 6, 2026; $9.8M in total",
+          "url": "https://forkast.news/monids-7-7m-seed-signals-the-first-dedicated-infrastructure-raise-for-agent-commerce/",
+          "publisher": "Forkast",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "kite",
@@ -5382,7 +5394,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://agentcard.ai",
-      "description": "Alchemy’s card for AI agents: when an agent asks to pay, AgentCard issues a one-time-use card on a Mastercard you already have, and you approve the payment with a passkey through Mastercard Agent Pay, with spending limits and a live log of purchases on top. Sign-up is self-serve from the web or a command-line tool.",
+      "description": "Alchemy’s card for AI agents: when an agent asks to pay, AgentCard issues a one-time-use card on a Mastercard you already have, and you approve the payment with a passkey through Mastercard Agent Pay, with spending limits and a live log of purchases on top; other cards work too. Sign-up is self-serve from the web or a command-line tool. Alchemy also runs AgentPay, in open beta since April 2026, which lets businesses accept payments from any agent across protocols such as x402, MPP, ACP and UCP through one endpoint.",
       "founded": null,
       "founders": [],
       "parent": "Alchemy — private blockchain developer platform. AgentCard is one Alchemy product; the company’s valuation is not a standalone figure for it.",
@@ -5452,10 +5464,34 @@
           "url": "https://agents.alchemy.com/",
           "publisher": "Alchemy",
           "date": "2026-12-05"
+        },
+        {
+          "title": "AgentCard site: live, no waitlist; Mastercard Agent Pay live; any other card works too",
+          "url": "https://agentcard.ai/",
+          "publisher": "Alchemy",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Alchemy for agents: AgentCard to spend, AgentPay to accept payments from agents",
+          "url": "https://www.alchemy.com/agents",
+          "publisher": "Alchemy",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "AgentPay launched in open beta (April 2026)",
+          "url": "https://www.alchemy.com/blog/agentpay-openbeta",
+          "publisher": "Alchemy",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "AgentPay site: x402, MPP, ACP and UCP through one interface; no waitlist",
+          "url": "https://agentpay.alchemy.com/",
+          "publisher": "Alchemy",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "snaplii-a2m",
