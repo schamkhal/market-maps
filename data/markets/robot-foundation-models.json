@@ -49,6 +49,11 @@
         "name": "Carbon6",
         "fails": "Shown on real robots",
         "why": "Korean startup reported as a robot foundation model company after a ₩60B Series A (July 2026); no model or results are published yet"
+      },
+      {
+        "name": "Huawei CloudRobo-WM1.2",
+        "fails": "Shown on real robots",
+        "why": "Huawei Cloud released this world action model for one-armed, two-armed and wheeled robots with open weights on November 30, 2026; its published results come from simulator benchmarks, and no real-robot demonstration has been shown yet"
       }
     ],
     "axes": {
@@ -359,7 +364,7 @@
         }
       }
     },
-    "asOf": "2026-12-11",
+    "asOf": "2026-12-13",
     "scoreLog": []
   },
   "companies": [
@@ -1130,7 +1135,7 @@
       "region": "Germany",
       "hq": "Stuttgart, Germany",
       "website": "https://sereact.ai",
-      "description": "Builds Cortex, the AI model that runs warehouse and factory robots from many suppliers: single-arm picking cells, two-armed returns stations and humanoids. Cortex 2.0 (April 2026) adds a world model to a vision-language-action model, predicting where candidate moves lead before it acts.",
+      "description": "Builds Cortex, the AI model that runs warehouse and factory robots from many suppliers: single-arm picking cells, two-armed returns stations and humanoids. Cortex 2.0 (April 2026) adds a world model to a vision-language-action model, predicting where candidate moves lead before it acts. Cortex 2.6 (October 2026) keeps improving by practising on its own through FLEX, a new training method, and has learned to recover from its own mistakes, for example by re-grasping after a failed grasp.",
       "founded": 2021,
       "founders": [
         {
@@ -1236,10 +1241,16 @@
           "url": "https://siliconangle.com/2026/04/27/sereact-raises-110m-scale-ai-robotic-brain-expand-us/",
           "publisher": "SiliconANGLE",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Sereact blog, October 15, 2026: FLEX and Cortex 2.6; learns from practice and recovers from its own mistakes",
+          "url": "https://sereact.ai/posts/cortex-2-learns-from-practice",
+          "publisher": "Sereact",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "genesis-ai",
@@ -1295,10 +1306,20 @@
           "Eclipse"
         ],
         "otherInvestors": [
-          "NVIDIA",
-          "AMD",
+          "T. Rowe Price Associates",
+          "Durable Capital Partners",
           "Bpifrance",
-          "Eric Schmidt"
+          "HSG",
+          "NVIDIA",
+          "AMD Ventures",
+          "Zoom",
+          "Samsung Next",
+          "Ericsson",
+          "Eric Schmidt",
+          "Eric Yuan",
+          "Jerry Yang",
+          "Xavier Niel",
+          "Zach Kirkhorn"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
@@ -1373,10 +1394,16 @@
           "url": "https://techcrunch.com/2025/07/01/genesis-ai-launches-with-105m-seed-funding-from-eclipse-khosla-to-build-ai-models-for-robots/",
           "publisher": "TechCrunch",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Crunchbase News: $500M Series A co-led by Premji Invest, Khosla Ventures and Eclipse; other participants and individual backers listed",
+          "url": "https://news.crunchbase.com/venture/robot-factory-workers-genesis-ai-fundraise/",
+          "publisher": "Crunchbase News",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "dyna-robotics",

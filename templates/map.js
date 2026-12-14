@@ -77,7 +77,7 @@ function initialize() {
   $('#pageTitle').textContent = SITE.name;
   if (SITE.tagline) $('#tagline').textContent = SITE.tagline; else $('#tagline').remove();
   if (author) $('#byline').innerHTML = `By <strong>${esc(author)}</strong>`; else $('#byline').remove();
-  const stats = heroStats(DATA, SITE.asOf);
+  const stats = heroStats(DATA, SITE);
   const raised = SITE.raisedLastYear;
   $('#marketStats').innerHTML = [
     [stats.tracked, 'products tracked'],
@@ -93,8 +93,7 @@ function initialize() {
   }
   $('#categoryFilters').innerHTML = Object.entries(CATEGORIES).map(([id, category]) => `<button data-category="${esc(id)}" aria-pressed="false" style="--category:${esc(category.color)}">${id !== 'all' ? '<i class="category-dot" aria-hidden="true"></i>' : ''}${esc(category.name)}<span class="count"></span></button>`).join('');
   $('#yAxis').innerHTML = AXES.y.map(axis => `<option value="${esc(axis)}">${esc(AXIS_NAMES[axis])}</option>`).join('');
-  $('#sortBy').innerHTML = [...AXES.all.map(axis => [axis, `${AXIS_NAMES[axis]}: high to low`]), ['valuation', 'Valuation: high to low'], ['raised', 'Total funding: high to low'], ['name', 'Company: A–Z']]
-    .map(([value, label]) => `<option value="${esc(value)}">${esc(label)}</option>`).join('');
+  $('#sortBy').innerHTML = [...AXES.all, 'valuation', 'raised', 'name'].map(value => `<option value="${esc(value)}">${esc(sortLabel(value))}</option>`).join('');
   $('#tableHead').innerHTML = columns().map(col => col.sort
     ? `<th scope="col" data-col="${esc(col.key)}"${col.num ? ' class="num"' : ''}><button class="sort-button" data-sort="${esc(col.sort)}">${esc(col.label)}<span class="sort-arrow" aria-hidden="true"></span></button></th>`
     : `<th scope="col">${esc(col.label)}</th>`).join('');
@@ -116,12 +115,17 @@ function initialize() {
     if (button) { state.category = button.dataset.category; render(); }
   });
   $('#search').addEventListener('input', event => { state.query = event.target.value; render(); });
-  for (const [id, key] of [['ownership', 'ownership'], ['yAxis', 'axis'], ['sizeBy', 'size'], ['sortBy', 'sort']]) {
+  for (const [id, key] of [['ownership', 'ownership'], ['yAxis', 'axis'], ['sizeBy', 'size']]) {
     $('#' + id).addEventListener('change', event => { state[key] = event.target.value; render(); });
   }
+  // A new column starts in its natural order; the same column again turns it round.
+  $('#sortBy').addEventListener('change', event => { state.sort = event.target.value; state.reverse = false; render(); });
   $('#tableHead').addEventListener('click', event => {
     const button = event.target.closest('[data-sort]');
-    if (button) { state.sort = button.dataset.sort; render(); }
+    if (!button) return;
+    if (state.sort === button.dataset.sort) state.reverse = !state.reverse;
+    else { state.sort = button.dataset.sort; state.reverse = false; }
+    render();
   });
   document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => { state.view = button.dataset.view; render(); }));
   $('#researchMore').addEventListener('click', () => { researchExpanded = !researchExpanded; renderResearch(currentRows); });
@@ -187,17 +191,21 @@ function initialize() {
 
   // Map interaction is delegated: the plot's contents are redrawn often.
   plot.addEventListener('click', event => {
-    const node = event.target.closest('[data-company]');
+    const node = companyAt(event);
     if (node) openProfile(node.dataset.company, node);
   });
   plot.addEventListener('keydown', event => {
     const node = event.target.closest('[role="button"][data-company]');
     if (node && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); openProfile(node.dataset.company, node); }
   });
-  plot.addEventListener('pointerover', event => highlight(event.target.closest('[data-company]')?.dataset.company ?? null));
-  plot.addEventListener('pointerleave', () => { highlight(null); tooltip.hidden = true; });
+  let hovered = null;
+  const hover = id => { if (id !== hovered) highlight(hovered = id); };
+  plot.addEventListener('pointerover', event => hover(companyAt(event)?.dataset.company ?? null));
+  plot.addEventListener('pointerleave', () => { hover(null); tooltip.hidden = true; });
   plot.addEventListener('pointermove', event => {
-    const node = event.target.closest('[data-company]');
+    const node = companyAt(event);
+    // One hit area can hold the point for two marks; the nearest wins as the pointer moves.
+    hover(node?.dataset.company ?? null);
     if (event.pointerType === 'touch' || !node) { if (!node) tooltip.hidden = true; return; }
     showTooltip(node.dataset.company, event.clientX + 14, event.clientY + 15);
   });
@@ -258,12 +266,14 @@ function renderExclusions() {
 
 function render() {
   tooltip.hidden = true;
-  currentRows = sortCompanies(filterCompanies(DATA, state), state.sort);
+  currentRows = sortCompanies(filterCompanies(DATA, state), state.sort, state.reverse);
   $('#search').value = state.query;
   $('#ownership').value = state.ownership;
   $('#yAxis').value = state.axis;
   $('#sizeBy').value = state.size;
   $('#sortBy').value = state.sort;
+  // The menu names the order shown, turned round or not.
+  for (const option of $('#sortBy').options) option.textContent = sortLabel(option.value, option.value === state.sort && state.reverse);
   for (const button of document.querySelectorAll('[data-category]')) {
     button.setAttribute('aria-pressed', String(state.category === button.dataset.category));
     button.querySelector('.count').textContent = filterCompanies(DATA, state, button.dataset.category).length;
@@ -309,6 +319,22 @@ function showTooltip(id, left, top) {
 // than DESIGN_MIN would shrink the text too far, so there the map is laid
 // out at its real width, automatically.
 const layoutFrame = width => chartFrame(arrange || width >= DESIGN_MIN ? DESIGN_WIDTH : width, MAX_RADIUS, DATA.length);
+// The marks as last drawn, for pointers that land on a hit area only.
+let drawnNodes = [];
+// The company element a pointer event is on: a mark, a label, or, on a hit
+// area, the mark that area resolves to (markAt). Always the focusable mark
+// when there is one, so a profile opened by pointer returns focus to it.
+function companyAt(event) {
+  const target = event.target.closest?.('[data-company]');
+  let id = target?.dataset.company ?? null;
+  if (!id && event.target.classList?.contains('hit')) {
+    const ctm = plot.getScreenCTM();
+    const point = ctm && new DOMPoint(event.clientX, event.clientY).matrixTransform(ctm.inverse());
+    id = point ? markAt(drawnNodes, point.x, point.y)?.id ?? null : null;
+  }
+  if (!id) return null;
+  return plot.querySelector(`.map-node[role="button"][data-company="${CSS.escape(id)}"]`) ?? target;
+}
 // Each company's mark: its place on the chart and its size.
 function layoutNodes(rows, axis, size, { compact, W, H, m, maxRadius }) {
   const xKey = AXES.x, max = maximums[size] || 1;
@@ -434,7 +460,10 @@ function renderMap(rows) {
   }).map(tick => `<text class="tick" x="${tick.x}" y="${tick.y}" text-anchor="${tick.anchor}">${tick.text}</text>`).join('');
   done();
 
-  let markup = '', labelNodes = '';
+  // Layers, bottom to top: hit areas, marks, labels, then an invisible copy of
+  // each mark's shape, so a label never takes a click meant for the mark under it.
+  let hits = '', markup = '', labelNodes = '', tops = '';
+  drawnNodes = nodes;
   for (const node of nodes) {
     const c = node.company, label = labels.get(c.id), missing = c[state.size] == null;
     const hue = `style="--c:${esc(color(c))}"`;
@@ -442,13 +471,17 @@ function renderMap(rows) {
       ? `<rect class="point square" x="${node.x - node.dot}" y="${node.y - node.dot}" width="${2 * node.dot}" height="${2 * node.dot}" rx="2" ${hue}/>`
       : `<circle class="point${missing ? ' hollow' : ''}" cx="${node.x}" cy="${node.y}" r="${node.dot}" ${hue}/>`
         + (c.cls === 'acquired' ? `<circle class="ring" cx="${node.x}" cy="${node.y}" r="${node.dot + RING_GAP}" ${hue}/>` : '');
-    markup += `<g class="map-node" data-company="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.name)}. ${esc(AXIS_NAMES[xKey])} ${c[xKey]}, ${esc(AXIS_NAMES[yKey])} ${c[yKey]}. ${esc(valueLabel(c, state.size, { verbose: true }) || `${SIZE_NAMES[state.size]} not disclosed`)}. Open profile."><circle class="hit" cx="${node.x}" cy="${node.y}" r="${Math.max(node.r, 12)}"/>${point}</g>`;
+    hits += `<circle class="hit" cx="${node.x}" cy="${node.y}" r="${hitRadius(node)}"/>`;
+    markup += `<g class="map-node" data-company="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.name)}. ${esc(AXIS_NAMES[xKey])} ${c[xKey]}, ${esc(AXIS_NAMES[yKey])} ${c[yKey]}. ${esc(spokenFigure(c, state.size) || `${SIZE_NAMES[state.size]} not disclosed`)}. Open profile.">${point}</g>`;
+    tops += c.cls === 'platform'
+      ? `<rect class="mark-top" data-company="${esc(c.id)}" x="${node.x - node.dot}" y="${node.y - node.dot}" width="${2 * node.dot}" height="${2 * node.dot}"/>`
+      : `<circle class="mark-top" data-company="${esc(c.id)}" cx="${node.x}" cy="${node.y}" r="${node.dot}"/>`;
     if (!label) continue;
     const box = label.box, end = leaderEnd(node, box);
     labelNodes += `${leaderShown(node, box, compact) ? `<line class="leader-line" data-company="${esc(c.id)}" x1="${node.x}" y1="${node.y}" x2="${end.x}" y2="${end.y}" pointer-events="none"/>` : ''}<g class="map-node map-label-group" data-company="${esc(c.id)}" aria-hidden="true"><rect class="label-bg" x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="4"/><text class="map-label" x="${box.x + (label.full ? 3 : compact ? 4 : 2)}" y="${box.y + (label.full && !label.inline ? 15 : box.h / 2 + 4)}">${esc(label.name)}</text>${label.full ? `<text class="value-label" x="${box.x + (label.inline ? label.valueDx : 3)}" y="${box.y + (label.inline ? box.h / 2 + 4 : 30)}">${esc(label.value)}</text>` : ''}</g>`;
   }
   plot.setAttribute('aria-label', `Companies by ${AXIS_NAMES[xKey].toLowerCase()} and ${AXIS_NAMES[yKey].toLowerCase()}. Use Tab to focus a company and Enter to open it.`);
-  plot.insertAdjacentHTML('beforeend', tickText + yAxisText + quadrants + markup + labelNodes);
+  plot.insertAdjacentHTML('beforeend', tickText + yAxisText + quadrants + `<g class="hit-layer">${hits}</g>` + markup + labelNodes + `<g class="mark-tops" aria-hidden="true">${tops}</g>`);
   lastLegend = { max, maxRadius, compact, hiddenLabels: hidden, nameOnly, scale };
   renderLegend(lastLegend);
   arrange?.rendered({
@@ -485,7 +518,7 @@ function renderLegend({ max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0,
     x += w + 12;
   });
   const width = x - 11, height = 2 * R + 19;
-  legend.innerHTML = `<span class="legend-title">Bubble size<small>Each step is 10× · ${money(SIZE_FLOOR)} or less drawn at minimum size</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size reference: ${refs.map(money).join(', ')}">${items}</svg>`;
+  legend.innerHTML = `<span class="legend-title">Bubble size<small>${legendCaption(refs)}</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size reference: ${refs.map(money).join(', ')}">${items}</svg>`;
 }
 
 /* ---------- list ----------------------------------------------------------- */
@@ -493,11 +526,13 @@ function renderLegend({ max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0,
 function renderList(rows) {
   for (const th of document.querySelectorAll('#tableHead th[data-col]')) {
     const col = columns().find(item => item.key === th.dataset.col);
-    th.setAttribute('aria-sort', col.sort === state.sort ? col.dir : 'none');
+    const turned = { ascending: 'descending', descending: 'ascending' };
+    th.setAttribute('aria-sort', col.sort === state.sort ? (state.reverse ? turned[col.dir] : col.dir) : 'none');
   }
   const scoreCell = (c, axis) => `<td class="num"><span class="metric-score">${esc(c[axis])}<span class="mini-track" aria-hidden="true"><i style="width:${Number(c[axis]) || 0}%"></i></span></span></td>`;
   const roundCell = c => `${esc(c.lastSeries || 'Unknown')}<span class="cell-secondary">${c.lastDate ? date(c.lastDate) : 'Date unknown'}</span>`;
-  const focusCell = c => `<span class="focus-tag" style="--category:${esc(color(c))}" title="${esc(CATEGORIES[c.cat].name)} · ${esc(OWNERSHIP[c.cls])}"><i class="category-dot" aria-hidden="true"></i><span class="visually-hidden">${esc(CATEGORIES[c.cat].name)}, </span><span class="own-tag">${OWNERSHIP_TAG[c.cls]}</span></span>`;
+  // The category is written out beside its dot, not left to the colour alone.
+  const focusCell = c => `<span class="focus-tag" style="--category:${esc(color(c))}"><i class="category-dot" aria-hidden="true"></i><span class="focus-name">${esc(CATEGORIES[c.cat].name)}</span><span class="own-tag">${OWNERSHIP_TAG[c.cls]}</span></span>`;
   const moneyCells = c => c.cls === 'platform'
     ? `<td colspan="3">${muted('Platform')}</td>`
     : `<td>${valuationMarkup(c)}</td><td>${raisedMarkup(c)}</td><td>${roundCell(c)}</td>`;

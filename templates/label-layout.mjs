@@ -55,6 +55,27 @@ const hidesOwn = (box, point) => point.x > box.x + 1 && point.x < box.x + box.w 
 export const geometry = { overlapArea, segmentsCross, segmentHitsBox, gapTo, insideBubble, hidesOwn };
 // A leader is drawn once the label sits clearly away from its mark.
 export const leaderShown = (node, box, compact) => gapTo(node, box) > (compact ? 9 : 17);
+
+// Pointer targets. Small marks get a larger invisible hit area (at least
+// HIT_MIN across the radius). The page draws every hit area beneath the
+// marks and labels, and an invisible copy of each mark's own shape above the
+// labels, so the mark drawn at a point always wins there. Where only hit
+// areas reach, the nearest mark whose area holds the point wins.
+export const HIT_MIN = 12;
+export const hitRadius = node => Math.max(node.r, HIT_MIN);
+const inMark = (node, x, y) => node.square
+  ? Math.abs(x - node.x) <= node.dot && Math.abs(y - node.y) <= node.dot
+  : Math.hypot(x - node.x, y - node.y) <= node.dot;
+// The mark a pointer at (x, y) opens, or null. Later marks are drawn over earlier ones.
+export function markAt(nodes, x, y) {
+  for (let i = nodes.length - 1; i >= 0; i--) if (inMark(nodes[i], x, y)) return nodes[i];
+  let best = null, nearest = Infinity;
+  for (const node of nodes) {
+    const distance = Math.hypot(node.x - x, node.y - y);
+    if (distance <= hitRadius(node) && distance < nearest) { best = node; nearest = distance; }
+  }
+  return best;
+}
 // Space between a name and its value when both share one line.
 export const INLINE_GAP = 6;
 // Desktop, last pass only: a label still showing just its name may take its

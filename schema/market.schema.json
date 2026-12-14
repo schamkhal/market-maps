@@ -11,7 +11,7 @@
 
     "market": {
       "type": "object",
-      "required": ["id", "name", "definition", "inclusion", "axes", "asOf"],
+      "required": ["id", "name", "definition", "inclusion", "axes", "asOf", "categories"],
       "additionalProperties": true,
       "properties": {
         "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
@@ -237,27 +237,47 @@
       }
     },
 
-    "fundingRound": {
+    "financingEvent": {
       "type": "object",
-      "description": "A funding round other than `lastRound`: every round announced in the 12 months to `asOf`, so the map can add them up, and any older round kept as the company's funding history. A round entered manually may have no public source.",
-      "required": ["series", "date", "confidence", "source"],
+      "description": "One financing event, in the same shape wherever it is kept: `lastRound`, `earlierRounds` and a judged entry's `rounds`. A round moved into the history keeps every field it had (`newMoneyUsd` included), so moving it never changes the 12-month total.",
       "additionalProperties": false,
       "properties": {
         "series": { "type": "string", "minLength": 1 },
         "amountUsd": { "type": ["number", "null"], "minimum": 0 },
-        "date": { "type": "string", "format": "date", "description": "The day the round was announced." },
+        "newMoneyUsd": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "description": "When `amountUsd` restates a round that opened earlier (an extension), the new money announced on `date`. The 12-month total counts this instead of `amountUsd`."
+        },
+        "postMoneyUsd": { "type": ["number", "null"], "minimum": 0, "description": "The round's post-money valuation, where known." },
+        "date": { "type": ["string", "null"], "format": "date", "description": "The day the round was announced." },
         "leads": { "type": "array", "items": { "type": "string" } },
         "otherInvestors": { "type": "array", "items": { "type": "string" } },
         "confidence": { "$ref": "#/$defs/confidence" },
-        "postMoneyUsd": { "type": ["number", "null"], "minimum": 0, "description": "The round's post-money valuation, where known." },
         "postMoneyConfidence": {
           "type": ["string", "null"],
           "enum": ["reported", "minimum", "estimated", "rumored", "manual", "undisclosed", null],
-          "description": "Confidence in the valuation specifically; falls back to `confidence`."
+          "description": "Confidence in the valuation specifically. Falls back to `confidence` when absent — a round can be well reported while its post-money is a hand-entered figure."
+        },
+        "postMoneyBasis": {
+          "type": ["string", "null"],
+          "enum": ["round", "acquisition", "carried", null],
+          "description": "What the valuation prices: a funding round (the default), an announced acquisition, or `carried`: the latest round has no known price, so the figure is the last known post-money valuation plus the money raised since. An acquisition price must carry a note saying whether the deal has closed; a carried valuation, a note saying which round it comes from."
         },
         "note": { "type": ["string", "null"] },
-        "source": { "$ref": "#/$defs/source" }
+        "source": { "$ref": "#/$defs/source" },
+        "postMoneySource": {
+          "$ref": "#/$defs/source",
+          "description": "Citation for the valuation when it differs from the round's source. Falls back to `source` when absent, so an update to the round never silently re-cites the valuation."
+        }
       }
+    },
+
+    "fundingRound": {
+      "description": "A funding round other than `lastRound`: every round announced in the 12 months to `asOf`, so the map can add them up, and any older round kept as the company's funding history. A round entered manually may have no public source.",
+      "$ref": "#/$defs/financingEvent",
+      "required": ["series", "date", "confidence", "source"],
+      "properties": { "date": { "type": "string", "format": "date" } }
     },
 
     "company": {
@@ -303,39 +323,8 @@
         },
 
         "lastRound": {
-          "type": "object",
-          "required": ["series", "confidence"],
-          "additionalProperties": false,
-          "properties": {
-            "series": { "type": "string" },
-            "amountUsd": { "type": ["number", "null"], "minimum": 0 },
-            "newMoneyUsd": {
-              "type": ["number", "null"],
-              "minimum": 0,
-              "description": "When `amountUsd` restates a round that opened earlier (an extension), the new money announced on `date`. The 12-month total counts this instead of `amountUsd`."
-            },
-            "postMoneyUsd": { "type": ["number", "null"], "minimum": 0 },
-            "date": { "type": ["string", "null"], "format": "date" },
-            "leads": { "type": "array", "items": { "type": "string" } },
-            "otherInvestors": { "type": "array", "items": { "type": "string" } },
-            "confidence": { "$ref": "#/$defs/confidence" },
-            "postMoneyConfidence": {
-              "type": ["string", "null"],
-              "enum": ["reported", "minimum", "estimated", "rumored", "manual", "undisclosed", null],
-              "description": "Confidence in the valuation specifically. Falls back to `confidence` when absent — a round can be well reported while its post-money is a hand-entered figure."
-            },
-            "postMoneyBasis": {
-              "type": ["string", "null"],
-              "enum": ["round", "acquisition", "carried", null],
-              "description": "What the valuation prices: a funding round (the default), an announced acquisition, or `carried`: the latest round has no known price, so the figure is the last known post-money valuation plus the money raised since. An acquisition price must carry a note saying whether the deal has closed; a carried valuation, a note saying which round it comes from."
-            },
-            "note": { "type": ["string", "null"] },
-            "source": { "$ref": "#/$defs/source" },
-            "postMoneySource": {
-              "$ref": "#/$defs/source",
-              "description": "Citation for the valuation when it differs from the round's source. Falls back to `source` when absent, so an update to the round never silently re-cites the valuation."
-            }
-          }
+          "$ref": "#/$defs/financingEvent",
+          "required": ["series", "confidence"]
         },
 
         "earlierRounds": {

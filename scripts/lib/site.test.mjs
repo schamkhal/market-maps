@@ -8,7 +8,10 @@ import { fileURLToPath } from 'node:url';
 import { buildSite, loadTemplates, loadLogos, orderMarkets, toPagePayload } from './site.mjs';
 import { loadPreviews, previewHashes } from './previews.mjs';
 import { RESERVED_AXIS_KEYS, axisKeys } from './validate-market.mjs';
-import { raisedInLastYear } from './funding.mjs';
+import { raisedInLastYear, recentRounds } from './funding.mjs';
+import { layoutAt, verticalAxes } from './label-pins.mjs';
+import { markAt, hitRadius } from '../../templates/label-layout.mjs';
+import { configureCategories, SIZES } from '../../templates/map-model.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const templates = loadTemplates(ROOT);
@@ -21,6 +24,9 @@ Object.assign(third.market, { id: 'third-map', name: 'Third map', edition: 3, fe
 third.companies = third.companies.slice(0, 2);
 const published = [dataset, worldModels];
 const all = [dataset, worldModels, third];
+// Every map on disk, for the checks that hold for each map: a new data file is
+// covered without anyone adding it here.
+const everyMap = fs.readdirSync(path.join(ROOT, 'data/markets')).filter(f => f.endsWith('.json')).sort().map(load);
 
 const siteJSON = html => JSON.parse(html.match(/const SITE = (\{.*?\});\n/)[1]);
 // Every internal href/src in every page must name a file the build emitted.
@@ -166,7 +172,7 @@ test('links from before the hub still open the map that used to live at the root
 });
 
 test('the page payload never collides with an axis name', () => {
-  for (const doc of published) {
+  for (const doc of everyMap) {
     const axes = axisKeys(doc.market);
     for (const row of toPagePayload(doc)) {
       for (const key of Object.keys(row)) if (!axes.includes(key)) assert.ok(RESERVED_AXIS_KEYS.includes(key), `payload field "${key}" must be listed in RESERVED_AXIS_KEYS`);
@@ -175,15 +181,15 @@ test('the page payload never collides with an axis name', () => {
 });
 
 test('verification checks stay in the data and never reach the page', () => {
-  for (const doc of published) {
+  for (const doc of everyMap) {
     assert.ok(doc.companies.some(c => c.checks?.length), 'the fixture data should carry checks');
     for (const row of toPagePayload(doc)) assert.equal(row.checks, undefined, `${row.id} ships its checks to the browser`);
   }
 });
 
 test('every inlined module shares one scope without redeclaring a name', () => {
-  const { files } = buildSite(published, { templates, relative: true });
-  for (const doc of published) {
+  const { files } = buildSite(everyMap, { templates, relative: true });
+  for (const doc of everyMap) {
     const script = files.get(`${doc.market.id}/index.html`).match(/<script type="module">([\s\S]*?)<\/script>/)[1];
     const file = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'market-maps-')), 'page.mjs');
     fs.writeFileSync(file, script);
@@ -233,10 +239,10 @@ test('pages carry their own titles', () => {
 test('every company has a logo, and every logo the pages link to is emitted', () => {
   // A company added without one shows its initials until `node scripts/fetch-logos.mjs` fetches it.
   const logos = loadLogos(ROOT);
-  for (const doc of published) for (const c of doc.companies) assert.ok(logos[doc.market.id]?.[c.id]?.light, `${doc.market.id}/${c.id} has no logo in data/logos`);
+  for (const doc of everyMap) for (const c of doc.companies) assert.ok(logos[doc.market.id]?.[c.id]?.light, `${doc.market.id}/${c.id} has no logo in data/logos`);
   for (const relative of [false, true]) {
-    const { files } = buildSite(published, { templates, logos, relative });
-    for (const doc of published) {
+    const { files } = buildSite(everyMap, { templates, logos, relative });
+    for (const doc of everyMap) {
       const page = files.get(`${doc.market.id}/index.html`);
       const data = JSON.parse(page.match(/const DATA = (\[.*?\]);\n/)[1]);
       for (const c of data) for (const href of [c.logo, c.logoDark].filter(Boolean)) {
@@ -295,10 +301,11 @@ test('front-page previews spread tied scores apart, so no mark hides another', a
 });
 
 test('each map shows money publicly raised in the last 12 months, and no score log or reading notes', () => {
-  const { files } = buildSite(published, { templates, relative: true });
-  for (const doc of published) {
+  const { files } = buildSite(everyMap, { templates, relative: true });
+  for (const doc of everyMap) {
     const page = files.get(`${doc.market.id}/index.html`), site = siteJSON(page);
     assert.equal(site.raisedLastYear.totalUsd, raisedInLastYear(doc).totalUsd);
+    assert.equal(site.recentRounds, recentRounds(doc));
     assert.ok(site.raisedLastYear.totalUsd > 0 && site.raisedLastYear.since, 'the figure and the first day of its window travel to the page');
     assert.equal(site.scoreLog, undefined, 'the score log stays in the data');
     assert.ok(site.judgedExcluded.every(item => item.rounds === undefined), 'departed companies\' rounds stay behind the total');
@@ -310,11 +317,61 @@ test('each map shows money publicly raised in the last 12 months, and no score l
 });
 
 test('phones get the company list and a pointer to the map on a computer', () => {
-  const { files } = buildSite(published, { templates, relative: true });
-  for (const doc of published) {
+  const { files } = buildSite(everyMap, { templates, relative: true });
+  for (const doc of everyMap) {
     const page = files.get(`${doc.market.id}/index.html`);
     assert.match(page, /<p class="desktop-note">The interactive map needs a wider screen\. Open this page on a computer to see it\.<\/p>/);
     assert.match(page, /const currentView = \(\) => mobile\.matches \? 'table' : state\.view;/, 'phones always show the list');
     assert.match(page, /@media\(max-width:700px\)\{[^@]*\.view-switch\{display:none\}/, 'phones have no Map / List switch');
   }
+});
+
+// The test above compares the page with the function that made it; this one
+// pins the hero figures of a small map to numbers worked out by hand.
+test('the hero figures of a fixed map match totals worked out by hand', () => {
+  const fixture = structuredClone(third);
+  fixture.market.asOf = '2026-12-01';
+  fixture.market.judgedExcluded = [];   // departed companies' rounds would count too
+  const [a, b] = fixture.companies;
+  const round = (series, date, amountUsd, confidence = 'reported') => ({ series, date, amountUsd, confidence, leads: [], source: { url: 'https://example.com/r', publisher: 'Example', date } });
+  Object.assign(a, { class: 'independent', lastRound: round('Series A', '2026-11-20', 20e6), earlierRounds: [round('Seed', '2026-10-01', 5e6), round('Pre-seed', '2025-11-01', 1e6)] });
+  // Inside the year but not the 90 days; an undisclosed size counts as a round, not as money.
+  Object.assign(b, { class: 'independent', lastRound: { ...round('Seed', '2026-11-25', null, 'undisclosed') }, earlierRounds: [round('Pre-seed', '2026-03-01', 2.5e6)] });
+  const site = siteJSON(buildSite([fixture], { templates, relative: true }).files.get('third-map/index.html'));
+  assert.equal(site.raisedLastYear.totalUsd, 27.5e6, '$20M + $5M + $2.5M; the 2025 pre-seed is outside the year');
+  assert.equal(site.raisedLastYear.rounds, 3);
+  assert.equal(site.raisedLastYear.companies, 2);
+  assert.equal(site.recentRounds, 3, 'Series A, Seed (Oct 1) and the undisclosed seed fall in the 90 days');
+});
+
+// SITE-1: each mark's hit area used to be drawn with the mark, in company
+// order, so a later neighbour's enlarged hit area covered an earlier mark's
+// centre (Aemon opened Synthetic Sciences). Hit areas now sit beneath every
+// mark and label, and each mark's own shape is repeated above the labels.
+test('the centre of every mark opens that mark, on every map, axis, bubble size and width', () => {
+  const wrong = [];
+  for (const doc of everyMap) {
+    configureCategories(doc.market.categories, doc.market.allDescription);
+    for (const axis of verticalAxes(doc.market)) for (const size of SIZES) for (const width of [1440, 1024, 768]) {
+      const { nodes } = layoutAt(doc, axis, size, width);
+      for (const node of nodes) {
+        const opened = markAt(nodes, node.x, node.y);
+        if (opened !== node) wrong.push(`${doc.market.id} ${axis} × ${size} at ${width}px: ${node.id} opens ${opened?.id}`);
+      }
+    }
+  }
+  assert.deepEqual(wrong, []);
+});
+test('where only hit areas reach, the nearest mark wins', () => {
+  const a = { id: 'a', x: 100, y: 100, r: 3, dot: 3 }, b = { id: 'b', x: 116, y: 100, r: 3, dot: 3 };
+  assert.equal(hitRadius(a), 12);
+  assert.equal(markAt([a, b], 106, 100).id, 'a', 'inside both hit areas, nearer a');
+  assert.equal(markAt([a, b], 110, 100).id, 'b', 'inside both hit areas, nearer b');
+  assert.equal(markAt([a, b], 100, 113), null, 'outside every hit area');
+  // A drawn mark wins over a nearer hit area.
+  const big = { id: 'big', x: 100, y: 100, r: 30, dot: 30 }, small = { id: 'small', x: 125, y: 100, r: 2, dot: 2 };
+  assert.equal(markAt([small, big], 124, 100).id, 'big', 'big is drawn later, over small');
+  assert.equal(markAt([big, small], 124, 100).id, 'small');
+  const square = { id: 'sq', x: 50, y: 50, r: 6, dot: 6, square: true };
+  assert.equal(markAt([square], 55.5, 55.5).id, 'sq', 'a platform square counts to its corners');
 });

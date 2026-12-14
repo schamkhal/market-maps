@@ -39,7 +39,7 @@ test('a ledger entry carries a date, the page, a short quote and a result', () =
   const clean = ledgerEntry({ ...entry(), url: 'https://acme.test/agent?utm_source=x', quote: '  Acme   Agent 2 ' }, { now: '2026-12-07' });
   assert.equal(clean.url, 'https://acme.test/agent');
   assert.equal(clean.quote, 'Acme Agent 2');
-  assert.deepEqual(Object.keys(clean).slice(0, 3), ['read', 'market', 'company']);
+  assert.deepEqual(Object.keys(clean).slice(0, 3), ['read', 'time', 'market'], 'an entry for today records when it was written');
   assert.throws(() => ledgerEntry({ ...entry(), claim: '' }, { now: '2026-12-07' }), /claim is required/);
 });
 
@@ -164,6 +164,35 @@ test('a page counts as unchanged only if it was read since it last changed and i
   assert.equal(refused.status, 'blocked');
   assert.equal(refused.hash, second.hash, 'a refusal keeps the last copy\'s hash');
   assert.equal(watchRecord({ fetched: { error: 'timed out' }, kind: 'home', date: '2026-12-07' }).status, 'error');
+});
+
+test('G4: a page that changes later on the day it was read is not taken as read', () => {
+  const quote = 'Agent 2 is available in 30 countries';
+  const page = text => ({ http: 200, text: `${text} `.repeat(40) });
+  const first = watchRecord({ fetched: page(quote), reading: null, kind: 'product', date: '2026-12-07', time: '2026-12-07T09:00:00.000Z' });
+  assert.equal(first.changedAt, undefined, 'a page seen for the first time has not changed');
+  // The page changes at 15:00 on the 14th.
+  const changed = watchRecord({ previous: first, fetched: page(`${quote} and in 40 more`), reading: { read: '2026-12-07', time: null, quotes: [quote] }, kind: 'product', date: '2026-12-14', time: '2026-12-14T15:00:00.000Z' });
+  assert.equal(changed.changedAt, '2026-12-14T15:00:00.000Z');
+  // Read at 10:00 that day, before the change: still to read.
+  const morning = { read: '2026-12-14', time: '2026-12-14T10:00:00.000Z', quotes: [quote] };
+  assert.equal(watchRecord({ previous: changed, fetched: page(`${quote} and in 40 more`), reading: morning, kind: 'product', date: '2026-12-21', time: '2026-12-21T09:00:00.000Z' }).status, 'changed');
+  // A same-day reading with no time cannot tell, so it is not taken as read.
+  assert.equal(watchRecord({ previous: changed, fetched: page(`${quote} and in 40 more`), reading: { ...morning, time: null }, kind: 'product', date: '2026-12-21' }).status, 'changed');
+  // Read at 16:00, after the change: unchanged.
+  const evening = { ...morning, time: '2026-12-14T16:00:00.000Z' };
+  const later = watchRecord({ previous: changed, fetched: page(`${quote} and in 40 more`), reading: evening, kind: 'product', date: '2026-12-21', time: '2026-12-21T09:00:00.000Z' });
+  assert.equal(later.status, 'unchanged');
+  assert.equal(later.changedAt, changed.changedAt, 'the moment of the change is kept while the page stays the same');
+});
+
+test('ledger entries for today record when they were written; entries for past days do not', () => {
+  const input = { market: 'm', company: 'c', result: 'confirms', claim: 'x', quote: 'x', url: 'https://c.test/' };
+  assert.equal(ledgerEntry(input, { now: '2026-12-13', time: '2026-12-13T15:04:05.000Z' }).time, '2026-12-13T15:04:05.000Z');
+  assert.equal(ledgerEntry({ ...input, read: '2026-12-10' }, { now: '2026-12-13' }).time, undefined);
+  assert.deepEqual(ledgerProblems({ ...input, read: '2026-12-13', time: 'yesterday' }, { now: '2026-12-13' }), ['time must be an ISO time in UTC, such as 2026-12-13T15:04:05Z']);
+  const [reading] = readings([{ ...input, read: '2026-12-13', time: '2026-12-13T09:00:00Z' }, { ...input, read: '2026-12-13', time: '2026-12-13T11:00:00Z', quote: 'y' }]).values();
+  assert.equal(reading.time, '2026-12-13T11:00:00Z', 'the latest reading that day');
 });
 
 test('the watch speaks for a company only when every listed page was unchanged in a recent run', () => {

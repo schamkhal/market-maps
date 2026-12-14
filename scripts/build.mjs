@@ -28,6 +28,15 @@ const DIST = path.join(ROOT, 'dist');
 
 const marketFiles = fs.readdirSync(path.join(ROOT, 'data/markets')).filter(f => f.endsWith('.json'));
 const markets = marketFiles.map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/markets', f), 'utf8')));
+// A deploy build needs the site's address for canonical links, the sitemap and
+// share images. Cloudflare Pages sets CF_PAGES in its builds; the Actions
+// deploy sets REQUIRE_SITE_URL. A local build may go without it.
+const deploying = process.env.CF_PAGES === '1' || process.env.REQUIRE_SITE_URL === '1';
+if (deploying && !process.env.SITE_URL) {
+  console.error('SITE_URL is not set. A deploy build needs the site\'s address (https://shamkhal.vc) for canonical links, the sitemap and share images; set it in the Cloudflare Pages project or the repository variables.');
+  process.exit(1);
+}
+
 const { files, pageCount } = buildSite(markets, {
   templates: loadTemplates(ROOT),
   logos: loadLogos(ROOT),

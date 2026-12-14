@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalize, editDistance, nameScore, rankCompanies } from './site-search.mjs';
+import { normalize, editDistance, nameScore, rankCompanies, startSearch } from './site-search.mjs';
 
 const entries = () => [
   { name: 'Black Forest Labs', alt: ['BFL'], id: 'bfl', map: { id: 'world-models' } },
@@ -70,4 +70,64 @@ test('ties go to the shorter name, and at most eight results come back', () => {
   const results = rankCompanies(many, 'agent');
   assert.equal(results.length, 8);
   assert.equal(results[0].entry.id, 'a11');
+});
+
+test('initials outrank a match inside a word in the same name', () => {
+  // "il" is inside "Insilico" and is also the initials of Insilico LabClaw;
+  // the substring check used to answer first.
+  assert.equal(nameScore(normalize('Insilico LabClaw'), 'il'), 600);
+  assert.ok(nameScore(normalize('Insilico LabClaw'), 'il') > nameScore(normalize('Sailboxes'), 'il'));
+});
+
+// SITE-6. A stand-in for the few DOM calls the search box makes.
+class El {
+  constructor(attrs = {}) { this.attrs = { ...attrs }; this.listeners = {}; this.hidden = false; this.innerHTML = ''; this.textContent = ''; this.value = ''; this.dataset = {}; this.classList = { contains: () => false, add() {}, remove() {} }; }
+  setAttribute(k, v) { this.attrs[k] = String(v); }
+  getAttribute(k) { return this.attrs[k] ?? null; }
+  removeAttribute(k) { delete this.attrs[k]; }
+  addEventListener(type, fn) { (this.listeners[type] ??= []).push(fn); }
+  fire(type, event = {}) { for (const fn of this.listeners[type] ?? []) fn({ preventDefault() { this.prevented = true; }, ...event }); }
+  querySelectorAll() { return []; }
+  querySelector() { return null; }
+  contains(el) { return el === this; }
+  focus() { this.focused = true; }
+  blur() {}
+}
+function mountSearch() {
+  const input = new El({ 'aria-expanded': 'false' }), list = new El(), status = new El();
+  list.hidden = true;
+  const parts = { input, '[role="listbox"]': list, '[role="status"]': status };
+  const root = new El();
+  root.dataset = { root: '/', file: '' };
+  root.querySelector = selector => parts[selector] ?? null;
+  const body = new El();
+  const doc = new El();
+  Object.assign(doc, { body, documentElement: new El(), querySelector: selector => selector === '[data-site-search]' ? root : null });
+  startSearch({ maps: [{ id: 'world-models', name: 'World Models' }], items: [{ n: 'World Labs', m: 0, id: 'world-labs' }] }, doc);
+  return { input, list, status, doc, body };
+}
+
+test('a search with no match keeps the list closed and says so in the status region', () => {
+  const { input, list, status } = mountSearch();
+  input.value = 'qqqzzz';
+  input.fire('input');
+  assert.equal(input.getAttribute('aria-expanded'), 'false');
+  assert.equal(list.hidden, true);
+  assert.equal(list.innerHTML, '');
+  assert.equal(status.textContent, 'No company on the maps matches “qqqzzz”.');
+  // A match opens the list and clears the message.
+  input.value = 'world';
+  input.fire('input');
+  assert.equal(input.getAttribute('aria-expanded'), 'true');
+  assert.match(list.innerHTML, /role="option"/);
+  assert.equal(status.textContent, '');
+});
+
+test('"/" moves to the search box only while nothing else has the focus', () => {
+  const { input, doc, body } = mountSearch();
+  const link = new El();
+  doc.fire('keydown', { key: '/', target: link });
+  assert.ok(!input.focused, 'a focused link or control keeps the key');
+  doc.fire('keydown', { key: '/', target: body });
+  assert.ok(input.focused);
 });

@@ -22,7 +22,7 @@ import path from 'node:path';
 import { configureCategories, configureAxes, esc } from '../../templates/map-model.mjs';
 import { renderHub } from './hub.mjs';
 import { PREVIEW } from './previews.mjs';
-import { raisedInLastYear } from './funding.mjs';
+import { raisedInLastYear, recentRounds } from './funding.mjs';
 
 export const FONTS_URL = 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=DM+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap';
 
@@ -119,7 +119,7 @@ const SEARCH_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="fals
 export function searchBox({ root, file, script }) {
   return `<div class="site-search" data-site-search data-root="${esc(root)}" data-file="${esc(file)}">
       <button type="button" class="search-toggle" aria-label="Search companies" aria-expanded="false" aria-controls="siteSearchField">${SEARCH_ICON}</button>
-      <div class="search-field" id="siteSearchField">${SEARCH_ICON}<input type="search" id="siteSearchInput" placeholder="Search companies" aria-label="Search companies on every map" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="siteSearchList"><button type="button" class="search-cancel">Cancel</button><div class="search-results" id="siteSearchList" role="listbox" aria-label="Matching companies" hidden></div></div>
+      <div class="search-field" id="siteSearchField">${SEARCH_ICON}<input type="search" id="siteSearchInput" placeholder="Search companies" aria-label="Search companies on every map" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="siteSearchList"><button type="button" class="search-cancel">Cancel</button><div class="search-results" id="siteSearchList" role="listbox" aria-label="Matching companies" hidden></div><p class="search-empty" id="siteSearchStatus" role="status" aria-live="polite"></p></div>
       <script src="${esc(script)}" defer></script>
     </div>`;
 }
@@ -284,6 +284,7 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
       judgedExcluded: (m.market.judgedExcluded ?? []).map(({ rounds, record, removedOn, outcome, ...item }) => item),
       // The score log stays in the data as the record of every change; the site does not show it.
       raisedLastYear: (({ since, totalUsd, companies, rounds }) => ({ since, totalUsd, companies, rounds: rounds.length }))(raisedInLastYear(m)),
+      recentRounds: recentRounds(m),
       axes: m.market.axes,
       categories: m.market.categories ?? [],
       quadrants: m.market.quadrants ?? {},

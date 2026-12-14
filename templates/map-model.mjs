@@ -86,21 +86,31 @@ export function raisedConfidence(company) {
   if (company.cls === 'platform' || company.raised == null) return 'undisclosed';
   return company.raisedConf || null;
 }
-// A lower bound reads as one wherever the figure appears: "$50M+".
+// A lower bound reads as one wherever the figure appears: "$50M+". The
+// formatter is told it is a lower bound, so it can round down rather than up.
 export function figure(company, size = 'valuation', format = money) {
   const value = company[size];
   if (value == null) return money(value);
   const level = size === 'raised' ? raisedConfidence(company) : valueConfidence(company);
-  return format(value) + (level === 'minimum' ? '+' : '');
+  const minimum = level === 'minimum';
+  return format(value, minimum) + (minimum ? '+' : '');
+}
+// Cuts a figure down to the label's precision: whole thousands or millions
+// below $1B, tenths of a billion from $1B. (The small epsilon keeps 2.3e9 / 1e8,
+// which is 22.999…, from dropping to 22.)
+function floorToLabel(value) {
+  const step = value >= 1e9 ? 1e8 : value >= 1e6 ? 1e6 : value >= 1e3 ? 1e3 : 1;
+  return Math.floor(value / step + 1e-9) * step;
 }
 // The figure under a name on the map has its own precision, set by the owner:
 // whole numbers below $1B ($5M, $286M, $500K), one decimal from $1B ($1.3B,
 // $10B: a trailing .0 is dropped). Tooltips, the list and profiles keep money().
-export function labelMoney(value) {
+// A lower bound (`floor`) never rounds up: $2.5M+ reads "$2M+", $1.45B+ "$1.4B+".
+export function labelMoney(value, floor = false) {
   if (value == null) return money(value);
   const whole = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', maximumFractionDigits: 0 });
   // A figure that rounds up to $1,000M reads as $1B.
-  const shown = value < 1e9 && Math.round(value / 1e6) >= 1000 ? 1e9 : value;
+  const shown = floor ? floorToLabel(value) : value < 1e9 && Math.round(value / 1e6) >= 1000 ? 1e9 : value;
   return shown < 1e9 ? whole.format(shown)
     : new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', minimumFractionDigits: 0, maximumFractionDigits: 1 }).format(shown);
 }
@@ -119,7 +129,7 @@ export function valueLabel(company, size = 'valuation', { verbose = false } = {}
   // An undisclosed figure has no text anywhere on the map: the empty circle
   // says it, and the legend names it.
   if (company[size] == null) return '';
-  const value = figure(company, size, verbose ? money : labelMoney);
+  const value = figure(company, size, verbose ? value => money(value) : labelMoney);
   if (size === 'raised') return value + (verbose ? ' raised' : '');
   if (!verbose) return value;
   // An acquired company's figure says what it is: the deal price, or the
@@ -138,6 +148,15 @@ export function rubricSteps(rubric) {
     .map(([, score, text]) => ({ score: Number(score), text: text.trim().replace(/^./, first => first.toUpperCase()) }));
 }
 
+// The figure in a mark's accessible name: the map's label stays plain, but a
+// screen reader hears what the tooltip shows, "Rumored" or "Estimate" included.
+export function spokenFigure(company, size = 'valuation') {
+  const figure = valueLabel(company, size, { verbose: true });
+  if (!figure) return null;
+  if (company.cls === 'platform') return figure;
+  const level = size === 'valuation' ? valueConfidence(company) : raisedConfidence(company);
+  return figure + (isCaveat(level) ? `, ${CONFIDENCE[level].toLowerCase()}` : '');
+}
 export function tooltipLines(company, size = 'valuation') {
   const category = CATEGORIES[company.cat]?.name ?? '';
   if (company.cls === 'platform') return [category, valueLabel(company, size)];
@@ -342,18 +361,17 @@ export function legendReferences(maximum) {
   for (let value = SIZE_FLOOR; value <= maximum * 1.0001; value *= 10) refs.push(value);
   return refs.length ? refs : [maximum];
 }
+// The small print under "Bubble size". The step note needs two circles to
+// describe: a map whose largest figure is under $100M shows only one.
+export const legendCaption = refs => (refs.length >= 2 ? 'Each step is 10× · ' : '') + `${money(SIZE_FLOOR)} or less drawn at minimum size`;
 
-// Headline counts for the hero. Money raised in the last 12 months is worked
-// out at build time from every recorded round (scripts/lib/funding.mjs). For an
-// acquired company the latest event is the acquisition, not a funding round,
-// and a platform's "round" belongs to its parent — so only independents count.
-export function heroStats(companies, asOf) {
-  const end = new Date(asOf + 'T00:00:00');
-  const funded = companies.filter(c => c.cls === 'independent' && c.lastDate);
-  const recent = funded.filter(c => { const days = (end - new Date(c.lastDate + 'T00:00:00')) / 864e5; return days >= 0 && days <= 90; });
+// Headline counts for the hero. Money raised in the last 12 months and the
+// rounds of the last 90 days are worked out at build time from every recorded
+// round, earlier ones included (scripts/lib/funding.mjs), and arrive in `site`.
+export function heroStats(companies, site = {}) {
   return {
     tracked: companies.length,
-    recentRounds: recent.length,
+    recentRounds: site.recentRounds ?? 0,
     platforms: companies.filter(c => c.cls === 'platform').length,
   };
 }
@@ -380,6 +398,7 @@ export function readState(search) {
     axis: valid('axis', AXES.y, AXES.y[0]),
     size: valid('size', SIZES, DEFAULTS.size),
     sort: valid('sort', sortKeys(), AXES.x),
+    reverse: params.get('order') === 'reverse',
     selected: params.get('company') || null,
   };
 }
@@ -393,6 +412,7 @@ export function stateQuery(state) {
   if (state.axis !== AXES.y[0]) params.set('axis', state.axis);
   if (state.size !== DEFAULTS.size) params.set('size', state.size);
   if (state.sort !== AXES.x) params.set('sort', state.sort);
+  if (state.reverse) params.set('order', 'reverse');
   if (state.selected) params.set('company', state.selected);
   return params.toString();
 }
@@ -405,16 +425,22 @@ export function filterCompanies(companies, state, category = state.category) {
       && terms.every(term => text.includes(term));
   });
 }
-export function sortCompanies(companies, sort) {
+// Each column has its natural order (scores and money high to low, names A–Z);
+// `reverse` turns it round. Companies with no figure stay at the end either way.
+export function sortCompanies(companies, sort, reverse = false) {
   // A platform has no financial figure of its own, so it sorts after every
   // stated or undisclosed one rather than borrowing its parent's.
   const financial = sort === 'valuation' || sort === 'raised';
   const rank = c => financial && c.cls === 'platform' ? -2 : c[sort] == null ? -1 : 0;
+  const flip = reverse ? -1 : 1;
   return [...companies].sort((a, b) => {
-    if (sort === 'name') return a.name.localeCompare(b.name);
-    return rank(b) - rank(a) || (rank(a) === 0 ? b[sort] - a[sort] : 0) || a.name.localeCompare(b.name);
+    if (sort === 'name') return flip * a.name.localeCompare(b.name);
+    return rank(b) - rank(a) || (rank(a) === 0 ? flip * (b[sort] - a[sort]) : 0) || a.name.localeCompare(b.name);
   });
 }
+// The words for a sort order, as the "Sort by" menu shows them.
+export const sortLabel = (key, reverse = false) => key === 'name' ? (reverse ? 'Company: Z–A' : 'Company: A–Z')
+  : `${key === 'valuation' ? 'Valuation' : key === 'raised' ? 'Total funding' : AXIS_NAMES[key]}: ${reverse ? 'low to high' : 'high to low'}`;
 // Only `news` feeds the news section. Verification visits live in `checks` and never appear here.
 export function researchArticles(companies, limit = 6) {
   return researchFeed(companies, { limit }).top;

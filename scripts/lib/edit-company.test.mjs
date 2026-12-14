@@ -3,6 +3,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { applyEdits, editableFields } from './edit-company.mjs';
 import { validateMarket } from './validate-market.mjs';
+import { raisedInLastYear } from './funding.mjs';
+
+// The day of the test saves: after every entry already in the score log, as a
+// real save would be.
+const TODAY = '2026-12-20';
 
 const dataset = JSON.parse(fs.readFileSync(new URL('../../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
 const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? undefined : a[k]), o);
@@ -14,8 +19,17 @@ const untouched = (doc, id) => {
 const save = (id, change = {}, locked) => {
   const doc = structuredClone(dataset);
   const c = doc.companies.find(x => x.id === id);
-  const result = applyEdits(doc, { id, values: { ...untouched(doc, id), ...change }, locked: locked ?? c.locked }, { today: '2026-09-26' });
-  return { doc, company: result.company, notes: result.notes, errors: validateMarket(doc).errors };
+  const result = applyEdits(doc, { id, values: { ...untouched(doc, id), ...change }, locked: locked ?? c.locked, newRound }, { today: TODAY });
+  return { doc, company: result.company, notes: result.notes, errors: validateMarket(doc, { now: TODAY }).errors };
+};
+let newRound = false;
+// A save with "Record a new round" ticked: the form's round fields start empty.
+const saveNewRound = (id, change) => {
+  newRound = true;
+  try {
+    const blank = Object.fromEntries(Object.keys(untouched(dataset, id)).filter(p => p.startsWith('lastRound.')).map(p => [p, '']));
+    return save(id, { ...blank, 'lastRound.confidence': 'undisclosed', ...change });
+  } finally { newRound = false; }
 };
 
 test('saving a company unchanged leaves the file valid and the company as it was', () => {
@@ -64,15 +78,15 @@ test('score fields follow the market axes', () => {
     assert.ok(paths.includes(`axes.${axis}.rationale`));
   }
 });
-test('a score change needs a reason and is logged, moving the map date up to the save', () => {
+test('a score change needs a reason and is logged, and the map date stays put', () => {
   assert.throws(() => save('hark', { 'axes.autonomy.score': '60' }), /say why/);
   const { doc, notes, errors } = save('hark', { 'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.' });
   assert.deepEqual(errors, [], 'an ordinary logged score edit passes validation');
   const entry = doc.market.scoreLog.at(-1);
-  assert.equal(entry.date, '2026-09-26');
+  assert.equal(entry.date, TODAY);
   assert.deepEqual(entry.changes, [{ id: 'hark', axis: 'autonomy', from: dataset.companies.find(c => c.id === 'hark').axes.autonomy.score, to: 60, why: 'Shows unprompted work now.' }]);
   assert.equal(doc.market.scoreLog.length, dataset.market.scoreLog.length + 1, 'earlier history is kept');
-  assert.ok(doc.market.asOf >= '2026-09-26');
+  assert.equal(doc.market.asOf, dataset.market.asOf, 'a save is not a refresh: the map date does not move');
   assert.match(notes.join('\n'), /logged in the score log/);
   assert.equal(doc.companies.find(c => c.id === 'hark')._scoreReason, undefined, 'the reason is not stored on the company');
 });
@@ -109,13 +123,13 @@ test('a second save from a form still showing the old confidence keeps the figur
   const doc = structuredClone(dataset);
   const form = untouched(doc, 'hark');
   const first = { ...form, 'lastRound.postMoneyUsd': '7000000000', 'lastRound.note': 'Owner estimate.' };
-  applyEdits(doc, { id: 'hark', values: first, locked: doc.companies.find(x => x.id === 'hark').locked }, { today: '2026-09-26' });
+  applyEdits(doc, { id: 'hark', values: first, locked: doc.companies.find(x => x.id === 'hark').locked }, { today: TODAY });
   const afterFirst = doc.companies.find(x => x.id === 'hark');
   assert.equal(afterFirst.lastRound.postMoneyConfidence, 'manual');
-  const { company, notes } = applyEdits(doc, { id: 'hark', values: { ...first, description: 'A changed description for the second save.' }, locked: afterFirst.locked }, { today: '2026-09-26' });
+  const { company, notes } = applyEdits(doc, { id: 'hark', values: { ...first, description: 'A changed description for the second save.' }, locked: afterFirst.locked }, { today: TODAY });
   assert.equal(company.lastRound.postMoneyConfidence, 'manual');
   assert.match(notes.join('\n'), /kept as manual/);
-  assert.deepEqual(validateMarket(doc).errors, []);
+  assert.deepEqual(validateMarket(doc, { now: TODAY }).errors, []);
 });
 test('a hand-typed round and valuation together are both manual', () => {
   const { company, errors } = save('hark', { 'lastRound.amountUsd': '750000000', 'lastRound.postMoneyUsd': '7000000000', 'lastRound.note': 'Owner estimate.' });
@@ -123,4 +137,57 @@ test('a hand-typed round and valuation together are both manual', () => {
   assert.equal(company.lastRound.postMoneyConfidence, 'manual');
   assert.ok(company.locked.includes('lastRound.amountUsd') && company.locked.includes('lastRound.postMoneyUsd'));
   assert.deepEqual(errors, []);
+});
+
+// CODE-1: a new round used to replace the latest one, so the old round left the
+// record and the 12-month total. Recording a new round keeps the old one.
+const roundD = {
+  'lastRound.series': 'Series B', 'lastRound.amountUsd': '50000000', 'lastRound.date': '2026-12-09', 'lastRound.confidence': 'reported',
+  'lastRound.source.url': 'https://news.example/hark-series-b', 'lastRound.source.publisher': 'Wire', 'lastRound.source.date': '2026-12-09',
+};
+test('recording a new round moves the old one into the funding history', () => {
+  const was = dataset.companies.find(c => c.id === 'hark');
+  const { doc, company, notes, errors } = saveNewRound('hark', roundD);
+  assert.deepEqual(errors, []);
+  assert.equal(company.lastRound.series, 'Series B');
+  assert.equal(company.lastRound.amountUsd, 50000000);
+  assert.equal(company.lastRound.confidence, 'reported', 'a new round that comes with its source keeps its confidence');
+  assert.equal(company.lastRound.postMoneyUsd, null, 'nothing of the old round is carried into the new one');
+  assert.deepEqual(company.earlierRounds[0], { ...was.lastRound, source: was.lastRound.source ?? null });
+  assert.equal(company.earlierRounds.length, (was.earlierRounds ?? []).length + 1);
+  assert.equal(raisedInLastYear(doc).totalUsd, raisedInLastYear(dataset).totalUsd + 50000000, 'the 12-month total rose by the new round');
+  assert.match(notes.join('\n'), /Series A of 2026-05-21 moved into the funding history/);
+  assert.match(notes.join('\n'), /Total raised still says/);
+});
+test('a new round typed without a source is manual and locked, like any figure', () => {
+  const { company, errors } = saveNewRound('hark', { ...roundD, 'lastRound.confidence': 'undisclosed', 'lastRound.source.url': '', 'lastRound.source.publisher': '', 'lastRound.source.date': '' });
+  assert.equal(company.lastRound.confidence, 'manual');
+  assert.ok(company.locked.includes('lastRound.amountUsd'));
+  assert.deepEqual(errors, []);
+});
+test('the old round keeps its locks in the funding history', () => {
+  // Ohai's seed is the owner's own figure, locked on lastRound.
+  const { company, notes, errors } = saveNewRound('ohai', { ...roundD, 'lastRound.series': 'Series A', 'lastRound.amountUsd': '5000000' });
+  assert.deepEqual(errors, []);
+  assert.ok(company.locked.includes('earlierRounds'));
+  assert.ok(!company.locked.some(p => p.startsWith('lastRound.') && p !== 'lastRound.amountUsd'), 'the old round\'s locks do not land on the new round');
+  assert.equal(company.earlierRounds[0].confidence, 'manual');
+  assert.match(notes.join('\n'), /now lock the funding history/);
+});
+test('a correction that turns the round into a later one is refused', () => {
+  assert.throws(() => save('hark', roundD), /Record a new round/);
+  assert.throws(() => save('hark', { 'lastRound.date': '2026-12-09', 'lastRound.amountUsd': '50000000', 'lastRound.source.url': 'https://news.example/x' }), /new round/);
+  // Correcting the date alone, or the size alone, is still a correction.
+  assert.deepEqual(save('hark', { 'lastRound.date': '2026-05-22' }).errors, []);
+  assert.equal(save('hark', { 'lastRound.date': '2026-05-22' }).company.earlierRounds.length, dataset.companies.find(c => c.id === 'hark').earlierRounds.length);
+});
+test('a round with no date cannot move into the funding history', () => {
+  const doc = structuredClone(dataset);
+  const c = doc.companies.find(x => x.id === 'hark');
+  c.lastRound.date = null;
+  assert.throws(() => applyEdits(doc, { id: 'hark', values: {}, locked: c.locked, newRound: true }, { today: TODAY }), /has no date/);
+});
+test('a save that lowers the rounds on record says so', () => {
+  const { notes } = save('hark', { 'lastRound.amountUsd': '70000000', 'lastRound.source.url': 'https://news.example/hark-fix' });
+  assert.match(notes.join('\n'), /add up to .*less than/);
 });

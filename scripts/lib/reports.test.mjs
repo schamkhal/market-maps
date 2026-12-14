@@ -61,6 +61,19 @@ test('the layout report counts what a reader would see on a desktop chart', () =
   assert.equal(run.leftOfAxis.length, 0, 'labels never sit left of the y axis');
 });
 
+test('the layout report lays the map out as the page does, with the owner\'s pins', () => {
+  // B9: it used its own node builder, ignored the pins and drew platforms as circles.
+  const pinnedMap = maps.find(doc => Object.keys(doc.market.labelPins?.[doc.market.axes.y.key]?.valuation ?? {}).length);
+  const axis = pinnedMap.market.axes.y.key;
+  const wide = layoutOnce(pinnedMap, { width: 1160, axis, size: 'valuation' });
+  assert.equal(wide.laidOutAt, 1320, 'from 1080px up the page shows the 1320 layout, scaled');
+  assert.ok(wide.pinned > 0, 'the hand-placed labels are used there');
+  assert.deepEqual(layoutOnce(pinnedMap, { width: 1320, axis, size: 'valuation' }), { ...wide, width: 1320 });
+  const narrow = layoutOnce(pinnedMap, { width: 960, axis, size: 'valuation' });
+  assert.equal(narrow.laidOutAt, 960);
+  assert.equal(narrow.pinned, 0, 'pins belong to the design layout only');
+});
+
 test('the plan asks for a full read past 30 days and lists pages the watch could not clear', () => {
   const [a, b] = map.companies;
   const research = {
@@ -85,4 +98,67 @@ test('the plan asks for a full read past 30 days and lists pages the watch could
   assert.match(text, /Watch results are not checks/);
   // A month later everyone is due a full read, whatever the watch says.
   assert.ok(planReport(map, research, { now: '2027-01-30' }).data.companies.every(c => c.fullRead));
+});
+
+// CODE-11. A plan built on one company with two listed pages, one of them read by hand.
+const planFixture = ({ checks = [], entries = [], runs = [{ date: '2026-12-07' }], locked = [] } = {}) => {
+  const doc = structuredClone(map);
+  const c = doc.companies.find(x => x.class !== 'platform');
+  Object.assign(c, { checks, locked, lastVerified: checks.map(k => k.date).sort().pop() ?? null });
+  doc.companies = [c];
+  const research = {
+    ledger: { entries: entries.map(e => ({ market: doc.market.id, company: c.id, ...e })) },
+    sources: { [doc.market.id]: { companies: { [c.id]: { pages: [{ url: 'https://c.test/', kind: 'home' }, { url: 'https://c.test/app', kind: 'product', watch: false }] } } } },
+    watch: { [doc.market.id]: { runs, pages: { [urlKey('https://c.test/')]: { status: 'unchanged', checked: runs.at(-1)?.date } } } },
+  };
+  return { doc, c, research };
+};
+const check = (url, date) => ({ title: 'Page', url, publisher: 'C', date });
+
+test('G1: reading one page does not reset the month for the whole company', () => {
+  const { doc, research } = planFixture({ checks: [check('https://c.test/', '2026-11-01'), check('https://c.test/app', '2026-11-01'), check('https://c.test/', '2026-12-05')] });
+  const [plan] = planReport(doc, research, { now: '2026-12-07' }).data.companies;
+  assert.equal(plan.lastVerified, '2026-12-05');
+  assert.equal(plan.lastFullRead, '2026-11-01', 'the hand-read page was last read on November 1');
+  assert.equal(plan.fullRead, true, '36 days since every page was read');
+  const done = planFixture({ checks: [check('https://c.test/', '2026-12-05'), check('https://c.test/app', '2026-12-06')] });
+  assert.equal(planReport(done.doc, done.research, { now: '2026-12-07' }).data.companies[0].fullRead, false);
+  // A ledger reading counts like a check.
+  const ledger = planFixture({ checks: [check('https://c.test/', '2026-12-05')], entries: [{ read: '2026-12-06', result: 'confirms', claim: 'x', quote: 'x', url: 'https://c.test/app' }] });
+  assert.equal(planReport(ledger.doc, ledger.research, { now: '2026-12-07' }).data.companies[0].lastFullRead, '2026-12-05');
+});
+
+test('G2: an old watch run clears nothing', () => {
+  const { doc, research } = planFixture({ runs: [{ date: '2026-11-20' }] });
+  const { data, text } = planReport(doc, research, { now: '2026-12-07' });
+  assert.match(text, /WARNING: the last watch run \(2026-11-20\) is 17 days old/);
+  assert.equal(data.companies[0].unchanged, 0);
+  assert.ok(data.companies[0].toRead.some(p => p.url === 'https://c.test/' && p.status === 'watch out of date'));
+  assert.doesNotMatch(planReport(doc, planFixture().research, { now: '2026-12-07' }).text, /WARNING/);
+});
+
+test('G3: pages the watch skips, and every page before the first run, are listed to read by hand', () => {
+  const { doc, research } = planFixture();
+  const { data, text } = planReport(doc, research, { now: '2026-12-07' });
+  assert.ok(data.companies[0].toRead.some(p => p.url === 'https://c.test/app' && p.status === 'read by hand'));
+  assert.match(text, /read by hand: https:\/\/c\.test\/app/);
+  const first = planFixture({ runs: [] });
+  const before = planReport(first.doc, first.research, { now: '2026-12-07' }).text;
+  assert.match(before, /not watched: https:\/\/c\.test\/ — no watch run yet: read it/);
+  assert.match(before, /read by hand: https:\/\/c\.test\/app/);
+});
+
+test('G7: a ledger contradiction on a locked field is always shown to the owner', () => {
+  // As Owkin's press kit ($304.1M) against the owner's locked $334M.
+  const entries = [{ read: '2026-12-06', field: 'metrics.totalRaisedUsd', result: 'contradicts', claim: 'Press kit: $304.1M raised, against the manual $334M', quote: 'has raised $304.1m', url: 'https://c.test/press' }];
+  const { doc, research } = planFixture({ entries, locked: ['metrics.totalRaisedUsd'] });
+  const { data, text } = planReport(doc, research, { now: '2026-12-07' });
+  assert.equal(data.companies[0].lockedConflicts[0].field, 'metrics.totalRaisedUsd');
+  assert.match(text, /For the owner: the ledger contradicts 1 locked field/);
+  assert.match(text, /locked metrics\.totalRaisedUsd contradicted/);
+  // A field under a locked path counts; an unlocked volatile field is not listed.
+  const under = planFixture({ entries: [{ ...entries[0], field: 'earlierRounds.0.amountUsd' }], locked: ['earlierRounds'] });
+  assert.equal(planReport(under.doc, under.research, { now: '2026-12-07' }).data.companies[0].lockedConflicts[0].lock, 'earlierRounds');
+  const open = planFixture({ entries });
+  assert.equal(planReport(open.doc, open.research, { now: '2026-12-07' }).data.companies[0].lockedConflicts.length, 0);
 });

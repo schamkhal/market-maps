@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { labelMoney } from './map-model.mjs';
-import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, totalMoney, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure } from './map-model.mjs';
+import { CATEGORIES, configureCategories, configureAxes, AXES, AXIS_NAMES, bubbleRadius, legendReferences, MIN_RADIUS, MAX_RADIUS, UNDISCLOSED_RADIUS, SIZE_FLOOR, valueLabel, valueConfidence, raisedConfidence, tooltipLines, readState, stateQuery, configureDefaults, filterCompanies, sortCompanies, researchArticles, researchFeed, money, totalMoney, initials, labelFor, heroStats, safeUrl, rubricSteps, isCaveat, markRadius, RING_GAP, separateTies, figure, spokenFigure, legendCaption, sortLabel } from './map-model.mjs';
 
 // The same categories the dataset declares, so tests read like the live map.
 const dataset = JSON.parse(fs.readFileSync(new URL('../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
@@ -115,16 +115,15 @@ test('non-platform tooltips retain ownership, financial values, and confidence',
   assert.deepEqual(tooltipLines({ ...company, cls: 'acquired', valuation: null }), ['Personal assistants · Acquired']);
   assert.deepEqual(tooltipLines({ ...company, raised: null }, 'raised'), ['Personal assistants · Independent']);
 });
-test('hero stats sum latest rounds in the snapshot year, count recent ones, and skip acquisitions', () => {
+test('hero stats count products and platforms, and take the recent rounds worked out at build time', () => {
   const rows = [
     { cls: 'independent', lastDate: '2026-09-01', lastAmount: 10 },
     { cls: 'independent', lastDate: '2026-02-01', lastAmount: 5 },
-    { cls: 'independent', lastDate: '2025-12-31', lastAmount: 100 },
     { cls: 'independent', lastDate: null, lastAmount: null },
     { cls: 'platform', lastDate: '2026-09-10', lastAmount: 1e9 },
     { cls: 'acquired', lastSeries: 'Acquired', lastDate: '2026-09-02', lastAmount: null },
   ];
-  assert.deepEqual(heroStats(rows, '2026-09-26'), { tracked: 6, recentRounds: 1, platforms: 1 });
+  assert.deepEqual(heroStats(rows, { recentRounds: 3 }), { tracked: 5, recentRounds: 3, platforms: 1 });
 });
 test('explicit views and all chart options survive a link opened on another device', () => {
   const state = readState('?view=table&cat=workflow&owner=independent&q=calendar&axis=breadth&size=raised&sort=valuation&company=motion');
@@ -434,5 +433,63 @@ test('the figure under a name: whole numbers below $1B, one decimal from $1B; to
   assert.equal(valueLabel(friend, 'valuation'), '$29M');
   assert.equal(valueLabel(friend, 'raised'), '$10M');
   assert.equal(valueLabel(friend, 'raised', { verbose: true }), '$9.7M raised');
-  assert.equal(valueLabel({ ...friend, raisedConf: 'minimum' }, 'raised'), '$10M+', 'a lower bound keeps its plus');
+  assert.equal(valueLabel({ ...friend, raisedConf: 'minimum' }, 'raised'), '$9M+', 'a lower bound keeps its plus and rounds down');
+});
+test('a lower bound under a name never rounds up', () => {
+  // CODE-4: Ralio's $2.5M+ read "$3M+" and Spirit AI's $1.45B+ "$1.5B+".
+  const minimum = { 2500000: '$2M+', 1450000000: '$1.4B+', 1648000000: '$1.6B+', 2300000000: '$2.3B+', 999600000: '$999M+', 500000: '$500K+', 1e9: '$1B+', 5e6: '$5M+' };
+  for (const [value, text] of Object.entries(minimum)) {
+    assert.equal(valueLabel({ cls: 'independent', valuation: Number(value), valConf: 'minimum' }, 'valuation'), text, value);
+  }
+  // A reported figure keeps the owner's rounding, and tooltips their own precision.
+  assert.equal(valueLabel({ cls: 'independent', valuation: 2500000, valConf: 'reported' }, 'valuation'), '$3M');
+  assert.equal(valueLabel({ cls: 'independent', valuation: 2500000, valConf: 'minimum' }, 'valuation', { verbose: true }), '$2.5M+');
+  assert.equal(labelMoney(2500000), '$3M');
+});
+
+// SITE-3: the label stays plain, but a screen reader hears the caveat.
+test('a rumored or estimated figure says so in the mark\'s accessible name', () => {
+  const rumored = { cls: 'independent', valuation: 7.5e9, valConf: 'rumored', raised: 300e6, raisedConf: 'reported' };
+  assert.equal(spokenFigure(rumored, 'valuation'), '$7.5B, rumored');
+  assert.equal(valueLabel(rumored, 'valuation'), '$7.5B', 'the map label stays plain');
+  assert.equal(spokenFigure(rumored, 'raised'), '$300M raised');
+  assert.equal(spokenFigure({ ...rumored, valConf: 'estimated' }, 'valuation'), '$7.5B, estimate');
+  assert.equal(spokenFigure({ ...rumored, valConf: 'manual' }, 'valuation'), '$7.5B', 'a manual figure is labelled on its profile only');
+  assert.equal(spokenFigure({ ...rumored, valuation: null }, 'valuation'), null);
+  const page = fs.readFileSync(new URL('./map.js', import.meta.url), 'utf8');
+  assert.match(page, /aria-label="[^"]*\$\{esc\(spokenFigure\(c, state\.size\)/, 'the mark uses it');
+  assert.match(fs.readFileSync(new URL('./map.html', import.meta.url), 'utf8'), /say so in tooltips, the list and every profile/);
+});
+
+// SITE-5: "Each step is 10×" was printed beside a single $10M circle.
+test('the legend speaks of tenfold steps only when it shows two or more circles', () => {
+  assert.deepEqual(legendReferences(5e7), [1e7]);
+  assert.equal(legendCaption(legendReferences(5e7)), '$10M or less drawn at minimum size');
+  assert.equal(legendCaption(legendReferences(3e9)), 'Each step is 10× · $10M or less drawn at minimum size');
+  assert.doesNotMatch(fs.readFileSync(new URL('./map.js', import.meta.url), 'utf8'), /<small>Each step is 10×/);
+});
+
+// SITE-7: the Focus column showed a coloured dot, with the category name only for screen readers.
+test('the list writes each company\'s category beside its dot', () => {
+  const page = fs.readFileSync(new URL('./map.js', import.meta.url), 'utf8');
+  const cell = page.match(/const focusCell = c => `(.*)`;/)[1];
+  assert.match(cell, /<span class="focus-name">\$\{esc\(CATEGORIES\[c\.cat\]\.name\)\}<\/span>/);
+  assert.doesNotMatch(cell, /visually-hidden/);
+});
+
+// SITE-9: a second click on a column header used to do nothing.
+test('a sort can be turned round, and the link keeps it', () => {
+  const rows = [
+    { name: 'Alpha', cls: 'independent', valuation: 5e9 }, { name: 'Beta', cls: 'independent', valuation: 1e9 },
+    { name: 'Gamma', cls: 'independent', valuation: null }, { name: 'Delta', cls: 'platform', valuation: null },
+  ];
+  assert.deepEqual(sortCompanies(rows, 'valuation').map(c => c.name), ['Alpha', 'Beta', 'Gamma', 'Delta']);
+  assert.deepEqual(sortCompanies(rows, 'valuation', true).map(c => c.name), ['Beta', 'Alpha', 'Gamma', 'Delta'], 'no figure stays last');
+  assert.deepEqual(sortCompanies(rows, 'name', true).map(c => c.name), ['Gamma', 'Delta', 'Beta', 'Alpha']);
+  assert.equal(sortLabel('valuation', true), 'Valuation: low to high');
+  assert.equal(sortLabel('name'), 'Company: A–Z');
+  const state = readState('?sort=valuation&order=reverse');
+  assert.equal(state.reverse, true);
+  assert.match(stateQuery(state), /order=reverse/);
+  assert.equal(readState('?sort=valuation').reverse, false);
 });

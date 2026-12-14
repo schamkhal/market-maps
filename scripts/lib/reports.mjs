@@ -10,11 +10,12 @@
  *
  * Nothing here writes data or touches the site.
  */
-import { configureCategories, markRadius, bubbleRadius, labelFor, valueLabel, MAX_RADIUS, SIZES, separateTies, rubricSteps, money, totalMoney } from '../../templates/map-model.mjs';
-import { placeLabels, chartFrame, quadrantLabels } from '../../templates/label-layout.mjs';
-import { toPagePayload } from './site.mjs';
+import { configureCategories, SIZES, rubricSteps, money, totalMoney } from '../../templates/map-model.mjs';
+import { placeLabels, pinnedLabels, DESIGN_WIDTH, DESIGN_MIN } from '../../templates/label-layout.mjs';
+import { layoutAt, viewPins } from './label-pins.mjs';
+import { measureText } from './text-widths.mjs';
 import { raisedInLastYear, isFundingRound, COUNTED } from './funding.mjs';
-import { readings, urlKey, volatility, watchConfirmed, WATCH_ACTIONS, FULL_READ_DAYS, NEWS_DAYS, daysBetween, today } from './research.mjs';
+import { readings, urlKey, volatility, watchConfirmed, WATCH_ACTIONS, FULL_READ_DAYS, WATCH_FRESH_DAYS, NEWS_DAYS, daysBetween, today } from './research.mjs';
 
 const AXIS_SLOTS = ['x', 'y', 'yAlt'];
 const clip = (text, max) => !max || String(text).length <= max ? String(text) : `${String(text).slice(0, max - 1)}…`;
@@ -138,27 +139,22 @@ export function roundsReport(doc) {
 
 // ── Layout ───────────────────────────────────────────────────────────────
 
-// Phones show the list only, so the map is laid out at desktop widths.
-export const LAYOUT_WIDTHS = [1160, 960, 720];
-// Text widths are estimated (the browser measures the real font), so the
-// counts can differ by a label or two from what a reader sees.
-const measure = (text, cls) => String(text).length * (cls === 'value-label' ? 6.6 : 7.2);
+// Phones show the list only, so the map is laid out at desktop widths: the
+// design layout every frame from DESIGN_MIN (1080) up shows, scaled, with the
+// owner's hand-placed labels, and two narrower frames laid out at their width.
+export const LAYOUT_WIDTHS = [DESIGN_WIDTH, 960, 720];
 const boxHitsCircle = (box, x, y, r) => Math.hypot(x - Math.max(box.x, Math.min(x, box.x + box.w)), y - Math.max(box.y, Math.min(y, box.y + box.h))) < r - 0.5;
 const boxesOverlap = (a, b) => Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x) > 1 && Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) > 1;
 
+// The same marks, platform squares, hand-placed labels and placer the page
+// uses (label-pins.mjs layoutAt), with text widths taken from the fonts'
+// metrics (text-widths.mjs) rather than measured in a browser.
 export function layoutOnce(doc, { width, axis, size }) {
   configureCategories(doc.market.categories, doc.market.allDescription);
-  const rows = toPagePayload(doc), xKey = doc.market.axes.x.key;
-  const { W, H, m, compact, maxRadius } = chartFrame(width, MAX_RADIUS, rows.length);
-  const max = Math.max(0, ...rows.filter(c => c.cls !== 'platform').map(c => c[size] || 0)) || 1;
-  const nodes = rows.map(c => ({
-    id: c.id, name: labelFor(c), value: valueLabel(c, size),
-    x: m.l + c[xKey] / 100 * (W - m.l - m.r), y: H - m.b - c[axis] / 100 * (H - m.t - m.b), xScore: c[xKey], yScore: c[axis],
-    r: markRadius(c, size, max, maxRadius), dot: bubbleRadius(c, size, max, maxRadius),
-  }));
-  separateTies(nodes, { shareCircles: compact });
-  const fixed = quadrantLabels({ names: doc.market.quadrants?.[axis], W, H, m, compact, measure }).map(q => q.box);
-  const { labels } = placeLabels({ nodes, W, H, m, compact, measure, fixed });
+  const { frame: { W, H, m, compact }, nodes, fixed, pinned: pinsApply } = layoutAt(doc, axis, size, width);
+  const measure = measureText;
+  const { pinned } = pinnedLabels({ nodes, pins: pinsApply ? viewPins(doc.market, axis, size) : null, W, H, m, measure, fixed });
+  const { labels } = placeLabels({ nodes, W, H, m, compact, measure, fixed, pinned });
   const placed = nodes.map(node => ({ node, label: labels.get(node.id) })).filter(p => p.label);
   const name = node => node.name;
   const overlapping = [];
@@ -167,7 +163,7 @@ export function layoutOnce(doc, { width, axis, size }) {
     if (Math.hypot(a.x - b.x, a.y - b.y) < a.dot + b.dot - 1) overlapping.push(`${a.name} / ${b.name}`);
   }
   return {
-    width, axis, size,
+    width, axis, size, laidOutAt: W, pinned: pinned.size,
     hidden: nodes.filter(node => !labels.get(node.id)).map(name),
     nameOnly: placed.filter(p => p.node.value && !p.label.full).length,
     outside: nodes.filter(n => n.x < m.l - 0.5 || n.x > W - m.r + 0.5 || n.y < m.t - 0.5 || n.y > H - m.b + 0.5).map(name),
@@ -182,10 +178,10 @@ export function layoutReport(doc, { widths = LAYOUT_WIDTHS, sizes = SIZES } = {}
   const axes = ['y', 'yAlt'].map(slot => doc.market.axes[slot]?.key).filter(Boolean);
   const runs = [];
   for (const width of widths) for (const axis of axes) for (const size of sizes) runs.push(layoutOnce(doc, { width, axis, size }));
-  const lines = [`${doc.market.id} (${doc.companies.length} companies) — label widths estimated`,
-    '  width  y axis        size       hidden  name-only  outside  marks overlap  labels on marks  labels overlap  left of axis'];
+  const lines = [`${doc.market.id} (${doc.companies.length} companies) — label widths from font metrics; frames from ${DESIGN_MIN}px show the ${DESIGN_WIDTH} layout`,
+    '  width  y axis        size       pinned  hidden  name-only  outside  marks overlap  labels on marks  labels overlap  left of axis'];
   for (const r of runs) {
-    lines.push(`  ${String(r.width).padEnd(5)}  ${r.axis.padEnd(12)}  ${r.size.padEnd(9)}  ${String(r.hidden.length).padStart(6)}  ${String(r.nameOnly).padStart(9)}  ${String(r.outside.length).padStart(7)}  ${String(r.overlapping.length).padStart(13)}  ${String(r.labelsOnMarks.length).padStart(15)}  ${String(r.labelsOverlapping.length).padStart(14)}  ${String(r.leftOfAxis.length).padStart(12)}`);
+    lines.push(`  ${String(r.width).padEnd(5)}  ${r.axis.padEnd(12)}  ${r.size.padEnd(9)}  ${String(r.pinned).padStart(6)}  ${String(r.hidden.length).padStart(6)}  ${String(r.nameOnly).padStart(9)}  ${String(r.outside.length).padStart(7)}  ${String(r.overlapping.length).padStart(13)}  ${String(r.labelsOnMarks.length).padStart(15)}  ${String(r.labelsOverlapping.length).padStart(14)}  ${String(r.leftOfAxis.length).padStart(12)}`);
   }
   const named = (key, title) => {
     const all = [...new Set(runs.flatMap(r => r[key]))];
@@ -204,53 +200,89 @@ export function layoutReport(doc, { widths = LAYOUT_WIDTHS, sizes = SIZES } = {}
 // For each company: is a full read due, which listed pages need reading and
 // why, and which stable facts news has contradicted. Volatile facts are
 // confirmed for every company at every refresh, so they are stated once.
+// The day every page listed for a company had last been read: for each page,
+// the newest ledger reading or check of it, and the oldest of those. null
+// when a listed page has never been read. Reading one page does not reset the
+// month for the whole company (lastVerified is the newest check of any page).
+function lastFullRead(c, pages, entries) {
+  if (!pages.length) return null;
+  const readOn = new Map();
+  const note = (url, date) => { const key = urlKey(url); if (date && (!readOn.has(key) || date > readOn.get(key))) readOn.set(key, date); };
+  for (const e of entries) if (e.company === c.id && e.result !== 'blocked') note(e.url, e.read);
+  for (const check of c.checks ?? []) note(check.url, check.date);
+  const dates = pages.map(page => readOn.get(urlKey(page.url)) ?? null);
+  return dates.includes(null) ? null : dates.sort()[0];
+}
+// A locked path covers the fields under it: a lock on lastRound.amountUsd
+// covers that field, a lock on earlierRounds covers earlierRounds.0.amountUsd.
+const lockedBy = (c, field) => (c.locked ?? []).find(path => field === path || field.startsWith(`${path}.`)) ?? null;
+
 export function planReport(doc, research = {}, { now = today() } = {}) {
   const market = doc.market.id;
   const registry = research.sources?.[market], state = research.watch?.[market];
   const entries = (research.ledger?.entries ?? []).filter(e => e.market === market);
   const lastRun = state?.runs?.at(-1)?.date ?? null;
+  // Watch results speak for WATCH_FRESH_DAYS; an older run says nothing about today.
+  const runAge = lastRun ? daysBetween(lastRun, now) : null;
+  const staleRun = runAge != null && runAge > WATCH_FRESH_DAYS;
   const companies = doc.companies.map(c => {
-    const age = c.lastVerified ? daysBetween(c.lastVerified, now) : null;
-    const listed = (registry?.companies?.[c.id]?.pages ?? []).filter(page => page.watch !== false);
+    const all = registry?.companies?.[c.id]?.pages ?? [];
+    const listed = all.filter(page => page.watch !== false);
+    // Pages the watch never fetches (watch: false) are read by hand every refresh.
+    const byHand = all.filter(page => page.watch === false).map(page => ({ url: page.url, kind: page.kind, status: 'read by hand', action: 'not watched: read it by hand' }));
     const pages = listed.map(page => {
       const record = state?.pages?.[urlKey(page.url)];
-      const status = record && record.checked === lastRun ? record.status : 'not watched';
-      return { url: page.url, kind: page.kind, status, action: status === 'not watched' ? 'not in the last watch run: read it' : WATCH_ACTIONS[status] };
+      const status = staleRun ? 'watch out of date' : record && record.checked === lastRun ? record.status : 'not watched';
+      const action = status === 'watch out of date' ? `the last watch run is ${runAge} days old: read it`
+        : status === 'not watched' ? (lastRun ? 'not in the last watch run: read it' : 'no watch run yet: read it') : WATCH_ACTIONS[status];
+      return { url: page.url, kind: page.kind, status, action };
     });
-    // A stable fact is re-read only when the newest ledger entry for it contradicts the map.
+    // A stable fact is re-read only when the newest ledger entry for it
+    // contradicts the map. A locked field the ledger contradicts is the
+    // owner's call, whatever kind of field it is: it is always listed.
     const newest = new Map();
-    for (const e of entries.filter(e => e.company === c.id && e.field && volatility(e.field) === 'stable')) {
+    for (const e of entries.filter(e => e.company === c.id && e.field)) {
       if (!newest.has(e.field) || e.read >= newest.get(e.field).read) newest.set(e.field, e);
     }
-    const contradicted = [...newest.values()].filter(e => e.result === 'contradicts');
+    const contradictions = [...newest.values()].filter(e => e.result === 'contradicts');
+    const contradicted = contradictions.filter(e => volatility(e.field) === 'stable' && !lockedBy(c, e.field));
+    const lockedConflicts = contradictions.filter(e => lockedBy(c, e.field)).map(e => ({ ...e, lock: lockedBy(c, e.field) }));
+    const fullReadOn = all.length ? lastFullRead(c, all, entries) : c.lastVerified ?? null;
+    const age = fullReadOn ? daysBetween(fullReadOn, now) : null;
     return {
-      id: c.id, name: c.name, lastVerified: c.lastVerified, age,
+      id: c.id, name: c.name, lastVerified: c.lastVerified, lastFullRead: fullReadOn, age,
       fullRead: age == null || age > FULL_READ_DAYS,
       confirmedOn: watchConfirmed({ registry, state, companyId: c.id, asOf: now }),
-      toRead: pages.filter(p => p.action), unchanged: pages.filter(p => !p.action).length,
-      listed: listed.length, contradicted,
+      toRead: [...pages.filter(p => p.action), ...byHand], unchanged: pages.filter(p => !p.action).length,
+      listed: all.length, watched: listed.length, contradicted, lockedConflicts,
     };
   });
-  const order = c => (c.fullRead ? 0 : c.toRead.length || c.contradicted.length ? 1 : c.listed ? 2 : 3);
+  const order = c => (c.fullRead ? 0 : c.toRead.length || c.contradicted.length || c.lockedConflicts.length ? 1 : c.listed ? 2 : 3);
   companies.sort((a, b) => order(a) - order(b) || b.toRead.length - a.toRead.length || a.name.localeCompare(b.name));
   const count = test => companies.filter(test).length;
   const lines = [
     `${market}: refresh plan for ${now} (last watch run: ${lastRun ?? 'none'})`,
-    `  full read due (none in ${FULL_READ_DAYS} days): ${count(c => c.fullRead)} · pages to read: ${companies.reduce((n, c) => n + c.toRead.length, 0)} at ${count(c => c.toRead.length)} companies · every page unchanged: ${count(c => c.confirmedOn)} · no source list: ${count(c => !c.listed)}`,
+    `  full read due (not every listed page read in ${FULL_READ_DAYS} days): ${count(c => c.fullRead)} · pages to read: ${companies.reduce((n, c) => n + c.toRead.length, 0)} at ${count(c => c.toRead.length)} companies · every page unchanged: ${count(c => c.confirmedOn)} · no source list: ${count(c => !c.listed)}`,
     `  Every company, every refresh: a news search for the last ${NEWS_DAYS} days (rounds, launches, acquisitions, shutdowns) and the`,
     '  volatile facts (shipped features, availability, traction, status). Watch results are not checks; only pages read go in `checks`.',
     '  A score reassessment reads every company\'s evidence (ledger quotes or the page) whatever the watch says.',
   ];
   if (!lastRun) lines.push(`  No watch run yet: run \`npm run watch -- --map ${market}\` first, or read every listed page.`);
+  if (staleRun) lines.push(`  WARNING: the last watch run (${lastRun}) is ${runAge} days old, past the ${WATCH_FRESH_DAYS} days a run speaks for. Run \`npm run watch -- --map ${market}\` first, or read every listed page; none is taken as unchanged.`);
+  const conflicts = companies.flatMap(c => c.lockedConflicts.map(e => ({ c, e })));
+  if (conflicts.length) {
+    lines.push('', `For the owner: the ledger contradicts ${conflicts.length} locked field${conflicts.length === 1 ? '' : 's'} (locked fields change only with the owner's say):`);
+    for (const { c, e } of conflicts) lines.push(`  ${c.name} ${e.field}${e.lock !== e.field ? ` (under the lock on ${e.lock})` : ''}: ${e.claim} (${e.url}, ${e.read})`);
+  }
   for (const c of companies) {
-    const age = c.age == null ? 'never read' : `last read ${c.lastVerified} (${c.age} day${c.age === 1 ? '' : 's'} ago)`;
-    lines.push('', `● ${c.name} (${c.id}) — ${age}`);
+    const age = c.age == null ? 'no full read on record' : `last full read ${c.lastFullRead} (${c.age} day${c.age === 1 ? '' : 's'} ago)`;
+    const newest = c.lastVerified && c.lastVerified !== c.lastFullRead ? `; newest check ${c.lastVerified}` : '';
+    lines.push('', `● ${c.name} (${c.id}) — ${age}${newest}`);
     if (c.fullRead) lines.push(`    full read due: monthly cycle`);
     if (!c.listed) lines.push('    no pages listed: add them (npm run research -- sources-seed)');
-    // Before the first watch run every page is unread by the script; say so once.
-    if (!lastRun && c.listed) lines.push(`    ${c.listed} page${c.listed === 1 ? '' : 's'} listed, none watched yet`);
-    else for (const page of c.toRead) lines.push(`    ${page.status}: ${page.url} — ${page.action}`);
+    for (const page of c.toRead) lines.push(`    ${page.status}: ${page.url} — ${page.action}`);
     for (const e of c.contradicted) lines.push(`    re-verify ${e.field}: ${e.claim} (${e.url}, ${e.read})`);
+    for (const e of c.lockedConflicts) lines.push(`    locked ${e.field} contradicted: ${e.claim} (${e.url}, ${e.read}) — for the owner`);
     if (c.unchanged) lines.push(`    ${c.unchanged} page${c.unchanged === 1 ? '' : 's'} unchanged since last read${c.confirmedOn ? ' (all of them)' : ''}`);
   }
   return { data: { market, now, lastRun, companies }, text: lines.join('\n') };

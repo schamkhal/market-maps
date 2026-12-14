@@ -1,8 +1,9 @@
 name: Validate data
 
+# Every pull request, whatever it touches: research files, the lockfile, the
+# workflows and the docs can break the build or the tests too.
 on:
   pull_request:
-    paths: ['data/**', 'schema/**', 'scripts/**', 'templates/**']
   push:
     branches: [main]
 

@@ -29,6 +29,21 @@ export function windowStart(asOf) {
   return start.toISOString().slice(0, 10);
 }
 
+// Funding rounds announced in the `days` before the snapshot date, counted one
+// by one: a company with two rounds in the window counts twice. Independents
+// only: an acquired company's latest event is its acquisition, and a platform's
+// round belongs to its parent. A round counts whether or not its size is public.
+export function recentRounds(doc, days = 90) {
+  const end = Date.parse(`${doc.market.asOf}T00:00:00Z`);
+  const recent = date => { const age = (end - Date.parse(`${date}T00:00:00Z`)) / 864e5; return age >= 0 && age <= days; };
+  let count = 0;
+  for (const c of doc.companies) {
+    if (c.class !== 'independent') continue;
+    for (const round of [c.lastRound, ...(c.earlierRounds ?? [])]) if (isFundingRound(round) && round.date && recent(round.date)) count++;
+  }
+  return count;
+}
+
 export function raisedInLastYear(doc) {
   const to = doc.market.asOf, from = windowStart(to);
   const inWindow = date => Boolean(date) && date > from && date <= to;

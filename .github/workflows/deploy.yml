@@ -33,9 +33,13 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version-file: '.node-version', cache: 'npm' }
       - run: npm ci
+      # `npm run build` validates the data and runs the tests before it builds,
+      # so a failing test stops the deploy here and in Cloudflare's own build.
+      # Without SITE_URL a deploy build stops rather than publish example.com links.
       - run: npm run build
         env:
           SITE_URL: ${{ vars.SITE_URL }}
+          REQUIRE_SITE_URL: '1'
       - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

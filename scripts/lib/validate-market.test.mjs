@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { validateMarket } from './validate-market.mjs';
+import { validateMarket, compareWithBase } from './validate-market.mjs';
+import { raisedInLastYear } from './funding.mjs';
 
 const MARKETS = new URL('../../data/markets/', import.meta.url);
 const published = fs.readdirSync(MARKETS).filter(f => f.endsWith('.json')).map(f => [f, JSON.parse(fs.readFileSync(new URL(f, MARKETS), 'utf8'))]);
@@ -167,8 +168,61 @@ test('every score change is logged, and the log agrees with the scores shown (ru
   // An entry for an axis the map does not have, or one that changes nothing, fails.
   assert.match(errorsOf(doc([company()], log([change(), change({ axis: 'speed', from: 1, to: 2 })]))).join(' | '), /axis "speed"/);
   assert.match(errorsOf(doc([company()], log([change({ from: 50, to: 50 })]))).join(' | '), /records no change/);
-  // An entry dated after the snapshot fails.
-  assert.match(errorsOf(doc([company()], { scoreLog: [{ date: '2026-12-01', note: 'Later', changes: [change()] }] })).join(' | '), /after market.asOf/);
+  // An entry made between refreshes may be dated after the snapshot (the
+  // snapshot moves only with a refresh), but never in the future.
+  const later = d => validateMarket(doc([company()], { scoreLog: [{ date: d, note: 'Later', changes: [change()] }] }), { now: '2026-12-13' }).errors.map(e => e.msg).join(' | ');
+  assert.equal(later('2026-12-01'), '');
+  assert.match(later('2026-12-20'), /in the future/);
+});
+test('the score log runs oldest first, each change starts where the last ended, and none is logged twice (rule 18)', () => {
+  const change = over => ({ id: 'acme', axis: 'autonomy', from: 55, to: 50, why: 'Acts only on approval.', ...over });
+  const entry = (date, changes) => ({ date, note: 'Recalibrated', changes });
+  const ok = [entry('2026-09-01', [change({ from: 60, to: 55 })]), entry('2026-09-20', [change()])];
+  assert.deepEqual(errorsOf(doc([company()], { scoreLog: ok })), []);
+  assert.match(errorsOf(doc([company()], { scoreLog: [ok[1], ok[0]] })).join(' | '), /runs oldest first/);
+  // A broken chain: the score went to 55, but the next change starts from 65.
+  assert.match(errorsOf(doc([company()], { scoreLog: [ok[0], entry('2026-09-20', [change({ from: 65 })])] })).join(' | '), /went to 55 on 2026-09-01, but the entry of 2026-09-20 starts from 65/);
+  assert.match(errorsOf(doc([company()], { scoreLog: [entry('2026-09-20', [change(), change()])] })).join(' | '), /twice/);
+});
+test('compared with the published map, every score change is logged from the published score (rule 18)', () => {
+  const published = doc([company()]);
+  const moved = (log, score = 45) => doc([company({ axes: { ...company().axes, autonomy: { score, rationale: 'Asks before acting.' } } })], log ? { scoreLog: log } : {});
+  const entry = from => [{ date: '2026-09-25', note: 'Recalibrated', changes: [{ id: 'acme', axis: 'autonomy', from, to: 45, why: 'Asks before acting.' }] }];
+  // A first change with no log entry passes rule 18 on its own, but not against the published map.
+  assert.deepEqual(errorsOf(moved()), []);
+  assert.match(compareWithBase(moved(), published).errors.map(e => e.msg).join(), /changed from the published 50 to 45 with no new score log entry/);
+  assert.match(compareWithBase(moved(entry(55)), published).errors.map(e => e.msg).join(), /published at 50, but its new score log entry \(2026-09-25\) starts from 55/);
+  assert.deepEqual(compareWithBase(moved(entry(50)), published).errors, []);
+  // Editing or dropping a published entry is reported.
+  const logged = moved(entry(50));
+  assert.match(compareWithBase(moved(), logged).warnings.map(w => w.msg).join(), /changed or removed/);
+});
+test('a locked value cannot change against the published map without the owner\'s say (rule 5)', () => {
+  const locked = over => company({ locked: ['lastRound.amountUsd', 'earlierRounds'], earlierRounds: [{ series: 'Pre-seed', amountUsd: 1e6, date: '2025-06-01', confidence: 'manual', source: null }], ...over });
+  const published = doc([locked()]);
+  assert.deepEqual(compareWithBase(doc([locked()]), published), { errors: [], warnings: [] });
+  const changed = doc([locked({ lastRound: round({ amountUsd: 6e6 }) })]);
+  assert.match(compareWithBase(changed, published).errors.map(e => e.msg).join(), /locked lastRound.amountUsd changed from 5000000 to 6000000/);
+  // The owner's say turns it into a warning that still names the change.
+  const approved = compareWithBase(changed, published, { ownerApproved: true });
+  assert.deepEqual(approved.errors, []);
+  assert.match(approved.warnings.map(w => w.msg).join(), /changed from 5000000 to 6000000 \(owner approved\)/);
+  // Removing the lock is a change too.
+  assert.match(compareWithBase(doc([locked({ locked: ['earlierRounds'] })]), published).errors.map(e => e.msg).join(), /lock on lastRound.amountUsd was removed/);
+  // A locked history may gain a newer round, but its rounds may not change.
+  const earlier = locked().earlierRounds;
+  const grown = doc([locked({ earlierRounds: [{ series: 'Seed', amountUsd: 2e6, date: '2025-11-01', confidence: 'manual', source: null }, ...earlier] })]);
+  assert.deepEqual(compareWithBase(grown, published).errors, []);
+  const rewritten = doc([locked({ earlierRounds: [{ ...earlier[0], amountUsd: 2e6 }] })]);
+  assert.match(compareWithBase(rewritten, published).errors.map(e => e.msg).join(), /the Pre-seed round of 2025-06-01 changed or went missing/);
+  // A company or map with no published version is not compared.
+  assert.deepEqual(compareWithBase(changed, null), { errors: [], warnings: [] });
+  assert.deepEqual(compareWithBase(doc([locked({ id: 'new-co' })]), published).errors, []);
+});
+test('a save that loses a round shows as a smaller sum of recorded rounds', () => {
+  const before = doc([company({ earlierRounds: [{ series: 'Pre-seed', amountUsd: 1e6, date: '2025-06-01', confidence: 'reported', source: { url: 'https://news.test/pre', publisher: 'Wire', date: '2025-06-01' } }] })]);
+  const after = doc([company({ lastRound: round({ series: 'Series A', amountUsd: 3e6, date: '2026-06-01', source: { url: 'https://news.test/a', publisher: 'Wire', date: '2026-06-01' } }) })]);
+  assert.match(compareWithBase(after, before).warnings.map(w => w.msg).join(), /add up to \$3M, less than the published \$6M/);
 });
 test('earlier rounds are dated, sourced and older than the latest round (rule 19)', () => {
   const earlier = over => ({ series: 'Pre-seed', amountUsd: 1e6, date: '2025-12-01', confidence: 'reported', source: { url: 'https://news.test/pre', publisher: 'Wire', date: '2025-12-01' }, ...over });
@@ -177,18 +231,53 @@ test('earlier rounds are dated, sourced and older than the latest round (rule 19
   assert.match(errorsOf(doc([company({ earlierRounds: [earlier({ source: undefined })] })])).join('\n'), /source/);
   assert.match(errorsOf(doc([company({ earlierRounds: [earlier({ confidence: 'undisclosed' })] })])).join('\n'), /cannot be "undisclosed"/);
 });
+test('the latest round cannot carry an amount marked undisclosed, as no other round can (rule 19)', () => {
+  assert.match(errorsOf(doc([company({ lastRound: round({ confidence: 'undisclosed', postMoneyUsd: null }) })])).join('\n'), /lastRound has an amount, so it cannot be "undisclosed"/);
+  assert.deepEqual(errorsOf(doc([company({ lastRound: round({ amountUsd: null, confidence: 'undisclosed', postMoneyUsd: null, source: null }) })])), []);
+});
+test('an earlier round keeps every field a latest round has, so moving one into the history changes no total (rule 19)', () => {
+  const wm = structuredClone(published.find(([file]) => file === 'world-models.json')[1]);
+  const pix = wm.companies.find(c => c.id === 'pixverse');
+  assert.ok(pix.lastRound.newMoneyUsd != null, 'PixVerse\'s latest round is an extension that carries newMoneyUsd');
+  const total = raisedInLastYear(wm).totalUsd;
+  // A newer round of unknown size replaces it; the extension moves into the history unchanged.
+  pix.earlierRounds = [structuredClone(pix.lastRound), ...(pix.earlierRounds ?? [])];
+  pix.lastRound = { series: 'Series D', amountUsd: null, date: wm.market.asOf, leads: [], otherInvestors: [], confidence: 'undisclosed', postMoneyUsd: null, source: null };
+  assert.deepEqual(validateMarket(wm).errors, []);
+  assert.equal(raisedInLastYear(wm).totalUsd, total);
+  // Its new money is still checked there.
+  pix.earlierRounds[0].note = null;
+  assert.match(validateMarket(wm).errors.map(e => e.msg).join(), /newMoneyUsd needs a note/);
+});
 test('an extension names its new money within the round and explains it (rule 19)', () => {
   assert.match(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 9e6, note: 'Extension.' }) })])).join('\n'), /must be part of lastRound.amountUsd/);
   assert.match(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: null }) })])).join('\n'), /needs a note/);
   assert.deepEqual(errorsOf(doc([company({ lastRound: round({ newMoneyUsd: 2e6, note: 'Extension of a round opened earlier.' }) })])), []);
 });
 test('a company that left the map keeps its record, the day it left and its outcome together (rule 20)', () => {
-  const gone = { name: 'Gone', fails: 'funding', why: 'No venture backing shown.', removedOn: '2026-09-01', outcome: 'excluded', record: { id: 'gone', name: 'Gone' } };
+  const gone = { name: 'Gone', fails: 'funding', why: 'No venture backing shown.', removedOn: '2026-09-01', outcome: 'excluded', record: { ...company(), id: 'gone', name: 'Gone' } };
   assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [gone] })), []);
   assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, outcome: undefined }] })).join('\n'), /record, removedOn and outcome together; outcome missing/);
   assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, removedOn: '2027-01-01' }] })).join('\n'), /after market.asOf/);
   assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, record: { ...company() } }] })).join('\n'), /still on the map/);
   assert.match(errorsOf(doc([company()], { judgedExcluded: [{ ...gone, outcome: 'vanished' }] })).join('\n'), /outcome/);
+});
+test('a departed company\'s saved row is a company row, and its rounds follow rule 19 (rule 20)', () => {
+  const row = over => ({ ...company({ id: 'gone', name: 'Gone' }), ...over });
+  const gone = record => ({ name: 'Gone', fails: 'funding', why: 'No venture backing shown.', removedOn: '2026-09-01', outcome: 'shut down', record });
+  assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [gone(row())] })), []);
+  // Its scores are kept as they were, off today's grid or not.
+  assert.deepEqual(errorsOf(doc([company()], { judgedExcluded: [gone(row({ axes: { autonomy: { score: 62 } } }))] })), []);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [gone(row({ lastRound: { series: 'Seed', amountUsd: 'a lot', confidence: 'reported' } }))] })).join('\n'), /saved record \/lastRound\/amountUsd must be number/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [gone(row({ lastRound: round({ confidence: 'undisclosed' }) }))] })).join('\n'), /saved record: a round with an amount cannot be "undisclosed"/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [gone(row({ earlierRounds: [{ series: 'Pre-seed', amountUsd: 1e6, date: '2025-06-01', confidence: 'reported', source: null }] }))] })).join('\n'), /no source is attached/);
+  assert.match(errorsOf(doc([company()], { judgedExcluded: [gone(row({ unknownField: 1 }))] })).join('\n'), /saved record \/ must NOT have additional properties/);
+});
+test('a map names its focus groups, so the page can name every company\'s (rule 9)', () => {
+  const bare = doc();
+  delete bare.market.categories;
+  assert.match(errorsOf(bare).join('\n'), /must have required property 'categories'/);
+  assert.match(errorsOf(doc(undefined, { categories: [] })).join('\n'), /must NOT have fewer than 1 items/);
 });
 test('a company that left the map keeps its rounds on its judged entry (rule 19)', () => {
   const left = { name: 'Gone', fails: 'still operating', why: 'Shut down.', rounds: [{ series: 'Seed', amountUsd: 7.5e6, date: '2026-10-01', confidence: 'reported', source: { url: 'https://news.test/gone', publisher: 'Wire', date: '2026-10-01' } }] };

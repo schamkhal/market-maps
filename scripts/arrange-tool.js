@@ -1,7 +1,7 @@
 // Arranging labels by hand: the local tool behind npm run admin. Never deployed.
 //
 // The admin server adds it to a real map page, built from the working copy,
-// after setting window.ARRANGE = { file, id, name, axes: [{ key, label }], pins }.
+// after setting window.ARRANGE = { file, id, name, token, tokenHeader, revision, axes: [{ key, label }], pins }.
 // It runs before the page's own script, which asks it for the pins of each
 // view (window.mapArrange.pins) and reports every layout back (rendered).
 // Each view keeps its own positions: a vertical axis at one bubble size
@@ -210,10 +210,13 @@
     }
     const keptList = bad.flatMap(describe);
     try {
-      const response = await fetch('/api/pins', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ file: CONFIG.file, pins: normal(draft) }) });
+      // The admin token and the file's revision: the server refuses a save
+      // from anywhere else, or from a page older than the file on disk.
+      const response = await fetch('/api/pins', { method: 'POST', headers: { 'content-type': 'application/json', [CONFIG.tokenHeader]: CONFIG.token }, body: JSON.stringify({ file: CONFIG.file, pins: normal(draft), revision: CONFIG.revision }) });
       const result = await response.json();
       if (!result.ok) message = { kind: 'err', text: result.error, list: result.problems };
       else {
+        CONFIG.revision = result.revision;
         savedJSON = JSON.stringify(normal(draft));
         message = { kind: keptList.length ? 'warn' : 'ok', text: `Saved ${result.count} position${result.count === 1 ? '' : 's'} to data/markets/${CONFIG.file}. Nothing is published: review with git diff.`
           + (keptList.length ? ' These break a check and are kept where you put them:' : ''),

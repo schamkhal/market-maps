@@ -11,14 +11,24 @@ import addFormats from 'ajv-formats';
 import { checkPins, verticalAxes } from './label-pins.mjs';
 
 const SCHEMA_URL = new URL('../../schema/market.schema.json', import.meta.url);
-let compiled = null;
+let compiled = null, compiledRecord = null;
+const newAjv = () => { const ajv = new Ajv({ allErrors: true, strict: false }); addFormats(ajv); return ajv; };
 export function schemaValidator() {
-  if (!compiled) {
-    const ajv = new Ajv({ allErrors: true, strict: false });
-    addFormats(ajv);
-    compiled = ajv.compile(JSON.parse(fs.readFileSync(SCHEMA_URL, 'utf8')));
-  }
+  if (!compiled) compiled = newAjv().compile(JSON.parse(fs.readFileSync(SCHEMA_URL, 'utf8')));
   return compiled;
+}
+// A departed company's saved row (`judgedExcluded[].record`) is a company row
+// as it stood when it left. Its scores are kept as they were, so they are not
+// checked: older rows predate today's axes and the 5-point grid.
+export function recordValidator() {
+  if (!compiledRecord) {
+    const schema = JSON.parse(fs.readFileSync(SCHEMA_URL, 'utf8'));
+    const company = structuredClone(schema.$defs.company);
+    company.required = company.required.filter(key => key !== 'axes');
+    company.properties.axes = { type: 'object' };
+    compiledRecord = newAjv().compile({ $schema: schema.$schema, $defs: schema.$defs, ...company });
+  }
+  return compiledRecord;
 }
 
 // A verification visit reads like "… — checked September 26, 2026". It is
@@ -49,7 +59,20 @@ const usd = v => v >= 1e9 ? `$${+(v / 1e9).toFixed(2)}B` : `$${+(v / 1e6).toFixe
 // listed page of that company unchanged, with its recorded quotes still on it
 // (scripts/lib/research.mjs). It only relaxes the staleness warning; it is
 // never a check and never moves `lastVerified`.
-export function validateMarket(doc, { watchConfirmed = {} } = {}) {
+// The amount a round can carry without being "undisclosed".
+const STATED = ['reported', 'minimum', 'manual', 'estimated', 'rumored'];
+// What counts as money raised by a round: for an extension, the new money only.
+const freshAmount = round => round?.newMoneyUsd ?? round?.amountUsd ?? 0;
+const NOT_A_ROUND = /^(acquired|public company|private — not comparable|parent product)/i;
+// Every amount recorded for a company's rounds, latest and earlier, so a save
+// that drops a round (the old latest one, say) shows up as a smaller sum.
+export function recordedRounds(company) {
+  return [company?.lastRound, ...(company?.earlierRounds ?? [])]
+    .filter(round => round?.series && !NOT_A_ROUND.test(round.series))
+    .reduce((sum, round) => sum + freshAmount(round), 0);
+}
+
+export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLocaleDateString('en-CA') } = {}) {
   const errors = [], warnings = [];
   const validate = schemaValidator();
   if (!validate(doc)) {
@@ -60,35 +83,58 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
   const warn = (at, msg) => warnings.push({ at, msg });
   const { market } = doc;
 
+  // Rule 9's other half: a map needs its focus groups (the schema requires at
+  // least one), or the page has no category to name for any company.
   const categoryIds = new Set((market.categories ?? []).map(k => k.id));
   if (categoryIds.size !== (market.categories ?? []).length) fail('', 'duplicate id in market.categories');
   const axes = axisKeys(market);
   if (new Set(axes).size !== axes.length) fail('', 'market.axes reuses an axis key');
   for (const key of axes) if (RESERVED_AXIS_KEYS.includes(key)) fail('', `axis key "${key}" collides with a page field; rename the axis`);
   const after = d => d && new Date(d) > new Date(market.asOf);
-  const checkRounds = (at, rounds) => {
+  // An extension restates a round opened earlier; only its new money counts,
+  // and its note says so. The same wherever the round is kept.
+  const checkNewMoney = (at, label, r) => {
+    if (r?.newMoneyUsd == null) return;
+    if (r.amountUsd == null || r.newMoneyUsd > r.amountUsd) fail(at, `${label}.newMoneyUsd must be part of ${label}.amountUsd`);
+    if (!r.note) fail(at, `${label}.newMoneyUsd needs a note explaining the extension`);
+  };
+  const checkRounds = (at, rounds, label = 'earlier round') => {
     for (const r of rounds ?? []) {
       if (after(r.date)) fail(at, `round dated ${r.date} is after market.asOf`);
       if (after(r.source?.date)) fail(at, `round source dated ${r.source.date} is after market.asOf`);
-      if (r.amountUsd != null && !['reported', 'minimum', 'manual', 'estimated', 'rumored'].includes(r.confidence)) fail(at, `a round with an amount cannot be "${r.confidence}"`);
+      if (after(r.postMoneySource?.date)) fail(at, `valuation source dated ${r.postMoneySource.date} is after market.asOf`);
+      if (r.amountUsd != null && !STATED.includes(r.confidence)) fail(at, `a round with an amount cannot be "${r.confidence}"`);
       // As for the last round (rule 1): a figure entered manually may have no
       // public source; any other needs one.
       if (!['undisclosed', 'manual'].includes(r.confidence) && !r.source) fail(at, `the ${r.series} round of ${r.date} is "${r.confidence}" but no source is attached`);
       const level = r.postMoneyConfidence ?? r.confidence;
-      if (r.postMoneyUsd != null && level !== 'manual' && !r.source) fail(at, `the ${r.series} round of ${r.date} has a valuation with no source`);
+      if (r.postMoneyUsd != null && level !== 'manual' && !valuationSource(r)) fail(at, `the ${r.series} round of ${r.date} has a valuation with no source`);
       if (r.postMoneyUsd != null && ['estimated', 'manual'].includes(level) && !r.note) fail(at, `the ${r.series} round of ${r.date} has an ${level} valuation with no note explaining it`);
+      checkNewMoney(at, `the ${r.series} ${label} of ${r.date}`, r);
     }
   };
   // A company that shut down or was acquired keeps its rounds on its judgedExcluded entry.
   for (const item of market.judgedExcluded ?? []) checkRounds(item.name, item.rounds);
   // Rule 20: a company that leaves the map keeps its full row (`record`) with the
-  // day it left and what became of it, so its funding is never lost.
+  // day it left and what became of it, so its funding is never lost. The row is
+  // a company row (its scores are kept as they were), and its rounds follow
+  // rule 19 like any other: the owner will count the money these companies raised.
+  const checkRecord = recordValidator();
   for (const item of market.judgedExcluded ?? []) {
     const parts = ['record', 'removedOn', 'outcome'].filter(key => item[key] != null);
     if (parts.length && parts.length < 3) fail(item.name, `a company that left the map needs record, removedOn and outcome together; ${['record', 'removedOn', 'outcome'].filter(key => !parts.includes(key)).join(' and ')} missing`);
     if (item.record && !item.record.id) fail(item.name, 'its saved record has no company id');
     if (after(item.removedOn)) fail(item.name, `removedOn ${item.removedOn} is after market.asOf`);
     if (item.record && doc.companies.some(c => c.id === item.record.id)) fail(item.name, `"${item.record.id}" is still on the map, so it cannot also be a company that left it`);
+    if (item.record && !checkRecord(item.record)) {
+      for (const e of checkRecord.errors) fail(item.name, `saved record ${e.instancePath || '/'} ${e.message}`);
+    } else if (item.record) {
+      const { lastRound: last, earlierRounds: earlier } = item.record;
+      if (last?.amountUsd != null && !STATED.includes(last.confidence)) fail(item.name, `saved record: a round with an amount cannot be "${last.confidence}"`);
+      checkNewMoney(item.name, 'saved record lastRound', last);
+      checkRounds(item.name, earlier);
+      if (item.removedOn && last?.date > item.removedOn) fail(item.name, `saved record's last round (${last.date}) is after the day it left the map (${item.removedOn})`);
+    }
   }
 
   const ids = new Set();
@@ -108,6 +154,11 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
     // marked "manual", locked (rule 4c) and labelled so on the profile.
     if (!['undisclosed', 'manual'].includes(round.confidence) && !round.source) {
       fail(at, `confidence is "${round.confidence}" but no source is attached`);
+    }
+    // A stated amount is never "undisclosed", for the latest round as for any
+    // other (rule 19): a figure with a label that hides it is mislabelled.
+    if (round.amountUsd != null && !STATED.includes(round.confidence)) {
+      fail(at, `lastRound has an amount, so it cannot be "${round.confidence}"`);
     }
     // Rule 4c: a round amount entered by hand is locked, like a manual valuation.
     if (round.confidence === 'manual' && round.amountUsd != null && !isLocked(c, 'lastRound.amountUsd')) {
@@ -165,10 +216,7 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
     for (const r of c.earlierRounds ?? []) {
       if (round?.date && r.date > round.date) fail(at, `earlier round dated ${r.date} is after lastRound.date ${round.date}`);
     }
-    if (round?.newMoneyUsd != null) {
-      if (round.amountUsd == null || round.newMoneyUsd > round.amountUsd) fail(at, 'lastRound.newMoneyUsd must be part of lastRound.amountUsd');
-      if (!round.note) fail(at, 'lastRound.newMoneyUsd needs a note explaining the extension');
-    }
+    checkNewMoney(at, 'lastRound', round);
 
     // Rule 7: a platform has no founders of its own — it needs a parent description
     // instead, so its page is as informative as an independent's.
@@ -179,12 +227,9 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
     for (const key of axes) if (c.axes[key] && !String(c.axes[key].rationale ?? '').trim()) fail(at, `no rationale on the ${key} score`);
 
     // Rule 9: categories are data, so a typo would silently drop a company
-    // from every filter tab. Membership is checked, not assumed.
-    if (categoryIds.size) {
-      if (!categoryIds.has(c.category)) fail(at, `category "${c.category ?? ''}" is not one of market.categories (${[...categoryIds].join(', ')})`);
-    } else if (c.category) {
-      fail(at, 'has a category but market.categories is not defined');
-    }
+    // from every filter tab, and the page names each company's category.
+    // Membership is checked, not assumed.
+    if (!categoryIds.has(c.category)) fail(at, `category "${c.category ?? ''}" is not one of market.categories (${[...categoryIds].join(', ')})`);
 
     // Rule 10: verification visits are not news. They belong in `checks`,
     // or they crowd real reporting out of the research feed.
@@ -259,15 +304,31 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
   }
 
   // Rule 18: the score log is the record of every published change. Each entry
-  // names a real axis and an actual change, is no later than the snapshot, and
-  // the newest entry for a company and axis matches the score shown today.
+  // names a real axis and an actual change and is not dated in the future; the
+  // entries run oldest first; each change to a score starts where the one
+  // before it ended; no change is logged twice; and the newest entry for a
+  // company and axis matches the score shown today. A change logged between
+  // refreshes (in the admin editor) is dated the day it was made, which can be
+  // after the map's snapshot date: the snapshot moves only with a refresh.
+  // (Changes against the published version are checked by compareWithBase.)
   const latestLogged = new Map();
+  const tomorrow = new Date(`${now}T00:00:00Z`); tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+  const latestAllowed = tomorrow.toISOString().slice(0, 10);   // a day's slack for time zones
+  let previousDate = null;
+  const seenChanges = new Set();
   for (const entry of market.scoreLog ?? []) {
-    if (after(entry.date)) fail('', `score log entry dated ${entry.date} is after market.asOf`);
+    if (entry.date > latestAllowed) fail('', `score log entry dated ${entry.date} is in the future`);
+    if (previousDate && entry.date < previousDate) fail('', `score log entry dated ${entry.date} comes after one dated ${previousDate}; the log runs oldest first`);
+    previousDate = entry.date;
     for (const ch of entry.changes) {
       if (!axes.includes(ch.axis)) fail(ch.id, `score log names axis "${ch.axis}", which market.axes does not define`);
       if (ch.from === ch.to) fail(ch.id, `score log entry for ${ch.axis} records no change (${ch.from})`);
-      latestLogged.set(`${ch.id}|${ch.axis}`, { to: ch.to, date: entry.date });
+      const key = `${ch.id}|${ch.axis}`, twice = `${entry.date}|${key}|${ch.from}|${ch.to}`;
+      if (seenChanges.has(twice)) fail(ch.id, `score log records the ${ch.axis} change ${ch.from} → ${ch.to} of ${entry.date} twice`);
+      seenChanges.add(twice);
+      const before = latestLogged.get(key);
+      if (before && before.to !== ch.from) fail(ch.id, `score log: ${ch.axis} went to ${before.to} on ${before.date}, but the entry of ${entry.date} starts from ${ch.from}`);
+      latestLogged.set(key, { to: ch.to, date: entry.date });
     }
   }
   for (const [key, { to, date }] of latestLogged) {
@@ -299,6 +360,74 @@ export function validateMarket(doc, { watchConfirmed = {} } = {}) {
   // One line rather than one per company: this is a backlog, not an alarm.
   if (unsourcedTotals.length) {
     warn('', `${unsourcedTotals.length} total-funding figures have no recorded source (${unsourcedTotals.join(', ')}); the site labels them "source not recorded"`);
+  }
+  return { errors, warnings };
+}
+
+// The same value whatever order its keys were written in.
+const canonical = value => JSON.stringify(value ?? null, (key, v) => v && typeof v === 'object' && !Array.isArray(v)
+  ? Object.fromEntries(Object.keys(v).sort().map(k => [k, v[k]])) : v);
+
+/**
+ * Rules 5 and 18 against the published version of the same map (`base`, the
+ * file as it is on origin/main): a locked value may not change, nor its lock be
+ * removed, without the owner's say; and every score that differs from the
+ * published one is logged, starting from the published score.
+ *
+ * A locked `earlierRounds` is a funding history: its rounds may not change or
+ * go, but a newer round may join it (a refresh moves the old latest round there).
+ *
+ * `ownerApproved` (the owner said so: `npm run validate -- --owner-approved`)
+ * turns the locked-value errors into warnings that still list every change.
+ * @returns {{ errors: {at, msg}[], warnings: {at, msg}[] }}
+ */
+export function compareWithBase(doc, base, { ownerApproved = false } = {}) {
+  const errors = [], warnings = [];
+  if (!base?.companies) return { errors, warnings };
+  const lockedChange = (at, msg) => (ownerApproved ? warnings : errors).push({ at, msg: ownerApproved ? `${msg} (owner approved)` : `${msg}; locked fields change only with the owner's say (npm run validate -- --owner-approved)` });
+  const before = new Map(base.companies.map(c => [c.id, c]));
+  const logged = log => {
+    const out = new Map();
+    for (const entry of log ?? []) for (const ch of entry.changes ?? []) {
+      const key = `${ch.id}|${ch.axis}`;
+      if (!out.has(key)) out.set(key, []);
+      out.get(key).push({ ...ch, date: entry.date });
+    }
+    return out;
+  };
+  const logNow = logged(doc.market.scoreLog), logThen = logged(base.market?.scoreLog);
+  for (const c of doc.companies) {
+    const old = before.get(c.id);
+    if (!old) continue;
+    for (const p of old.locked ?? []) {
+      if (!(c.locked ?? []).includes(p) && !isLocked(c, p)) { lockedChange(c.id, `the lock on ${p} was removed`); continue; }
+      const was = resolve(old, p), is = resolve(c, p);
+      if (p === 'earlierRounds' && Array.isArray(was)) {
+        const kept = new Set((Array.isArray(is) ? is : []).map(canonical));
+        const lost = was.filter(r => !kept.has(canonical(r)));
+        if (lost.length) lockedChange(c.id, `locked earlierRounds: ${lost.map(r => `the ${r.series} round of ${r.date}`).join(', ')} changed or went missing`);
+      } else if (canonical(was) !== canonical(is)) {
+        lockedChange(c.id, `locked ${p} changed from ${canonical(was)} to ${canonical(is)}`);
+      }
+    }
+    for (const [axis, { score } = {}] of Object.entries(c.axes ?? {})) {
+      const published = old.axes?.[axis]?.score;
+      if (published == null || published === score) continue;
+      const key = `${c.id}|${axis}`, now = logNow.get(key) ?? [], then = logThen.get(key) ?? [];
+      const added = now.slice(then.length);
+      if (!added.length) errors.push({ at: c.id, msg: `${axis} changed from the published ${published} to ${score} with no new score log entry` });
+      else if (added[0].from !== published) errors.push({ at: c.id, msg: `${axis} was published at ${published}, but its new score log entry (${added[0].date}) starts from ${added[0].from}` });
+    }
+    // An edit that loses a round (a new latest round written over the old one)
+    // shows as a smaller sum of the rounds recorded for the company.
+    const sumThen = recordedRounds(old), sumNow = recordedRounds(c);
+    if (sumNow < sumThen) warnings.push({ at: c.id, msg: `the rounds recorded for it add up to ${usd(sumNow)}, less than the published ${usd(sumThen)}; check that no round was lost` });
+  }
+  for (const [key, then] of logThen) {
+    const now = logNow.get(key) ?? [];
+    if (now.length < then.length || then.some((ch, i) => canonical(ch) !== canonical(now[i]))) {
+      warnings.push({ at: key.split('|')[0], msg: `published score log entries for ${key.split('|')[1]} were changed or removed; the log only grows` });
+    }
   }
   return { errors, warnings };
 }

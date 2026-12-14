@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { raisedInLastYear, windowStart, isFundingRound } from './funding.mjs';
+import { raisedInLastYear, windowStart, isFundingRound, recentRounds } from './funding.mjs';
 
 const round = (date, amountUsd, extra = {}) => ({ series: 'Seed', date, amountUsd, confidence: 'reported', ...extra });
 const doc = (companies, market = {}) => ({ market: { asOf: '2026-12-07', ...market }, companies });
@@ -48,4 +48,19 @@ test('acquisitions, platforms, undisclosed and rumored figures are left out', ()
     { name: 'Owner', class: 'independent', lastRound: round('2026-05-01', 6, { confidence: 'manual' }) },
   ]));
   assert.equal(result.totalUsd, 36, 'the acquired company’s funding round, a minimum and a manual figure');
+});
+
+// CODE-5: the hero's "rounds in the last 90 days" counted companies, so Mecka's
+// October and December rounds counted once.
+test('rounds in the last 90 days are counted one by one', () => {
+  const count = recentRounds(doc([
+    { name: 'Two', class: 'independent', lastRound: round('2026-12-01', 30), earlierRounds: [round('2026-10-07', 10), round('2026-06-01', 99)] },
+    { name: 'Edge', class: 'independent', lastRound: round('2026-09-08', 5) },
+    { name: 'Too old', class: 'independent', lastRound: round('2026-09-07', 5) },
+    { name: 'Size unknown', class: 'independent', lastRound: { series: 'Seed', date: '2026-11-01', amountUsd: null, confidence: 'undisclosed' } },
+    { name: 'Undated', class: 'independent', lastRound: { series: 'Seed', date: null, confidence: 'undisclosed' } },
+    { name: 'Platform', class: 'platform', lastRound: round('2026-11-01', 1e9) },
+    { name: 'Bought', class: 'acquired', lastRound: { series: 'Acquired by Big', date: '2026-11-01', confidence: 'reported' } },
+  ]));
+  assert.equal(count, 4, 'two rounds for Two, the 90th day, and the round of unknown size');
 });

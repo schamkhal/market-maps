@@ -5,7 +5,7 @@
     "id": "robot-training-data",
     "name": "Robot Training Data (Global)",
     "tagline": "The companies collecting and generating the data robots learn from.",
-    "definition": "Companies whose product is training data for robot foundation models: teleoperated robot runs, recordings of people doing physical work, and simulated or generated data, sold or licensed to the labs and companies that train robots.",
+    "definition": "Companies whose product is training data for robot foundation models: teleoperated robot runs, recordings of people doing physical work, and simulated or generated data, sold, licensed or released to the labs and companies that train robots.",
     "allDescription": "Compare real-world grounding, breadth and openness across the full landscape.",
     "edition": 4,
     "author": "Shamkhal Murtazaaliev",
@@ -19,7 +19,7 @@
       "Netherlands",
       "India"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), AgiBot, Galaxea, GenRobot and Lightwheel (China), microagi (Germany), Toloka (Netherlands), Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Appen (Australia), AgiBot, Galaxea, GenRobot and Lightwheel (China), microagi (Germany), Humyn Labs (India), Toloka (Netherlands), Axis Robotics and Ropedia (Singapore) and Config (South Korea). Each profile gives the headquarters.",
     "inclusion": [
       "Produces training data for robots: robot runs, recorded human work, or simulation",
       "The data is the product: sold, licensed or released to others, not only used to train its own robots",
@@ -612,7 +612,7 @@
         }
       }
     },
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-13",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1412,7 +1412,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Launched from stealth with the round; no valuation disclosed. A September 2026 report said XDOF was in talks for a Series B at about $1.2B; no close has been confirmed.",
+        "note": "Launched from stealth with the round; no valuation disclosed. A September 2026 report said XDOF was in talks for a Series B at about $1.2B; no close has been confirmed. A 2024 Form D reports $8.33M sold from October 23, 2024 (including $488,000 of converted notes), before this round, so lifetime funding is at least $70M.",
         "source": {
           "url": "https://siliconangle.com/2026/06/17/robotic-teleoperation-data-startup-xdof-launches-70m-funding/",
           "publisher": "SiliconANGLE",
@@ -1421,7 +1421,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 70000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://siliconangle.com/2026/06/17/robotic-teleoperation-data-startup-xdof-launches-70m-funding/",
           "publisher": "SiliconANGLE",
@@ -1454,10 +1454,16 @@
           "url": "https://www.xdof.ai/about",
           "publisher": "XDOF",
           "date": "2026-12-07"
+        },
+        {
+          "title": "SEC Form D: xdof, Inc. sold $8,327,988 from October 23, 2024, including $488,000 of converted notes",
+          "url": "https://www.sec.gov/Archives/edgar/data/2043409/000123191924000088/xslFormDX01/primary_doc.xml",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "config",
@@ -1508,7 +1514,7 @@
         "series": "Seed",
         "amountUsd": 27000000,
         "postMoneyUsd": 200000000,
-        "date": "2026-05-12",
+        "date": "2026-05-11",
         "leads": [
           "Samsung Venture Investment"
         ],
@@ -1519,26 +1525,26 @@
           "Pieter Abbeel"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "reported",
-        "note": "Reported at a valuation above $200M; total funding is reported as $34M to $35M.",
+        "postMoneyConfidence": "minimum",
+        "note": "TechCrunch reported a valuation of more than $200M; total raised is $35M.",
         "source": {
-          "url": "https://en.wowtale.net/2026/05/12/234053/",
-          "publisher": "WOWTALE",
-          "date": "2026-05-12"
+          "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/",
+          "publisher": "TechCrunch",
+          "date": "2026-05-11"
         },
         "postMoneySource": {
-          "url": "https://www.teahose.com/guides/robotics-training-data",
-          "publisher": "Teahose",
-          "date": "2026-08-24"
+          "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/",
+          "publisher": "TechCrunch",
+          "date": "2026-05-11"
         }
       },
       "metrics": {
         "totalRaisedUsd": 35000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://www.teahose.com/guides/robotics-training-data",
-          "publisher": "Teahose",
-          "date": "2026-08-24"
+          "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/",
+          "publisher": "TechCrunch",
+          "date": "2026-05-11"
         }
       },
       "news": [
@@ -1585,10 +1591,22 @@
           "url": "https://config.inc/",
           "publisher": "Config",
           "date": "2026-12-06"
+        },
+        {
+          "title": "TechCrunch: $27M seed led by Samsung Venture Investment at a valuation of more than $200M; $35M raised in all",
+          "url": "https://techcrunch.com/2026/05/11/koreas-biggest-manufacturers-back-config-the-tsmc-of-robot-data/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Config news page: TechCrunch story dated May 11, 2026",
+          "url": "https://config.inc/news",
+          "publisher": "Config",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "prismax",
@@ -1770,7 +1788,7 @@
           ],
           "confidence": "reported",
           "postMoneyUsd": 500000000,
-          "postMoneyConfidence": "reported",
+          "postMoneyConfidence": "rumored",
           "note": "TechCrunch reported in September that the Sequoia-led round would value Mecka at about $500M; Mecka did not disclose a valuation.",
           "source": {
             "url": "https://betakit.com/mecka-ai-reveals-60-million-usd-series-b-round-backed-by-sequoia-nvidia/",
@@ -1782,7 +1800,9 @@
           "series": "Series A",
           "amountUsd": 60000000,
           "date": "2026-06-01",
-          "leads": [],
+          "leads": [
+            "Framework Ventures"
+          ],
           "confidence": "reported",
           "note": "A $25M Series A closed in November 2025 and a $35M follow-on, both first announced June 1, 2026.",
           "source": {
@@ -1863,10 +1883,22 @@
           "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
           "publisher": "TechCrunch",
           "date": "2026-12-10"
+        },
+        {
+          "title": "TechCrunch: nearing a Sequoia-led round at about $500M; terms not final; earlier $60M led by Framework Ventures",
+          "url": "https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequoia-led-deal-amid-rush-for-robot-training-data/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Mecka: $60M Series B led by Sequoia Capital, October 7, 2026; no valuation",
+          "url": "https://www.mecka.ai/news/series-b",
+          "publisher": "Mecka",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "microagi",
@@ -2352,17 +2384,17 @@
           "Shandong Development Investment Holding Group"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "reported",
-        "note": "A RMB 1B (about $138M) strategic round in June 2026, after RMB 1B in March and a May round reported as led by Ant Group (some outlets say Matrix Partners China). This round’s price is not known, so the valuation shown is the last known one plus the money raised since: the roughly $2B that Chinese tech press reported for the May round, plus this round’s $138M. Totals of about $280M are reported, not audited.",
+        "postMoneyConfidence": "minimum",
+        "note": "A RMB 1B (about $138M) strategic round in June 2026, after RMB 1B in March and a May round reported as led by Ant Group (some outlets say Matrix Partners China). This round’s price is not known, so the valuation shown is the last known one plus the money raised since: Forbes China reported that the valuation passed $2B after the May round, so the figure shown, that $2B plus this round’s $138M, is a lower bound. Totals of about $280M are reported, not audited; QbitAI counts six rounds totalling RMB 3.1B (about $430M) from July 2025 to July 2026, so the total shown is a lower bound.",
         "source": {
           "url": "https://autonews.gasgoo.com/articles/news/seeds-lightwheel-secures-another-1-billion-yuan-in-strategic-financing-2069405877394952193",
           "publisher": "Gasgoo",
           "date": "2026-06-23"
         },
         "postMoneySource": {
-          "url": "https://www.teahose.com/guides/robotics-training-data",
-          "publisher": "Teahose",
-          "date": "2026-08-24"
+          "url": "https://www.forbeschina.com/leadership/71637",
+          "publisher": "Forbes China",
+          "date": "2026-05-26"
         },
         "postMoneyBasis": "carried"
       },
@@ -2383,7 +2415,7 @@
       ],
       "metrics": {
         "totalRaisedUsd": 280000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://www.teahose.com/guides/robotics-training-data",
           "publisher": "Teahose",
@@ -2434,10 +2466,22 @@
           "url": "https://www.equalocean.com/news/2026031121786-light-wheel-intelligence-raises-rmb-1b-build-physical-ai-infrastructure",
           "publisher": "EqualOcean",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Forbes China: valuation passed $2B after the Ant Group-led round, May 26, 2026",
+          "url": "https://www.forbeschina.com/leadership/71637",
+          "publisher": "Forbes China",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "QbitAI: six rounds in a year, RMB 3.1B in all",
+          "url": "https://www.qbitai.com/2026/07/447914.html",
+          "publisher": "QbitAI",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "scale-physical-ai",
@@ -2509,10 +2553,16 @@
           "url": "https://scale.com/physical-ai",
           "publisher": "Scale AI",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Scale and Hugging Face release FineART: 40,543 episodes, 1,718 hours, 151 tasks",
+          "url": "https://labs.scale.com/blog/fineart",
+          "publisher": "Scale AI",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "micro1-robotics",
@@ -2921,7 +2971,7 @@
         },
         "openness": {
           "score": 80,
-          "rationale": "HubEgo-100K, 20,113 hours of first-person video of skilled work in Releases 1 and 2 (November 2026), is free on Hugging Face with automatic approval, alongside data commissioned to spec: the 75 anchor. Its CC BY 4.0 licence allows commercial use, the 100 anchor shown in part, which lifts it by 5, as for GenRobot. Its commissioned data is not open."
+          "rationale": "HubEgo-100K, 30,120 hours of first-person video and IMU data of skilled work in Releases 1 to 3 (updated December 8, 2026), is free on Hugging Face with automatic approval, alongside data commissioned to spec: the 75 anchor. Its CC BY 4.0 licence allows commercial use, the 100 anchor shown in part, which lifts it by 5, as for GenRobot. Its commissioned data is not open."
         }
       },
       "lastRound": {
@@ -2988,10 +3038,16 @@
           "url": "https://hub.xyz/",
           "publisher": "Hub",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Hub datasets: HubEgo-100K Releases 1 to 3, 30,120 hours, CC BY 4.0, updated December 8, 2026",
+          "url": "https://hub.xyz/datasets",
+          "publisher": "Hub",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "cortex-ai",
@@ -3381,7 +3437,7 @@
       "description": "iMerit’s robotics data programs: managed workforces that collect egocentric video of people doing tasks, teleoperation datasets for dexterous manipulation and sensor data from mobile robots, annotated in its Ango Hub platform. One case study reports 200 hours of household-task footage across nine task categories.",
       "founded": null,
       "founders": [],
-      "parent": "EXL (ExlService Holdings) — public (Nasdaq: EXLS), which completed its acquisition of iMerit on August 3, 2026. Physical AI is one iMerit service line, so the parent’s market capitalization is not a standalone product valuation.",
+      "parent": "EXL (ExlService Holdings) — public (Nasdaq: EXLS), which completed its acquisition of iMerit on July 31, 2026. Physical AI is one iMerit service line, so the parent’s market capitalization is not a standalone product valuation.",
       "traction": null,
       "axes": {
         "grounding": {
@@ -3442,10 +3498,16 @@
           "url": "https://imerit.ai/",
           "publisher": "iMerit",
           "date": "2026-12-05"
+        },
+        {
+          "title": "EXL 10-Q: acquisition of iMerit completed July 31, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000031/R17.htm",
+          "publisher": "SEC EDGAR",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "agibot-world",
@@ -3860,7 +3922,7 @@
         "source": {
           "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
           "publisher": "Ventureburn",
-          "date": "2026-09-23"
+          "date": "2026-09-26"
         }
       },
       "metrics": {
@@ -3923,6 +3985,12 @@
           "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
           "publisher": "Ventureburn",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Ventureburn (September 26): $15M seed, out of stealth September 23, 2026",
+          "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
+          "publisher": "Ventureburn",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
@@ -3931,7 +3999,7 @@
         "lastRound.leads",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "memories-ai",
@@ -4075,7 +4143,7 @@
       "description": "Luel's General Egocentric Video: first-person, head-mounted-style recordings with synchronized IMU data across more than 20,000 tasks in households, factories, shops and other settings, filmed by paid contributors with scene-level consent and licensed to order. Luel's larger business is a marketplace for rights-cleared training data, mostly speech.",
       "founded": null,
       "founders": [],
-      "parent": "Luel — private data marketplace (Y Combinator W26). Lightspeed announced on May 15, 2026 that it was leading a $31.2M seed, with General Catalyst and SV Angel. Most of the marketplace is speech (24 of its 30 datasets are audio), so that funding is not a standalone figure for the egocentric line.",
+      "parent": "Luel — private data marketplace (Y Combinator W26). Luel announced on May 15, 2026 a $31.2M seed co-led by General Catalyst and Lightspeed. Most of the marketplace is speech (24 of its 30 datasets are audio), so that funding is not a standalone figure for the egocentric line.",
       "traction": "General Egocentric Video reports about 95% hand visibility across 20,000+ unique tasks; it is one of five video datasets among 30 in Luel's marketplace. Completed custom collections become catalogue datasets.",
       "axes": {
         "grounding": {
@@ -4160,10 +4228,16 @@
           "url": "https://www.ycombinator.com/companies/luel",
           "publisher": "Y Combinator",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Luel: $31.2M seed led by General Catalyst and Lightspeed, May 15, 2026",
+          "url": "https://luel.ai/blog/luel-seed-31m-general-catalyst-lightspeed",
+          "publisher": "Luel",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "humyn-labs",
@@ -4340,7 +4414,7 @@
       "region": "Singapore",
       "hq": "Singapore",
       "website": "https://axisrobotics.ai",
-      "description": "Sells robot training data built in simulation: demonstrations that contributors teleoperate in a browser simulator and trained policies scale up, across 11,000+ tasks and 7 robot types from single arms to a humanoid, delivered in LeRobot format. It also builds tasks for customers’ own robots, converts its tasks into their simulators, and sells first-person video of real work across 14 industries. Contributors sign each run on the Base blockchain and earn Axis Points, which the company plans to use as one input to a future contributor airdrop.",
+      "description": "Sells robot training data built in simulation: demonstrations that contributors teleoperate in a browser simulator and trained policies scale up, across 11,000+ tasks and 7 robot types from single arms to a humanoid, delivered in LeRobot format. It also builds tasks for customers’ own robots, converts its tasks into their simulators, and sells first-person video of real work across 14 industries. Contributors sign each run on the Base blockchain; since November 14, 2026 they earn rewards in its $AXIS token, settled weekly, in place of the Axis Points used before.",
       "founded": 2025,
       "founders": [],
       "parent": null,
@@ -4376,8 +4450,8 @@
         "postMoneyConfidence": "undisclosed",
         "note": "Announced on July 27, 2026 in a company post on X, as The AI Insider reports; angel investors also took part. The AI Insider names the Pi investor Pi Core Team Ventures and calls Axis a California company; Axis’s own site gives Anima Technology Pte. Ltd., Singapore, and names the investor Pi Network Ventures. Valuation not disclosed.",
         "source": {
-          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
-          "publisher": "The AI Insider",
+          "url": "https://axisrobotics.ai/blogs/blog/axis-raises-12m-seed-round-to-build-the-data-engine-for-physical-ai",
+          "publisher": "Axis Robotics",
           "date": "2026-07-27"
         }
       },
@@ -4385,8 +4459,8 @@
         "totalRaisedUsd": 12000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
-          "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
-          "publisher": "The AI Insider",
+          "url": "https://axisrobotics.ai/blogs/blog/axis-raises-12m-seed-round-to-build-the-data-engine-for-physical-ai",
+          "publisher": "Axis Robotics",
           "date": "2026-07-27"
         }
       },
@@ -4440,10 +4514,22 @@
           "url": "https://theaiinsider.tech/2026/07/27/axis-robotics-raises-12m-in-seed-funding-to-develop-physical-ai-data-engine/",
           "publisher": "The AI Insider",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Axis: $12M seed led by Hack VC, July 27, 2026",
+          "url": "https://axisrobotics.ai/blogs/blog/axis-raises-12m-seed-round-to-build-the-data-engine-for-physical-ai",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Axis November wrap-up: from November 14, Points replaced with $AXIS rewards settled weekly on Base",
+          "url": "https://axisrobotics.ai/blogs/blog/axis-november-wrapped-closing-the-loop",
+          "publisher": "Axis Robotics",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-13"
     }
   ]
 }

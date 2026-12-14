@@ -132,3 +132,11 @@ test('a lower-bound total reads "at least" in the profile', () => {
   const html = renderProfile({ ...base, raisedConf: 'minimum', raisedSrc: { p: 'Fortune', u: 'https://fortune.example/b', d: '2026-05-28' } });
   assert.match(html, /Total funding<\/dt><dd>\$5\.2M\+<small>Cumulative figure · At least · <a href="https:\/\/fortune\.example\/b"/);
 });
+
+// SITE-4: every explanation ended "On the map, bubble size grows with it.",
+// false on a map sized by funding (Periodic Labs' bubble is its $300M raised).
+test('the explanation of a figure says nothing about bubble size', () => {
+  for (const extra of [{}, { valConf: 'rumored' }, { valBasis: 'carried', valConf: 'reported' }, { valBasis: 'acquisition', cls: 'acquired' }]) {
+    assert.doesNotMatch(renderProfile({ ...base, ...extra }), /bubble size/i, JSON.stringify(extra));
+  }
+});

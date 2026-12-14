@@ -16,7 +16,7 @@
       "India",
       "Singapore"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Eight of the 20 are US-based; the others are Even Realities, Rokid, Halliday, RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Looktech (Hong Kong), Samsung (South Korea), NeoSapien (India) and Brilliant Labs (Singapore). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Eight of the 19 are US-based; the others are Even Realities, Rokid, RayNeo, Memoket, Xiaomi, Alibaba and Baidu (China), Samsung (South Korea), NeoSapien (India), and Brilliant Labs and Halliday (Singapore). Each profile gives the headquarters.",
     "inclusion": [
       "Worn on the body: glasses, pendant, wristband, clip or ring",
       "The AI is the point: an assistant or memory, not a health tracker, display or camera with AI added",
@@ -565,7 +565,7 @@
         }
       }
     },
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-13",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1017,10 +1017,10 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
+        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by TechCrunch on October 8, 2026; its stage was not disclosed.",
         "source": {
-          "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
-          "publisher": "Dealroom",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
           "date": "2026-10-08"
         }
       },
@@ -1028,8 +1028,8 @@
         "totalRaisedUsd": 10000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
-          "publisher": "Dealroom",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
           "date": "2026-10-08"
         }
       },
@@ -1065,13 +1065,19 @@
           "url": "https://meetagent.com/band",
           "publisher": "Agent",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: $10M led by Vine Ventures, with Cory Levy and Collective Global",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "plaud",
@@ -1250,7 +1256,7 @@
         }
       ],
       "parent": null,
-      "traction": "Batches one to five sold out and ship in fall and winter 2026; batch six ships in January 2027, at $249 (silver) and $299 (gold), in the US only. Notes are free; Upstream ($14.99 a month) adds chat, memory and connections to Claude and ChatGPT.",
+      "traction": "Stream Ring began shipping in early November 2026, in the US only; batches one to five sold out and batch six ships in January 2027, at $249 (silver) and $299 (gold). Notes are free; Upstream ($14.99 a month) adds chat, memory and connections to Claude and ChatGPT.",
       "axes": {
         "capture": {
           "score": 0,
@@ -1325,12 +1331,18 @@
           "url": "https://www.speechtechmag.com/Articles/News/Speech-Technology-News/Sandbar-Raises-%2423-Million-to-Build-a-Wearable-Conversational-Interface-173834.aspx",
           "publisher": "Speech Technology Magazine",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Sandbar FAQ: Stream Ring began shipping in early November, US only",
+          "url": "https://www.sandbar.com/faq",
+          "publisher": "Sandbar",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-13",
       "earlierRounds": [
         {
           "series": "Pre-seed",
@@ -1367,7 +1379,7 @@
         }
       ],
       "parent": null,
-      "traction": "Initial preorder batch sold out before the seed round; preorders are open with an $89 refundable deposit, shipping is set for fall 2026, and the final price has not been announced.",
+      "traction": "Initial preorder batch sold out before the seed round; preorders are open at $450 ($650 after launch), fully refundable, and shipping is set for spring 2027.",
       "axes": {
         "capture": {
           "score": 5,
@@ -1379,7 +1391,7 @@
         },
         "availability": {
           "score": 25,
-          "rationale": "Open for preorder with a refundable deposit; shipping is planned for fall 2026 and has not been confirmed."
+          "rationale": "Open for preorder at $450, the 25 anchor; shipping is planned for spring 2027."
         }
       },
       "lastRound": {
@@ -1439,13 +1451,19 @@
           "url": "https://speedrun.a16z.com/companies/taya",
           "publisher": "a16z speedrun",
           "date": "2026-12-09"
+        },
+        {
+          "title": "TAYA preorder page: $450 preorder, $650 after launch, fully refundable, ships spring 2027",
+          "url": "https://tayanecklace.com/preorder",
+          "publisher": "TAYA",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-13",
       "earlierRounds": [
         {
           "series": "Accelerator",
@@ -1507,7 +1525,8 @@
         "otherInvestors": [
           "Tim Draper",
           "468 Capital",
-          "5Y Capital"
+          "5Y Capital",
+          "Embedding VC"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
@@ -1553,10 +1572,16 @@
           "url": "https://www.omi.me/policies/shipping-policy",
           "publisher": "Omi",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Omi: $2M from Tim Draper with the Dropbox co-founder, 468 Capital and Embedding VC",
+          "url": "https://www.omi.me/blogs/news/omi-raises-2m",
+          "publisher": "Omi",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "friend",
@@ -1674,7 +1699,7 @@
       "hq": "Shenzhen, China",
       "website": "https://www.evenrealities.com",
       "description": "Maker of the Even G2, camera-free smart glasses with a small display: Conversate transcribes and summarizes conversations you start it for, and an AI assistant answers questions, translates, prompts you during talks and shows navigation and notifications, controlled with a companion ring.",
-      "founded": null,
+      "founded": 2023,
       "founders": [
         {
           "name": "Will Wang",
@@ -1714,8 +1739,8 @@
         "postMoneyConfidence": "reported",
         "note": "Reported at a $1B valuation ($850M pre-money). Total funding of $159M includes an earlier $9M Series A.",
         "source": {
-          "url": "https://the-gadgeteer.com/2026/07/06/even-realities-raises-150m-funding-2026/",
-          "publisher": "The Gadgeteer",
+          "url": "https://techcrunch.com/2026/07/06/smart-glasses-maker-even-realities-hits-1b-valuation-with-150m-funding-led-by-meituan-tencent/",
+          "publisher": "TechCrunch",
           "date": "2026-07-06"
         }
       },
@@ -1772,10 +1797,22 @@
           "url": "https://www.evenrealities.com/smart-glasses",
           "publisher": "Even Realities",
           "date": "2026-12-07"
+        },
+        {
+          "title": "TechCrunch: started by ex-Apple engineers in 2023; $150M pre-Series B led by Meituan and Tencent at $1B",
+          "url": "https://techcrunch.com/2026/07/06/smart-glasses-maker-even-realities-hits-1b-valuation-with-150m-funding-led-by-meituan-tencent/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Yicai: Meituan Longzhu and Meituan Strategic led; Yuanyi Capital and Tencent followed",
+          "url": "https://www.yicai.com/brief/103266588.html",
+          "publisher": "Yicai",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "rokid",
@@ -2141,7 +2178,7 @@
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://www.mi.com/prod/xiaomi-ai-glasses",
-      "description": "Xiaomi’s camera glasses, sold in mainland China since June 2025. The Hyper XiaoAi assistant answers questions about what you see, translates speech and text, records meetings through the phone’s recorder app, takes photos and video, and pays Alipay QR codes once you confirm the amount aloud.",
+      "description": "Xiaomi’s camera glasses, sold in mainland China since June 2025. The Hyper XiaoAi assistant answers questions about what you see, translates speech and text, records meetings through the phone’s recorder app, takes photos and video, and pays Alipay QR codes once you confirm the amount aloud. Xiaomi AI Glasses Pro, launched on December 10, 2026 at 2,799 yuan, adds payment by iris recognition.",
       "founded": null,
       "founders": [],
       "parent": "Xiaomi Corporation — public (HKEX: 1810). The parent’s market capitalization is not a standalone product valuation.",
@@ -2217,10 +2254,16 @@
           "url": "https://www.36kr.com/p/3354242106929799",
           "publisher": "36Kr",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Beijing Daily: Xiaomi AI Glasses Pro launched December 10, 2026 at 2,799 yuan, iris-recognition payment",
+          "url": "https://news.bjd.com.cn/2026/12/10/12062741.shtml",
+          "publisher": "Beijing Daily",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "qwen-glasses",
@@ -2757,26 +2800,48 @@
         }
       },
       "lastRound": {
-        "series": "Venture round",
-        "amountUsd": 143000000,
+        "series": "Series C",
+        "amountUsd": null,
         "postMoneyUsd": null,
-        "date": "2026-01-05",
-        "leads": [
-          "China Mobile Chain Leader Fund",
-          "CITIC Goldstone"
-        ],
+        "date": "2026-12-08",
+        "leads": [],
         "otherInvestors": [
-          "China Unicom Lianchuang Innovation Fund"
+          "DE RIGO",
+          "GF Xinde Investment",
+          "VisionHarbor Capital"
         ],
-        "confidence": "minimum",
+        "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "RayNeo announced a round of more than 1 billion yuan, about $143M, on January 5, 2026; 36Kr and Caixin reported it. Valuation not disclosed.",
+        "note": "RayNeo announced a Series C of several hundred million yuan on December 8, 2026, with no lead and no valuation; it said it had reached unicorn status without giving a figure.",
         "source": {
-          "url": "https://www.caixinglobal.com/2026-01-06/chinas-telecom-giants-back-smart-glasses-maker-rayneo-in-143-million-funding-round-102400654.html",
-          "publisher": "Caixin Global",
-          "date": "2026-01-06"
+          "url": "https://www.prnewswire.com/news-releases/rayneo-completes-series-c-funding-surpasses-one-million-smart-glasses-shipped-worldwide-302959941.html",
+          "publisher": "PR Newswire",
+          "date": "2026-12-08"
         }
       },
+      "earlierRounds": [
+        {
+          "series": "Venture round",
+          "amountUsd": 143000000,
+          "postMoneyUsd": null,
+          "date": "2026-01-05",
+          "leads": [
+            "China Mobile Chain Leader Fund",
+            "CITIC Goldstone"
+          ],
+          "otherInvestors": [
+            "China Unicom Lianchuang Innovation Fund"
+          ],
+          "confidence": "minimum",
+          "postMoneyConfidence": "undisclosed",
+          "note": "RayNeo announced a round of more than 1 billion yuan, about $143M, on January 5, 2026; 36Kr and Caixin reported it. Valuation not disclosed.",
+          "source": {
+            "url": "https://www.caixinglobal.com/2026-01-06/chinas-telecom-giants-back-smart-glasses-maker-rayneo-in-143-million-funding-round-102400654.html",
+            "publisher": "Caixin Global",
+            "date": "2026-01-06"
+          }
+        }
+      ],
       "metrics": {
         "totalRaisedUsd": 143000000,
         "totalRaisedConfidence": "minimum",
@@ -2842,10 +2907,16 @@
           "url": "https://www.rayneo.com/products/rayneo-io-ai-glasses",
           "publisher": "RayNeo",
           "date": "2026-12-07"
+        },
+        {
+          "title": "RayNeo (PR Newswire): Series C of several hundred million yuan from DE RIGO, GF Xinde Investment and VisionHarbor Capital; unicorn status, no figure",
+          "url": "https://www.prnewswire.com/news-releases/rayneo-completes-series-c-funding-surpasses-one-million-smart-glasses-shipped-worldwide-302959941.html",
+          "publisher": "PR Newswire",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "samsung-intelligent-eyewear",
@@ -2867,7 +2938,7 @@
       "founded": null,
       "founders": [],
       "parent": "Samsung Electronics — public (KRX: 005930). Made with Google, Gentle Monster and Warby Parker; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "US preorders opened November 12, 2026; general availability begins December 10 through Gentle Monster, Warby Parker and select Samsung stores. Warby Parker frames start at $395 and Gentle Monster frames cost $449 to $489. Works with Galaxy, Pixel and iPhone.",
+      "traction": "US preorders opened November 12, 2026; general sale began December 10 through Gentle Monster’s and Warby Parker’s online and retail channels, with demos at select Samsung stores. Warby Parker frames start at $395 and Gentle Monster frames cost $449 to $489. Works with Galaxy, Pixel and iPhone.",
       "axes": {
         "capture": {
           "score": 40,
@@ -2927,10 +2998,16 @@
           "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
           "publisher": "Samsung",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Samsung Newsroom update: Intelligent Eyewear now available for purchase; Gentle Monster and Warby Parker channels; demos at select Samsung stores",
+          "url": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+          "publisher": "Samsung",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "memoket",
@@ -2980,7 +3057,7 @@
         "series": "Pre-A",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": "2026-11-16",
+        "date": "2026-11-17",
         "leads": [],
         "otherInvestors": [
           "NexTide Capital",
@@ -2988,7 +3065,7 @@
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "36Kr reported a Pre-A round of tens of millions of yuan from NexTide Capital and Alpha Commune for Suisheng Technology, Memoket's company, on November 16, 2026; the exact amount and valuation were not disclosed.",
+        "note": "On November 17, 2026, 36Kr reported a Pre-A round of tens of millions of yuan from NexTide Capital and Alpha Commune for Suisheng Technology, Memoket's company; the exact amount and valuation were not disclosed.",
         "source": {
           "url": "https://eu.36kr.com/en/p/4072342767047814",
           "publisher": "36Kr",
@@ -3042,10 +3119,16 @@
           "url": "https://eu.36kr.com/en/p/4072342767047814",
           "publisher": "36Kr",
           "date": "2026-12-08"
+        },
+        {
+          "title": "36Kr (Chinese): Pre-A of tens of millions of yuan from NexTide Capital and Alpha Commune, November 17, 2026, 11:00",
+          "url": "https://eu.36kr.com/zh/p/4072342767047814",
+          "publisher": "36Kr",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "neosapien",

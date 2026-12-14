@@ -350,22 +350,22 @@
       {
         "name": "Caddy",
         "fails": "funding",
-        "why": "No disclosed funding; small unfunded products are left off. Turns phone information into calendar events and reminders over iMessage and RCS."
+        "why": "Outside funding not yet shown; small products without it are left off. Turns phone information into calendar events and reminders over iMessage and RCS."
       },
       {
         "name": "Comma",
         "fails": "funding",
-        "why": "No disclosed funding; small unfunded products are left off. Open-source task agent reached through Signal, Telegram and WeChat."
+        "why": "Outside funding not yet shown; small products without it are left off. Open-source task agent reached through Signal, Telegram and WeChat."
       },
       {
         "name": "Iris",
         "fails": "funding",
-        "why": "No disclosed funding; small unfunded products are left off. iMessage assistant built on Hermes Agent."
+        "why": "Outside funding not yet shown; small products without it are left off. iMessage assistant built on Hermes Agent."
       },
       {
         "name": "Rene",
         "fails": "funding",
-        "why": "No disclosed funding; small unfunded products are left off. Text assistant on iMessage, Telegram and WhatsApp."
+        "why": "Outside funding not yet shown; small products without it are left off. Text assistant on iMessage, Telegram and WhatsApp."
       },
       {
         "name": "Stanley",
@@ -454,7 +454,7 @@
             "series": "Seed",
             "amountUsd": 7500000,
             "postMoneyUsd": null,
-            "date": "2026-09-04",
+            "date": "2026-09-03",
             "leads": [
               "Khosla Ventures"
             ],
@@ -565,7 +565,7 @@
             "date": "2023-08-01",
             "leads": [],
             "otherInvestors": [],
-            "confidence": "undisclosed",
+            "confidence": "manual",
             "postMoneyConfidence": "manual",
             "note": "Entered manually: total funding of $53.6M, the latest raise of $4M on August 1, 2023, and a $235M valuation after a $35M Series B on July 26, 2021. That Series B is the round reported in July 2021 for Teamflow, the virtual-office company Lindy's founder Flo Crivello ran before Lindy (reported then at a $225M valuation, led by Coatue); funding databases list it under Lindy. No later round has been reported.",
             "source": null
@@ -604,7 +604,8 @@
           ],
           "locked": [
             "lastRound.postMoneyUsd",
-            "metrics.totalRaisedUsd"
+            "metrics.totalRaisedUsd",
+            "lastRound.amountUsd"
           ],
           "lastVerified": "2026-11-06"
         }
@@ -1425,7 +1426,7 @@
         }
       }
     },
-    "asOf": "2026-12-10",
+    "asOf": "2026-12-13",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -3385,7 +3386,7 @@
         "series": "Seed + Series A",
         "amountUsd": 32700000,
         "postMoneyUsd": 100000000,
-        "date": "2023-09-18",
+        "date": "2023-09-13",
         "leads": [
           "Forerunner Ventures"
         ],
@@ -3398,9 +3399,9 @@
           "Offline Ventures",
           "Future Back Ventures (Bain & Company)"
         ],
-        "confidence": "reported",
+        "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "Duckbill announced $33M in seed and Series A funding led by Forerunner Ventures in September 2023. Entered manually: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
+        "note": "Forerunner Ventures announced on September 13, 2023 that it had led Duckbill's $25M Series A; Duckbill gave its seed and Series A funding as $33M. Entered manually: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
         "source": {
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
@@ -3449,6 +3450,12 @@
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Forerunner: led the $25M Series A for Duckbill, September 13, 2023",
+          "url": "https://www.forerunnerventures.com/perspectives/delivering-on-techs-age-old-holy-grail-duckbill-the-indispensable-ai-powered",
+          "publisher": "Forerunner Ventures",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
@@ -3456,7 +3463,7 @@
         "metrics.totalRaisedUsd",
         "lastRound.amountUsd"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "littlebird",
@@ -4529,19 +4536,19 @@
       "founded": 2021,
       "founders": [],
       "parent": "Anthropic — private, and valued as a frontier-model company. Claude Duet runs on your Claude account's memory, skills and connectors but lives in its own app; Claude's Cowork mode, merged into ordinary Claude conversations on September 16, 2026, is built for work rather than personal life.",
-      "traction": "Research preview by waitlist since October 21, 2026, starting with US Pro, Max and Ultra subscribers; by December 2026 open to those plans in the US, India, Indonesia, Brazil and Japan, not yet Team or Enterprise. Included in those plans at no extra cost; its background checks count against normal Claude usage limits.",
+      "traction": "Out of research preview with no waitlist since December 10, 2026, on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers (on for Team plans from December 17), except in the EEA, the UK and Switzerland; it was a research preview by waitlist from October 21. Included in those plans at no extra cost; its background checks count against normal Claude usage limits.",
       "axes": {
         "autonomy": {
           "score": 85,
-          "rationale": "Claude Duet (research preview, on Opus 5.5) sends a morning brief, follows up on threads that have gone quiet and messages you first when something needs you, working on its own cloud computer while you are away: the 80 anchor. It checks your connected apps every few hours, running continuously on standing work, one piece of the 100 anchor, which lifts it by 5, as for ChatGPT’s dots. It asks before it sends, pays, signs or deletes anything, so short of 100."
+          "rationale": "Claude Duet (on Opus 5.5) sends a morning brief, follows up on threads that have gone quiet and messages you first when something needs you, working on its own cloud computer while you are away: the 80 anchor. It checks your connected apps every few hours, running continuously on standing work, one piece of the 100 anchor, which lifts it by 5, as for ChatGPT’s dots. It asks before it sends, pays, signs or deletes anything, so short of 100."
         },
         "breadth": {
           "score": 55,
-          "rationale": "Claude Duet (research preview) works across the apps connected to your Claude account, such as Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot and Docusign, and uses its own cloud browser elsewhere: all of work (50). It pays for purchases you approve with Link or Shop Pay, each on a one-time card, one piece of the 75 anchor, which lifts it by 5. Anthropic says personal errands such as booking tickets are weaker, and Personal Finance is not available in Claude Duet, so bookings and personal life are not shown."
+          "rationale": "Claude Duet works across the apps connected to your Claude account, such as Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot and Docusign, and uses its own cloud browser elsewhere: all of work (50). It pays for purchases you approve with Link or Shop Pay, each on a one-time card, one piece of the 75 anchor, which lifts it by 5. Anthropic says personal errands such as booking tickets are weaker, and Personal Finance is not available in Claude Duet, so bookings and personal life are not shown."
         },
         "distribution": {
           "score": 25,
-          "rationale": "Claude Duet (research preview) is its own app on iOS and Android, opened on a computer at claude.ai: the 25 anchor, the same as Hark. It messages you first, but only inside that app; it does not send texts or make calls, and Anthropic says it lives apart from the main Claude app for now."
+          "rationale": "Claude Duet is its own app on iOS, Android and Mac, also opened at claude.ai: the 25 anchor, the same as Hark. It messages you first, but only inside that app; it does not send texts or make calls, and Anthropic says it lives apart from the main Claude app for now."
         }
       },
       "lastRound": {
@@ -4584,7 +4591,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-13",
       "checks": [
         {
           "title": "Anthropic announcement: Cowork merged into Claude",
@@ -4645,6 +4652,12 @@
           "url": "https://claude.com/changelog/claude-duet-research-preview",
           "publisher": "Anthropic",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Claude changelog: out of research preview with no waitlist, December 10, 2026; Pro, Max, Ultra and Team; not in the EEA, UK or Switzerland",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "publisher": "Anthropic",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -5619,11 +5632,11 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "Tab came out of stealth at a $300M valuation and declined to say how much it raised. Dealroom calls the round a seed; other outlets call it a pre-seed.",
+        "note": "Tab announced on Tuesday, October 6, 2026 that it had come out of stealth at a $300M valuation, and declined to say how much it raised (TechCrunch, October 7). Dealroom calls the round a seed; other outlets call it a pre-seed.",
         "source": {
-          "url": "https://dealroom.co/news/160851-tab-exits-stealth-at-300m-valuation-in-crowded-ai-assistant-race/",
-          "publisher": "Dealroom",
-          "date": "2026-10-06"
+          "url": "https://techcrunch.com/2026/10/07/another-personal-ai-assistant-has-launched-meet-tab-which-emerged-from-stealth-with-a-300m-valuation/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-07"
         }
       },
       "metrics": {
@@ -5685,10 +5698,16 @@
           "url": "https://tab.bot",
           "publisher": "Tab",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: out of stealth at a $300M valuation; amount not shared; SV Angel, Valar Ventures, American Spirit",
+          "url": "https://techcrunch.com/2026/10/07/another-personal-ai-assistant-has-launched-meet-tab-which-emerged-from-stealth-with-a-300m-valuation/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "persona",
@@ -5745,10 +5764,10 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by Dealroom on October 8, 2026; its stage was not disclosed.",
+        "note": "The $100M post-money valuation ($10M at $90M pre-money) was entered manually. The $10M round led by Vine Ventures was reported by TechCrunch on October 8, 2026; its stage was not disclosed.",
         "source": {
-          "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
-          "publisher": "Dealroom",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
           "date": "2026-10-08"
         }
       },
@@ -5756,8 +5775,8 @@
         "totalRaisedUsd": 10000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://dealroom.co/news/160991-cal-ai-teen-founder-raises-10m-for-new-ai-assistant-persona/",
-          "publisher": "Dealroom",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
           "date": "2026-10-08"
         }
       },
@@ -5799,13 +5818,19 @@
           "url": "https://meetagent.com/band",
           "publisher": "Agent",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: $10M led by Vine Ventures, with Cory Levy and Collective Global",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "tomo",

@@ -114,9 +114,11 @@ sized by the acquisition price when that was disclosed, otherwise by its last pr
 valuation, and its tooltip says which ("$8.2B deal", "$300M before acquisition"). A
 product a parent launched after an acquisition, such as Superhuman Go, is a platform
 product, because it never had a price of its own. Map labels show
-the plain figure. Every figure rounds to one decimal place ($53.6M, $1.4B), in
-labels, tooltips, the list and profiles alike; notes follow the same rule, while
-quoted headlines and subscription prices stay as published. The one exception is the
+the plain figure. Tooltips, the list and profiles round every figure to one decimal
+place ($53.6M, $1.4B); notes follow the same rule, while quoted headlines and
+subscription prices stay as published. Map labels use whole numbers below $1B ($5M,
+$286M) and one decimal from $1B ($1.3B), and a lower bound never rounds up: a
+"$2.5M+" round reads "$2M+" on its label, never "$3M+". The other exception is the
 money figure at the top of each map (see below). An estimate, a rumored figure or an acquisition price says what
 it is in its tooltip, list row and profile, and a figure entered manually says so
 on its profile; a reported figure is shown plain everywhere but its profile. Funding
@@ -137,7 +139,11 @@ and rounds whose size was not disclosed are left out, so the true number is high
 the figures. `scripts/lib/funding.mjs` works it out at build time
 from `lastRound`, `earlierRounds` and `judgedExcluded[].rounds`, so every refresh
 recalculates it. It rounds to whole millions under $1B ($386M), two decimals from
-$1B to $10B ($2.37B) and one above that ($12.4B). On desktop the masthead carries no
+$1B to $10B ($2.37B) and one above that ($12.4B). **Rounds announced in the last 90
+days** counts, in the same file (`recentRounds`), every funding round of an
+independent company on the map announced in the 90 days to `asOf`, earlier rounds
+included and whether or not its size was disclosed; until December 13, 2026 it
+counted only each company's latest round. On desktop the masthead carries no
 Landscape / News / Methodology links; phones keep them.
 
 Since December 8, 2026 the desktop chart is laid out once, at a design width of
@@ -152,8 +158,9 @@ Labels are measured with the browser's own text engine and placed by
 `templates/label-layout.mjs`, a DOM-free module with its own tests. Labels prefer
 to sit right beside their marks. A label shows the value under the name or, where
 two lines do not fit, beside it on one line. That value is rounded to a whole
-number below $1B ($5M, $286M, $500K) and to one decimal from $1B ($1.3B, $10B);
-tooltips, the list and profiles keep the fuller figure ($5.3M). Where a name and
+number below $1B ($5M, $286M, $500K) and to one decimal from $1B ($1.3B, $10B),
+always downwards for a lower bound; tooltips, the list and profiles keep the fuller
+figure ($5.3M). Where a name and
 value would only fit at the end of a leader line, the label shows the name alone (the value stays
 in the tooltip and profile). A label left with only its name may still win its
 value by moving a neighbour's label, as long as the neighbour keeps its own value
@@ -257,7 +264,9 @@ Map / List switch and the chart options are gone there, and a line above the lis
 in red since December 10, says to open the page on a computer to see the map. A shared `?view=map` link opens
 the list on a phone and the map on a wider screen.
 The list has one column per axis plus valuation and total funding, and its headers
-sort. A click anywhere on a row opens its profile. A coloured dot marks each company's focus beside a short ownership tag, and a
+sort: scores and money from high to low, names from A to Z, and a second click on
+the same header turns the order round (since December 13, 2026; a link keeps it as
+`order=reverse`). Companies with no figure stay at the end either way. A click anywhere on a row opens its profile. A coloured dot marks each company's focus beside a short ownership tag, and a
 platform row shows one muted "Platform" across the money columns; the table fits
 without sideways scrolling from a 1,024px window. Profiles open in a keyboard-accessible dialog, and the dialog is the whole
 profile: founders (with LinkedIn links where a profile could be confirmed),
@@ -281,7 +290,10 @@ company's own site icon (a home-screen icon where the site has one), fetched by
 `npm run logos` into `data/logos/<market>/<company>.<ext>` and stored at no more
 than 128px. A company whose site blocks automated reads, or offers only a tiny
 favicon, gets its own App Store icon instead. `sources.json` beside the files
-records where each logo came from. A logo shows on a white tile in both themes;
+records where each logo came from. The fetch follows redirects one hop at a time
+and refuses any hop to a private or local address, caps what it reads (5 MB for a
+page, 1 MB for an icon), skips an SVG that carries scripts or outside links, and
+never enlarges an icon when it resizes it. A logo shows on a white tile in both themes;
 a company that publishes a dark-page icon (Hark, Odyssey) gets it, on a dark
 tile, in dark mode. A company without a logo file keeps its initials.
 
@@ -345,6 +357,18 @@ Two details carry the design:
 **`source` on every figure**, not one citation per company. This is what lets a page say "as of Aug 2026, per TechCrunch" and mean it. The round has `source`; the valuation may carry its own `postMoneySource` (falling back to the round's), and total funding has `metrics.totalRaisedSource` with `metrics.totalRaisedConfidence`. A total with no recorded provenance is shown with "source not recorded" rather than borrowing a citation. Only `http(s)` links are accepted anywhere.
 
 **`locked`** is your manual override. Add a dot-path — `"locked": ["lastRound.postMoneyUsd"]` — and a refresh must leave that field alone; any change to it goes to you first. The admin editor's padlock buttons write this array, and rule 5 checks that every path resolves.
+
+**The admin editor** (`npm run admin`) answers only on 127.0.0.1 and refuses a save
+that does not come from its own page: each save carries a token made when the
+editor starts, and the editor checks the address, origin and content type. Each
+save also names the version of the file it was edited from, so a save made over
+a newer copy (a second tab, or a refresh run meanwhile) is refused rather than
+overwriting it, and the file is written whole or not at all. To record a new
+round, tick "Record a new round": the current round moves into `earlierRounds`
+first, its locks becoming a lock on the history, and the form starts empty. Without
+the box, a save that moves the round's date later and also changes its series or
+amount is refused, since that would overwrite a round rather than correct it. A save
+no longer moves `market.asOf`: that stays with the refresh (step 9 below).
 
 `confidence` is one of `reported | minimum | estimated | rumored | manual | undisclosed`. `minimum` is a lower bound: the source shows at least this much and the full figure is higher or not itemised, such as a total that counts only the one round made public. It is drawn with a plus ("$50M+") on the map, in the list and on the profile, and the profile labels it "At least". In the admin editor, a round size, valuation or funding total you type without attaching a new source is marked `manual` and locked automatically, so the UI never implies a citation that doesn't exist; a manual figure stays manual until a new source comes with it. The editor runs the same rules as `npm run validate` and refuses to save a change that breaks one (a manual valuation still needs its note, for example).
 
@@ -424,11 +448,12 @@ A `manual` figure was entered by hand from a source that is not public. A round 
 | 16 | An acquisition price (`postMoneyBasis: "acquisition"`) must state the figure and carry a note saying whose deal it is and whether it has closed |
 | 16b | A carried valuation (`postMoneyBasis: "carried"`) must state the figure and carry a note naming the round it comes from |
 | 17 | `lastVerified` must be the date of the newest entry in `checks`, or null when there are none |
-| 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf`, name a real axis, change something, and the newest entry for each score matches the score shown |
-| 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed`; a round that is not `undisclosed` or `manual` carries a source; a valuation on an earlier round has a source or is `manual`, and an estimated or manual one has a note; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
-| 20 | A judged entry for a company that left the map has `record`, `removedOn` and `outcome` together; the record names its company id, that company is no longer on the map, and `removedOn` is on or before `asOf` |
+| 18 | Every score change is logged in `market.scoreLog`: entries are dated on or before `asOf` and never in the future, run oldest first, name a real axis, change something, follow on from the entry before (each entry's old score is the previous entry's new one), are never repeated, and the newest entry for each score matches the score shown |
+| 19 | An earlier round (`earlierRounds`, `judgedExcluded[].rounds`) is dated on or before `asOf` and, for a company, not after its `lastRound`; a round with an amount cannot be `undisclosed` (nor can `lastRound`); a round that is not `undisclosed` or `manual` carries a source; a valuation on an earlier round has a source or is `manual`, and an estimated or manual one has a note; `newMoneyUsd` is no larger than `amountUsd` and the round's note explains it |
+| 20 | A judged entry for a company that left the map has `record`, `removedOn` and `outcome` together; the record names its company id, that company is no longer on the map, `removedOn` is on or before `asOf`, and the record passes the same schema as a company on the map |
 | — | Scores are whole numbers from 0 to 100 in steps of 5 (schema) |
-| — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique |
+| — | A platform carries no total funding (a parent's capital is not the product's); only one market may be `featured`; market ids are unique; every market defines `categories` |
+| — | Against the published site (`origin/main`, or `VALIDATE_BASE`): a locked value may not change unless the run says the owner approved it (`npm run validate -- --owner-approved`, or `OWNER_APPROVED=1`), and a changed score needs a new `scoreLog` entry that starts from the published score. *(warning)* A company whose recorded rounds add up to less than before |
 | — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays (30 days when the watch saw every listed page of the company unchanged near the snapshot; past 30 days a full read is due either way) |
 | — | *(warning)* Total-funding figures with no recorded source, listed in one line |
 | — | Research files (see Research tooling): each ledger entry has a date read, a page without tracking parameters, a result and, unless the page was blocked, a quote of at most 200 characters; source lists name a real map and a known `kind` for each page, with no page listed twice; the blocked list is well formed. *(warning)* A ledger company on neither the map nor its judged-and-excluded list, or a listed page on a blocked site |
@@ -445,8 +470,12 @@ A refresh, for each map:
 1. Runs the watch and reads the plan: `npm run watch -- --map <map>`, then
    `npm run report -- plan <map>`. The plan lists, for each company, the listed
    pages that changed since someone last read them, came back blank, blocked or
-   walled, or have no recorded quote, any stable fact the ledger says news has
-   contradicted, and whether a full read is due (none in 30 days).
+   walled, or have no recorded quote, the pages the watch leaves out (`watch:
+   false`, read by hand), any stable fact the ledger says news has contradicted,
+   and whether a full read is due: every listed page read, in the ledger or in
+   `checks`, within 30 days. When the last watch run is out of date, or there has
+   been none, every listed page goes to a reader. Any ledger finding that
+   disagrees with a locked field goes in a "For the owner" section.
 2. Reads first-party sources first: the company's site, blog and newsroom, and for
    platform products the parent's product blog. It reads every page the plan lists,
    and every page of a company whose full read is due. A page the watch found
@@ -490,7 +519,7 @@ what it found.
 |------|---------------|
 | `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `facts` may list short quotes the watch should always find. |
 | `research/blocked.json` | Sites that refuse scripted reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. Claude does not solve CAPTCHAs or disguise itself to pass bot checks; the owner can clear a check in the browser pane. Until December 10, 2026, when the owner lifted the rule, a refresh did not work around these sites. |
-| `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. |
+| `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, optional `time` (UTC, added when the page is read the day it is recorded), `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. An exclusion reason that states a figure, date or status gets a ledger line like any company's fact, under the excluded company's name in lower case, since `judgedExcluded` entries have no source field. |
 | `research/watch/<map>.json` | What the watch saw for each page: status, a hash of its text, its length, the day it last changed, feeds found. No page text. |
 
 Commands:
@@ -507,16 +536,20 @@ Commands:
 - `npm run watch -- --map <map> [--company id]` fetches each listed page. It
   identifies itself as `source-watch` (set `WATCH_USER_AGENT` to change the
   wording), obeys robots.txt and the blocked list, never retries a refusal and
-  waits between requests to one site.
+  waits between requests to one site. It follows redirects one hop at a time,
+  checking each hop against robots.txt, the blocked list and private or local
+  addresses, and reads at most 5 MB of a page.
 - `npm run report -- company | peers | rounds | layout | plan …` prints short
   reports (`--json` for data): one company against its rubric; the companies on
   each anchor with their rationales; the rounds in each map's 12-month window and
   those left out, with the reason; a count of hidden labels, overlapping marks,
-  labels over other marks and marks outside the plot at desktop widths (phones show
-  the list; label widths are estimated); and the refresh plan.
+  labels over other marks and marks outside the plot at the design width with the
+  owner's pins, as a laptop shows the map, and at 960 and 720px laid out afresh
+  (phones show the list; label widths are estimated); and the refresh plan.
 
 **How the watch decides.** A page counts as unchanged only when someone read it on
-or after the day its text last changed and every quote the ledger recorded at that
+or after the day its text last changed (after the moment, where both the reading's
+`time` and the change are recorded) and every quote the ledger recorded at that
 reading is still on it. Everything else goes to a reader: a changed page, a page
 with no recorded quote, a missing quote, a page that comes back nearly empty (drawn
 by script, or walled), a refusal, or an error. So each reading should leave at least
@@ -560,7 +593,8 @@ different day, or was never announced, the profile note says so and gives the
 deal date.
 
 **Scores.** Every score is set in steps of 5 against the rubric anchors shown on the
-map (0, 25, 50, 75, 100), with its reasoning shown under it. Scores are never moved
+map (0, 25, 50, 75 and 100 on each vertical axis; 0, 20, 40, 60, 80 and 100 on each
+map's horizontal axis), with its reasoning shown under it. Scores are never moved
 to tidy the chart: companies with identical scores are drawn apart around their
 shared point, two of them one above the other (the first by id on top) and three
 or more round a small circle. A pair on the plot's top or bottom edge (both at 0 or
@@ -585,7 +619,8 @@ shown in part and by 10 when shown in full but for one stated limit. Plans, more
 the anchor already met and evidence of a later anchor do not lift, and no score is
 held below an anchor it meets. Only what has shipped is scored, including invite-only
 betas and research previews; announced features are mentioned but not scored. Every change
-to a published score is logged in `market.scoreLog` with its reason (rule 18); the
+to a published score since November 6, 2026 is logged in `market.scoreLog` with its
+reason (rule 18), and `npm run validate` refuses a changed score with no new entry; the
 log stays in the data and is not shown on the site.
 
 **Figures entered by hand.** A figure with no public source is marked `manual`,
@@ -599,6 +634,12 @@ profile says it was entered manually.
 3. Create a Cloudflare Pages project named `market-maps`. Free tier, unlimited bandwidth.
 
 Until its secrets exist, the Deploy workflow is skipped with a notice rather than failing.
+
+`npm run build` runs `npm run validate` and `npm test` first, so a broken rule or a
+failing test stops a deploy. On Cloudflare Pages, and in the Actions deploy
+(`REQUIRE_SITE_URL=1`), it also stops when `SITE_URL` is not set, since canonical
+links, the sitemap and link previews need the site's address. The Validate workflow
+runs on every pull request and every push to `main`, whatever files changed.
 
 **Or let Cloudflare Pages build the site itself** (Workers & Pages → Create → connect this repository): framework preset *None*, build command `npm run build`, build output directory `dist`, environment variable `SITE_URL` set to the site's address. The Node version comes from `.node-version`. Leave the Cloudflare secrets out of GitHub so the Actions deploy stays skipped and the site is not deployed twice.
 
@@ -732,13 +773,13 @@ and Kunlun Tech's Skywork AI (Matrix-Game).
 Out of scope: video generators without camera or action control, robot and
 self-driving companies whose world models stay in-house, robot policy models, and 3D
 asset generators or game engines without a learned world model. Judged and excluded:
-Sora and Luma AI (responds to actions); Physical Intelligence, Reactor and Genesis AI
-(builds a world model: Genesis AI trains its robots in a physics engine); Rhoda AI,
-Tesla, AMI Labs, Wayve, Veeda AI, Third Dimension, One Robot, Embo, Baidu Apollo World
-and Huawei CloudRobo-WM1.2 (the model is the product: AMI Labs, Veeda AI, One Robot
-and Embo have not released a model yet; Rhoda AI's, Tesla's, Wayve's and Baidu's world
-models serve their own robots and driving software; Huawei had not released the
-weights it promised by December 5); and PAN 2 (scope: it comes from MBZUAI, a
+Sora and Luma AI (responds to actions); Physical Intelligence, Reactor, Genesis AI and
+Huawei CloudRobo-WM1.2 (builds a world model: Genesis AI trains its robots in a physics
+engine; Huawei's model, released November 30, runs as a robot policy that outputs
+actions without showing the scene); Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI, Third
+Dimension, One Robot, Embo and Baidu Apollo World (the model is the product: AMI Labs,
+Veeda AI, One Robot and Embo have not released a model yet; Rhoda AI's, Tesla's, Wayve's
+and Baidu's world models serve their own robots and driving software); and PAN 2 (scope: it comes from MBZUAI, a
 university rather than a company).
 
 Changed in December 2026: **Manifold AI**, a Beijing company whose open-weight
@@ -816,7 +857,7 @@ live at scale). Focus groups: payments and wallets, and checkout and catalog.
 SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Added in November 2026: MoonPay
 Agents, Amazon's AgentCore Payments, American Express ACE, Cloudflare Pay Per Use,
 Antom Agentic Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Nekuda left
-the map on November 8, 2026: its site and docs now offer only WebMCP tools for
+the map on December 5, 2026: its site and docs now offer only WebMCP tools for
 merchants, with no wallet or payment product. Henry Labs left it on December 8, 2026:
 its site and docs name no investor or round, the round a data provider lists could not
 be confirmed, and two named app customers are not material traction. Judged and excluded: Basis Theory,
@@ -1253,8 +1294,9 @@ Toyota Research Institute's Large Behavior Models and Tesla's Optimus. Black For
 a private company whose main business is image and video models, so its robotics model is
 drawn as a product line, as Toloka is on Robot Training Data. Judged and excluded: Apptronik
 and Boston Dynamics (builds a robot foundation model: their robots run Gemini Robotics,
-FieldAI's models and TRI's Large Behavior Models), Carbon6 (shown on real robots: no model
-or results published yet) and Covariant (a company building it: Amazon hired its
+FieldAI's models and TRI's Large Behavior Models), Carbon6 and Huawei CloudRobo-WM1.2
+(shown on real robots: Carbon6 has published no model or results yet; Huawei's open-weight
+model, released November 30, has only simulator results so far) and Covariant (a company building it: Amazon hired its
 co-founders and licensed its models in August 2024, and nothing has been shown since). The
 map was built on December 10, 2026, with every row read that day.
 
@@ -1290,17 +1332,19 @@ met and plans do not lift.
 
 ## Known gaps
 
-As of December 10, 2026: Personal AI Agents, Robot Training Data and Robot Foundation
-Models are dated December 10, the other four maps December 9.
+As of December 13, 2026: every map is dated December 13. That date comes from the
+fixes of the ChatGPT audit,
+which re-read only the pages behind those fixes; every other company keeps the date
+it was last read, and `npm run validate` warns where that is more than a week old.
 
 - **Figures entered by hand.** 24 valuations across five maps were entered by hand
   from sources that are not public: twelve on AI Scientists, six on Personal AI
   Agents, three on Agentic Commerce, two on AI Wearables and one on World Models.
   Six of them are carried valuations, the last known valuation plus the money raised
   since (Owkin, LabGenius, DP Technology, Hiverge, Crossmint and Ohai.ai). 24
-  funding totals were entered by hand too, and six latest rounds are known only from
-  the owner's data (Crossmint, Autoscience, Synthetic Sciences, Ohai.ai, Midcentury
-  and SpAItial). Figures are marked `manual`, everything entered by hand is locked,
+  funding totals were entered by hand too, and eight latest rounds carry the owner's
+  figures (Crossmint, Autoscience, Synthetic Sciences, Ohai.ai, Midcentury, SpAItial,
+  Intology and Duckbill). Figures are marked `manual`, everything entered by hand is locked,
   and each profile labels them "Entered manually".
 - **Old figures still size some bubbles.** Duckbill's latest public round is from
   2023, Iktos's from March 2023 and Friend's from October 2024. Owkin is drawn at a
@@ -1311,7 +1355,9 @@ Models are dated December 10, the other four maps December 9.
   beside companies drawn at round valuations.
 - **Figures that disagree with the company's own.** Chemify says it has secured more
   than £110M (about $150M) including grants; the manual total is $140.65M. It is
-  left as entered.
+  left as entered. Sapiom gives its total as $50M, while the rounds on file add up
+  to $50.75M because SiliconANGLE reported its seed as $15.75M. GigaAI's valuation is
+  carried from its April 2026 Series B1, since no price was given for its June round.
 - **Genspark's** June 2026 round is cited from its Business Wire release as
   republished by 01net, because Business Wire and Dealroom refused automated reading
   when it was entered.
@@ -1322,12 +1368,13 @@ Models are dated December 10, the other four maps December 9.
   added companies from China, Singapore, France, Switzerland, the UK, the Netherlands
   and Australia to the other worldwide maps; they may still miss non-US players.
   Personal AI Agents covers US companies only.
-- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Iktos, RayNeo
-  and Ralio, earlier rounds are not itemised, so total funding shows what is public
+- **Totals that are lower bounds.** For PixVerse, GigaAI, GenRobot AI, Iktos, RayNeo,
+  Ralio, XDOF and Lightwheel, earlier rounds are not itemised, so total funding shows what is public
   and is drawn as a lower bound ("$50M+"). Lila Sciences' Series B and Brilliant
   Labs' Goodwater round have no disclosed amount. Wabi, Humyn Labs, Hello Haven,
   Axis Robotics and Maple show their one public round. Hub's total is the "more than" figure the company
-  states, RayNeo's latest round is the "more than 1 billion yuan" it announced, and
+  states, Natural's the "over $40M" it states, RayNeo's the "more than 1 billion yuan"
+  it announced in January 2026 (its December Series C gave no amount), and
   Genspark's total is Dealroom's "more than $645M". Rokid's total is the more than
   RMB 2 billion (about $286M) it has raised since 2014, as reported on 36Kr, and its
   latest round shows only Conant Optical's RMB 180M part.

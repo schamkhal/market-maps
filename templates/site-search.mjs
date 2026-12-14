@@ -55,6 +55,9 @@ export function nameScore(name, query) {
   for (let i = 1; i < words.length; i++) {
     if (words.slice(i).join(' ').startsWith(query)) return 700 - i * 10;
   }
+  // Initials: "bfl" finds "Black Forest Labs". Checked before a match
+  // inside a word, which "il" also is in "Insilico LabClaw".
+  if (flatQuery.length >= 2 && words.length >= flatQuery.length && words.map(word => word[0]).join('').startsWith(flatQuery)) return 600;
   if (flatQuery.length >= 2 && flatName.includes(flatQuery)) return 500 - Math.min(flatName.indexOf(flatQuery), 60);
   const allowed = slack(flatQuery.length);
   if (allowed) {
@@ -74,8 +77,6 @@ export function nameScore(name, query) {
     }
     if (best < Infinity) return 400 - Math.round(best * 60);
   }
-  // Initials: "bfl" finds "Black Forest Labs".
-  if (flatQuery.length >= 2 && words.length >= flatQuery.length && words.map(word => word[0]).join('').startsWith(flatQuery)) return 600;
   return 0;
 }
 
@@ -110,6 +111,10 @@ export function startSearch(index, doc = document) {
   if (!root) return;
   const input = root.querySelector('input');
   const list = root.querySelector('[role="listbox"]');
+  // "No company matches" is said here, not in the listbox: an open listbox
+  // with no options reads to a screen reader as a broken list.
+  const status = root.querySelector('[role="status"]');
+  const say = text => { if (status) status.textContent = text; };
   const toggle = root.querySelector('.search-toggle');
   const cancel = root.querySelector('.search-cancel');
   const entries = index.items.map(item => ({ name: item.n, alt: item.a ?? [], id: item.id, map: index.maps[item.m] }));
@@ -131,16 +136,22 @@ export function startSearch(index, doc = document) {
   };
   const update = () => {
     const query = input.value.trim();
-    if (!query) { list.innerHTML = ''; show(false); return; }
+    if (!query) { results = []; list.innerHTML = ''; show(false); say(''); return; }
     results = rankCompanies(entries, query);
-    list.innerHTML = results.length
-      ? results.map(({ entry, via }, i) => `<a role="option" id="site-search-${i}" aria-selected="false" class="search-option" href="${esc(href(entry))}" data-index="${i}"><b>${esc(entry.name)}</b><span>${via ? esc(via) + ' · ' : ''}${esc(entry.map.name)}</span></a>`).join('')
-      : `<p class="search-empty">No company on the maps matches “${esc(query)}”.</p>`;
+    if (!results.length) {
+      list.innerHTML = '';
+      show(false);
+      say(`No company on the maps matches “${query}”.`);
+      return;
+    }
+    say('');
+    list.innerHTML = results.map(({ entry, via }, i) => `<a role="option" id="site-search-${i}" aria-selected="false" class="search-option" href="${esc(href(entry))}" data-index="${i}"><b>${esc(entry.name)}</b><span>${via ? esc(via) + ' · ' : ''}${esc(entry.map.name)}</span></a>`).join('');
     show(true);
-    highlight(results.length ? 0 : -1);
+    highlight(0);
   };
   const close = () => {
     show(false);
+    say('');
     if (root.classList.contains('open')) {
       root.classList.remove('open');
       toggle?.setAttribute('aria-expanded', 'false');
@@ -186,7 +197,7 @@ export function startSearch(index, doc = document) {
     go(results[Number(option.dataset.index)].entry);
   });
   doc.addEventListener('pointerdown', event => { if (!root.contains(event.target)) close(); });
-  root.addEventListener('focusout', event => { if (!root.contains(event.relatedTarget)) show(false); });
+  root.addEventListener('focusout', event => { if (!root.contains(event.relatedTarget)) { show(false); say(''); } });
 
   // Phones show a button that opens the box over the masthead.
   toggle?.addEventListener('click', () => {
@@ -196,12 +207,13 @@ export function startSearch(index, doc = document) {
   });
   cancel?.addEventListener('click', () => { input.value = ''; update(); close(); toggle?.focus(); });
 
-  // "/" jumps to the box from anywhere on the page that is not a field or an
-  // open dialog.
+  // "/" jumps to the box only while nothing on the page has the focus, so a
+  // key press meant for a control, a link or assistive software is left alone
+  // (WCAG 2.1.4). With the focus anywhere else, "/" does nothing.
   doc.addEventListener('keydown', event => {
     if (event.key !== '/' || event.metaKey || event.ctrlKey || event.altKey) return;
     const target = event.target;
-    if (target.closest?.('input, textarea, select, [contenteditable]') || doc.querySelector('dialog[open]')) return;
+    if ((target !== doc.body && target !== doc.documentElement) || doc.querySelector('dialog[open]')) return;
     event.preventDefault();
     if (toggle && getComputedStyle(toggle).display !== 'none') toggle.click();
     else input.focus();

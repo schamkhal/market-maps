@@ -12,7 +12,16 @@
  *    hollow object that would read as a citation.
  *  - A field the file never had is not added just because the form showed it.
  *  - A score that moves needs a reason, and goes in the market's score log.
+ *  - Correcting the latest round and recording a new one are different saves.
+ *    A new round (`newRound`) first moves the current round, whole, into
+ *    `earlierRounds`, where it keeps counting in the 12-month total, then
+ *    starts the new round from empty fields. A correction that moves the
+ *    round to a later date and changes its series or size is refused: that is
+ *    a new round, and saving it as a correction would lose the old one.
+ *  - Saving never moves the map's date (`market.asOf`); a refresh does.
  */
+
+import { recordedRounds } from './validate-market.mjs';
 
 const CONFIDENCE = ['reported', 'minimum', 'estimated', 'rumored', 'manual', 'undisclosed'];
 const IDENTITY = [
@@ -81,18 +90,50 @@ function remove(o, p) {
   if (parent && typeof parent === 'object') delete parent[last];
 }
 const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
+const usd = n => `$${(n / 1e6).toLocaleString('en-US', { maximumFractionDigits: 1 })}M`;
+// A round slot with nothing in it yet (no series, size or date) has nothing to keep.
+const emptyRound = r => !r || (!r.date && r.amountUsd == null && (!r.series || /^undisclosed$/i.test(r.series)));
+
+// Moves the current latest round into the funding history and starts an empty
+// one. The old round's locks keep protecting it there: they become a lock on
+// `earlierRounds`, which lets rounds be added but not changed (rule 5).
+function startNewRound(c, notes) {
+  const old = c.lastRound;
+  if (!emptyRound(old)) {
+    if (!old.date) throw new Error(`The current round (${old.series || 'no series'}) has no date, so it cannot go into the funding history: correct its date first, then record the new round`);
+    if (!old.series) throw new Error('The current round has no series name, so it cannot go into the funding history: name it first, then record the new round');
+    c.earlierRounds = [{ ...structuredClone(old), source: old.source ?? null }, ...(c.earlierRounds ?? [])];
+    notes.push(`${old.series} of ${old.date} moved into the funding history`);
+    const roundLocks = (c.locked ?? []).filter(p => p.startsWith('lastRound.'));
+    if (roundLocks.length) {
+      c.locked = [...new Set([...c.locked.filter(p => !p.startsWith('lastRound.')), 'earlierRounds'])];
+      notes.push(`Its locks (${roundLocks.join(', ')}) now lock the funding history instead`);
+    }
+  }
+  c.lastRound = { series: null, amountUsd: null, postMoneyUsd: null, date: null, leads: [], otherInvestors: [], confidence: 'undisclosed', source: null };
+}
 
 /**
  * @param doc     parsed market document (mutated in place)
- * @param edit    { id, values: { [path]: string }, locked: string[] }
+ * @param edit    { id, values: { [path]: string }, locked: string[], newRound?: boolean }
  * @returns {{ company, notes: string[] }}
  */
-export function applyEdits(doc, { id, values = {}, locked }, { today = new Date().toISOString().slice(0, 10) } = {}) {
+export function applyEdits(doc, { id, values = {}, locked, newRound = false }, { today = new Date().toLocaleDateString('en-CA') } = {}) {
   const c = doc.companies.find(x => x.id === id);
   if (!c) throw new Error('unknown company');
   const fields = editableFields(doc.market);
-  const before = structuredClone(c);
   const notes = [];
+  const original = structuredClone(c);
+  if (newRound) {
+    // Locks the form posts back describe the old round; carry its round locks
+    // the same way, so a lock on the old figure does not land on the new one.
+    if (locked) c.locked = [...locked];
+    startNewRound(c, notes);
+    if (locked) locked = c.locked;
+  }
+  // The new round's fields are compared with the empty round, so a figure
+  // typed into it needs a source or a stated confidence, like any other.
+  const before = structuredClone(c);
 
   for (const [p, raw] of Object.entries(values)) {
     const field = fields.find(f => f.path === p);
@@ -152,9 +193,20 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
 
   c.locked = [...lockSet];
 
-  // Every score change goes in the market's score log with its reason (rule 18).
-  // The entry is dated today, so the map's snapshot date moves up to today too
-  // (rule 6 rejects log entries dated after it).
+  // A correction cannot quietly replace the round with a later one.
+  if (!newRound && original.lastRound?.date && c.lastRound?.date > original.lastRound.date
+    && (changed('lastRound.series') || changed('lastRound.amountUsd'))) {
+    throw new Error(`Not saved: this moves the round from ${original.lastRound.date} to ${c.lastRound.date} and changes its ${changed('lastRound.series') ? 'series' : 'size'}, which is a new round. Tick "Record a new round" so the ${original.lastRound.series || 'current'} round stays in the funding history, or change only what was wrong`);
+  }
+  // Backstop: the rounds on record should not add up to less after a save.
+  const had = recordedRounds(original), has = recordedRounds(c);
+  if (has < had) notes.push(`Warning: the rounds on record now add up to ${usd(has)}, less than the ${usd(had)} before this save. Check that no round was lost`);
+  if (newRound && !changed('metrics.totalRaisedUsd') && c.metrics?.totalRaisedUsd != null && c.lastRound.amountUsd != null) {
+    notes.push(`Total raised still says ${usd(c.metrics.totalRaisedUsd)}: update it if the new round adds to it`);
+  }
+
+  // Every score change goes in the market's score log with its reason (rule 18),
+  // dated today. The map's date stays where the last refresh put it.
   const moved = Object.keys(c.axes ?? {})
     .filter(axis => before.axes?.[axis]?.score !== c.axes[axis]?.score)
     .map(axis => ({ id: c.id, axis, from: before.axes?.[axis]?.score ?? null, to: c.axes[axis].score }));
@@ -168,10 +220,6 @@ export function applyEdits(doc, { id, values = {}, locked }, { today = new Date(
       : (market.scoreLog.push({ date: today, note: EDITOR_NOTE, changes: [] }), market.scoreLog.at(-1));
     entry.changes.push(...moved.map(m => ({ ...m, why })));
     notes.push(`${moved.length === 1 ? 'Score change' : `${moved.length} score changes`} logged in the score log`);
-    if (!market.asOf || market.asOf < today) {
-      market.asOf = today;
-      notes.push(`Map date moved to ${today} because the logged change is dated today`);
-    }
   }
   // Saving is not verifying: the date follows the newest recorded check.
   c.lastVerified = (c.checks ?? []).map(k => k.date).filter(Boolean).sort().pop() ?? null;

@@ -96,8 +96,8 @@
       },
       {
         "name": "Huawei CloudRobo-WM1.2",
-        "fails": "the model is the product",
-        "why": "Huawei Cloud announced this robot world model on November 16, 2026 and promised its weights for November 30; no public download had appeared by December 5"
+        "fails": "builds a world model",
+        "why": "Huawei Cloud released the weights on GitCode on November 30, 2026, but the released model runs as a robot policy: it turns camera images and an instruction into robot actions and does not show what the scene will look like"
       },
       {
         "name": "Genesis AI",
@@ -306,7 +306,7 @@
         }
       }
     },
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-13",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1264,12 +1264,18 @@
           "url": "https://worldlabs.ai/atlas",
           "publisher": "World Labs",
           "date": "2026-12-05"
+        },
+        {
+          "title": "World Labs site: Atlas is its latest world model; no Marble shutdown mentioned",
+          "url": "https://www.worldlabs.ai/",
+          "publisher": "World Labs",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "odyssey",
@@ -2030,10 +2036,16 @@
           "url": "https://moonlakeai.com/articles?type=news",
           "publisher": "Moonlake AI",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Moonlake site: physics simulation and robotics environments; no funding figure",
+          "url": "https://moonlakeai.com/",
+          "publisher": "Moonlake",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "overworld",
@@ -2793,7 +2805,7 @@
       "lastRound": {
         "series": "Series B2",
         "amountUsd": 148000000,
-        "postMoneyUsd": 1500000000,
+        "postMoneyUsd": 1648000000,
         "date": "2026-06-15",
         "leads": [],
         "otherInvestors": [
@@ -2802,13 +2814,14 @@
           "Wanxiang Qianchao"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "reported",
-        "note": "The round was CNY1B. Yicai reported a post-money valuation above CNY10B ($1.5B), the figure shown. Total funding counts the CNY3.5B ($518M) raised in three rounds from March to June 2026; earlier rounds were not disclosed, so the total is a lower bound.",
+        "postMoneyConfidence": "minimum",
+        "note": "The round was CNY1B (about $148M). Yicai reported a valuation above CNY10B ($1.5B) after the April Series B1; no price was given for this round, so the valuation shown is that figure plus this round's money, a lower bound. Total funding counts the CNY3.5B ($518M) raised in three rounds from March to June 2026; earlier rounds were not disclosed, so the total is a lower bound.",
         "source": {
-          "url": "https://www2.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
+          "url": "https://www.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
           "publisher": "Yicai Global",
           "date": "2026-06-15"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "earlierRounds": [
         {
@@ -2842,7 +2855,7 @@
         "totalRaisedUsd": 518000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
-          "url": "https://www2.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
+          "url": "https://www.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
           "publisher": "Yicai Global",
           "date": "2026-06-15"
         }
@@ -2862,7 +2875,7 @@
         },
         {
           "title": "Chinese Embodied AI, Robotics Developer GigaAI Raises USD518 Million Over Three Months",
-          "url": "https://www2.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
+          "url": "https://www.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
           "publisher": "Yicai Global",
           "date": "2026-06-15"
         },
@@ -2927,10 +2940,16 @@
           "url": "https://m.bjnews.com.cn/detail/1776314338129018.html",
           "publisher": "Beijing News",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Yicai Global: above CNY10B ($1.5B) after the April Series B1; CNY1B Series B2 in June, no valuation given",
+          "url": "https://www.yicaiglobal.com/news/chinas-gigaai-completes-a-funding-round-of-usd5179-million-within-three-months",
+          "publisher": "Yicai Global",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "black-forest-labs",
@@ -3692,7 +3711,7 @@
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://abot-world.amap.com",
-      "description": "World models from Amap, Alibaba’s maps and location unit: ABot-World-0 generates interactive video that you steer as it plays, and ABot-3DWorld-0 builds 3D scenes. Released with code under Apache 2.0 and checkpoints on Hugging Face and ModelScope, plus ABot-World Studio for trying them in a browser.",
+      "description": "World models from Amap, Alibaba’s maps and location unit: ABot-World 0.5 (Iris and Iris-BiT, November 24, 2026) generates interactive video that you steer with the keyboard as it plays, with Prompt Switch adding events through language mid-rollout and Iris streaming at 21 frames a second on one RTX 5090, and ABot-3DWorld-0 builds 3D scenes. Released with code under Apache 2.0 and checkpoints on Hugging Face and ModelScope, plus ABot-World Studio for trying them in a browser.",
       "founded": null,
       "founders": [],
       "parent": "Alibaba Group — public (NYSE: BABA; HKEX: 9988). ABot-World comes from Amap, its maps and location unit; the parent’s market capitalization is not a standalone product valuation.",
@@ -3762,10 +3781,16 @@
           "url": "https://abot-world.amap.com",
           "publisher": "Amap",
           "date": "2026-12-07"
+        },
+        {
+          "title": "ABot-World repository: ABot-World 0.5 (Iris, Iris-BiT) released November 24, 2026; 21 FPS on one RTX 5090; Apache 2.0",
+          "url": "https://github.com/amap-cvlab/ABot-World",
+          "publisher": "GitHub",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "manifold-ai",

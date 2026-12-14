@@ -125,7 +125,7 @@
   "smolvla": {
     "page": "https://huggingface.co/lerobot/smolvla_base",
     "light": "https://huggingface.co/favicon.ico",
-    "file": "smolvla.ico",
+    "file": "smolvla.png",
     "fetched": "2026-12-10"
   },
   "spirit-ai": {

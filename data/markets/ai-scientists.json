@@ -705,7 +705,7 @@
         }
       }
     },
-    "asOf": "2026-12-09",
+    "asOf": "2026-12-13",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1664,6 +1664,12 @@
           "url": "https://www.lila.ai/news",
           "publisher": "Lila Sciences",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Lila: close of the $350M Series A, in two parts, page dated October 10, 2025; $550M raised in all",
+          "url": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
@@ -1671,7 +1677,7 @@
         "lastRound.date",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-13",
       "earlierRounds": [
         {
           "series": "Series A extension",
@@ -2999,7 +3005,7 @@
           "Samsung NEXT Ventures",
           "Wing Venture Capital"
         ],
-        "confidence": "undisclosed",
+        "confidence": "manual",
         "postMoneyConfidence": "undisclosed",
         "note": "Entered manually: an $8M seed on January 8, 2025 from Carya Venture Partners, HOF Capital, Samsung NEXT Ventures and Wing Venture Capital. No round has been announced publicly, so the map uses that deal date; total funding is taken as this round. Valuation not disclosed.",
         "source": null
@@ -5823,13 +5829,19 @@
           "url": "https://dealroom.co/news/144858-jeff-deans-ai-startup-is-in-talks-to-raise-1-billion-at-a-10-billion-val/",
           "publisher": "Dealroom News",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Discovery Loop: $1.2B seed led by Radical Ventures and Khosla Ventures; no valuation",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-13"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-13"
     }
   ]
 }

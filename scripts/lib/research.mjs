@@ -78,13 +78,16 @@ export const volatility = field => STABLE.has(String(field ?? '').split('.')[0])
 
 // ── Ledger ───────────────────────────────────────────────────────────────
 
-const LEDGER_KEYS = ['read', 'market', 'company', 'field', 'result', 'claim', 'value', 'quote', 'url', 'publisher', 'by'];
+// `time`: when an entry for today was written (ISO, UTC). It tells the watch
+// whether a page was read before or after a change seen the same day.
+const LEDGER_KEYS = ['read', 'time', 'market', 'company', 'field', 'result', 'claim', 'value', 'quote', 'url', 'publisher', 'by'];
 
 export function ledgerProblems(entry, { now = today() } = {}) {
   if (!entry || typeof entry !== 'object' || Array.isArray(entry)) return ['not an object'];
   const problems = [];
   for (const key of Object.keys(entry)) if (!LEDGER_KEYS.includes(key) && key !== 'at') problems.push(`unknown field "${key}"`);
   if (!isDate(entry.read)) problems.push('read must be the date the page was read (YYYY-MM-DD)');
+  if (entry.time != null && (typeof entry.time !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?Z$/.test(entry.time))) problems.push('time must be an ISO time in UTC, such as 2026-12-13T15:04:05Z');
   else if (entry.read > now) problems.push(`read ${entry.read} is in the future`);
   for (const key of ['market', 'company', 'claim']) {
     if (typeof entry[key] !== 'string' || !entry[key].trim()) problems.push(`${key} is required`);
@@ -116,8 +119,10 @@ export function parseLedger(text, file = 'ledger') {
 }
 
 // A clean entry in a fixed key order, ready to append.
-export function ledgerEntry(input, { now = today() } = {}) {
+export function ledgerEntry(input, { now = today(), time = new Date().toISOString() } = {}) {
   const entry = { ...input, read: input.read ?? now };
+  // Only an entry for today can say when the reading happened.
+  if (entry.time == null && entry.read === now) entry.time = time;
   if (isHttp(entry.url)) entry.url = cleanUrl(entry.url);
   if (typeof entry.quote === 'string') entry.quote = entry.quote.replace(/\s+/g, ' ').trim();
   const clean = Object.fromEntries(LEDGER_KEYS.filter(key => entry[key] != null && entry[key] !== '').map(key => [key, entry[key]]));
@@ -134,16 +139,19 @@ export function appendLedger(root, input) {
   return { file, entry };
 }
 
-// The newest reading of each page: the day it was last read and the quotes
-// recorded that day. Those quotes are the facts the watch looks for.
+// The newest reading of each page: the day it was last read, the latest time
+// recorded that day (entries written since `time` was added carry one), and
+// the quotes recorded that day. Those quotes are the facts the watch looks for.
 export function readings(entries) {
   const byPage = new Map();
   for (const entry of entries) {
     if (!isHttp(entry.url) || !isDate(entry.read)) continue;
     const key = urlKey(entry.url), seen = byPage.get(key);
-    if (!seen || entry.read > seen.read) byPage.set(key, { read: entry.read, quotes: [] });
+    if (!seen || entry.read > seen.read) byPage.set(key, { read: entry.read, time: null, quotes: [] });
     const now = byPage.get(key);
-    if (entry.read === now.read && entry.quote && entry.result !== 'blocked') now.quotes.push(entry.quote);
+    if (entry.read !== now.read) continue;
+    if (entry.time && (!now.time || entry.time > now.time)) now.time = entry.time;
+    if (entry.quote && entry.result !== 'blocked') now.quotes.push(entry.quote);
   }
   for (const value of byPage.values()) value.quotes = [...new Set(value.quotes)];
   return byPage;
@@ -383,22 +391,29 @@ export const WATCH_ACTIONS = {
  * reading   { read, quotes } from the ledger for this page (or null)
  * Returns the new record: hashes, dates and counts, never the text itself.
  */
-export function watchRecord({ previous = null, fetched, reading = null, kind, date }) {
+export function watchRecord({ previous = null, fetched, reading = null, kind, date, time = new Date().toISOString() }) {
   const base = { checked: date, firstSeen: previous?.firstSeen ?? date, http: fetched.http ?? null };
   if (fetched.blocked) return { ...previous, ...base, status: 'blocked', reason: fetched.blocked };
   if (fetched.error) return { ...previous, ...base, status: 'error', reason: fetched.error };
   const normalized = normalize(fetched.text);
   const hash = hashText(fetched.text);
   const changed = !previous?.hash ? date : previous.hash !== hash ? date : previous.changed ?? previous.firstSeen ?? date;
-  const record = { ...base, hash, length: normalized.length, changed };
+  // When the run saw the page differ from its last copy. A page seen for the
+  // first time has no such moment: nothing on it is known to have changed.
+  const changedAt = previous?.hash && previous.hash !== hash ? time : previous?.hash ? previous.changedAt ?? null : null;
+  const record = { ...base, hash, length: normalized.length, changed, ...(changedAt ? { changedAt } : {}) };
   if (kind !== 'rss' && normalized.length < THIN_TEXT) return { ...record, status: 'thin' };
   const quotes = reading?.quotes ?? [];
   const missing = quotes.filter(quote => !factFound(quote, normalized));
   record.facts = [quotes.length - missing.length, quotes.length];
   if (!quotes.length) return { ...record, status: 'unanchored' };
   if (missing.length) return { ...record, status: 'fact-missing' };
-  // Unchanged means: someone read the page on or after the day it last changed.
-  if (reading.read >= changed) return { ...record, status: 'unchanged' };
+  // Unchanged means: someone read the page after it last changed. A change
+  // the watch saw is compared by time, so a page that changed later on the
+  // day it was read is not taken as read; a reading with no time that day
+  // cannot tell, so it is not taken as read either.
+  const readSince = changedAt ? (reading.time ? reading.time >= changedAt : reading.read > changed) : reading.read >= changed;
+  if (readSince) return { ...record, status: 'unchanged' };
   return { ...record, status: !previous?.hash || changed === record.firstSeen ? 'new' : 'changed' };
 }
 
