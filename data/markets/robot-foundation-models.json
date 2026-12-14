@@ -46,9 +46,9 @@
         "why": "RFM-1 (March 2024) ran warehouse picking arms, but in August 2024 Amazon hired its co-founders Pieter Abbeel, Peter Chen and Rocky Duan and licensed its models; covariant.ai now shows only a holding page, and no work has been shown since"
       },
       {
-        "name": "Carbon6",
-        "fails": "Shown on real robots",
-        "why": "Korean startup reported as a robot foundation model company after a ₩60B Series A (July 2026); no model or results are published yet"
+        "name": "CarbonSix",
+        "fails": "General-purpose",
+        "why": "Korean startup (₩60B Series A, July 2026) whose SigmaKit learns factory tasks from operator demonstrations and is shown on real production lines, but trains a separate model, a Skill, for each task; a robot foundation model for manufacturing is its stated goal"
       },
       {
         "name": "Huawei CloudRobo-WM1.2",
@@ -364,8 +364,22 @@
         }
       }
     },
-    "asOf": "2026-12-13",
-    "scoreLog": []
+    "asOf": "2026-12-14",
+    "scoreLog": [
+      {
+        "date": "2026-12-14",
+        "note": "Dream Labs added single arms to Dream-1 on November 5, shown only in simulation. No other score changed.",
+        "changes": [
+          {
+            "id": "dream-labs",
+            "axis": "embodiment",
+            "from": 20,
+            "to": 30,
+            "why": "Dream-1 now runs single SO-101 and Franka arms as well as two-armed stations, but Dream Labs shows the single arms only in simulation: a second kind of robot body in full but for that limit, a lift of 10 from the 20 anchor, as for GR00T N1.7’s mobile manipulator."
+          }
+        ]
+      }
+    ]
   },
   "companies": [
     {
@@ -1008,7 +1022,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.dreamlabs.ai",
-      "description": "Builds a robot brain meant to work across robots, tasks and environments. Dream-1 (October 2026), a world action model for two-armed robots with parallel grippers, controls robots it has never seen and is offered through a public API as a research beta, at $3 an hour.",
+      "description": "Builds a robot brain meant to work across robots, tasks and environments. Dream-1 (October 2026), a world action model for two-armed robots with parallel grippers, controls robots it has never seen and is offered through a public API as a research beta, at $3 an hour. Since November it also runs single SO-101 and Franka arms, which Dream Labs calls limited.",
       "founded": 2026,
       "founders": [
         {
@@ -1020,8 +1034,14 @@
       "traction": "Research beta tested at partner sites; the public API opened in October 2026.",
       "axes": {
         "embodiment": {
-          "score": 20,
-          "rationale": "Dream-1 is a manipulation policy for two-armed robots with parallel grippers, shown on 4 real robots and 27 in simulation: several robots of one kind, the 20 anchor. It controls them with no data from those robots, which is evidence of the 100 anchor and does not lift it: the next anchor is a second kind of robot body."
+          "score": 30,
+          "rationale": "Dream-1 is a manipulation policy for two-armed robots with parallel grippers, shown on 4 real robots and 27 in simulation: several robots of one kind, the 20 anchor. Since its November 5 update it also runs single arms (SO-101 and Franka), a second kind of robot body, but Dream Labs shows them only in simulation: the 40 anchor in full but for that one stated limit, a lift of 10. Its control of robots it has never seen, with no data from them, is evidence of the 100 anchor and does not lift it.",
+          "product": "Dream-1",
+          "evidence": [
+            "https://www.dreamlabs.ai/research/dream-1/",
+            "https://x.com/dreamlabs_ai/status/2118406115004498239",
+            "https://docs.dreamlabs.ai/one-arm-so101/"
+          ]
         },
         "autonomy": {
           "score": 50,
@@ -1113,13 +1133,31 @@
           "url": "https://www.dreamlabs.ai/team/",
           "publisher": "Dream Labs",
           "date": "2026-12-11"
+        },
+        {
+          "title": "Dream-1: a policy for two-armed robots with parallel grippers",
+          "url": "https://www.dreamlabs.ai/research/dream-1/",
+          "publisher": "Dream Labs",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "November 5 update: SO-101 with one arm or two, and single-arm Frankas; single arms shown in simulation",
+          "url": "https://x.com/dreamlabs_ai/status/2118406115004498239",
+          "publisher": "Dream Labs on X",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "One-arm SO-101: runs on the beta model, with lower performance than two arms",
+          "url": "https://docs.dreamlabs.ai/one-arm-so101/",
+          "publisher": "Dream Labs",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-11"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "sereact",

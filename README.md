@@ -1320,9 +1320,10 @@ Toyota Research Institute's Large Behavior Models and Tesla's Optimus. Black For
 a private company whose main business is image and video models, so its robotics model is
 drawn as a product line, as Toloka is on Robot Training Data. Judged and excluded: Apptronik
 and Boston Dynamics (builds a robot foundation model: their robots run Gemini Robotics,
-FieldAI's models and TRI's Large Behavior Models), Carbon6 and Huawei CloudRobo-WM1.2
-(shown on real robots: Carbon6 has published no model or results yet; Huawei's open-weight
-model, released November 30, has only simulator results so far) and Covariant (a company building it: Amazon hired its
+FieldAI's models and TRI's Large Behavior Models), CarbonSix (general-purpose: SigmaKit
+trains a separate model for each factory task), Huawei CloudRobo-WM1.2 (shown on real
+robots: its open-weight model, released November 30, has only simulator results so far)
+and Covariant (a company building it: Amazon hired its
 co-founders and licensed its models in August 2024, and nothing has been shown since). The
 map was built on December 10, 2026, with every row read that day.
 
