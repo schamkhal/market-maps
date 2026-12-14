@@ -2,7 +2,7 @@
  * Ready-made reports for refreshes and reassessments, so a session reads one
  * short report instead of a 200 KB data file. Each returns { data, text }.
  *
- *   companyReport  one company: scores against the rubric anchors, evidence, sources
+ *   companyReport  one company: funding, scores against the rubric anchors, evidence, sources
  *   peersReport    every company on an axis grouped by the anchor it meets, with rationales
  *   roundsReport   the rounds counted in a map's 12-month total, and those left out
  *   layoutReport   hidden labels, overlapping marks and marks outside the plot (desktop)
@@ -55,13 +55,11 @@ export function companyReport(doc, id, research = {}, { quotes = 12 } = {}) {
     const s = c.axes[axis.key], { met, next } = anchorsAround(axis.rubric, s.score);
     return { axis: axis.key, label: axis.label, score: s.score, meets: met, next, rationale: s.rationale };
   });
-  const round = c.lastRound;
   const lines = [
     `${c.name} — ${market} › ${c.id}`,
     `${c.class} · ${c.category} · ${c.website}`,
     `last verified ${c.lastVerified ?? 'never'} · snapshot ${doc.market.asOf}${c.locked?.length ? ` · locked: ${c.locked.join(', ')}` : ''}`,
-    `last round: ${round.series ?? '—'} ${round.amountUsd != null ? money(round.amountUsd) : 'undisclosed'}${round.date ? ` on ${round.date}` : ''} (${round.confidence})`
-      + (round.postMoneyUsd != null ? ` · post-money ${money(round.postMoneyUsd)} (${round.postMoneyConfidence ?? round.confidence})` : ''),
+    '', ...fundingLines(c),
   ];
   for (const s of scores) {
     lines.push('', `${s.axis} ${s.score} — ${s.label}`);
@@ -82,6 +80,36 @@ export function companyReport(doc, id, research = {}, { quotes = 12 } = {}) {
   const checks = [...(c.checks ?? [])].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 5);
   lines.push('', 'Latest checks:', ...checks.map(k => `  ${k.date} ${k.title} — ${k.url}`));
   return { data: { id: c.id, name: c.name, market, scores, evidence: evidence.slice(0, quotes), pages, checks }, text: lines.join('\n') };
+}
+
+// The money fields a funding check needs, so it never has to open the map
+// file: the total and its source, every round with its investors, note and
+// sources, and which of these the owner has locked.
+function fundingLines(c) {
+  const locks = new Set(c.locked ?? []);
+  const lock = (...paths) => paths.some(p => locks.has(p)) ? ' [locked]' : '';
+  const cite = s => s ? `${s.publisher}, ${s.date} ${s.url}` : 'no source';
+  const names = list => list?.length ? list.join(', ') : '—';
+  const round = (r, prefix) => {
+    const head = `${r.date ?? 'undated'} ${r.series ?? '—'} ${r.amountUsd != null ? money(r.amountUsd) : 'undisclosed'} (${r.confidence})`
+      + (r.newMoneyUsd != null ? ` · new money ${money(r.newMoneyUsd)}` : '')
+      + (r.postMoneyUsd != null ? ` · post-money ${money(r.postMoneyUsd)} (${r.postMoneyConfidence ?? r.confidence}${r.postMoneyBasis && r.postMoneyBasis !== 'round' ? `, ${r.postMoneyBasis}` : ''})` : '');
+    const out = [`${head}${prefix ? lock(...['series', 'amountUsd', 'date', 'postMoneyUsd'].map(f => `${prefix}.${f}`)) : ''}`,
+      `  leads: ${names(r.leads)}${prefix ? lock(`${prefix}.leads`) : ''} · others: ${names(r.otherInvestors)}${prefix ? lock(`${prefix}.otherInvestors`) : ''}`,
+      `  source: ${cite(r.source)}`];
+    if (r.postMoneySource) out.push(`  valuation source: ${cite(r.postMoneySource)}`);
+    if (r.note) out.push(`  note: ${r.note}`);
+    return out;
+  };
+  const m = c.metrics ?? {};
+  const earlier = c.earlierRounds ?? [];
+  return [
+    'Funding:',
+    `  total: ${m.totalRaisedUsd != null ? money(m.totalRaisedUsd) : 'not disclosed'} (${m.totalRaisedConfidence ?? 'no confidence set'})${lock('metrics.totalRaisedUsd')} — ${cite(m.totalRaisedSource)}`,
+    ...round(c.lastRound, 'lastRound').map((line, i) => (i ? '    ' : '  last round: ') + line),
+    `  earlier rounds (${earlier.length})${lock('earlierRounds')}${earlier.length ? ':' : ''}`,
+    ...earlier.flatMap(r => round(r, null).map(line => '    ' + line)),
+  ];
 }
 
 // ── Companies on the same anchor ─────────────────────────────────────────

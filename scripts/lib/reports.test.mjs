@@ -35,6 +35,25 @@ test('the company report shows each score against its anchors, its evidence and 
   assert.throws(() => companyReport(map, 'nobody'), /is not on/);
 });
 
+test('the company report shows the funding fields and marks the locked ones', () => {
+  const source = (publisher, date) => ({ url: `https://${publisher.toLowerCase()}.test/`, publisher, date });
+  const funded = {
+    ...company, id: 'funded-co', locked: ['metrics.totalRaisedUsd', 'lastRound.leads', 'earlierRounds'],
+    metrics: { totalRaisedUsd: 280e6, totalRaisedConfidence: 'minimum', totalRaisedSource: source('Teahose', '2026-08-24') },
+    lastRound: { series: 'Series B', amountUsd: 138e6, postMoneyUsd: 2.1e9, date: '2026-06-23', leads: ['Lead Fund'], otherInvestors: ['Other Fund'],
+      confidence: 'reported', postMoneyConfidence: 'minimum', postMoneyBasis: 'carried', note: 'A note on the round.',
+      source: source('Gasgoo', '2026-06-23'), postMoneySource: source('Forbes', '2026-05-26') },
+    earlierRounds: [{ series: 'Series A', amountUsd: 20e6, date: '2025-03-11', leads: [], otherInvestors: [], confidence: 'reported', source: source('EqualOcean', '2025-03-11') }],
+  };
+  const { text } = companyReport({ ...map, companies: [...map.companies, funded] }, 'funded-co');
+  assert.match(text, /total: \$280M \(minimum\) \[locked\] — Teahose, 2026-08-24 https:\/\/teahose\.test\//);
+  assert.match(text, /last round: 2026-06-23 Series B \$138M \(reported\) · post-money \$2\.1B \(minimum, carried\)\n/);
+  assert.match(text, /leads: Lead Fund \[locked\] · others: Other Fund\n/);
+  assert.match(text, /valuation source: Forbes, 2026-05-26/);
+  assert.match(text, /note: A note on the round\./);
+  assert.match(text, /earlier rounds \(1\) \[locked\]:\n {4}2025-03-11 Series A \$20M \(reported\)\n.*\n {6}source: EqualOcean, 2025-03-11/);
+});
+
 test('peers are grouped by the anchor they meet, and a score picks its anchor\'s group', () => {
   const axis = map.market.axes.x;
   const all = peersReport(map, 'x').data;

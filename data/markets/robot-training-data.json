@@ -612,7 +612,7 @@
         }
       }
     },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2357,7 +2357,7 @@
         }
       ],
       "parent": null,
-      "traction": "Names Google DeepMind, Figure, AgiBot, ByteDance, Geely and BYD among teams using its assets; reported RMB 550M (about $77M) of new orders in Q1 2026.",
+      "traction": "Names Google DeepMind, Figure, AgiBot, ByteDance, Geely and BYD among teams using its assets; says it closed about $100M of orders in Q1 2026; its Chinese announcements give RMB 550M (about $77M).",
       "axes": {
         "grounding": {
           "score": 40,
@@ -2478,10 +2478,28 @@
           "url": "https://www.qbitai.com/2026/07/447914.html",
           "publisher": "QbitAI",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Zhongguancun Science City: Lightwheel's new RMB 1B round (July 1, 2026)",
+          "url": "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202607/t20260701_250581.html",
+          "publisher": "Zhongguancun Science City",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Lightwheel: $100M in Q1 Orders (May 6, 2026)",
+          "url": "https://lightwheel.ai/media/q1-orders-physical-ai",
+          "publisher": "Lightwheel",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Lightwheel's funding announcement, posted by Matrix Partners China: RMB 550M of new orders in Q1 2026 (May 26, 2026)",
+          "url": "https://news.qq.com/rain/a/20260526A05DAU00",
+          "publisher": "Matrix Partners China (Tencent News)",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "scale-physical-ai",
@@ -3295,7 +3313,7 @@
       "region": "Netherlands",
       "hq": "Amsterdam, Netherlands",
       "website": "https://toloka.ai/robotics",
-      "description": "The robotics line of Toloka, a human-data company for AI: an egocentric household-activity video set of more than 25,000 hours, a VR teleoperation set of more than 500 hours on single-arm and two-arm robots, custom collection with a client’s own robots or operators, and HomER, an open egocentric dataset covering 17 household task categories.",
+      "description": "The robotics line of Toloka, a human-data company for AI: a catalog of 17,800 hours of first-person household and workplace video plus 2,100 narrated hours, more than 1,200 hours of handheld-gripper (UMI) demonstrations and more than 10,000 hours of VR teleoperation on single-arm and two-arm robots; custom collection with a client’s own robots or operators; and HomER, an open egocentric dataset covering 17 household task categories.",
       "founded": null,
       "founders": [],
       "parent": "Toloka — private, a human-data company for AI. Physical AI is one product line, so the company’s valuation is not a standalone figure for it.",
@@ -3342,10 +3360,16 @@
           "url": "https://toloka.ai/physical-ai",
           "publisher": "Toloka",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Toloka datasets catalog: 17,800 hours of egocentric video plus 2,100 narrated, 1,200+ hours of UMI data, 10,000+ hours of VR teleoperation",
+          "url": "https://toloka.ai/ots-datasets",
+          "publisher": "Toloka",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "appen-physical-ai",
@@ -3529,7 +3553,7 @@
       "founded": null,
       "founders": [],
       "parent": "AgiBot — private robot maker. AgiBot World is the data it releases to others; the company’s valuation is not a standalone figure for it.",
-      "traction": "Theme 2 (rich interaction) was released on June 3, 2026, and Theme 3 (reinforcement learning, 11,430 trajectories across 14 industrial and household tasks) on September 1, 2026.",
+      "traction": "Theme 2 (rich interaction) was released on June 3, 2026, and Theme 3 (reinforcement learning, 11,430 trajectories across 14 industrial and household tasks) on September 1, 2026. On October 22, 2026, AgiBot open-sourced Release 4, Physical Reasoning, which pairs questions and answers with robot action trajectories.",
       "axes": {
         "grounding": {
           "score": 90,
@@ -3548,16 +3572,16 @@
         "series": "Private — not comparable",
         "amountUsd": null,
         "postMoneyUsd": null,
-        "date": "2026-09-01",
+        "date": "2026-10-22",
         "leads": [],
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
         "note": null,
         "source": {
-          "url": "https://agibot.com/article/231/detail/95.html",
+          "url": "https://www.agibot.com/news/newsroom/post-129",
           "publisher": "AgiBot",
-          "date": "2026-09-01"
+          "date": "2026-10-22"
         }
       },
       "metrics": {
@@ -3569,6 +3593,12 @@
           "url": "https://autonews.gasgoo.com/articles/news/seeds-agibot-completes-new-funding-round-worth-billions-of-yuan-valuation-exceeds-60-billion-yuan-2128114526792646656",
           "publisher": "Gasgoo",
           "date": "2026-12-02"
+        },
+        {
+          "title": "AGIBOT Open-Sources AGIBOT WORLD Release 4: Physical Reasoning Dataset Enabling Robots to Reason Before Acting",
+          "url": "https://www.agibot.com/news/newsroom/post-129",
+          "publisher": "AgiBot",
+          "date": "2026-10-22"
         },
         {
           "title": "AGIBOT Releases AGIBOT WORLD 2026 Theme 3 for Real-World Robot Reinforcement Learning",
@@ -3595,10 +3625,16 @@
           "url": "https://agibot-world.com/",
           "publisher": "AgiBot",
           "date": "2026-12-05"
+        },
+        {
+          "title": "AGIBOT WORLD 2026 Release 4: Physical Reasoning dataset (October 22, 2026)",
+          "url": "https://www.agibot.com/news/newsroom/post-129",
+          "publisher": "AgiBot",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "galaxea-open-world",

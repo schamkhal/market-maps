@@ -565,7 +565,7 @@
         }
       }
     },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1102,7 +1102,7 @@
         }
       ],
       "parent": null,
-      "traction": "More than 3 million users (company); Bloomberg reported in June 2026 that it had passed $250M in annual recurring revenue and is targeting $500M in 2026 sales. TIME named the NotePin S one of its Best Inventions of 2026. Offices from San Francisco to Shenzhen and Tokyo.",
+      "traction": "More than 3 million users (company). In June 2026 Plaud said its subscription software had passed $100M in annual recurring revenue; Bloomberg reported it is targeting $500M in 2026 sales. TIME named the NotePin S one of its Best Inventions of 2026. Offices from San Francisco to Shenzhen and Tokyo.",
       "axes": {
         "capture": {
           "score": 60,
@@ -1199,7 +1199,7 @@
           "title": "Plaud home page: Plaud One on preorder; Note Pro, NotePin S, Note and NotePin on sale; Plaud Agent, Skills, Connectors",
           "url": "https://www.plaud.ai",
           "publisher": "Plaud",
-          "date": "2026-12-05"
+          "date": "2026-12-13"
         },
         {
           "title": "Plaud blog: new Plaud Intelligence, rolling out in phases",
@@ -1224,10 +1224,22 @@
           "url": "https://itbrief.com.au/story/plaud-says-arr-jumps-to-usd-100-million-in-two-years",
           "publisher": "IT Brief Australia",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Plaud: from $1M to $100M in ARR within two years (June 16, 2026)",
+          "url": "https://www.plaud.ai/blogs/news/plaud-scales-from-1m-to-100m-arr",
+          "publisher": "Plaud",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "TechCrunch: Plaud's software business topped $100M in ARR",
+          "url": "https://techcrunch.com/2026/06/16/plaud-says-its-software-business-topped-100m-in-arr-after-shipping-over-2m-ai-notetakers/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-13"
     },
     {
       "id": "sandbar",
@@ -1729,15 +1741,15 @@
         "postMoneyUsd": 1000000000,
         "date": "2026-07-06",
         "leads": [
-          "Meituan"
+          "Meituan",
+          "Tencent"
         ],
         "otherInvestors": [
-          "Tencent",
           "Sequoia China"
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "Reported at a $1B valuation ($850M pre-money). Total funding of $159M includes an earlier $9M Series A.",
+        "note": "$150M pre-Series B announced July 6, 2026, at a $1B valuation ($850M pre-money), co-led by Meituan and Tencent according to the company and TechCrunch; Yicai puts the post-money above $1B and lists Tencent as following. The $159M total counts this round and the earlier $9M Series A but not the A++ round Yicai reports from early 2026, so it is a lower bound.",
         "source": {
           "url": "https://techcrunch.com/2026/07/06/smart-glasses-maker-even-realities-hits-1b-valuation-with-150m-funding-led-by-meituan-tencent/",
           "publisher": "TechCrunch",
@@ -1746,7 +1758,7 @@
       },
       "metrics": {
         "totalRaisedUsd": 159000000,
-        "totalRaisedConfidence": "reported",
+        "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://www.roadtovr.com/smart-glasses-even-realities-unicorn-150m-funding/",
           "publisher": "Road to VR",
@@ -1808,6 +1820,18 @@
           "title": "Yicai: Meituan Longzhu and Meituan Strategic led; Yuanyi Capital and Tencent followed",
           "url": "https://www.yicai.com/brief/103266588.html",
           "publisher": "Yicai",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Even Realities press: $150M at a $1B valuation, Meituan and Tencent co-leading",
+          "url": "https://www.evenrealities.com/en-AU/blogs/press/techcrunch-even-realities-hits-1b-valuation-with-150m-funding",
+          "publisher": "Even Realities",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Road to VR: $159M in all, including the $9M Series A",
+          "url": "https://www.roadtovr.com/smart-glasses-even-realities-unicorn-150m-funding/",
+          "publisher": "Road to VR",
           "date": "2026-12-13"
         }
       ],
@@ -3192,7 +3216,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "$2M (₹18 crore) seed led by Merak Ventures, announced December 11, 2025; NeoSapien's site links the coverage. An earlier ₹80 lakh deal on Shark Tank India may be part of it. Valuation not disclosed.",
+        "note": "$2M (₹18 crore) seed led by Merak Ventures, announced December 11, 2025; NeoSapien's site links the coverage. Entrackr reports an earlier $92.4K from Namita Thapar and others (the ₹80 lakh Shark Tank India deal of January 2025), which the total includes. Valuation not disclosed.",
         "source": {
           "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
           "publisher": "Indian Startup News",
@@ -3200,11 +3224,11 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 2000000,
+        "totalRaisedUsd": 2092400,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
-          "publisher": "Indian Startup News",
+          "url": "https://entrackr.com/snippets/wearable-startup-neosapien-raises-2-mn-in-seed-round-led-by-merak-ventures-10901118",
+          "publisher": "Entrackr",
           "date": "2025-12-11"
         }
       },
@@ -3221,7 +3245,7 @@
           "title": "NeoSapien home page: Neo 1, Amazon US, seed coverage linked",
           "url": "https://neosapien.ai",
           "publisher": "NeoSapien",
-          "date": "2026-12-05"
+          "date": "2026-12-13"
         },
         {
           "title": "NeoSapien shop: ₹12,999, always-on listening, auto to-dos and reminders, dispatched in 2–3 days",
@@ -3240,10 +3264,22 @@
           "url": "https://indianstartupnews.com/funding/ai-wearable-startup-neosapien-raises-2-million-led-by-merak-ventures-angel-investors-10901811",
           "publisher": "Indian Startup News",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Entrackr: $2M seed led by Merak Ventures; $92.4K raised earlier",
+          "url": "https://entrackr.com/snippets/wearable-startup-neosapien-raises-2-mn-in-seed-round-led-by-merak-ventures-10901118",
+          "publisher": "Entrackr",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Business Today: ₹80 lakh from Namita Thapar on Shark Tank India (January 15, 2025)",
+          "url": "https://www.businesstoday.in/technology/news/story/neosapien-unveils-an-ai-native-wearable-secures-rs-80-lakh-shark-tank-investment-460910-2025-01-15",
+          "publisher": "Business Today",
+          "date": "2026-12-13"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-13"
     }
   ]
 }
