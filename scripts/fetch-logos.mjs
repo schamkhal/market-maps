@@ -60,6 +60,8 @@ const PAGES = {
   'hy-world': 'https://hunyuan.tencent.com',
   'matrix-game': 'https://skywork.ai',
   'happy-oyster': 'https://www.alibabagroup.com',
+  'echo-wm': 'https://corporate.jd.com',
+  worldcrafter: 'https://www.tencent.com',
   'moonpay-agents': 'https://www.moonpay.com',
   'agentcore-payments': 'https://aws.amazon.com',
   'amex-ace': 'https://www.americanexpress.com',

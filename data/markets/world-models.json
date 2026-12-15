@@ -18,7 +18,7 @@
     ],
     "scope": "Companies worldwide, judged on the same criteria; each profile gives the headquarters.",
     "inclusion": [
-      "Builds a world model: a learned model that generates an environment or predicts how one evolves",
+      "Builds a world model: a learned model that generates an environment or predicts how one evolves. A physics or game engine may run that world, but an engine alone, with no learned model building or predicting it, does not count",
       "Responds to actions: camera moves, controls or an agent's actions, not only a text prompt",
       "The model is the product: offered to users, developers or customers, not only used in-house"
     ],
@@ -26,7 +26,7 @@
       "Video generators without camera or action control",
       "Robot and self-driving companies whose world models stay in-house",
       "Robot policy models that output actions without predicting the world",
-      "3D asset generators and game engines without a learned world model"
+      "3D asset generators, game engines and physics simulators without a learned world model"
     ],
     "judgedExcluded": [
       {
@@ -102,12 +102,17 @@
       {
         "name": "Genesis AI",
         "fails": "builds a world model",
-        "why": "Raised a $500M Series A on November 17, 2026 for general-purpose robots; its Genesis World platform trains them in an in-house physics engine rather than a learned world model, and its GENE model outputs robot actions"
+        "why": "Raised a $500M Series A on November 17, 2026 for general-purpose robots; its Genesis World platform loads 3D assets into a physics engine, with no learned model building its worlds or predicting how they evolve, and its GENE model outputs robot actions"
       },
       {
         "name": "PAN 2 (MBZUAI)",
         "fails": "scope",
         "why": "An open-weight world model that turns a scene and a typed action into video, from the Institute of Foundation Models at MBZUAI, a university in Abu Dhabi rather than a company"
+      },
+      {
+        "name": "Alaya Lab (Alaya-EVOKE)",
+        "fails": "funding",
+        "why": "An open-weight world model (EVOKE, August 2026) that you steer by camera and re-prompt mid-session, from Alaya Lab, a Tokyo lab that also makes AI game tools. Outside funding is not yet shown: its site names no investor or round."
       }
     ],
     "axes": {
@@ -147,166 +152,7 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
-    "labelPins": {
-      "generality": {
-        "valuation": {
-          "decart": {
-            "form": "stacked",
-            "x": "middle 39",
-            "y": "middle -19"
-          },
-          "general-intuition": {
-            "form": "stacked",
-            "x": "middle -14",
-            "y": "middle -27"
-          },
-          "genie": {
-            "form": "stacked",
-            "x": "middle 0",
-            "y": "above 2"
-          },
-          "happy-oyster": {
-            "form": "stacked",
-            "x": "middle -27",
-            "y": "middle -15"
-          },
-          "matrix-game": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle 2"
-          },
-          "odyssey": {
-            "form": "stacked",
-            "x": "middle -7",
-            "y": "below 0"
-          },
-          "overworld": {
-            "form": "name",
-            "x": "left 3",
-            "y": "middle 7"
-          },
-          "pixverse": {
-            "form": "name",
-            "x": "left 5",
-            "y": "middle -2"
-          },
-          "runway": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle -19"
-          }
-        },
-        "raised": {
-          "abot-world": {
-            "form": "stacked",
-            "x": "middle 2",
-            "y": "below 2"
-          },
-          "cosmos": {
-            "form": "stacked",
-            "x": "middle 2",
-            "y": "below 1"
-          },
-          "decart": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -15"
-          },
-          "general-intuition": {
-            "form": "stacked",
-            "x": "middle -8",
-            "y": "middle -30"
-          },
-          "happy-oyster": {
-            "form": "stacked",
-            "x": "middle -24",
-            "y": "middle -15"
-          },
-          "matrix-game": {
-            "form": "inline",
-            "x": "right 4",
-            "y": "middle 0"
-          },
-          "moonlake": {
-            "form": "stacked",
-            "x": "middle -12",
-            "y": "middle -13"
-          },
-          "odyssey": {
-            "form": "stacked",
-            "x": "middle -6",
-            "y": "middle 31"
-          }
-        }
-      },
-      "access": {
-        "valuation": {
-          "abot-world": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "below 1"
-          },
-          "cosmos": {
-            "form": "stacked",
-            "x": "left 10",
-            "y": "middle 25"
-          },
-          "decart": {
-            "form": "stacked",
-            "x": "middle -38",
-            "y": "middle -12"
-          },
-          "gigaai": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 20"
-          },
-          "matrix-game": {
-            "form": "stacked",
-            "x": "middle 21",
-            "y": "below 0"
-          },
-          "overworld": {
-            "form": "name",
-            "x": "right 4",
-            "y": "middle -1"
-          }
-        },
-        "raised": {
-          "abot-world": {
-            "form": "stacked",
-            "x": "middle -31",
-            "y": "below 0"
-          },
-          "cosmos": {
-            "form": "stacked",
-            "x": "middle 23",
-            "y": "middle 25"
-          },
-          "gigaai": {
-            "form": "stacked",
-            "x": "middle 35",
-            "y": "middle 28"
-          },
-          "manifold-ai": {
-            "form": "stacked",
-            "x": "left 5",
-            "y": "middle 7"
-          },
-          "matrix-game": {
-            "form": "stacked",
-            "x": "middle 9",
-            "y": "below 1"
-          },
-          "odyssey": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "middle -6"
-          }
-        }
-      }
-    },
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1089,6 +935,47 @@
             "why": "Under the written criteria the 75 anchor shown in full but for one stated limit lifts the 50 anchor by 10, as for Microsoft’s Muse."
           }
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "The owner’s calls on the ChatGPT audit. The inclusion rule now says what counts as a world model: a learned model must build the world or predict how it evolves, and a physics or game engine may run it; Genesis AI stays out under it and Moonlake stays in. Decart is now scored on Oasis 3 Preview, its world model for physical AI, instead of Lucy 2.6, which edits live video; ABot-World on ABot-World 0.5 Iris. Moonlake’s game engine is no longer offered. Echo-WM (JD.com), WorldCrafter (Tencent ARC Lab) and Helix World (Noiz AI) joined the map; Alaya Lab’s EVOKE was judged and left out until funding is shown.",
+        "changes": [
+          {
+            "id": "decart",
+            "axis": "interactivity",
+            "from": 60,
+            "to": 65,
+            "why": "Scored on Oasis 3 Preview: real time at 22 fps is the 60 anchor, and closed-loop sessions of unbounded length, with no published length in minutes, show the 80 anchor in part."
+          },
+          {
+            "id": "decart",
+            "axis": "generality",
+            "from": 55,
+            "to": 50,
+            "why": "Oasis 3 Preview builds driving worlds from a prompt: one domain, the 50 anchor. Other robots are planned and do not lift it."
+          },
+          {
+            "id": "abot-world",
+            "axis": "interactivity",
+            "from": 50,
+            "to": 60,
+            "why": "ABot-World 0.5 Iris streams at 21 fps as you steer it: real time, the 60 anchor. ABot-World-0’s 24-hour run was an earlier version and does not lift Iris."
+          },
+          {
+            "id": "abot-world",
+            "axis": "generality",
+            "from": 75,
+            "to": 80,
+            "why": "Prompt Switch and skill buttons add events while Iris plays, a lift of 5 toward 100, as for Odyssey-3."
+          },
+          {
+            "id": "moonlake",
+            "axis": "generality",
+            "from": 55,
+            "to": 50,
+            "why": "Its site now offers only robotics simulation; the game engine that opened in beta in February 2026 is no longer offered, so one domain, the 50 anchor. The written criteria lift toward 75 only for two domains from separate models."
+          }
+        ]
       }
     ]
   },
@@ -1435,11 +1322,11 @@
         "MirageLSD"
       ],
       "class": "independent",
-      "category": "interactive",
+      "category": "physical",
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://decart.ai",
-      "description": "Real-time world-model lab based in San Francisco and Tel Aviv. Lucy turns live video into a world you can edit as it streams, responding to input in under 30 milliseconds. Oasis 3 (June 2026) is an interactive world model for physical AI: it generates what several cameras would see as a robot or self-driving car acts, starting with autonomous vehicles, and is sold through Decart’s API from launch. It also built DOS, software that helps AI chips run models faster, whose technology Amazon agreed to buy in November 2026.",
+      "description": "Real-time world-model lab based in San Francisco and Tel Aviv. Lucy turns live video into a world you can edit as it streams, responding to input in under 30 milliseconds. Oasis 3 (June 2026), the model the map scores, is an interactive world model for physical AI: it generates what several cameras would see as a robot or self-driving car acts, starting with autonomous vehicles, and is sold through Decart’s API from launch. It also built DOS, software that helps AI chips run models faster, whose technology Amazon agreed to buy in November 2026.",
       "founded": 2023,
       "founders": [
         {
@@ -1457,16 +1344,28 @@
       "traction": "Amazon runs Lucy on its Trainium chips. On November 23, 2026 Amazon agreed to buy the technology behind the Decart Optimization Stack and hire co-founders Dean Leitersdorf, Moshe Shalev and Orian Leitersdorf with their team, subject to regulatory clearance; Bloomberg reported a price of about $7.5B and that Lucy and Oasis are not part of the deal, and Decart still offers both. Anthropic held talks in August 2026 to buy Decart for about $6B and walked away on September 8.",
       "axes": {
         "interactivity": {
-          "score": 60,
-          "rationale": "Lucy 2.6 edits a live video stream as it plays, taking new instructions and references mid-stream in under 30 ms: real time, the 60 anchor. Low latency is more of that anchor and does not lift it; sessions of several minutes kept consistent are not published, so not above 60."
+          "score": 65,
+          "rationale": "Oasis 3 Preview (June 2026) generates a driving world as a car’s policy acts, at 22 frames a second with under 200 ms of latency: real time, the 60 anchor. Decart says it runs closed-loop sessions of unbounded length but publishes no session length in minutes, so the 80 anchor is shown in part, which lifts it by 5.",
+          "product": "Oasis 3 Preview",
+          "evidence": [
+            "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai"
+          ]
         },
         "generality": {
-          "score": 55,
-          "rationale": "Lucy 2.6 restyles and edits any live video you feed it, from live commerce to games: one domain, the 50 anchor. Because it works on any footage, worlds across many domains are shown in part, which lifts it by 5; it transforms an existing stream rather than building a world from a prompt, so not lifted further."
+          "score": 50,
+          "rationale": "Oasis 3 Preview builds driving worlds from a prompt, across geographies, weather, lighting and traffic: one domain, the 50 anchor. Decart says drones, off-road vehicles, maritime and humanoid manipulation come next; plans do not lift it.",
+          "product": "Oasis 3 Preview",
+          "evidence": [
+            "https://decart.ai/oasis"
+          ]
         },
         "access": {
           "score": 75,
-          "rationale": "Lucy 2.6 is sold through Decart’s self-serve, pay-as-you-go API at $0.02 a second for 720p real time, with free credits for new accounts: a self-serve API, the 75 anchor."
+          "rationale": "Oasis 3 Preview is sold through Decart’s self-serve, pay-as-you-go API at $0.02 a second, with enterprise pricing on request: a self-serve API, the 75 anchor.",
+          "product": "Oasis 3 Preview",
+          "evidence": [
+            "https://docs.platform.decart.ai/getting-started/pricing"
+          ]
         }
       },
       "lastRound": {
@@ -1598,10 +1497,28 @@
           "url": "https://decart.ai",
           "publisher": "Decart",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Introducing Oasis 3 (June 10, 2026): 22 FPS, under 200 ms, closed-loop sessions of unbounded length, API from day one",
+          "url": "https://decart.ai/publications/introducing-oasis-3-first-interactive-world-model-for-physical-ai",
+          "publisher": "Decart",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Decart Oasis page: Oasis 3 starts with autonomous vehicles; multi-camera, under 200 ms, available by API",
+          "url": "https://decart.ai/oasis",
+          "publisher": "Decart",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Decart API pricing: Oasis 3 Preview pay-as-you-go at $0.02 a second",
+          "url": "https://docs.platform.decart.ai/getting-started/pricing",
+          "publisher": "Decart",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "general-intuition",
@@ -1939,7 +1856,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://moonlakeai.com",
-      "description": "Builds world models and simulation for robots: its stack turns an image, a video or a text description into a simulation-ready scene for training and evaluating robot policies. Its generative game engine opened in beta in February 2026; the company now leads with robotics, and customers book a demo.",
+      "description": "Builds world models and simulation for robots: its platform turns an image, a video or a text description into a simulation-ready scene, and pairs physics simulation with Reverie, its own diffusion world model, to predict what a robot’s cameras will see, for training and evaluating robot policies. Its generative game engine opened in beta in February 2026 and is no longer offered; customers book a demo.",
       "founded": 2025,
       "founders": [
         {
@@ -1961,8 +1878,13 @@
           "rationale": "Moonlake's simulation platform produces scenes a robot can act in, where objects respond under physics step by step, but only inside a simulator and in a scene built ahead of time: the 40 anchor."
         },
         "generality": {
-          "score": 55,
-          "rationale": "Moonlake reconstructs real scenes and objects from images, video or text into simulation-ready scenes for robot training: one domain, the 50 anchor. Any real scene a physics simulator can represent can be built, so worlds across many domains are shown in part, which lifts it by 5. It does not build open-ended worlds across domains."
+          "score": 50,
+          "rationale": "Moonlake’s simulation platform with Reverie builds simulation-ready scenes and physics twins for robot tasks, from electronics handling to packing and mug filling, with its Reverie diffusion model predicting what the robot’s cameras see: one domain, the 50 anchor. Its generative game engine, in beta from February 2026, is no longer offered on its site, so no second domain lifts it.",
+          "product": "Moonlake’s simulation platform with Reverie",
+          "evidence": [
+            "https://www.moonlakeai.com/",
+            "https://www.moonlakeai.com/blog/world-model-simulator"
+          ]
         },
         "access": {
           "score": 25,
@@ -2048,10 +1970,22 @@
           "url": "https://moonlakeai.com/",
           "publisher": "Moonlake",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Moonlake blog (July 2026): Reverie, its diffusion world model, predicts what a robot’s cameras see inside its simulator",
+          "url": "https://www.moonlakeai.com/blog/world-model-simulator",
+          "publisher": "Moonlake AI",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Moonlake site: robotics simulation only; the generative game engine is no longer offered",
+          "url": "https://www.moonlakeai.com/",
+          "publisher": "Moonlake AI",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "overworld",
@@ -3735,16 +3669,29 @@
       "traction": "Released July 16, 2026. Amap says ABot-World-0 has kept one session going for 24 hours on a single consumer GPU; it also released 30,969 action-conditioned training episodes (2.74 TB).",
       "axes": {
         "interactivity": {
-          "score": 50,
-          "rationale": "ABot-World responds to actions as it plays at up to 16 frames a second on one desktop GPU: step by step, below the real-time pace of about 20 the 60 anchor sets, so the 40 anchor. It reacts live in full but for one stated limit, its pace, which lifts it by 10. Amap’s 24-hour run is evidence of later anchors and does not lift it."
+          "score": 60,
+          "rationale": "ABot-World 0.5 Iris (November 24, 2026) streams video at 21 frames a second on one RTX 5090 as you move with WASD and look with IJKL: real time, the 60 anchor. Amap publishes no session length for Iris, and its technical report says long-term memory plateaus in the 5B model; ABot-World-0’s 24-hour run was an earlier version, so not above 60.",
+          "product": "ABot-World 0.5 Iris",
+          "evidence": [
+            "https://github.com/amap-cvlab/ABot-World",
+            "https://arxiv.org/abs/2612.05986"
+          ]
         },
         "generality": {
-          "score": 75,
-          "rationale": "ABot-World-0 and ABot-3DWorld-0 make interactive video and 3D scenes for embodied-AI simulation, film previsualization and tourism: open-ended worlds across several domains, the 75 anchor."
+          "score": 80,
+          "rationale": "ABot-World 0.5 Iris generates a world from a first frame and a prompt, such as a hiker on a redwood trail: open-ended worlds across many domains, the 75 anchor. Prompt Switch and skill buttons add new events while it plays, which lifts it by 5, as for Odyssey-3.",
+          "product": "ABot-World 0.5 Iris",
+          "evidence": [
+            "https://github.com/amap-cvlab/ABot-World"
+          ]
         },
         "access": {
           "score": 100,
-          "rationale": "Code under Apache 2.0 on GitHub, with checkpoints on Hugging Face and ModelScope: open weights anyone can run, the 100 anchor."
+          "rationale": "ABot-World 0.5 Iris and Iris-BiT are on Hugging Face and ModelScope, with code under Apache 2.0 on GitHub: open weights anyone can run, the 100 anchor.",
+          "product": "ABot-World 0.5 Iris",
+          "evidence": [
+            "https://github.com/amap-cvlab/ABot-World"
+          ]
         }
       },
       "lastRound": {
@@ -3804,10 +3751,22 @@
           "url": "https://github.com/amap-cvlab/ABot-World",
           "publisher": "GitHub",
           "date": "2026-12-13"
+        },
+        {
+          "title": "ABot-World repository: Iris streams at 21 FPS, steered with WASD and IJKL; Prompt Switch adds events mid-rollout",
+          "url": "https://github.com/amap-cvlab/ABot-World",
+          "publisher": "GitHub (Amap)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "ABot-World 0.5 technical report (December 3, 2026): long-term memory plateaus in the 5B Iris model",
+          "url": "https://arxiv.org/abs/2612.05986",
+          "publisher": "arXiv (Amap)",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "manifold-ai",
@@ -3932,6 +3891,336 @@
       ],
       "locked": [],
       "lastVerified": "2026-12-05"
+    },
+    {
+      "id": "echo-wm",
+      "name": "Echo-WM (JD.com)",
+      "shortName": "Echo-WM",
+      "company": "JD.com",
+      "aliases": [
+        "EchoWM",
+        "JoyAI-EchoWM",
+        "JoyAI-Echo",
+        "JD Future Academy"
+      ],
+      "class": "platform",
+      "category": "interactive",
+      "brand": "JD.com",
+      "region": "China",
+      "hq": "Beijing, China",
+      "website": "https://github.com/jd-opensource/JoyAI-Echo",
+      "description": "An open world model from JD.com’s research academy, released September 9, 2026: from a first frame and a prompt, Echo-WM generates video together with environmental sound, music and speech as you move through the scene with keyboard-style controls, in first or third person. The released Base and Flash Preview models render a set path ahead of time; JD says a streaming online demo will follow.",
+      "founded": 1998,
+      "founders": [],
+      "parent": "JD.com — public (Nasdaq: JD; HKEX: 9618). Echo-WM comes from JD Future Academy, its research arm; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Released at JD’s JDD conference on September 9, 2026, with code on GitHub and weights on Hugging Face under the LTX-2 Community License.",
+      "axes": {
+        "interactivity": {
+          "score": 0,
+          "rationale": "Echo-WM Base and Flash Preview (September 2026) take a first frame, a prompt and a string of moves, then render the video and sound ahead of time: a scripted path, the 0 anchor. JD says a streaming online demo will follow; plans do not lift it.",
+          "product": "Echo-WM Base and Flash Preview",
+          "evidence": [
+            "https://github.com/jd-opensource/JoyAI-Echo/blob/master/echo_wm/README.md",
+            "https://github.com/jd-opensource/JoyAI-Echo/blob/master/echo_wm/README_CAUSAL.md"
+          ]
+        },
+        "generality": {
+          "score": 75,
+          "rationale": "Echo-WM Base generates an explorable world from a first frame and a prompt, from a magic workshop to a canyon river, an alpine wingsuit flight or a meadow cabin: open-ended worlds across many domains, the 75 anchor. Events, characters or physics that react are not shown, so not above it.",
+          "product": "Echo-WM Base",
+          "evidence": [
+            "https://github.com/jd-opensource/JoyAI-Echo/blob/master/echo_wm/README.md"
+          ]
+        },
+        "access": {
+          "score": 85,
+          "rationale": "Echo-WM Base and Flash Preview weights are on Hugging Face under the LTX-2 Community License, which lets anyone use them but requires companies with $10M or more in annual revenue to buy a commercial license: open weights that exclude large users, the 100 anchor in full but for that limit, so 75 lifted by 10.",
+          "product": "Echo-WM Base and Flash Preview",
+          "evidence": [
+            "https://github.com/jd-opensource/JoyAI-Echo/blob/main/LICENSE"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-09-09",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": null,
+        "note": null,
+        "source": {
+          "url": "https://i.ifeng.com/c/8wIgdT6cyfH",
+          "publisher": "ifeng.com",
+          "date": "2026-09-10"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "JD open-sources EchoWM, a world model you can walk through, with sound",
+          "url": "https://i.ifeng.com/c/8wIgdT6cyfH",
+          "publisher": "ifeng.com",
+          "date": "2026-09-10"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Echo-WM repository (JD): first frame, prompt and action string in; Base and Flash Preview available",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/blob/master/echo_wm/README.md",
+          "publisher": "GitHub (JD)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Echo-WM Flash Preview guide: renders from an action string; streaming demo to come",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/blob/master/echo_wm/README_CAUSAL.md",
+          "publisher": "GitHub (JD)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "JoyAI-Echo licence: LTX-2 Community License, paid licence at $10M+ revenue",
+          "url": "https://github.com/jd-opensource/JoyAI-Echo/blob/main/LICENSE",
+          "publisher": "GitHub (JD)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "ifeng.com (September 10, 2026): JD releases and open-sources EchoWM at JDD on September 9",
+          "url": "https://i.ifeng.com/c/8wIgdT6cyfH",
+          "publisher": "ifeng.com",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "worldcrafter",
+      "name": "WorldCrafter (Tencent ARC Lab)",
+      "shortName": "WorldCrafter",
+      "company": "Tencent",
+      "aliases": [
+        "WorldCrafter-Fast",
+        "WorldCrafter-Base",
+        "ARC Lab",
+        "TencentARC"
+      ],
+      "class": "platform",
+      "category": "interactive",
+      "brand": "Tencent",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://github.com/TencentARC/WorldCrafter",
+      "description": "A video world model from ARC Lab, part of Tencent’s games group (IEG), built with Peking University and released September 21, 2026: it explores a scene from an image or a text prompt as you steer the camera, using a learned memory that keeps places the same when you return to them. WorldCrafter-Base and the faster WorldCrafter-Fast are open for academic use only, with an interactive demo you run yourself.",
+      "founded": 1998,
+      "founders": [],
+      "parent": "Tencent — public (HKEX: 0700). WorldCrafter comes from ARC Lab in Tencent’s Interactive Entertainment Group; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Weights for WorldCrafter-Base and WorldCrafter-Fast on Hugging Face under an academic-only licence; Tencent says WorldCrafter-Fast ranks first on Orbia, a benchmark for 3D consistency in interactive world models (October 30, 2026).",
+      "axes": {
+        "interactivity": {
+          "score": 40,
+          "rationale": "WorldCrafter-Fast (September 2026) streams a scene step by step as you steer the camera with the keyboard in its demo: the 40 anchor. Tencent publishes no frame rate for it, so reacting in real time, the 60 anchor, is not shown.",
+          "product": "WorldCrafter-Fast",
+          "evidence": [
+            "https://github.com/TencentARC/WorldCrafter/blob/main/demo/README.md",
+            "https://arxiv.org/abs/2609.24984"
+          ]
+        },
+        "generality": {
+          "score": 75,
+          "rationale": "WorldCrafter-Fast builds explorable worlds from a single image or a text prompt, in static and dynamic scenes across open domains, exploring first-person or following a subject: open-ended worlds across many domains, the 75 anchor. It is steered by the camera alone, with no events, characters or physics that react, so not above it.",
+          "product": "WorldCrafter-Fast",
+          "evidence": [
+            "https://github.com/TencentARC/WorldCrafter",
+            "https://arxiv.org/abs/2609.24984"
+          ]
+        },
+        "access": {
+          "score": 60,
+          "rationale": "WorldCrafter-Fast and WorldCrafter-Base weights are on Hugging Face under a licence for academic use only, which bars commercial and production use: open weights under a licence that bars commercial use, the 50 anchor lifted by 10, as for LingBot-World 2.0.",
+          "product": "WorldCrafter-Fast",
+          "evidence": [
+            "https://github.com/TencentARC/WorldCrafter/blob/main/LICENSE.txt"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-09-21",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": null,
+        "note": null,
+        "source": {
+          "url": "https://arxiv.org/abs/2609.24984",
+          "publisher": "arXiv (Tencent ARC Lab)",
+          "date": "2026-09-21"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "WorldCrafter: Consistent Video World Model with Implicit 3D-aware Memory",
+          "url": "https://arxiv.org/abs/2609.24984",
+          "publisher": "arXiv (Tencent ARC Lab)",
+          "date": "2026-09-21"
+        }
+      ],
+      "checks": [
+        {
+          "title": "WorldCrafter repository (Tencent ARC Lab): Base and Fast weights, interactive demo",
+          "url": "https://github.com/TencentARC/WorldCrafter",
+          "publisher": "GitHub (Tencent ARC Lab)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "WorldCrafter demo guide: keyboard camera controls on one to eight GPUs; no frame rate stated",
+          "url": "https://github.com/TencentARC/WorldCrafter/blob/main/demo/README.md",
+          "publisher": "GitHub (Tencent ARC Lab)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "WorldCrafter paper (September 21, 2026): streaming exploration from an image or text, minute-scale",
+          "url": "https://arxiv.org/abs/2609.24984",
+          "publisher": "arXiv (Tencent ARC Lab)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "WorldCrafter licence: academic use only",
+          "url": "https://github.com/TencentARC/WorldCrafter/blob/main/LICENSE.txt",
+          "publisher": "GitHub (Tencent ARC Lab)",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "noiz",
+      "name": "Noiz AI",
+      "shortName": "Noiz",
+      "company": "Noiz AI",
+      "aliases": [
+        "Helix World",
+        "HelixWorld",
+        "Shenzhen Shengyin Dongli Technology"
+      ],
+      "class": "independent",
+      "category": "interactive",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://noiz.ai",
+      "description": "An audio AI company whose Noiz AI app gives creators text to speech, voice cloning and voice design. With HKUST it built Helix World (October 2026), a real-time world model that generates video and stereo sound together from a single image as you move with WASD and look with the arrow keys; the sound field turns with the camera. A preview checkpoint is open under Apache 2.0, and a browser demo runs at helixworld.org.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Chen Weijia",
+          "role": "Founder; formerly at Meta and TikTok, author of the open-source voice-cloning project MockingBird"
+        },
+        {
+          "name": "Chen Qian",
+          "role": "Co-founder; formerly led user growth at Baichuan AI"
+        }
+      ],
+      "parent": null,
+      "traction": "More than 2 million users worldwide and annual recurring revenue of about $1M, PEdaily reported on August 10, 2026.",
+      "axes": {
+        "interactivity": {
+          "score": 60,
+          "rationale": "Helix World (October 2026) generates video and stereo sound at 24 frames a second on one H800 GPU as you move with WASD and look with the arrow keys, each input taking effect from the next chunk of about 1.3 seconds: real time, the 60 anchor. Noiz publishes no session length, so not above it.",
+          "product": "Helix World",
+          "evidence": [
+            "https://noiz.ai/lp/blog/meet-helix-world"
+          ]
+        },
+        "generality": {
+          "score": 80,
+          "rationale": "Helix World builds a world from any starting image, with an optional prompt, from a fountain plaza to a savannah ride or a pencil-sketch street: open-ended worlds across many domains, the 75 anchor. A new prompt changes the scene while it runs, adding events, which lifts it by 5, as for ABot-World 0.5 Iris.",
+          "product": "Helix World",
+          "evidence": [
+            "https://noiz.ai/lp/blog/meet-helix-world"
+          ]
+        },
+        "access": {
+          "score": 100,
+          "rationale": "Helix World Preview v1 weights are on Hugging Face under Apache 2.0, with inference code on GitHub: open weights anyone can run, the 100 anchor.",
+          "product": "Helix World Preview v1",
+          "evidence": [
+            "https://huggingface.co/NoizAI/HelixWorld-preview"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-08-10",
+        "leads": [],
+        "otherInvestors": [
+          "GSR Ventures"
+        ],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": "PEdaily reported on August 10, 2026 that Noiz AI had completed a seed round of tens of millions of yuan; the latest money came from GSR Ventures, after earlier investment from Northern Light Venture Capital and Innoangel Fund. The exact amount and valuation were not disclosed.",
+        "source": {
+          "url": "https://news.pedaily.cn/202608/567481.shtml",
+          "publisher": "PEdaily",
+          "date": "2026-08-10"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Meet Helix World: A Real-Time Audio-Visual World Model",
+          "url": "https://noiz.ai/lp/blog/meet-helix-world",
+          "publisher": "Noiz AI",
+          "date": "2026-10-12"
+        },
+        {
+          "title": "Noiz AI raises a seed round of tens of millions of yuan from GSR Ventures",
+          "url": "https://news.pedaily.cn/202608/567481.shtml",
+          "publisher": "PEdaily",
+          "date": "2026-08-10"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Noiz blog (October 12, 2026): Helix World, 24 fps on one H800, WASD and arrow keys, prompts mid-session",
+          "url": "https://noiz.ai/lp/blog/meet-helix-world",
+          "publisher": "Noiz AI",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "HelixWorld Preview v1 on Hugging Face: Apache 2.0 licence file",
+          "url": "https://huggingface.co/NoizAI/HelixWorld-preview",
+          "publisher": "Hugging Face (Noiz AI)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "PEdaily (August 10, 2026): Noiz AI seed of tens of millions of yuan from GSR Ventures; 2 million users, about $1M ARR",
+          "url": "https://news.pedaily.cn/202608/567481.shtml",
+          "publisher": "PEdaily",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Noiz AI site: text to speech, voice cloning and voice design",
+          "url": "https://noiz.ai/",
+          "publisher": "Noiz AI",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
     }
   ]
 }

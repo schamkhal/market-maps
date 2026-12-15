@@ -23,6 +23,12 @@
     "file": "decart.png",
     "fetched": "2026-10-07"
   },
+  "echo-wm": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/22/0b/aa220b2c-8222-cce8-2101-b743dcf9cda2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "file": "echo-wm.png",
+    "fetched": "2026-12-15"
+  },
   "general-intuition": {
     "page": "https://www.generalintuition.com",
     "light": "https://cdn.prod.website-files.com/68b73cd966b9c097c35f357b/68d31bc35b8d5b398f8aa81a_256x256_webclip_general_intuition.png",
@@ -84,6 +90,12 @@
     "file": "moonlake.png",
     "fetched": "2026-10-07"
   },
+  "noiz": {
+    "page": "https://noiz.ai",
+    "light": "https://noiz.ai/apple-touch-icon.png",
+    "file": "noiz.png",
+    "fetched": "2026-12-15"
+  },
   "odyssey": {
     "page": "https://odyssey.systems",
     "light": "https://framerusercontent.com/images/ifiJSCW36zuZNKAmr6lfmkJslw.svg",
@@ -127,5 +139,11 @@
     "light": "https://www.worldlabs.ai/icon.svg?c2d73e0ba1b9eccd",
     "file": "world-labs.svg",
     "fetched": "2026-10-07"
+  },
+  "worldcrafter": {
+    "page": "https://www.tencent.com",
+    "light": "https://www.tencent.com/wp-content/themes/tencent-web/assets/favicon/android-chrome-512x512.png",
+    "file": "worldcrafter.png",
+    "fetched": "2026-12-15"
   }
 }

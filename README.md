@@ -823,7 +823,9 @@ criteria and keep their scores.
 
 Companies worldwide, judged on the same criteria; each profile gives the
 headquarters. A company is included if it builds its own *world model* (a learned
-model that generates an environment or predicts how one evolves), the model
+model that generates an environment or predicts how one evolves; a physics or game
+engine may run that world, but an engine alone, with no learned model building or
+predicting it, does not count), the model
 *responds to actions* (camera moves, controls or an agent's actions, not only a text
 prompt), and *the model is the product*: offered to users, developers or customers
 rather than used only in-house.
@@ -834,20 +836,24 @@ from a player or a robot controller),
 vertical axis, **access** (lab demo → open weights). Focus groups: interactive worlds
 and physical AI.
 
-21 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
-Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI, Manifold AI and
-PixVerse (China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
-(Muse), Meta (V-JEPA 2), Tencent (HY-World; the row scores HY-World 1.5, and the profile also covers HY-World 2.0 and Hy-Nomas),
-Alibaba (Happy Oyster, and ABot-World from its Amap unit), Ant Group (LingBot-World; the row scores LingBot-World 2.0)
-and Kunlun Tech's Skywork AI (Matrix-Game).
+24 entries: World Labs, Odyssey, Decart, General Intuition, Runway, Moonlake AI and
+Overworld (US); SpAItial (UK); Black Forest Labs (Germany); GigaAI, Manifold AI, Noiz AI
+and PixVerse (China); and big-platform models from Google (Genie), NVIDIA (Cosmos), Microsoft
+(Muse), Meta (V-JEPA 2), Tencent (HY-World; the row scores HY-World 1.5, and the profile also covers HY-World 2.0 and Hy-Nomas;
+and WorldCrafter from its ARC Lab),
+Alibaba (Happy Oyster, and ABot-World from its Amap unit; the row scores ABot-World 0.5 Iris), Ant Group (LingBot-World; the row scores LingBot-World 2.0),
+JD.com (Echo-WM) and Kunlun Tech's Skywork AI (Matrix-Game). The Decart row scores
+Oasis 3 Preview, its world model for physical AI.
 
 Out of scope: video generators without camera or action control, robot and
 self-driving companies whose world models stay in-house, robot policy models, and 3D
-asset generators or game engines without a learned world model. Judged and excluded:
+asset generators, game engines or physics simulators without a learned world model.
+Judged and excluded:
 Sora and Luma AI (responds to actions); Physical Intelligence, Reactor, Genesis AI and
-Huawei CloudRobo-WM1.2 (builds a world model: Genesis AI trains its robots in a physics
-engine; Huawei's model, released November 30, runs as a robot policy that outputs
-actions without showing the scene); Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI, Third
+Huawei CloudRobo-WM1.2 (builds a world model: Genesis AI's Genesis World loads 3D assets
+into a physics engine, with no learned model building its worlds; Huawei's model, released November 30, runs as a robot policy that outputs
+actions without showing the scene); Alaya Lab (funding: its EVOKE model is open, but
+outside funding is not yet shown); Rhoda AI, Tesla, AMI Labs, Wayve, Veeda AI, Third
 Dimension, One Robot, Embo and Baidu Apollo World (the model is the product: AMI Labs,
 Veeda AI and One Robot have not released a model yet; Embo's Cortex (announced November 30)
 and Rhoda AI's, Tesla's, Wayve's and Baidu's world models serve their own robots and driving
@@ -864,6 +870,21 @@ completed its purchase of World Labs on November 16, 2026, and on November 23 Am
 agreed to buy the technology behind Decart's chip-optimization software and hire its
 founders; Decart still offers Lucy and Oasis. The map has 21 entries. On December 9
 PixVerse's valuation became $2B+, the figure it gave TechCrunch for its July extension.
+
+On December 15 the owner decided the ChatGPT audit's World Models calls. The first
+criterion now says what counts as a world model: a learned model must build the world
+or predict how it evolves, and a physics or game engine may run it. Moonlake stays
+under it, since its Reverie diffusion model predicts what a robot's cameras see inside
+its simulator, and Genesis AI stays out. **Decart** is scored on Oasis 3 Preview instead
+of Lucy 2.6, which edits live video: interactivity 60 to 65, generality 55 to 50, and
+it moved from interactive worlds to physical AI, since Oasis 3 is built for self-driving
+cars and robots.
+**ABot-World** is scored on ABot-World 0.5 Iris, which streams at 21 fps: interactivity
+50 to 60, generality 75 to 80 for events added by Prompt Switch. **Moonlake's** game
+engine is no longer offered, so its generality fell from 55 to 50. Three entries joined:
+JD.com's **Echo-WM** (September 9), Tencent ARC Lab's **WorldCrafter** (September 21)
+and **Noiz AI**, a Shenzhen audio company whose Helix World (October 12) generates video
+and stereo sound in real time. The map has 24 entries.
 
 Also on December 6, **interactivity moved to six steps**: 0 renders ahead of time; 20 is a persistent world that does not react, or a planner too slow for the robot; 40 reacts step by step below real time; 60 reacts in real time for a minute or two; 80 does so through sessions of several minutes (three or more); 100 is unchanged. Happy Oyster, whose Directing Mode runs up to three minutes, is at 80. Genie 4 is at 65: Google DeepMind says it supports around a minute of continuous interaction, not the few minutes the map had said.
 
