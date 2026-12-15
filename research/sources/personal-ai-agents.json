@@ -425,30 +425,6 @@
         }
       ]
     },
-    "yutori": {
-      "pages": [
-        {
-          "url": "https://scouts.yutori.com/",
-          "kind": "home"
-        },
-        {
-          "url": "https://yutori.com/",
-          "kind": "home"
-        },
-        {
-          "url": "https://yutori.com/blog",
-          "kind": "blog"
-        },
-        {
-          "url": "https://yutori.com/delegate",
-          "kind": "product"
-        },
-        {
-          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
-          "kind": "article"
-        }
-      ]
-    },
     "underdog": {
       "pages": [
         {

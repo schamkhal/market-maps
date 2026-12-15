@@ -1008,6 +1008,176 @@
           ],
           "lastVerified": "2026-12-09"
         }
+      },
+      {
+        "name": "Yutori",
+        "fails": "on behalf of an individual",
+        "why": "Now sells Navigator, a computer-use model for companies and developers. Scouts, its iPhone app and Delegate are gone from its site, whose home page thanks “everyone who used what we built.” It was on the map until December 15, 2026.",
+        "removedOn": "2026-12-15",
+        "outcome": "pivoted",
+        "record": {
+          "id": "yutori",
+          "name": "Yutori",
+          "company": "Yutori",
+          "aliases": [
+            "Yutori Delegate",
+            "Yutori Scouts",
+            "Navigator"
+          ],
+          "class": "independent",
+          "category": "workflow",
+          "region": "US",
+          "hq": "San Francisco, California",
+          "website": "https://yutori.com",
+          "description": "Web agents for one person, built on Yutori’s own Navigator model: Delegate browses, drafts and fills in forms, works in Gmail, Slack, Notion, Linear and GitHub, and runs recurring tasks; Scouts watch the web for whatever you ask about and report back.",
+          "founded": null,
+          "founders": [
+            {
+              "name": "Abhishek Das",
+              "role": "Co-founder",
+              "linkedin": null
+            },
+            {
+              "name": "Devi Parikh",
+              "role": "Co-founder",
+              "linkedin": "https://www.linkedin.com/in/deviparikh/"
+            },
+            {
+              "name": "Dhruv Batra",
+              "role": "Co-founder",
+              "linkedin": null
+            }
+          ],
+          "parent": null,
+          "traction": null,
+          "axes": {
+            "autonomy": {
+              "score": 60,
+              "rationale": "Yutori’s Scouts watch the web for what you ask about and report back, and Delegate runs recurring tasks: the 60 anchor. Working toward longer goals on its own initiative is not described, so short of 80."
+            },
+            "distribution": {
+              "score": 30,
+              "rationale": "Its own web app, which you go to: the 25 anchor. Scouts’ reports arrive by email, a channel you already use, shown in part, which lifts it by 5; you still go to Yutori to hand it work, so short of 50."
+            },
+            "breadth": {
+              "score": 50,
+              "rationale": "Gmail, Slack, Notion, Linear and GitHub plus the web: the work part of life, the 50 anchor."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 15000000,
+            "postMoneyUsd": 78000000,
+            "date": "2025-03-27",
+            "leads": [
+              "Radical Ventures"
+            ],
+            "otherInvestors": [
+              "Felicis",
+              "Fei-Fei Li",
+              "Jeff Dean",
+              "Elad Gil",
+              "Sarah Guo",
+              "Sandhya Venkatachalam",
+              "Amjad Masad",
+              "Akshay Kothari",
+              "Oliver Cameron",
+              "Guillermo Rauch",
+              "Soleio Cuervo",
+              "Logan Kilpatrick",
+              "Scott Belsky",
+              "Julien Chaumond",
+              "Michele Catasta",
+              "Bryan McCann",
+              "Shashank Kumar",
+              "Vladlen Koltun",
+              "Jamie Cuffe",
+              "Jon Turow",
+              "Michael Brown",
+              "Valia Ventures"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "manual",
+            "note": "Announced March 27, 2025. Entered manually: the round as Seed-1 and Seed-2, closing on December 11, 2025, at a $63M pre-money valuation, so $78M post-money; and most of the investor list.",
+            "source": {
+              "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+              "publisher": "Yutori",
+              "date": "2025-03-27"
+            }
+          },
+          "metrics": {
+            "totalRaisedUsd": 15000000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+              "publisher": "Yutori",
+              "date": "2025-03-27"
+            }
+          },
+          "news": [
+            {
+              "title": "Announcing Yutori’s mission and Seed funding round",
+              "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
+              "publisher": "Yutori",
+              "date": "2025-03-27"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Delegate: browsing, forms, connected apps and recurring tasks",
+              "url": "https://yutori.com/delegate",
+              "publisher": "Yutori",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Scouts: agents that watch the web and report back",
+              "url": "https://scouts.yutori.com",
+              "publisher": "Yutori",
+              "date": "2026-11-07"
+            },
+            {
+              "title": "Home page: no product links; work turned to computers that drive themselves",
+              "url": "https://yutori.com/",
+              "publisher": "Yutori",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Changelog: no Scouts or Delegate entry after April 23, 2026; later entries are the Navigator API",
+              "url": "https://yutori.com/changelog",
+              "publisher": "Yutori",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Navigator n2, a computer-use model launched through Yutori’s API",
+              "url": "https://yutori.com/blog/introducing-n2",
+              "publisher": "Yutori",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Navigator n2 page: prices, but no API, sign-up or playground link",
+              "url": "https://yutori.com/n2",
+              "publisher": "Yutori",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Yutori on X: bio points only to n2",
+              "url": "https://x.com/yutori_ai",
+              "publisher": "X",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Upstarts Media: n2 is for companies and developers, via Baseten, Together AI and Crusoe",
+              "url": "https://www.upstartsmedia.com/p/yutori-computer-use-model-n2",
+              "publisher": "Upstarts Media",
+              "date": "2026-12-15"
+            }
+          ],
+          "locked": [
+            "lastRound.postMoneyUsd",
+            "lastRound.otherInvestors"
+          ],
+          "lastVerified": "2026-12-15"
+        }
       }
     ],
     "axes": {
@@ -1048,386 +1218,7 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "labelPins": {
-      "distribution": {
-        "valuation": {
-          "comet": {
-            "form": "stacked",
-            "x": "middle 4",
-            "y": "above 1"
-          },
-          "grok-bot": {
-            "form": "stacked",
-            "x": "left 3",
-            "y": "middle -3"
-          },
-          "hark": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -7"
-          },
-          "ohai": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle 0"
-          },
-          "pally": {
-            "form": "stacked",
-            "x": "middle -2",
-            "y": "middle 23"
-          },
-          "persona": {
-            "form": "stacked",
-            "x": "middle -18",
-            "y": "middle -25"
-          },
-          "simular": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle -5"
-          },
-          "spark": {
-            "form": "stacked",
-            "x": "middle 54",
-            "y": "middle 26"
-          },
-          "superhuman-go": {
-            "form": "stacked",
-            "x": "middle -38",
-            "y": "middle -14"
-          },
-          "town": {
-            "form": "stacked",
-            "x": "middle 29",
-            "y": "middle 27"
-          },
-          "wabi": {
-            "form": "stacked",
-            "x": "middle 6",
-            "y": "below 1"
-          },
-          "wajo": {
-            "form": "stacked",
-            "x": "middle 3",
-            "y": "middle 23"
-          }
-        },
-        "raised": {
-          "alexa": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -11"
-          },
-          "comet": {
-            "form": "stacked",
-            "x": "middle -7",
-            "y": "above 5"
-          },
-          "grok-bot": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "middle -5"
-          },
-          "hark": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -12"
-          },
-          "hello-haven": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 7"
-          },
-          "ohai": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle -6"
-          },
-          "pally": {
-            "form": "stacked",
-            "x": "middle -2",
-            "y": "below 1"
-          },
-          "persona": {
-            "form": "stacked",
-            "x": "middle -2",
-            "y": "above 3"
-          },
-          "poke": {
-            "form": "stacked",
-            "x": "middle 19",
-            "y": "middle 28"
-          },
-          "simular": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle -1"
-          },
-          "spark": {
-            "form": "stacked",
-            "x": "middle 56",
-            "y": "middle 26"
-          },
-          "superhuman-go": {
-            "form": "stacked",
-            "x": "middle -37",
-            "y": "middle -16"
-          },
-          "tab": {
-            "form": "name",
-            "x": "left 1",
-            "y": "middle -11"
-          },
-          "town": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle 29"
-          },
-          "wabi": {
-            "form": "stacked",
-            "x": "middle 0",
-            "y": "below 2"
-          },
-          "wajo": {
-            "form": "stacked",
-            "x": "middle 1",
-            "y": "below 0"
-          }
-        }
-      },
-      "breadth": {
-        "valuation": {
-          "comet": {
-            "form": "stacked",
-            "x": "middle -39",
-            "y": "middle 7"
-          },
-          "duckbill": {
-            "form": "stacked",
-            "x": "middle 2",
-            "y": "middle -25"
-          },
-          "genspark": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "middle 7"
-          },
-          "grok-bot": {
-            "form": "inline",
-            "x": "left 1",
-            "y": "middle -6"
-          },
-          "hark": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle 12"
-          },
-          "hello-haven": {
-            "form": "name",
-            "x": "middle 14",
-            "y": "above 1"
-          },
-          "littlebird": {
-            "form": "name",
-            "x": "middle 2",
-            "y": "below 1"
-          },
-          "microsoft-copilot": {
-            "form": "stacked",
-            "x": "middle 13",
-            "y": "above 1"
-          },
-          "mistlabs-ambi": {
-            "form": "name",
-            "x": "right 1",
-            "y": "middle -11"
-          },
-          "persona": {
-            "form": "stacked",
-            "x": "left 4",
-            "y": "middle 0"
-          },
-          "poke": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 9"
-          },
-          "simular": {
-            "form": "name",
-            "x": "middle 28",
-            "y": "middle 14"
-          },
-          "siri": {
-            "form": "stacked",
-            "x": "middle -1",
-            "y": "above 3"
-          },
-          "superhuman-go": {
-            "form": "stacked",
-            "x": "middle -14",
-            "y": "below 1"
-          },
-          "tomo": {
-            "form": "name",
-            "x": "middle 6",
-            "y": "middle 13"
-          },
-          "town": {
-            "form": "stacked",
-            "x": "middle 4",
-            "y": "below 4"
-          },
-          "underdog": {
-            "form": "name",
-            "x": "middle 11",
-            "y": "middle 13"
-          },
-          "wabi": {
-            "form": "inline",
-            "x": "right 8",
-            "y": "middle 0"
-          },
-          "wajo": {
-            "form": "inline",
-            "x": "middle 5",
-            "y": "above 4"
-          },
-          "yutori": {
-            "form": "name",
-            "x": "left 1",
-            "y": "middle 7"
-          }
-        },
-        "raised": {
-          "chatgpt": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle -10"
-          },
-          "comet": {
-            "form": "stacked",
-            "x": "middle -40",
-            "y": "middle 13"
-          },
-          "duckbill": {
-            "form": "stacked",
-            "x": "middle -12",
-            "y": "middle -11"
-          },
-          "genspark": {
-            "form": "stacked",
-            "x": "middle -41",
-            "y": "middle -14"
-          },
-          "grok-bot": {
-            "form": "inline",
-            "x": "left 3",
-            "y": "middle -8"
-          },
-          "hark": {
-            "form": "stacked",
-            "x": "middle 34",
-            "y": "middle 24"
-          },
-          "hello-haven": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -6"
-          },
-          "littlebird": {
-            "form": "stacked",
-            "x": "middle 1",
-            "y": "below 3"
-          },
-          "maple": {
-            "form": "stacked",
-            "x": "middle -13",
-            "y": "middle 22"
-          },
-          "microsoft-copilot": {
-            "form": "stacked",
-            "x": "middle 10",
-            "y": "above 3"
-          },
-          "mistlabs-ambi": {
-            "form": "inline",
-            "x": "right 5",
-            "y": "middle 1"
-          },
-          "muse": {
-            "form": "stacked",
-            "x": "middle -11",
-            "y": "above 1"
-          },
-          "ohai": {
-            "form": "stacked",
-            "x": "middle 27",
-            "y": "middle 18"
-          },
-          "persona": {
-            "form": "stacked",
-            "x": "middle -24",
-            "y": "middle -5"
-          },
-          "poke": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle 6"
-          },
-          "simular": {
-            "form": "stacked",
-            "x": "middle 30",
-            "y": "middle 20"
-          },
-          "siri": {
-            "form": "stacked",
-            "x": "middle -2",
-            "y": "above 2"
-          },
-          "spark": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle 16"
-          },
-          "superhuman-go": {
-            "form": "stacked",
-            "x": "middle -35",
-            "y": "below 0"
-          },
-          "tomo": {
-            "form": "stacked",
-            "x": "middle 3",
-            "y": "middle 22"
-          },
-          "town": {
-            "form": "stacked",
-            "x": "middle -5",
-            "y": "below 6"
-          },
-          "underdog": {
-            "form": "name",
-            "x": "middle 20",
-            "y": "middle 12"
-          },
-          "wabi": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle 0"
-          },
-          "wajo": {
-            "form": "inline",
-            "x": "middle 34",
-            "y": "above 4"
-          },
-          "yutori": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 13"
-          }
-        }
-      }
-    },
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -6229,133 +6020,6 @@
       ]
     },
     {
-      "id": "yutori",
-      "name": "Yutori",
-      "company": "Yutori",
-      "aliases": [
-        "Yutori Delegate",
-        "Yutori Scouts",
-        "Navigator"
-      ],
-      "class": "independent",
-      "category": "workflow",
-      "region": "US",
-      "hq": "San Francisco, California",
-      "website": "https://yutori.com",
-      "description": "Web agents for one person, built on Yutori’s own Navigator model: Delegate browses, drafts and fills in forms, works in Gmail, Slack, Notion, Linear and GitHub, and runs recurring tasks; Scouts watch the web for whatever you ask about and report back.",
-      "founded": null,
-      "founders": [
-        {
-          "name": "Abhishek Das",
-          "role": "Co-founder",
-          "linkedin": null
-        },
-        {
-          "name": "Devi Parikh",
-          "role": "Co-founder",
-          "linkedin": "https://www.linkedin.com/in/deviparikh/"
-        },
-        {
-          "name": "Dhruv Batra",
-          "role": "Co-founder",
-          "linkedin": null
-        }
-      ],
-      "parent": null,
-      "traction": null,
-      "axes": {
-        "autonomy": {
-          "score": 60,
-          "rationale": "Yutori’s Scouts watch the web for what you ask about and report back, and Delegate runs recurring tasks: the 60 anchor. Working toward longer goals on its own initiative is not described, so short of 80."
-        },
-        "distribution": {
-          "score": 30,
-          "rationale": "Its own web app, which you go to: the 25 anchor. Scouts’ reports arrive by email, a channel you already use, shown in part, which lifts it by 5; you still go to Yutori to hand it work, so short of 50."
-        },
-        "breadth": {
-          "score": 50,
-          "rationale": "Gmail, Slack, Notion, Linear and GitHub plus the web: the work part of life, the 50 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 15000000,
-        "postMoneyUsd": 78000000,
-        "date": "2025-03-27",
-        "leads": [
-          "Radical Ventures"
-        ],
-        "otherInvestors": [
-          "Felicis",
-          "Fei-Fei Li",
-          "Jeff Dean",
-          "Elad Gil",
-          "Sarah Guo",
-          "Sandhya Venkatachalam",
-          "Amjad Masad",
-          "Akshay Kothari",
-          "Oliver Cameron",
-          "Guillermo Rauch",
-          "Soleio Cuervo",
-          "Logan Kilpatrick",
-          "Scott Belsky",
-          "Julien Chaumond",
-          "Michele Catasta",
-          "Bryan McCann",
-          "Shashank Kumar",
-          "Vladlen Koltun",
-          "Jamie Cuffe",
-          "Jon Turow",
-          "Michael Brown",
-          "Valia Ventures"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "manual",
-        "note": "Announced March 27, 2025. Entered manually: the round as Seed-1 and Seed-2, closing on December 11, 2025, at a $63M pre-money valuation, so $78M post-money; and most of the investor list.",
-        "source": {
-          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
-          "publisher": "Yutori",
-          "date": "2025-03-27"
-        }
-      },
-      "metrics": {
-        "totalRaisedUsd": 15000000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
-          "publisher": "Yutori",
-          "date": "2025-03-27"
-        }
-      },
-      "news": [
-        {
-          "title": "Announcing Yutori’s mission and Seed funding round",
-          "url": "https://yutori.com/blog/announcing-mission-and-seed-round",
-          "publisher": "Yutori",
-          "date": "2025-03-27"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Delegate: browsing, forms, connected apps and recurring tasks",
-          "url": "https://yutori.com/delegate",
-          "publisher": "Yutori",
-          "date": "2026-11-07"
-        },
-        {
-          "title": "Scouts: agents that watch the web and report back",
-          "url": "https://scouts.yutori.com",
-          "publisher": "Yutori",
-          "date": "2026-11-07"
-        }
-      ],
-      "locked": [
-        "lastRound.postMoneyUsd",
-        "lastRound.otherInvestors"
-      ],
-      "lastVerified": "2026-11-07"
-    },
-    {
       "id": "underdog",
       "name": "Loyal",
       "company": "Conway",
@@ -7198,7 +6862,7 @@
         },
         "distribution": {
           "score": 30,
-          "rationale": "Color (December 2026) is its own app in the browser on Mac or Windows and on iPhone, which you go to: the 25 anchor. Its terms list the reminders you schedule among the emails it sends, so reminders reach you by email, a channel you already use, which lifts it by 5, as for Yutori’s reports; you still go to Color to talk to it, so short of 50.",
+          "rationale": "Color (December 2026) is its own app in the browser on Mac or Windows and on iPhone, which you go to: the 25 anchor. Its terms list the reminders you schedule among the emails it sends, so reminders reach you by email, a channel you already use, which lifts it by 5, as the lift criteria set for reports that arrive only by email; you still go to Color to talk to it, so short of 50.",
           "product": "Color (December 2026)",
           "evidence": [
             "https://colorapp.com/",
