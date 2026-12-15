@@ -3437,7 +3437,7 @@
       },
       "lastRound": {
         "series": "Seed + Series A",
-        "amountUsd": 32700000,
+        "amountUsd": 33000000,
         "postMoneyUsd": 100000000,
         "date": "2023-09-13",
         "leads": [
@@ -3452,9 +3452,9 @@
           "Offline Ventures",
           "Future Back Ventures (Bain & Company)"
         ],
-        "confidence": "manual",
+        "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Forerunner Ventures announced on September 13, 2023 that it had led Duckbill's $25M Series A; Duckbill gave its seed and Series A funding as $33M. Entered manually: the round as $32.7M of Series A-1 to A-3 closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money; and $32.7M of total funding.",
+        "note": "Duckbill’s launch post gives its seed and Series A funding as $33M, led by Forerunner Ventures; Forerunner announced on September 13, 2023 that it had led the $25M Series A. The valuation is entered manually: $32.7M of Series A-1 to A-3, closing on July 31, 2023, at a $67.3M pre-money valuation, so $100M post-money.",
         "source": {
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
@@ -3462,8 +3462,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 32700000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedUsd": 33000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
+          "publisher": "Duckbill",
+          "date": "2023-09-23"
+        }
       },
       "news": [
         {
@@ -3509,6 +3514,12 @@
           "url": "https://www.forerunnerventures.com/perspectives/delivering-on-techs-age-old-holy-grail-duckbill-the-indispensable-ai-powered",
           "publisher": "Forerunner Ventures",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Duckbill launch post (September 23, 2023): $33M in seed and Series A funding led by Forerunner Ventures",
+          "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
+          "publisher": "Duckbill",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
@@ -3516,7 +3527,7 @@
         "metrics.totalRaisedUsd",
         "lastRound.amountUsd"
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "littlebird",

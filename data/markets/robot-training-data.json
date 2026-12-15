@@ -3938,7 +3938,7 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 15200000,
+        "amountUsd": 15000000,
         "postMoneyUsd": null,
         "date": "2026-09-23",
         "leads": [
@@ -3952,9 +3952,9 @@
           "Ocular VC",
           "Orange DAO"
         ],
-        "confidence": "manual",
+        "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Dated by the public announcement: Dealroom and Ventureburn reported a $15M seed when Midcentury came out of stealth on September 23, 2026, without naming investors. Entered manually: the round as $15.2M, closed on January 6, 2026, led by Delphi Ventures and Andreessen Horowitz with NEAR, BITKRAFT Ventures, LongHash Ventures, Ocular VC and Orange DAO; it is also the total funding shown. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Valuation not disclosed.",
+        "note": "Ventureburn reported a $15M seed when Midcentury came out of stealth on September 23, 2026, without naming investors or a valuation; Dealroom reported the same. Entered manually: the investors, Delphi Ventures and Andreessen Horowitz leading with NEAR, BITKRAFT Ventures, LongHash Ventures, Ocular VC and Orange DAO, and a round of $15.2M closed on January 6, 2026. Midcentury Labs’ Form D, filed January 7, 2026, reports $8,895,293 of equity sold to five investors, first sale November 24, 2025. Valuation not disclosed.",
         "source": {
           "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
           "publisher": "Ventureburn",
@@ -3962,8 +3962,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 15200000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedUsd": 15000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
+          "publisher": "Ventureburn",
+          "date": "2026-09-26"
+        }
       },
       "news": [
         {
@@ -4027,6 +4032,12 @@
           "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
           "publisher": "Ventureburn",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Ventureburn (September 26, 2026): $15M seed; investors and valuation not disclosed",
+          "url": "https://ventureburn.com/midcentury-raises-15m-seed-physical-ai/",
+          "publisher": "Ventureburn",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
@@ -4035,7 +4046,7 @@
         "lastRound.leads",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "memories-ai",

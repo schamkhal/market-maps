@@ -2669,7 +2669,7 @@
       },
       "lastRound": {
         "series": "Seed",
-        "amountUsd": 14380000,
+        "amountUsd": 13000000,
         "postMoneyUsd": 59720000,
         "date": "2025-05-27",
         "leads": [
@@ -2689,9 +2689,9 @@
           "Elias Schneider",
           "Paul Whitehead"
         ],
-        "confidence": "manual",
+        "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "Dated by the public announcement: SpAItial came out of stealth on May 27, 2025, with Tech.eu reporting the seed as €11.4M ($13M), led by Earlybird Venture Capital. Entered manually: the round as £10.8M ($14.4M) on May 26, 2025, at a £34.0M pre-money valuation, so $59.7M post-money; and the angel investors.",
+        "note": "Tech.eu reported a $13M seed when SpAItial came out of stealth on May 27, 2025, led by Earlybird Venture Capital with Speedinvest and angel investors. The valuation is entered manually: the round as £10.8M ($14.4M) on May 26, 2025, at a £34.0M pre-money valuation, so $59.7M post-money.",
         "source": {
           "url": "https://tech.eu/2025/05/27/spaitial-emerges-from-stealth-with-13m-seed-for-ai-native-3d-applications/",
           "publisher": "Tech.eu",
@@ -2699,8 +2699,13 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 14380000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedUsd": 13000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://tech.eu/2025/05/27/spaitial-emerges-from-stealth-with-13m-seed-for-ai-native-3d-applications/",
+          "publisher": "Tech.eu",
+          "date": "2025-05-27"
+        }
       },
       "news": [
         {
@@ -2758,6 +2763,12 @@
           "url": "https://www.spaitial.ai/blog/echo-3-release",
           "publisher": "SpAItial",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Tech.eu (May 27, 2025): $13M seed led by Earlybird, with Speedinvest and angels",
+          "url": "https://tech.eu/2025/05/27/spaitial-emerges-from-stealth-with-13m-seed-for-ai-native-3d-applications/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
@@ -2766,7 +2777,7 @@
         "metrics.totalRaisedUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "gigaai",

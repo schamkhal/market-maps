@@ -1408,10 +1408,13 @@ it was last read, and `npm run validate` warns where that is more than a week ol
   from sources that are not public: twelve on AI Scientists, six on Personal AI
   Agents, three on Agentic Commerce, two on AI Wearables and one on World Models.
   Six of them are carried valuations, the last known valuation plus the money raised
-  since (Owkin, LabGenius, DP Technology, Hiverge, Crossmint and Ohai.ai). 24
-  funding totals were entered by hand too, and eight latest rounds carry the owner's
-  figures (Crossmint, Autoscience, Synthetic Sciences, Ohai.ai, Midcentury, SpAItial,
-  Intology and Duckbill). Figures are marked `manual`, everything entered by hand is locked,
+  since (Owkin, LabGenius, DP Technology, Hiverge, Crossmint and Ohai.ai). 21
+  funding totals were entered by hand too, and five latest rounds carry the owner's
+  figures (Crossmint, Autoscience, Synthetic Sciences, Ohai.ai and Intology).
+  Duckbill's, Midcentury's and SpAItial's rounds show the amounts their linked pages
+  report ($33M, $15M and $13M) instead of the owner's $32.7M, $15.2M and $14.38M;
+  Duckbill's and SpAItial's valuations and Midcentury's investors are still the owner's.
+  Figures are marked `manual`, everything entered by hand is locked,
   and each profile labels them "Entered manually".
 - **Old figures still size some bubbles.** Duckbill's latest public round is from
   2023, Iktos's from March 2023 and Friend's from October 2024. Owkin is drawn at a
