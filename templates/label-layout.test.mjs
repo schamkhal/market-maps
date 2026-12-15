@@ -90,9 +90,14 @@ function invariants({ frame, nodes, fixed, result }) {
   return problems;
 }
 
+// Windows of 700px and under show the company list, not the map (map.css), so
+// the narrowest chart anyone sees is 633px wide, in a 701px window. The tests
+// check only the widths a visitor can see.
+const SMALLEST_CHART = 633;
+
 for (const doc of markets) {
   const id = doc.market.id, count = doc.companies.length;
-  for (const width of [1320, 1276, 1000, 900, 760, 700, 500, 400, 343, 333]) {
+  for (const width of [1320, 1276, 1000, 900, 760, 700, SMALLEST_CHART]) {
     for (const axis of verticalAxes(doc)) {
       for (const size of ['valuation', 'raised']) {
         test(`${id}: labels keep their promises at ${width}px · ${axis} · ${size}`, () => {
@@ -105,10 +110,10 @@ for (const doc of markets) {
     }
   }
 
-  test(`${id}: from 500px up, every company is named in every view`, () => {
+  test(`${id}: from the narrowest chart up, every company is named in every view`, () => {
     // Resizing the window or switching the bubble area must never drop a name.
     const missing = [];
-    for (let width = 500; width <= 1400; width += 20) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised']) {
+    for (let width = SMALLEST_CHART; width <= 1400; width = width < 640 ? 640 : width + 20) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised']) {
       if (width > DESIGN_MIN && width - 20 >= DESIGN_MIN) continue;   // the same design layout as the width before
       const { result } = siteLayout(doc, width, axis, size);
       for (const [company, label] of result.labels) if (!label) missing.push(`${width}px ${axis}/${size}: ${company}`);
@@ -124,14 +129,6 @@ for (const doc of markets) {
       for (const node of nodes) if (node.value && !pinned.has(node.id) && !result.labels.get(node.id)?.full) missing.push(`${axis}/${size}: ${node.id}`);
     }
     assert.deepEqual(missing, []);
-  });
-  test(`${id}: on phones at most two names give way (three on the very narrowest charts, one in eight on the biggest maps), and only in the densest views`, () => {
-    // 333px is the chart on a 375px-wide phone; 375px and 400px are wider phones.
-    // Thirty marks on a 333px chart leave room for fewer names than twenty do.
-    const narrowest = Math.max(3, Math.round(count / 8));
-    for (const width of [333, 343, 375, 400]) for (const axis of verticalAxes(doc)) for (const size of ['valuation', 'raised']) {
-      assert.ok(layout(doc, width, axis, size).result.hidden <= (width <= 343 ? narrowest : 2), `${width}px ${axis}/${size}`);
-    }
   });
 }
 

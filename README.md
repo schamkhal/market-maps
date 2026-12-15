@@ -178,21 +178,21 @@ that bubble on the way out. Labels may use the empty margin above and to the
 right of the plot. Names come before values: a label that fits nowhere close
 tries farther positions with a leader, may borrow a neighbour's spot if the
 neighbour finds another, and makes the labels around it drop their value line
-before it gives up. `npm test` checks that from 500px up every company is named
+before it gives up. `npm test` checks that from 633px up every company is named
 in every view (both axes, all three bubble modes, every 20px of width), and,
 with approximate text widths, that every figure shows beside its name from a
 1,280px window up. In the browser a figure can still give way in the tightest
 spots, where showing it would take a leader line. Phones never draw the map (see
-below), but a chart under 700px wide, in a narrow browser window or on a small
-tablet, uses a compact layout: at most two names per view can give way (three on
-the very narrowest charts, about 333px wide, or one in eight on a map of thirty);
-their marks keep the tooltip, accessible name and profile, and the note under the
-chart says how many were hidden. On compact charts, leaders never cross, a label
+below), so the narrowest chart anyone sees is 633px wide, in a 701px window. A
+chart under 700px wide, in a narrow browser window or on a small tablet, uses a
+compact layout. Should a name give way there in the browser, its mark keeps the
+tooltip, accessible name and profile, and the note under the chart says how many
+were hidden. On compact charts, leaders never cross, a label
 without a leader always sits nearest its own mark, and labels are name-only. A
 compact chart of more than 30 companies is drawn taller (1.8 times its width, up to
 760px, rather than 1.4 times, up to 600px), whatever the filter, so its crowded
-rows keep room for their names. `npm test` still checks the compact layout down to
-333px.
+rows keep room for their names. Since December 15, 2026 the label tests check no
+width narrower than 633px, since no visitor sees a narrower chart.
 
 ### Arranging labels by hand
 
@@ -241,7 +241,11 @@ position in a view that was not changed is left as it was. The tool
 also warns when a leader crosses another or a name with no leader sits nearer
 another company's mark.
 
-Pins are the owner's, like locked fields, and are never moved for them.
+Pins are the owner's, like locked fields, and are never moved for them. The one
+exception, at the owner's request since December 15, 2026: a refresh that changes
+any score or adds or removes a company deletes that map's `market.labelPins`, so
+every label is placed automatically until the owner arranges them again before the
+push.
 `npm run validate` re-checks every view's pins at the design width,
 with text widths estimated from the fonts (`scripts/lib/text-widths.mjs`, within
 about a pixel), and warns about any that break, naming the company and the view: a

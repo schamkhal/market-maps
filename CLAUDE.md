@@ -53,6 +53,9 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   or a confirmation). A valuation links a page that states it; it may be the round's.
   Total funding shows no link.
 - **Locked fields** are not changed without the owner's say.
+- **Labels after a refresh.** When a refresh changes any score or adds or removes a
+  company, delete that map's `market.labelPins` so every label is placed
+  automatically. The owner places them by hand again before the push.
 - **Inclusion.** An independent company needs disclosed outside funding or material
   traction. Small products that have not raised money are left off. Platform
   products qualify on the map's criteria. Excluded candidates go in
