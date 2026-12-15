@@ -23,7 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { validateMarket, compareWithBase, summarize } from './lib/validate-market.mjs';
+import { validateMarket, compareWithBase, summarize, editionProblems } from './lib/validate-market.mjs';
 import { loadResearch, checkResearch, watchConfirmations } from './lib/research.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -54,6 +54,7 @@ const research = loadResearch(ROOT);
 const docs = [];
 
 const seen = new Map();   // market id → file, across files
+const byDoc = new Map();  // doc → file, for the checks across files
 const featured = [];
 for (const f of files) {
   const rel = `data/markets/${f}`;
@@ -74,6 +75,7 @@ for (const f of files) {
   }
   if (!doc?.market?.id) continue;
   docs.push(doc);
+  byDoc.set(doc, rel);
 
   // Market ids become URL paths, so two files may not claim the same one.
   if (seen.has(doc.market.id)) errors.push(`${rel}: market id "${doc.market.id}" is also used by ${seen.get(doc.market.id)}`);
@@ -92,6 +94,7 @@ for (const f of files) {
 }
 // The featured map is served at the site root; two would fight over it.
 if (featured.length > 1) errors.push(`only one market may be featured: ${featured.join(', ')}`);
+errors.push(...editionProblems(docs.map(doc => [byDoc.get(doc), doc])));
 
 for (const n of notices) console.warn(`  note  ${n}`);
 for (const w of warnings) console.warn(`  warn  ${w}`);

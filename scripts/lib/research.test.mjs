@@ -5,7 +5,11 @@ import {
   sourcesProblems, blockedProblems, blockedSite, guessKind, seedCompany, seedSources,
   pageText, normalize, hashText, factFound, feedLinks, feedItems,
   parseRobots, robotsAllows, robotsDelay, watchRecord, watchConfirmed, watchConfirmations, checkResearch, QUOTE_MAX,
+  appendLedgerBatch, sameFinding, addCheck, checkProblem,
 } from './research.mjs';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 
 const entry = (over = {}) => ({
   read: '2026-12-07', market: 'test-map', company: 'acme', field: 'axes.autonomy', result: 'confirms',
@@ -100,6 +104,9 @@ test('the source list and the blocked list are checked', () => {
   assert.equal(blockedSite('https://acme.test/', blocked), null);
   assert.equal(blockedProblems(blocked).length, 0);
   assert.equal(blockedProblems({ sites: [{ host: 'https://x.com', reason: '' }] }).length, 2);
+  // Quotes the watch looks for come from the ledger; a page lists none of its own.
+  const withFacts = { market: 'test-map', companies: { acme: { pages: [{ url: 'https://acme.test/', kind: 'home', facts: ['Acme'] }] } } };
+  assert.match(sourcesProblems(withFacts, market, blocked).errors[0].msg, /unknown field "facts"/);
 });
 
 test('page text: no markup, scripts or styles; case, quotes and spacing do not count as change', () => {
@@ -218,4 +225,34 @@ test('research files name real maps and companies', () => {
   const { errors, warnings } = checkResearch(research, [doc]);
   assert.deepEqual(errors.map(e => e.at), ['research/sources/other-map.json', 'l:4']);
   assert.deepEqual(warnings.map(w => w.at), ['l:3']);
+});
+
+test('G9: a batch is written whole or not at all, and a finding already recorded is skipped', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'ledger-'));
+  const file = path.join(root, 'research/ledger/2026-12.jsonl');
+  const opts = { now: '2026-12-07', time: '2026-12-07T10:00:00Z' };
+  const good = entry(), bad = entry({ company: 'beta', quote: '' });
+  assert.throws(() => appendLedgerBatch(root, [good, bad], opts), /nothing written:\n  entry 2: quote is required/);
+  assert.equal(fs.existsSync(file), false, 'the valid first entry was not written either');
+  const first = appendLedgerBatch(root, [good, entry({ company: 'beta' })], opts);
+  assert.equal(first.written.length, 2);
+  const existing = parseLedger(fs.readFileSync(file, 'utf8')).entries;
+  const again = appendLedgerBatch(root, [good, entry({ company: 'beta' }), entry({ company: 'gamma' })], { ...opts, time: '2026-12-07T11:00:00Z', existing });
+  assert.deepEqual(again.written.map(w => w.entry.company), ['gamma'], 'a later time does not make a finding new');
+  assert.equal(again.skipped.length, 2);
+  assert.equal(fs.readFileSync(file, 'utf8').trim().split('\n').length, 3);
+  assert.equal(appendLedgerBatch(root, [entry({ company: 'delta' }), entry({ company: 'delta' })], { ...opts, existing: [] }).written.length, 1, 'a repeat inside the batch is skipped too');
+  assert.equal(sameFinding(entry(), entry({ claim: 'Something else' })), false);
+});
+
+test('G8: one reading can be recorded as a finding and as a check, which moves lastVerified', () => {
+  const doc = { market: { id: 'test-map', asOf: '2026-12-07' }, companies: [{ id: 'acme', checks: [{ title: 'Old', url: 'https://acme.test/old', publisher: 'Acme', date: '2026-11-01' }], lastVerified: '2026-11-01' }] };
+  const read = ledgerEntry(entry({ publisher: 'Acme' }), { now: '2026-12-07' });
+  assert.deepEqual(addCheck(doc, read, 'Acme Agent 2 page: books trips on its own'), { added: true, lastVerified: '2026-12-07' });
+  assert.deepEqual(doc.companies[0].checks.at(-1), { title: 'Acme Agent 2 page: books trips on its own', url: 'https://acme.test/agent', publisher: 'Acme', date: '2026-12-07' });
+  assert.equal(addCheck(doc, read, 'Same visit').added, false, 'the same page on the same day is one check');
+  assert.equal(doc.companies[0].checks.length, 2);
+  assert.match(checkProblem(doc, { ...read, publisher: undefined }), /publisher/);
+  assert.match(checkProblem(doc, { ...read, company: 'zeta' }), /not a company/);
+  assert.match(checkProblem(doc, { ...read, read: '2026-12-08' }), /after the map's date/);
 });

@@ -1833,10 +1833,18 @@
         "leads": [
           "EQT Ventures"
         ],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "Samsung Next",
+          "Hermitage Capital",
+          "Nistad Group",
+          "Sandwater",
+          "Skagerak Capital",
+          "Type One Ventures",
+          "Hybridge Capital Management"
+        ],
         "confidence": "reported",
         "postMoneyConfidence": null,
-        "note": "Reported on January 11, 2024 and posted by 1X the next day. No later round has been announced. Total funding shown is this round, a lower bound.",
+        "note": "Reported on January 11, 2024 and posted by 1X the next day. Entered manually: the round closing on July 1, 2024, and the investor list. No later round has been announced. Reuters reported on August 26, 2026, citing The Information, that SoftBank was in talks to buy a majority stake in 1X at a valuation of about $6B; SoftBank declined to comment, and no deal has been announced. Total funding shown is this round, a lower bound.",
         "source": {
           "url": "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding",
           "publisher": "1X",
@@ -1853,6 +1861,12 @@
         }
       },
       "news": [
+        {
+          "title": "SoftBank in talks to buy stake in 1X at $6 billion valuation, The Information reports",
+          "url": "https://live.euronext.com/en/financial-news/softbank-talks-buy-stake-1x-6-billion-valuation-information-reports",
+          "publisher": "Reuters via Euronext",
+          "date": "2026-08-26"
+        },
         {
           "title": "1X World Model Lab",
           "url": "https://www.1x.tech/discover/1x-world-model-lab",
@@ -1908,10 +1922,36 @@
           "url": "https://eqtgroup.com/thinq/early-stage/norwegian-robotics-startup-1x-secures-100m-in-series-b-funding-led-by-eqt-ventures",
           "publisher": "EQT",
           "date": "2026-12-10"
+        },
+        {
+          "title": "NEO’s Hands: 25-DoF hands; “API” is a figure of speech, no developer API",
+          "url": "https://www.1x.tech/discover/neos-hands",
+          "publisher": "1X",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Newsroom: no funding post; latest post July 9, 2026",
+          "url": "https://www.1x.tech/discover",
+          "publisher": "1X",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "SoftBank talks: single source, stake size unreported",
+          "url": "https://www.humanoidsdaily.com/news/softbank-in-talks-for-majority-stake-in-1x-at-6-billion-below-the-10-billion-it-sought-last-year",
+          "publisher": "Humanoids Daily",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "SoftBank in talks for a majority stake at about $6B; talks ongoing",
+          "url": "https://live.euronext.com/en/financial-news/softbank-talks-buy-stake-1x-6-billion-valuation-information-reports",
+          "publisher": "Reuters via Euronext",
+          "date": "2026-12-14"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-10"
+      "locked": [
+        "lastRound.otherInvestors"
+      ],
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "agibot",

@@ -16,7 +16,7 @@
     "scope": "US-headquartered companies only.",
     "inclusion": [
       "Acts on behalf of an individual, not a team or business function",
-      "Spans at least two life surfaces, or credibly intends to",
+      "Spans at least two life surfaces",
       "Takes actions, not just answers questions"
     ],
     "exclusions": [
@@ -1426,7 +1426,7 @@
         }
       }
     },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-14",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2663,6 +2663,19 @@
             "why": "Poke’s site shows email, calendar, Notion, Oura and recipes, but no bookings or purchases, two of the 75 anchor’s three pieces."
           }
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "note": "Maple is now scored on Maple Work alone, the desktop agent its autonomy and breadth already score, rather than on Maple Work and Maple Chat’s apps together, as Claude Duet was on December 7.",
+        "changes": [
+          {
+            "id": "maple",
+            "axis": "distribution",
+            "from": 25,
+            "to": 0,
+            "why": "Maple Work is a desktop app for Mac, Windows and Linux that pairs computers, not phones: its own app on one platform, the 0 anchor. The web, iPhone and Android apps that set 25 are Maple Chat’s."
+          }
+        ]
       }
     ]
   },
@@ -3047,7 +3060,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.town.com",
-      "description": "Personal assistant with shared memory across web, email, Slack and phone. It handles connected email, calendar, documents, recurring routines and browser tasks, with permissions controlling which actions it may take.",
+      "description": "Personal AI assistant that works in your email, calendar and apps, with shared memory across web, email, Slack and phone. It handles documents, recurring routines and browser tasks, with permissions controlling which actions it may take. Its site now leads with teamwork: each person’s assistant answers teammates from what that person chooses to share, and Town for Business (December 1, 2026) gives every employee their own under rules IT sets.",
       "founded": 2024,
       "founders": [
         {
@@ -3222,10 +3235,22 @@
           "url": "https://www.town.com/press/series-a",
           "publisher": "Town",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Town homepage: the AI assistant for teamwork; Town for You, Your Team and Your Company",
+          "url": "https://www.town.com/",
+          "publisher": "Town",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Town for Business announcement, December 1, 2026",
+          "url": "https://www.town.com/press/introducing-town-for-business",
+          "publisher": "Town",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "superhuman-go",
@@ -3687,6 +3712,12 @@
           "url": "https://www.ohai.ai",
           "publisher": "Ohai",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Axios, January 22, 2024: $6M seed co-led by Eniac Ventures and LifeX Ventures",
+          "url": "https://www.axios.com/2024/01/22/ohai-ai-virtual-assistant-startup-sheila-lirio-marcelo-care",
+          "publisher": "Axios",
+          "date": "2026-12-14"
         }
       ],
       "locked": [
@@ -3697,7 +3728,7 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-14",
       "earlierRounds": [
         {
           "series": "Strategic investment",
@@ -3732,7 +3763,8 @@
         {
           "series": "Seed",
           "amountUsd": 6000000,
-          "date": "2023-12-05",
+          "date": "2024-01-22",
+          "closedOn": "2023-12-05",
           "leads": [
             "Eniac Ventures",
             "LifeX Ventures"
@@ -3751,7 +3783,7 @@
           "confidence": "manual",
           "postMoneyUsd": 25000000,
           "postMoneyConfidence": "manual",
-          "note": "Entered manually: $6M closing on December 5, 2023 at a $19M pre-money valuation, so $25M post-money. The round was announced in January 2024.",
+          "note": "Entered manually: $6M at a $19M pre-money valuation, so $25M post-money. Announced on January 22, 2024, in an Axios exclusive; the round closed on December 5, 2023.",
           "source": null
         }
       ]
@@ -6628,8 +6660,13 @@
           "rationale": "Maple Work lays out a plan and finishes a task you hand it; in Full access it runs everything without asking, and in Auto it asks only before risky steps such as sending something off your computer: a delegated errand run end to end on its own, the 40 anchor. It runs only tasks you start, with no schedules or routines shown, so nothing lifts it toward 60."
         },
         "distribution": {
-          "score": 25,
-          "rationale": "Maple Chat on the web, iPhone and Android, and Maple Work on Mac, Windows and Linux: its own apps that you go to, the 25 anchor. Code editors can call Maple Work over ACP, but that is a developer route that still needs the app, not a channel such as email, calls or Slack, so nothing lifts it."
+          "score": 0,
+          "rationale": "Maple Work 0.0.29, the agent scored here, is a desktop app for Mac, Windows and Linux that you go to, and it pairs computers, not phones: its own app on one platform, the 0 anchor. The web, iPhone and Android apps are Maple Chat’s, a separate product, so they do not count, as for Claude Duet. Code editors can call Maple Work over ACP, a developer route that still needs the app, so nothing lifts it.",
+          "product": "Maple Work 0.0.29",
+          "evidence": [
+            "https://maple.ai/work",
+            "https://maple.ai/changelog"
+          ]
         },
         "breadth": {
           "score": 55,
@@ -6693,10 +6730,22 @@
           "url": "https://techcrunch.com/2026/11/24/maple-raises-5.3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
           "publisher": "TechCrunch",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Maple Work FAQ: runs on Mac, Windows and Linux; pairs computers, not phones",
+          "url": "https://maple.ai/work",
+          "publisher": "Maple",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Maple release notes: Maple Work 0.0.29 and Maple Chat 3.4.11, December 13",
+          "url": "https://maple.ai/changelog",
+          "publisher": "Maple",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "mistlabs-ambi",

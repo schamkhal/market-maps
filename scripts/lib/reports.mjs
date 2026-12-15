@@ -141,6 +141,15 @@ export function peersReport(doc, axisName, score = null, { width = 0 } = {}) {
 
 // ── Rounds in the 12-month window ────────────────────────────────────────
 
+// How firm a counted figure is and where it comes from, on one line.
+const roundDetail = x => [
+  x.confidence === 'manual' ? 'entered manually' : x.confidence,
+  x.headlineUsd != null ? `new money of a ${money(x.headlineUsd)} round` : null,
+  x.source ? [x.source.publisher, x.source.date].filter(Boolean).join(', ') || 'source without a publisher' : x.confidence === 'manual' ? null : 'no source',
+  x.closedOn ? `closed ${x.closedOn}` : null,
+  x.reportedOn ? `first reported ${x.reportedOn}` : null,
+].filter(Boolean).join(' · ');
+
 export function roundsReport(doc) {
   const r = raisedInLastYear(doc);
   const left = [];
@@ -161,7 +170,7 @@ export function roundsReport(doc) {
   left.sort((a, b) => b.date.localeCompare(a.date));
   const lines = [
     `${doc.market.id}: ${totalMoney(r.totalUsd)} publicly raised from ${r.since} to ${r.to}, ${r.rounds.length} rounds by ${r.companies} companies`,
-    ...r.rounds.map(x => `  ${x.date}  ${money(x.amountUsd).padStart(7)}  ${x.name} — ${x.series}`),
+    ...r.rounds.map(x => `  ${x.date}  ${money(x.amountUsd).padStart(7)}  ${x.name} — ${x.series}\n${' '.repeat(23)}${roundDetail(x)}`),
   ];
   if (left.length) lines.push('  not counted:', ...left.map(x => `  ${x.date}  ${(x.amountUsd != null ? money(x.amountUsd) : '—').padStart(7)}  ${x.name} — ${x.series ?? '?'} (${x.reason})`));
   return { data: { ...r, left }, text: lines.join('\n') };

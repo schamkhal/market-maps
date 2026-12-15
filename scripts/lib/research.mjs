@@ -133,10 +133,63 @@ export function ledgerEntry(input, { now = today(), time = new Date().toISOStrin
 
 export function appendLedger(root, input) {
   const entry = ledgerEntry(input);
-  const file = path.join(root, RESEARCH_DIR, 'ledger', `${entry.read.slice(0, 7)}.jsonl`);
+  const file = ledgerFile(root, entry);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.appendFileSync(file, JSON.stringify(entry) + '\n');
   return { file, entry };
+}
+
+const ledgerFile = (root, entry) => path.join(root, RESEARCH_DIR, 'ledger', `${entry.read.slice(0, 7)}.jsonl`);
+
+// Two lines record the same finding when every field but the time agrees.
+export const sameFinding = (a, b) => LEDGER_KEYS.every(key => key === 'time' || JSON.stringify(a[key] ?? null) === JSON.stringify(b[key] ?? null));
+
+// A batch is all or nothing: every line is checked before any is written, so
+// a bad line leaves the ledger as it was. A line that repeats a finding
+// already recorded (or one earlier in the batch) is skipped, so running a
+// batch again adds nothing.
+export function appendLedgerBatch(root, inputs, { existing = [], now = today(), time = new Date().toISOString() } = {}) {
+  const entries = [], problems = [];
+  inputs.forEach((input, i) => {
+    try { entries.push(ledgerEntry(input, { now, time })); } catch (e) { problems.push(`entry ${i + 1}: ${e.message}`); }
+  });
+  if (problems.length) throw new Error(`nothing written:\n  ${problems.join('\n  ')}`);
+  const written = [], skipped = [];
+  for (const entry of entries) {
+    if ([...existing, ...written.map(w => w.entry)].some(e => sameFinding(e, entry))) skipped.push(entry);
+    else written.push({ file: ledgerFile(root, entry), entry });
+  }
+  const byFile = new Map();
+  for (const { file, entry } of written) byFile.set(file, (byFile.get(file) ?? '') + JSON.stringify(entry) + '\n');
+  for (const [file, text] of byFile) {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.appendFileSync(file, text);
+  }
+  return { written, skipped };
+}
+
+// The `checks` entry for a ledger line, for `research add --check "title"`:
+// one page read, recorded once as a finding and once as a visit. It moves
+// lastVerified to the newest check, as the admin editor does. Returns the
+// problem instead of adding a check that validation would refuse.
+export function checkProblem(doc, entry) {
+  const c = doc.companies.find(company => company.id === entry.company);
+  if (!c) return `"${entry.company}" is not a company on ${doc.market.id}; a check needs one`;
+  if (!entry.publisher) return 'a check needs the publisher (--publisher)';
+  if (doc.market.asOf && entry.read > doc.market.asOf) return `a check dated ${entry.read} would be after the map's date (market.asOf ${doc.market.asOf}); add it when a refresh moves that date`;
+  return null;
+}
+export function addCheck(doc, entry, title) {
+  const problem = checkProblem(doc, entry);
+  if (problem) throw new Error(problem);
+  if (typeof title !== 'string' || !title.trim()) throw new Error('a check needs a title');
+  const c = doc.companies.find(company => company.id === entry.company);
+  c.checks ??= [];
+  const same = k => urlKey(k.url) === urlKey(entry.url) && k.date === entry.read;
+  const added = !c.checks.some(same);
+  if (added) c.checks.push({ title: title.trim(), url: entry.url, publisher: entry.publisher, date: entry.read });
+  c.lastVerified = c.checks.map(k => k.date).filter(Boolean).sort().pop() ?? null;
+  return { added, lastVerified: c.lastVerified };
 }
 
 // The newest reading of each page: the day it was last read, the latest time
@@ -159,7 +212,9 @@ export function readings(entries) {
 
 // ── Source list ──────────────────────────────────────────────────────────
 
-const PAGE_KEYS = ['url', 'kind', 'facts', 'watch', 'note'];
+// The watch looks for the quotes the ledger recorded at the last reading of a
+// page; a page lists no quotes of its own.
+const PAGE_KEYS = ['url', 'kind', 'watch', 'note'];
 const COMPANY_KEYS = ['pages', 'note'];
 
 export const blockedSite = (url, blocked) => {
@@ -186,9 +241,6 @@ export function sourcesProblems(registry, doc, blocked) {
       if (!isHttp(page?.url)) { err(at, 'url must be an http(s) link'); return; }
       if (hasTracking(page.url)) err(at, 'url carries tracking parameters; strip them');
       if (!PAGE_KINDS.includes(page.kind)) err(at, `kind must be one of ${PAGE_KINDS.join(', ')}`);
-      if (page.facts != null && (!Array.isArray(page.facts) || page.facts.some(f => typeof f !== 'string' || !f.trim() || f.length > QUOTE_MAX))) {
-        err(at, `facts must be short quotes (up to ${QUOTE_MAX} characters)`);
-      }
       if (page.watch != null && typeof page.watch !== 'boolean') err(at, 'watch must be true or false');
       const key = urlKey(page.url);
       if (seen.has(key)) err(at, `listed twice: ${page.url}`);

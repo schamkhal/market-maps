@@ -84,8 +84,9 @@ export function toPagePayload(m, { logo = () => null } = {}) {
       valuation: c.lastRound.postMoneyUsd, raised: c.metrics?.totalRaisedUsd ?? null,
       raisedConf: c.metrics?.totalRaisedConfidence ?? null, raisedSrc: src(c.metrics?.totalRaisedSource),
       lastAmount: c.lastRound.amountUsd, lastSeries: c.lastRound.series,
-      lastDate: c.lastRound.date, leads: c.lastRound.leads ?? [],
-      others: c.lastRound.otherInvestors ?? [], conf: c.lastRound.confidence, valConf: c.lastRound.postMoneyConfidence ?? c.lastRound.confidence,
+      // Round investors stay in the data file; no page shows them.
+      lastDate: c.lastRound.date,
+      conf: c.lastRound.confidence, valConf: c.lastRound.postMoneyConfidence ?? c.lastRound.confidence,
       valNote: c.lastRound.note ?? null,
       src: src(c.lastRound.source),
       ...(c.lastRound.postMoneySource ? { valSrc: src(c.lastRound.postMoneySource) } : {}),
@@ -205,7 +206,9 @@ export function buildSite(markets, { templates, siteUrl = 'https://example.com',
   const { previews: images = {}, brand = {} } = previews;
   for (const [name, bytes] of Object.entries(images)) files.set(`assets/previews/${name}.png`, bytes);
   const preview = (name, alt) => images[name] ? { url: `${siteUrl}/assets/previews/${name}.png`, alt } : null;
-  const mapAlt = m => `${m.market.name} market map: ${m.companies.length} companies placed by ${m.market.axes.x.label.toLowerCase()} and ${m.market.axes.y.label.toLowerCase()}`;
+  // The card shows the map's default bubble size, so the text names it too.
+  const sizedBy = m => (m.market.defaultSize ?? 'valuation') === 'raised' ? 'total funding' : 'post-money valuation';
+  const mapAlt = m => `${m.market.name} market map: ${m.companies.length} companies placed by ${m.market.axes.x.label.toLowerCase()} and ${m.market.axes.y.label.toLowerCase()}, sized by ${sizedBy(m)}`;
   const hubAlt = `AI Market maps: ${maps.map(m => m.market.name).join(' and ')}`;
   const ICON_FILES = { 'icon.svg': 'favicon.svg', 'favicon.ico': 'favicon.ico', 'apple-touch-icon.png': 'apple-touch-icon.png' };
   for (const [source, target] of Object.entries(ICON_FILES)) if (brand[source]) files.set(target, brand[source]);

@@ -143,7 +143,13 @@ function initialize() {
   });
   document.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => { state.view = button.dataset.view; render(); }));
   $('#researchMore').addEventListener('click', () => { researchExpanded = !researchExpanded; renderResearch(currentRows); });
-  for (const id of ['resetFilters', 'clearFilters']) $('#' + id).addEventListener('click', () => { state.category = 'all'; state.ownership = 'all'; state.query = ''; render(); });
+  // Both buttons hide once the filters are cleared, which would drop focus to
+  // the page and send the next Tab past the list. Focus goes to the heading
+  // just above the companies brought back; the count beside it is announced.
+  for (const id of ['resetFilters', 'clearFilters']) $('#' + id).addEventListener('click', () => {
+    state.category = 'all'; state.ownership = 'all'; state.query = ''; render();
+    $('#viewTitle').focus();
+  });
 
   $('#closeDialog').addEventListener('click', () => dialog.close());
   $('#prevCompany').addEventListener('click', () => stepProfile(-1));
@@ -301,6 +307,18 @@ function renderExclusions() {
     + (regional.length ? `<p>Qualified on the criteria but outside the region scope: ${regional.map(item => `${esc(item.name)} (${esc(item.hq)})`).join(', ')}.</p>` : '');
 }
 
+// A shared link or a step back can select a tab scrolled out of the strip
+// (a phone shows two or three): the strip, and only the strip, scrolls to it.
+// Only when the selection changes, so a reader's own scrolling stays put.
+let stripShows = null;
+function revealCategory() {
+  const strip = $('#categoryFilters'), tab = strip.querySelector('[aria-pressed="true"]');
+  if (!tab) return;
+  const view = strip.getBoundingClientRect(), box = tab.getBoundingClientRect(), pad = 24;
+  if (box.left < view.left) strip.scrollLeft -= view.left - box.left + pad;
+  else if (box.right > view.right) strip.scrollLeft += box.right - view.right + pad;
+}
+
 function render() {
   hideTooltip();
   currentRows = sortCompanies(filterCompanies(DATA, state), state.sort, state.reverse);
@@ -315,6 +333,7 @@ function render() {
     button.setAttribute('aria-pressed', String(state.category === button.dataset.category));
     button.querySelector('.count').textContent = filterCompanies(DATA, state, button.dataset.category).length;
   }
+  if (state.category !== stripShows) { stripShows = state.category; revealCategory(); }
   const view = currentView();
   document.querySelectorAll('[data-view]').forEach(button => button.setAttribute('aria-pressed', String(view === button.dataset.view)));
   $('#categoryCopy').textContent = CATEGORIES[state.category].description;
@@ -499,14 +518,29 @@ function renderMap(rows) {
   // when there is room for them beside it.
   const titleX = compact ? 12 : 19, midY = (m.t + H - m.b) / 2;
   const yTitle = `${AXIS_NAMES[yKey].toUpperCase()} →`;
+  const yTitleWidth = measure(yTitle, 'axis-title');
   let yAxisText = `<text class="axis-title" transform="translate(${titleX} ${midY}) rotate(-90)" text-anchor="middle">${esc(yTitle)}</text>`;
   // On narrow charts the tick labels sit close to this line, so the ends step
   // in far enough to clear the 0 and 100 ticks.
   const endInset = compact ? 16 : 0;
-  const room = (H - m.t - m.b) / 2 - measure(yTitle, 'axis-title') / 2 - 10 - endInset;
+  const plotHeight = H - m.t - m.b;
+  const room = plotHeight / 2 - yTitleWidth / 2 - 10 - endInset;
   const endClass = 'tick axis-end y-end';
-  if (yDef.high && measure(yDef.high, endClass) <= room) yAxisText += `<text class="${endClass}" transform="translate(${titleX} ${m.t + endInset}) rotate(-90)" text-anchor="end">${esc(yDef.high)}</text>`;
-  if (yDef.low && measure(yDef.low, endClass) <= room) yAxisText += `<text class="${endClass}" transform="translate(${titleX} ${H - m.b - endInset}) rotate(-90)" text-anchor="start">${esc(yDef.low)}</text>`;
+  // A chart laid out at its own width (700–1079px) is only 460px tall, and a
+  // long end may not fit beside the title. The ends then read along a line of
+  // their own, between the title and the grid numbers (which end at m.l - 13),
+  // as the horizontal axis's ends do on phones, if the two fit there together.
+  const ends = [[yDef.high, true], [yDef.low, false]].filter(([text]) => text)
+    .map(([text, high]) => ({ text, high, w: measure(text, endClass) }));
+  const ownLine = !compact && ends.some(end => end.w > room)
+    && ends.reduce((sum, end) => sum + end.w, 0) + 10 * (ends.length - 1) <= plotHeight;
+  const endX = ownLine ? titleX + 15 : titleX;
+  const yEnds = ends.filter(end => ownLine || end.w <= room).map(end => ({ ...end,
+    y: end.high ? m.t + endInset : H - m.b - endInset,
+    // As drawn: 11px type turned a quarter, so about 9px of it lies left of
+    // the line and 3px right; the text runs down from the top end, up from the bottom.
+    box: { x: endX - 9, y: end.high ? m.t + endInset : H - m.b - endInset - end.w, w: 12, h: end.w } }));
+  const yTitleBox = { x: titleX - 9, y: midY - yTitleWidth / 2, w: 12, h: yTitleWidth };
 
   // Quadrant names are data, and they occupy space labels must avoid.
   const quads = viewQuadrants(SITE.quadrants?.[yKey], layout, measure);
@@ -526,10 +560,38 @@ function renderMap(rows) {
   const inkOf = (node, label) => label.ink ?? (compact ? [label.box] : labelInk(label.box, labelSize(node, labelForm(label), measure)));
   const inks = nodes.flatMap(node => { const label = labels.get(node.id); return label ? inkOf(node, label) : []; });
   const meets = (a, b) => a.x < b.x + b.w + 2 && b.x < a.x + a.w + 2 && a.y < b.y + b.h + 2 && b.y < a.y + a.h + 2;
-  const tickText = ticks.filter(tick => {
-    const w = measure(tick.text, 'tick'), box = { x: tick.anchor === 'end' ? tick.x - w : tick.x - w / 2, y: tick.y - 9, w, h: 12 };
-    return !inks.some(ink => meets(ink, box));
-  }).map(tick => `<text class="tick" x="${tick.x}" y="${tick.y}" text-anchor="${tick.anchor}">${tick.text}</text>`).join('');
+  // Ends on a line of their own sit where a name placed by hand may run over
+  // the axis: such an end is left out.
+  const shownEnds = yEnds.filter(end => !ownLine || !inks.some(ink => meets(ink, end.box)));
+  for (const end of shownEnds) yAxisText += `<text class="${endClass}" transform="translate(${endX} ${end.y}) rotate(-90)" text-anchor="${end.high ? 'end' : 'start'}">${esc(end.text)}</text>`;
+  // Marks are drawn over the grid numbers, so a number under a mark (with its
+  // outline and ring) steps just clear of it: down on the horizontal axis,
+  // left on the vertical. If that step is long, or lands on other text or
+  // another mark, the number is left out. Scores and marks stay where they are.
+  // A mark's reach includes its 1.5px outline and a hair of space.
+  const reach = node => (node.square ? node.dot : node.r) + 2;
+  const covers = (node, box) => {
+    const r = reach(node);
+    if (node.square) return box.x < node.x + r && node.x - r < box.x + box.w && box.y < node.y + r && node.y - r < box.y + box.h;
+    return Math.hypot(node.x - Math.max(box.x, Math.min(node.x, box.x + box.w)), node.y - Math.max(box.y, Math.min(node.y, box.y + box.h))) < r;
+  };
+  const axisText = [yTitleBox, ...shownEnds.map(end => end.box)];
+  const MAX_STEP = 14;
+  const tickText = ticks.map(tick => {
+    const w = measure(tick.text, 'tick');
+    const boxAt = (x, y) => ({ x: tick.anchor === 'end' ? x - w : x - w / 2, y: y - 9, w, h: 12 });
+    const box = boxAt(tick.x, tick.y);
+    if (inks.some(ink => meets(ink, box))) return null;
+    const over = nodes.filter(node => covers(node, box));
+    if (!over.length) return tick;
+    if (compact) return null;
+    const across = tick.anchor === 'middle';   // a number on the horizontal axis
+    const step = Math.max(...over.map(node => across ? node.y + reach(node) + 2 - box.y : box.x + box.w - (node.x - reach(node) - 2)));
+    const moved = across ? { ...tick, y: tick.y + step } : { ...tick, x: tick.x - step };
+    const next = boxAt(moved.x, moved.y);
+    const clear = step <= MAX_STEP && !inks.some(ink => meets(ink, next)) && !nodes.some(node => covers(node, next)) && !axisText.some(text => meets(text, next));
+    return clear ? moved : null;
+  }).filter(Boolean).map(tick => `<text class="tick" x="${tick.x}" y="${tick.y}" text-anchor="${tick.anchor}">${tick.text}</text>`).join('');
   done();
 
   // Layers, bottom to top: hit areas, marks, labels, then an invisible copy of
@@ -590,7 +652,7 @@ function renderLegend({ max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0,
     x += w + 12;
   });
   const width = x - 11, height = 2 * R + 19;
-  legend.innerHTML = `<span class="legend-title">Bubble size<small>${legendCaption(refs)}</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size reference: ${refs.map(money).join(', ')}">${items}</svg>`;
+  legend.innerHTML = `<span class="legend-title">Bubble size: ${esc(SIZE_NAMES[state.size].toLowerCase())}<small>${legendCaption(refs)}</small></span><svg width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="Bubble size reference: ${refs.map(money).join(', ')}">${items}</svg>`;
 }
 
 /* ---------- list ----------------------------------------------------------- */

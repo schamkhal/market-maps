@@ -540,7 +540,7 @@ what it found.
 
 | File | What it holds |
 |------|---------------|
-| `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `facts` may list short quotes the watch should always find. |
+| `research/sources/<map>.json` | The pages to read for each company: home, newsroom, blog, RSS, docs, pricing, product and article pages, each with its `kind`. `watch: false` leaves a page out of the watch; `note` explains a choice. The quotes the watch looks for come from the ledger, not from this list. |
 | `research/blocked.json` | Sites that refuse scripted reading (Business Wire answers 403, Yicai was not approved, Bloomberg is paywalled). The watch skips them; a refresh reads them another way: in the built-in browser, in the owner's Chrome with their subscriptions, or through a syndicated copy, an archived copy or a filing. Until December 10, 2026, when the owner lifted the rule, a refresh did not work around these sites. |
 | `research/ledger/<YYYY-MM>.jsonl` | Every finding, one JSON line each: `read`, optional `time` (UTC, added when the page is read the day it is recorded), `market`, `company`, optional `field`, `result` (`confirms`, `updates`, `new`, `contradicts` or `blocked`), `claim`, optional `value`, `quote`, `url`, optional `publisher` and `by`. An exclusion reason that states a figure, date or status gets a ledger line like any company's fact, under the excluded company's name in lower case, since `judgedExcluded` entries have no source field. |
 | `research/watch/<map>.json` | What the watch saw for each page: status, a hash of its text, its length, the day it last changed, feeds found. No page text. |
@@ -553,6 +553,17 @@ Commands:
 - `npm run research -- add --market … --company … --result … --claim "…" --url … --quote "…"`
   appends one finding (`add -` takes JSON lines on stdin). Quotes are the page's own
   words, at most 200 characters: enough to find the fact again, never a copy.
+  `--check "title"` (or `"check": "title"` in a JSON line, with a `publisher`) also
+  records the visit in the company's `checks` and moves `lastVerified`, so one
+  reading is typed once; a check may not be dated after the map's `asOf`. Every
+  entry is checked before any is written, so a bad line leaves the files as they
+  were, and an entry already in the ledger (the same in every field but `time`) is
+  skipped, so a batch can be run again.
+- **Settling a contradiction.** The plan lists a `contradicts` line until a newer
+  line for the same field arrives. When the map changes, or the owner keeps it as
+  it is, add that line: `updates` if the map changed, `confirms` if it stayed,
+  dated the reading the decision rests on, with that reading's quote and a claim
+  that says who settled it and when.
 - `npm run research -- ledger <map> [id]` and `npm run research -- sources <map> [id]`
   print what is recorded; `npm run research -- check` validates the research files,
   as `npm run validate` also does.
@@ -686,6 +697,25 @@ company has one).
 `npm test` then holds the new map to the same promises as the others: it validates
 every data file, runs the label-placement checks against every map at every width,
 and builds a third market to check every link in both link modes.
+
+The rest of a new map, in order:
+
+1. **Edition.** The next number, not one in use: `npm run validate` refuses two maps
+   with the same edition.
+2. **Source list.** `npm run research -- sources-seed <slug>` writes
+   `research/sources/<slug>.json` from the pages the data already links to; add the
+   newsroom, blog and pricing pages a refresh should read.
+3. **Ledger.** Every fact read for the first time goes in the ledger as it is found
+   (`npm run research -- add`, with `--check` for the visit), as in a refresh.
+4. **Scope.** A "Scope of map <NN>" section in this handbook: what is in, what is
+   out, and what each axis measures, with the anchors.
+5. **Labels.** Arrange the labels for each vertical axis and bubble size
+   (Arranging labels by hand), then check `npm run report -- layout <slug>`.
+6. **Link previews.** `npm run previews` makes the map's share image and refreshes
+   the hub's (the build warns while they are out of date).
+7. **CLAUDE.md.** Its first line says how many maps the site has: update the count,
+   and add a line only if the new map brings a rule of its own.
+8. **Before the push.** As for any change (Seeing it before you push).
 
 ## Scope of map 01
 
@@ -1426,8 +1456,7 @@ it was last read, and `npm run validate` warns where that is more than a week ol
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.
-- Axis scores are editorial judgments against a published rubric. Argue with them
-  through the correction link.
+- Axis scores are editorial judgments against a published rubric.
 
 ---
 

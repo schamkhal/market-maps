@@ -11,10 +11,12 @@ const TODAY = '2026-12-20';
 
 const dataset = JSON.parse(fs.readFileSync(new URL('../../data/markets/personal-ai-agents.json', import.meta.url), 'utf8'));
 const get = (o, p) => p.split('.').reduce((a, k) => (a == null ? undefined : a[k]), o);
-// What the browser posts when nothing is touched: every field's current value.
+// What the browser posts when nothing is touched: every field's current value,
+// a list one item per line as the admin page fills it (scripts/admin.mjs, field()).
+const asPosted = v => (v == null ? '' : Array.isArray(v) ? v.join('\n') : String(v));
 const untouched = (doc, id) => {
   const c = doc.companies.find(x => x.id === id);
-  return Object.fromEntries(editableFields(doc.market).map(f => [f.path, get(c, f.path) == null ? '' : String(get(c, f.path))]));
+  return Object.fromEntries(editableFields(doc.market).map(f => [f.path, asPosted(get(c, f.path))]));
 };
 const save = (id, change = {}, locked) => {
   const doc = structuredClone(dataset);

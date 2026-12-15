@@ -51,7 +51,15 @@ export function raisedInLastYear(doc) {
   const add = (name, round) => {
     const amountUsd = freshAmount(round);
     if (isFundingRound(round) && inWindow(round.date) && COUNTED.has(round.confidence) && amountUsd > 0) {
-      rounds.push({ name, series: round.series, date: round.date, amountUsd });
+      // What the rounds report shows beside each figure: how firm it is, the
+      // round's headline size when only part of it was new money, its source,
+      // and the other dates a round can carry. The site uses only the totals.
+      rounds.push({
+        name, series: round.series, date: round.date, amountUsd, confidence: round.confidence,
+        headlineUsd: round.newMoneyUsd != null && round.amountUsd != null && round.amountUsd !== amountUsd ? round.amountUsd : null,
+        source: round.source ? { publisher: round.source.publisher ?? null, date: round.source.date ?? null } : null,
+        closedOn: round.closedOn ?? null, reportedOn: round.reportedOn ?? null,
+      });
     }
   };
   for (const c of doc.companies) {

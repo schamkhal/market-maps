@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { validateMarket, compareWithBase } from './validate-market.mjs';
+import { validateMarket, compareWithBase, editionProblems } from './validate-market.mjs';
 import { raisedInLastYear } from './funding.mjs';
 
 const MARKETS = new URL('../../data/markets/', import.meta.url);
@@ -39,6 +39,13 @@ const round = over => ({ ...company().lastRound, ...over });
 test('every published dataset passes every rule', () => {
   for (const [file, doc] of published) assert.deepEqual(validateMarket(doc).errors, [], file);
   assert.deepEqual(errorsOf(doc()), []);
+  assert.deepEqual(editionProblems(published), [], 'no two maps share an edition number');
+});
+
+test('G14: two maps may not share an edition number', () => {
+  const map = edition => ({ market: { id: `m${edition}`, edition } });
+  assert.deepEqual(editionProblems([['a.json', map(1)], ['b.json', map(2)]]), []);
+  assert.deepEqual(editionProblems([['a.json', map(1)], ['b.json', map(2)], ['c.json', map(2)]]), ['c.json: edition 2 is also used by b.json']);
 });
 test('a reported figure without a source fails (rule 1)', () => {
   assert.match(errorsOf(doc([company({ lastRound: round({ source: null }) })])).join('\n'), /no source is attached/);

@@ -41,6 +41,20 @@ export const RESERVED_AXIS_KEYS = ['id', 'name', 'shortName', 'company', 'brand'
   'founders', 'parent', 'traction', 'valuation', 'raised', 'raisedConf', 'raisedSrc', 'lastAmount', 'lastSeries', 'lastDate',
   'leads', 'others', 'conf', 'valConf', 'valNote', 'src', 'valSrc', 'valBasis', 'rationales', 'news', 'checks', 'logo', 'logoDark'];
 export const axisKeys = market => ['x', 'y', 'yAlt'].map(k => market.axes?.[k]?.key).filter(Boolean);
+
+// Checks across the map files: an edition number is the map's place in the
+// masthead, the hub and the switcher ("Market map 08"), so two maps may not
+// share one. Takes [file, doc] pairs; returns the error messages.
+export function editionProblems(files) {
+  const seen = new Map(), problems = [];
+  for (const [file, doc] of files) {
+    const edition = doc?.market?.edition;
+    if (edition == null) continue;
+    if (seen.has(edition)) problems.push(`${file}: edition ${edition} is also used by ${seen.get(edition)}`);
+    else seen.set(edition, file);
+  }
+  return problems;
+}
 export const valuationConfidence = round => round.postMoneyConfidence ?? round.confidence;
 // The valuation may carry its own citation; otherwise it shares the round's.
 export const valuationSource = round => round.postMoneySource ?? round.source ?? null;

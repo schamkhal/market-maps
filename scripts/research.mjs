@@ -4,7 +4,10 @@
  *
  *   npm run research -- add --market M --company ID --result R --claim "…" --url U --quote "…"
  *                           [--field axes.autonomy] [--value V] [--publisher P] [--by WHO] [--read YYYY-MM-DD]
- *   npm run research -- add -                 one JSON entry per line on stdin
+ *                           [--check "title"]  also record the visit in the company's checks
+ *   npm run research -- add -                 one JSON entry per line on stdin ("check": "title" as above);
+ *                                             nothing is written unless every entry is valid, and an
+ *                                             entry already recorded is skipped
  *   npm run research -- ledger <map> [id] [--since YYYY-MM-DD]
  *   npm run research -- sources <map> [id]
  *   npm run research -- sources-seed [map]    add first-party pages the data already links to
@@ -19,7 +22,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { appendLedger, loadResearch, checkResearch, seedSources, urlKey, RESEARCH_DIR } from './lib/research.mjs';
+import { appendLedgerBatch, addCheck, checkProblem, ledgerEntry, loadResearch, checkResearch, seedSources, urlKey, RESEARCH_DIR } from './lib/research.mjs';
+import { writeAtomic } from './lib/admin-guard.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = process.argv.slice(2);
@@ -29,8 +33,9 @@ for (let i = 0; i < rest.length; i++) {
   if (rest[i].startsWith('--')) options[rest[i].slice(2)] = rest[i + 1]?.startsWith('--') || rest[i + 1] == null ? true : rest[++i];
   else positional.push(rest[i]);
 }
-const docs = fs.readdirSync(path.join(ROOT, 'data/markets')).filter(f => f.endsWith('.json')).sort()
-  .map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/markets', f), 'utf8')));
+const files = fs.readdirSync(path.join(ROOT, 'data/markets')).filter(f => f.endsWith('.json')).sort();
+const docs = files.map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/markets', f), 'utf8')));
+const fileOf = id => files[docs.findIndex(d => d.market.id === id)];
 const docOf = id => {
   const doc = docs.find(d => d.market.id === id);
   if (!doc) throw new Error(`map "${id}" not found; maps: ${docs.map(d => d.market.id).join(', ')}`);
@@ -40,14 +45,47 @@ const usage = () => fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').matc
 
 try {
   if (command === 'add') {
+    // Everything is checked before anything is written: a bad entry leaves the
+    // ledger and the data files as they were.
     const inputs = positional[0] === '-'
-      ? fs.readFileSync(0, 'utf8').split('\n').filter(line => line.trim()).map(line => JSON.parse(line))
+      ? fs.readFileSync(0, 'utf8').split('\n').map((line, i) => [line, i]).filter(([line]) => line.trim()).map(([line, i]) => {
+          try { return JSON.parse(line); } catch (e) { throw new Error(`nothing written: line ${i + 1} is not JSON — ${e.message}`); }
+        })
       : [options];
-    for (const input of inputs) {
-      docOf(input.market);
-      if (!docOf(input.market).companies.some(c => c.id === input.company)) console.warn(`  note: "${input.company}" is not a company on ${input.market}`);
-      const { file, entry } = appendLedger(ROOT, input);
-      console.log(`+ ${path.relative(ROOT, file)}: ${entry.company} ${entry.result}${entry.field ? ` ${entry.field}` : ''}`);
+    const problems = [];
+    const plan = inputs.map((input, i) => {
+      const { check, ...fields } = input;
+      let doc = null;
+      try { doc = docOf(fields.market); } catch (e) { problems.push(`entry ${i + 1}: ${e.message}`); }
+      if (check != null && check !== false) {
+        if (typeof check !== 'string' || !check.trim()) problems.push(`entry ${i + 1}: --check needs the check's title`);
+        else if (doc) {
+          try {
+            const problem = checkProblem(doc, ledgerEntry(fields));
+            if (problem) problems.push(`entry ${i + 1}: ${problem}`);
+          } catch { /* the ledger's own checks below name it */ }
+        }
+      }
+      if (doc && !doc.companies.some(c => c.id === fields.company)) console.warn(`  note: "${fields.company}" is not a company on ${fields.market}`);
+      return { fields, check: typeof check === 'string' ? check : null };
+    });
+    if (problems.length) throw new Error(`nothing written:\n  ${problems.join('\n  ')}`);
+    const { written, skipped } = appendLedgerBatch(ROOT, plan.map(p => p.fields), { existing: loadResearch(ROOT).ledger.entries });
+    for (const { file, entry } of written) console.log(`+ ${path.relative(ROOT, file)}: ${entry.company} ${entry.result}${entry.field ? ` ${entry.field}` : ''}`);
+    for (const entry of skipped) console.log(`= already recorded: ${entry.company} ${entry.result}${entry.field ? ` ${entry.field}` : ''} (${entry.read})`);
+    // The matching checks, one save per map file, read fresh from disk.
+    const checks = plan.map(p => ({ ...p, entry: ledgerEntry(p.fields) })).filter(p => p.check);
+    for (const market of new Set(checks.map(p => p.entry.market))) {
+      const file = path.join(ROOT, 'data/markets', fileOf(market));
+      const doc = JSON.parse(fs.readFileSync(file, 'utf8'));
+      let changed = false;
+      for (const p of checks.filter(p => p.entry.market === market)) {
+        const before = p.entry.company && doc.companies.find(c => c.id === p.entry.company)?.lastVerified;
+        const { added, lastVerified } = addCheck(doc, p.entry, p.check);
+        changed ||= added || before !== lastVerified;
+        console.log(`${added ? '+' : '='} ${path.relative(ROOT, file)}: ${p.entry.company} check ${p.entry.read}${added ? '' : ' already recorded'}; lastVerified ${lastVerified}`);
+      }
+      if (changed) writeAtomic(file, JSON.stringify(doc, null, 2) + '\n');
     }
   } else if (command === 'ledger') {
     const [map, id] = positional;

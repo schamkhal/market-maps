@@ -71,7 +71,18 @@ test('the rounds report adds up to the hero total, and says why other rounds are
     assert.equal(data.totalUsd, raisedInLastYear(doc).totalUsd);
     assert.ok(text.startsWith(`${doc.market.id}: ${totalMoney(data.totalUsd)} publicly raised`));
     for (const left of data.left) assert.ok(left.reason);
+    // G12: each counted round says how firm it is and where it comes from.
+    for (const round of data.rounds) assert.ok(round.confidence, `${round.name} ${round.series}`);
   }
+  const doc = {
+    market: { id: 'test-map', asOf: '2026-12-14' },
+    companies: [{ id: 'acme', name: 'Acme', class: 'independent', lastRound: {
+      series: 'Series A extension', date: '2026-10-01', amountUsd: 50e6, newMoneyUsd: 20e6, confidence: 'reported',
+      closedOn: '2026-09-20', reportedOn: '2026-09-25', source: { url: 'https://example.com/a', publisher: 'Example', date: '2026-10-01' },
+    } }],
+  };
+  const { text } = roundsReport(doc);
+  assert.match(text, /2026-10-01 +\$20M  Acme — Series A extension\n +reported · new money of a \$50M round · Example, 2026-10-01 · closed 2026-09-20 · first reported 2026-09-25/);
 });
 
 test('the layout report counts what a reader would see on a desktop chart', () => {
