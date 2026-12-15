@@ -41,6 +41,12 @@
     "file": "build-ai.ico",
     "fetched": "2026-11-05"
   },
+  "claru": {
+    "page": "https://claru.ai/",
+    "light": "https://claru.ai/apple-touch-icon.png",
+    "file": "claru.png",
+    "fetched": "2026-12-15"
+  },
   "config": {
     "page": "https://config.inc",
     "light": "https://config.inc/favicon.ico?favicon.0bfrw977efpzb.ico?dpl=dpl_F33jYmC2DjhF7J9GnmP4ZQFjKd3m",
@@ -58,6 +64,14 @@
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/54/97/955497a1-1378-e059-3fa7-379028fb3dd9/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
     "file": "doordash-tasks.jpg",
     "fetched": "2026-11-05"
+  },
+  "encord-data-collection": {
+    "page": "https://encord.com/data-collection/",
+    "light": "https://encord.com/apple-touch-icon.png",
+    "file": "encord-data-collection.png",
+    "fetched": "2026-12-15",
+    "dark": "https://encord.com/favicon-dark.svg",
+    "darkFile": "encord-data-collection-dark.svg"
   },
   "galaxea-open-world": {
     "page": "https://galaxea-ai.com/en",
@@ -94,6 +108,12 @@
     "light": "https://imerit.ai/wp-content/themes/imerit/images/favicon/android-chrome-384x384.png",
     "file": "imerit-physical-ai.png",
     "fetched": "2026-11-07"
+  },
+  "labelbox-terra": {
+    "page": "https://labelbox.com/products/terra/",
+    "light": "https://labelbox.com/static/images/favicon-v4-black.png",
+    "file": "labelbox-terra.png",
+    "fetched": "2026-12-15"
   },
   "lightwheel": {
     "page": "https://www.lightwheel.ai",
@@ -148,6 +168,12 @@
     "light": "https://developer.nvidia.com/assets/favicon-81bff16cada05fcff11e5711f7e6212bdc2e0a32ee57cd640a8cf66c87a6cbe6.ico",
     "file": "nvidia-gr00t-dreams.ico",
     "fetched": "2026-11-05"
+  },
+  "physicl": {
+    "page": "https://www.physicl.ai/",
+    "light": "https://cdn.prod.website-files.com/6abe2f7f24d2b0156b3974c2/6ac36530459ca49cb137b377_physicl-icon-512-v2.png",
+    "file": "physicl.png",
+    "fetched": "2026-12-15"
   },
   "praxis-robotics": {
     "page": "https://www.praxisrobotics.io",

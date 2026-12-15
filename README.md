@@ -1022,14 +1022,15 @@ Axes: **real-world grounding** (generated → teleoperated runs on real robots),
 **openness** (contract-only → openly licensed). Focus groups: human capture, robot
 teleoperation and simulation.
 
-29 entries, 18 US-based; the edition also covers Config (South Korea), microagi
+33 entries, 21 US-based; the edition also covers Config (South Korea), microagi
 (Germany), Ropedia and Axis Robotics (Singapore), Humyn Labs (India), Lightwheel, GenRobot AI, AgiBot World and Galaxea's
-Open-World Dataset (China), Toloka (Netherlands) and Appen (Australia). Added in
+Open-World Dataset (China), Toloka (Netherlands), Appen (Australia) and Encord's data
+collection (UK). Added in
 November 2026: GenRobot AI, Hub, Cortex AI, Maxinsights, Asimov, Praxis, Axonnic,
 6thSense, and the physical-AI data lines of Toloka, Appen, iMerit and AgiBot, and
 Galaxea's Open-World Dataset. Judged and excluded: Sunday Robotics, Tacta Systems,
 Proception, Avatar Robotics, Genesis AI and X Square Robot (the data is the
-product), Encord (produces training data), Bifrost (built for physical AI:
+product), Centific and CNTXT AI (produces training data), Bifrost (built for physical AI:
 synthetic images for perception models), 6thSense (funding: below $2M, with no
 established investor) and Asimov (funding: no amount shown, and none of its backers
 counts as established).
@@ -1063,6 +1064,29 @@ whose contributors teleoperate robots in a browser simulator, across 11,000+ tas
 7 robot types, and which also sells first-person video of real work, after a $12M seed
 led by Hack VC, making 29. Its profile notes that contributors sign each run on the
 Base blockchain and earn points the company plans to count toward a future airdrop.
+
+On December 15, after a full refresh, four more joined at the owner's call, making 33.
+**Encord's data collection**, the robot, teleoperation, first-person and handheld-gripper
+collection of the London data-platform company (it was excluded while it collected
+nothing itself), brings the UK to the map's regions. **Labelbox Terra** records
+first-person and robot teleoperation demonstrations on seven capture rigs. **Claru**,
+Reka's data business, pays 34,000+ contributors to film real life and work and released
+RekaDaily-10k, 10,865 hours under Apache 2.0. **Physicl**, a US company with offices in New York, San Francisco and Paris that
+raised a $10M seed led by Inovia Capital, renders synthetic scenes with ground truth on
+every frame. X Square Robot stays out: its two 100-hour XRZero previews are research
+releases from a corpus it has not released. Centific and CNTXT AI were judged and left
+out: neither collects robot data itself. Twenty-one scores moved, each logged with its
+evidence. Build AI's openness fell from 100 to 80, since its shop now sells the main
+corpus and only Egocentric-10K and 100K stay open. iMerit's grounding fell from 80 to 50,
+since its "teleoperation" dataset shows people filmed by cameras, not robots. Cortex AI's
+fell from 90 to 85, since its robots are shown on set tasks at real sites rather than
+doing the sites' work. Lightwheel and Memories.ai rose from 40 to 80 for handheld
+gripper capture; Build AI and micro1 rose from 40 to 50, for camera-tracked hand pose
+and touch-sensing gloves; and catalogs that now show more kinds of settings or continents lifted
+breadth for Config, Mecka, microagi, Ropedia, Build AI, Human Archive, Lightwheel,
+micro1, Toloka, Appen, iMerit and Axonnic. Scale's FineART lifted its openness from 25 to
+80 and Appen's licensable catalog from 25 to 50. GenRobot's total funding rose to
+$300M+, and Praxis's to the $8M it gives in its own job post.
 
 Also on December 6, **real-world grounding moved to six steps**: 0 is fully simulated data; 20 is simulation built from measured objects and scenes, or real recordings expanded synthetically; 40 is video of people without measured actions; 60 is hand and body motion measured on people by gloves, motion capture or body-worn sensors; 80 is data in a robot's own form, from handheld grippers or teleoperation on set collection tasks; 100 is unchanged. The eight companies that shared 75 now split: the six glove and sensor companies (Mecka, microagi, Human Archive, Praxis, Axonnic and 6thSense) are at 60, GenRobot at 65, and Hub and Config, which add handheld-gripper or robot data to human motion, at 70.
 
