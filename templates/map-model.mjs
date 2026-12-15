@@ -114,9 +114,10 @@ export function labelMoney(value, floor = false) {
   return shown < 1e9 ? whole.format(shown)
     : new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', notation: 'compact', minimumFractionDigits: 0, maximumFractionDigits: 1 }).format(shown);
 }
-// Map labels show the plain figure. Estimates and rumored figures say what they
-// are in their tooltips, list rows and profiles; a figure entered manually says
-// so on its profile only.
+// Map labels show the plain figure. A rumored figure says so in its tooltip,
+// list row and profile; a figure entered manually says so on its profile only.
+// A lower bound carries its "+" everywhere and no word. (Owner, December 15, 2026:
+// no "Reported", "At least" or "Estimate" labels.)
 // An announced acquisition price is not a round valuation, and says so wherever it appears.
 export const isDealPrice = company => company.valBasis === 'acquisition';
 // Platform products are labelled with their consumer brand, never a parent financial.
@@ -137,9 +138,9 @@ export function valueLabel(company, size = 'valuation', { verbose = false } = {}
   if (isDealPrice(company)) return value + ' deal';
   return value + (company.cls === 'acquired' ? ' before acquisition' : '');
 }
-// Only a caveat earns a word beside a figure: an estimate or a rumour says so;
-// a reported or manual figure is shown plain (its profile still says which).
-export const isCaveat = level => level === 'estimated' || level === 'rumored';
+// Only a rumour earns a word beside a figure; every other figure is shown plain
+// (a manual one is labelled on its profile).
+export const isCaveat = level => level === 'rumored';
 
 // A rubric reads "0 = …; 25 = …; 100 = …". Split it into its anchored steps,
 // each with a capitalised description; a rubric without anchors returns [].
@@ -149,7 +150,7 @@ export function rubricSteps(rubric) {
 }
 
 // The figure in a mark's accessible name: the map's label stays plain, but a
-// screen reader hears what the tooltip shows, "Rumored" or "Estimate" included.
+// screen reader hears what the tooltip shows, "Rumored" included.
 export function spokenFigure(company, size = 'valuation') {
   const figure = valueLabel(company, size, { verbose: true });
   if (!figure) return null;

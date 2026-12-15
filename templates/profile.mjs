@@ -16,7 +16,11 @@ export const avatar = company => company.logo
 export const externalLink = (url, label, classes = '') => safeUrl(url)
   ? `<a href="${esc(safeUrl(url))}"${classes ? ` class="${classes}"` : ''} target="_blank" rel="noopener noreferrer nofollow">${label}</a>`
   : `<span${classes ? ` class="${classes}"` : ''}>${label}</span>`;
-export const confidenceChip = company => { const level = valueConfidence(company); return `<span class="confidence ${level}">${esc(CONFIDENCE[level])}</span>`; };
+// Only two labels are shown beside a figure: "Entered manually" and "Rumored".
+// A lower bound says it with its "+"; a reported or estimated figure is plain.
+const LABELLED = new Set(['manual', 'rumored']);
+const chip = level => LABELLED.has(level) ? `<span class="confidence ${level}">${esc(CONFIDENCE[level])}</span>` : '';
+export const confidenceChip = company => chip(valueConfidence(company));
 
 function valuationBlock(c) {
   if (c.cls === 'platform') {
@@ -46,29 +50,27 @@ function valuationBlock(c) {
     + (sourceLine ? `<div class="source-line">${sourceLine}</div>` : '')
     + (c.valNote ? `<p class="value-note">${esc(c.valNote)}</p>` : '')
     + `<details class="why-figure"><summary>Why this figure?</summary>${why.map(line => `<p>${esc(line)}</p>`).join('')}</details></div>`
-    + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) : ''}<small>${date(c.lastDate)}</small>${roundSourceLine(c, source)}</dd></div>`
+    + `<dl class="profile-facts"><div><dt>${c.cls === 'acquired' ? 'Last funding / acquisition event' : 'Last round'}</dt><dd>${esc(c.lastSeries || 'Unknown')}${c.lastAmount ? ' · ' + money(c.lastAmount) + (c.conf === 'minimum' ? '+' : '') : ''}<small>${date(c.lastDate)}</small>${roundSourceLine(c, source)}</dd></div>`
     + `<div><dt>Total funding</dt><dd>${figure(c, 'raised')}${raisedLine(c)}</dd></div></dl>`;
 }
 
-// A round entered manually is never credited to the public page that dates
-// it: that page may report a different amount. The page stays, labelled as
-// the public announcement rather than the source of the figure.
+// A round entered manually shows its label and no link (owner, December 15,
+// 2026): a public page about the round may report another amount, so it is
+// never shown beside the owner's figure. Any other round shows its source, with
+// "Rumored" before it when it is one.
 function roundSourceLine(c, source) {
-  if (c.conf === 'manual') {
-    return `<small><span class="confidence manual">${esc(CONFIDENCE.manual)}</span></small>`
-      + (source ? `<small>Public announcement · ${source}</small>` : '');
-  }
-  return source ? `<small>${esc(CONFIDENCE[c.conf] || c.conf)} · ${source}</small>` : '';
+  if (c.conf === 'manual') return `<small>${chip('manual')}</small>`;
+  if (!source) return '';
+  return `<small>${c.conf === 'rumored' ? chip('rumored') + ' · ' : ''}${source}</small>`;
 }
 
-// Total funding is its own claim with its own provenance, labelled the same
-// way as a valuation: a citation, "entered manually", or an honest blank.
+// Total funding shows no link (owner, December 15, 2026): the line says it is a
+// cumulative figure, and "Entered manually" or "Rumored" when it is one. The data
+// still records where each total comes from.
 function raisedLine(c) {
   if (c.raised == null) return '<small>Cumulative figure in dataset</small>';
-  const level = raisedConfidence(c);
-  if (level === 'manual') return `<small>Cumulative figure · <span class="confidence manual">${esc(CONFIDENCE.manual)}</span></small>`;
-  if (c.raisedSrc) return `<small>Cumulative figure · ${esc(CONFIDENCE[level] || 'Reported')} · ${externalLink(c.raisedSrc.u, esc(c.raisedSrc.p) + ' ↗')}</small>`;
-  return '<small>Cumulative figure · source not recorded</small>';
+  const label = chip(raisedConfidence(c));
+  return `<small>Cumulative figure${label ? ' · ' + label : ''}</small>`;
 }
 
 const section = (title, body) => `<section class="profile-section"><h3>${title}</h3>${body}</section>`;

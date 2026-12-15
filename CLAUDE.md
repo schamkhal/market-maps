@@ -43,8 +43,15 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   or the page. Never skip a company because the watch saw no change.
 - **Figures the owner supplies** are their own estimates. Mark them `manual`, lock
   the path and explain them in a note. The map shows them as plain numbers; only the
-  profile labels them "Entered manually", in the usual colours, with no source line
-  and no "source not public". Do not attribute them to any provider.
+  profile labels them "Entered manually", in the usual colours, with no link and no
+  "source not public". When a public page states the same figure, it becomes
+  `reported` with that page's number and link; when the page gives another number,
+  flag it to the owner. Do not attribute them to any provider.
+- **Figure labels.** Only "Entered manually" and "Rumored" are shown beside a figure.
+  A lower bound shows a "+" ($50M+); reported and estimated figures are plain.
+- **Profile links.** A round links a page that shows it happened (an amount, a date
+  or a confirmation). A valuation links a page that states it; it may be the round's.
+  Total funding shows no link.
 - **Locked fields** are not changed without the owner's say.
 - **Inclusion.** An independent company needs disclosed outside funding or material
   traction. Small products that have not raised money are left off. Platform

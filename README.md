@@ -120,9 +120,11 @@ place ($53.6M, $1.4B); notes follow the same rule, while quoted headlines and
 subscription prices stay as published. Map labels use whole numbers below $1B ($5M,
 $286M) and one decimal from $1B ($1.3B), and a lower bound never rounds up: a
 "$2.5M+" round reads "$2M+" on its label, never "$3M+". The other exception is the
-money figure at the top of each map (see below). An estimate, a rumored figure or an acquisition price says what
+money figure at the top of each map (see below). A rumored figure or an acquisition price says what
 it is in its tooltip, list row and profile, and a figure entered manually says so
-on its profile; a reported figure is shown plain everywhere but its profile. Funding
+on its profile. No other figure carries a label (the owner's call, December 15,
+2026): a reported or estimated figure is plain everywhere, its profile citing the
+source, and a lower bound shows only its "+". Funding
 labels likewise show just the figure, and tooltips say "raised". The key under the
 chart names each focus colour as well as each shape. The methodology section
 publishes the scoring rubrics, one row per anchored score, and the scope from the
@@ -362,7 +364,7 @@ Merging a PR deploys the site. Git gives you the review queue, audit log, versio
 
 Two details carry the design:
 
-**`source` on every figure**, not one citation per company. This is what lets a page say "as of Aug 2026, per TechCrunch" and mean it. The round has `source`; the valuation may carry its own `postMoneySource` (falling back to the round's), and total funding has `metrics.totalRaisedSource` with `metrics.totalRaisedConfidence`. A total with no recorded provenance is shown with "source not recorded" rather than borrowing a citation. Only `http(s)` links are accepted anywhere.
+**`source` on every figure**, not one citation per company. This is what lets a page say "as of Aug 2026, per TechCrunch" and mean it. The round has `source`; the valuation may carry its own `postMoneySource` (falling back to the round's), and total funding has `metrics.totalRaisedSource` with `metrics.totalRaisedConfidence`. What the profile links (the owner's call, December 15, 2026): the round links a page that shows it happened (an amount, a date, or a confirmation); the valuation links a page that states it, which may be the round's page; total funding shows no link, and its source stays in the data for the refresh and the validator. Only `http(s)` links are accepted anywhere.
 
 **`locked`** is your manual override. Add a dot-path — `"locked": ["lastRound.postMoneyUsd"]` — and a refresh must leave that field alone; any change to it goes to you first. The admin editor's padlock buttons write this array, and rule 5 checks that every path resolves.
 
@@ -428,7 +430,7 @@ keeps the rounds of a company that left the map in that year, and
 figure, such as an extension that restates the whole round (only that part counts).
 None of them is shipped to the browser; profiles and total funding are unchanged.
 
-A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile labels it *"Entered manually"* and the note explains it, instead of citing the round's article. Since December 9, 2026 (the owner's request) the label stands alone: no "source not public" line, and the valuation box keeps its usual colours. Manual figures stay locked, so a refresh never replaces them.
+A `manual` figure was entered by hand from a source that is not public. A round known only from such a source needs no public link (`source` may be null); its amount is locked (rule 4c) and, when it falls in the last 12 months, counts in the 12-month figure like any other. The map, the list and the tooltips show it like any other figure; the company profile labels it *"Entered manually"* and the note explains it. The profile shows no link beside it, even when the data keeps a public page that dated the round (the owner's call, December 15, 2026). When such a page states the same figure, the figure becomes `reported`, with the page's number; when the page gives another number, the owner is told. Since December 9, 2026 (the owner's request) the label stands alone: no "source not public" line, and the valuation box keeps its usual colours. Manual figures stay locked, so a refresh never replaces them.
 
 **Scores** live in `axes.<axis key>`: the `score`, its `rationale` (shown on the
 profile), and its structured evidence: `product`, the product and version scored

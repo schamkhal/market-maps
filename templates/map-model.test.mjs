@@ -91,12 +91,12 @@ test('platform labels use the dataset brand in every bubble-size mode, never par
   assert.equal(valueLabel({ cls: 'platform', company: '  OpenAI  ' }), 'OpenAI');
   assert.equal(valueLabel({ cls: 'platform', company: '  ' }), 'Platform product');
 });
-test('valuation confidence overrides round confidence and retains estimates', () => {
+test('valuation confidence overrides round confidence; an estimate is plain', () => {
   const c = { cls: 'independent', valuation: 30e6, conf: 'reported', valConf: 'manual' };
   assert.equal(valueConfidence(c), 'manual');
   assert.equal(valueLabel(c), '$30M', 'a manual figure reads as a plain figure on the map');
   assert.equal(valueLabel({ ...c, valConf: 'estimated' }), '$30M', 'estimates are unmarked on the chart');
-  assert.deepEqual(tooltipLines({ ...c, cat: 'executive', valConf: 'estimated' })[1], '$30M · Estimate', 'the tooltip says so');
+  assert.deepEqual(tooltipLines({ ...c, cat: 'executive', valConf: 'estimated' })[1], '$30M', 'no "Estimate" label (owner, December 15, 2026)');
   assert.equal(valueConfidence({ ...c, valuation: null }), 'undisclosed');
 });
 test('platform tooltips show the brand once and never repeat the generic ownership label', () => {
@@ -242,8 +242,8 @@ test('an acquisition price is plain on the chart and a deal in its tooltip', () 
   assert.equal(valueLabel(company), '$8.2B');
   assert.equal(valueLabel(company, 'valuation', { verbose: true }), '$8.2B deal');
   assert.deepEqual(tooltipLines(company), ['Personal assistants · Independent', '$8.2B deal']);
-  // A reported figure is plain on the map; a caveat still shows.
-  assert.equal(tooltipLines({ ...company, valBasis: undefined, valConf: 'estimated' })[1], '$8.2B · Estimate');
+  // A reported or estimated figure is plain; a rumour still says so.
+  assert.equal(tooltipLines({ ...company, valBasis: undefined, valConf: 'estimated' })[1], '$8.2B');
   assert.equal(tooltipLines({ ...company, valBasis: undefined, valConf: 'rumored' })[1], '$8.2B · Rumored');
   // Funding labels are not about the deal.
   assert.equal(valueLabel({ ...company, raised: 1.25e9 }, 'raised'), '$1.3B');
@@ -268,8 +268,8 @@ test('a rubric splits into its anchored steps, one row each', () => {
   }
   assert.equal(rubricSteps(dataset.market.axes.x.rubric).length, 6, 'Personal AI Agents autonomy has six steps');
 });
-test('only an estimate or a rumour earns a word beside a figure', () => {
-  assert.deepEqual(['reported', 'estimated', 'rumored', 'manual', 'undisclosed', null].map(isCaveat), [false, true, true, false, false, false]);
+test('only a rumour earns a word beside a figure', () => {
+  assert.deepEqual(['reported', 'estimated', 'rumored', 'manual', 'undisclosed', null].map(isCaveat), [false, false, true, false, false, false]);
 });
 
 test('an acquired company says what its figure is, and its ring takes room on the chart', () => {
@@ -448,12 +448,12 @@ test('a lower bound under a name never rounds up', () => {
 });
 
 // SITE-3: the label stays plain, but a screen reader hears the caveat.
-test('a rumored or estimated figure says so in the mark\'s accessible name', () => {
+test('a rumored figure says so in the mark\'s accessible name', () => {
   const rumored = { cls: 'independent', valuation: 7.5e9, valConf: 'rumored', raised: 300e6, raisedConf: 'reported' };
   assert.equal(spokenFigure(rumored, 'valuation'), '$7.5B, rumored');
   assert.equal(valueLabel(rumored, 'valuation'), '$7.5B', 'the map label stays plain');
   assert.equal(spokenFigure(rumored, 'raised'), '$300M raised');
-  assert.equal(spokenFigure({ ...rumored, valConf: 'estimated' }, 'valuation'), '$7.5B, estimate');
+  assert.equal(spokenFigure({ ...rumored, valConf: 'estimated' }, 'valuation'), '$7.5B', 'an estimate is plain');
   assert.equal(spokenFigure({ ...rumored, valConf: 'manual' }, 'valuation'), '$7.5B', 'a manual figure is labelled on its profile only');
   assert.equal(spokenFigure({ ...rumored, valuation: null }, 'valuation'), null);
   const page = fs.readFileSync(new URL('./map.js', import.meta.url), 'utf8');

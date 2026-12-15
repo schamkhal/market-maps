@@ -28,8 +28,9 @@ test('a manual valuation says so and never borrows the round source', () => {
   assert.doesNotMatch(html, /not public/i);
   assert.doesNotMatch(fs.readFileSync(new URL('./map.css', import.meta.url), 'utf8'), /\.valuation-box\.manual/, 'no colour of its own');
   assert.match(html, /Hand-entered estimate\./);
-  // The round row still cites its own source.
-  assert.match(html, /Reported · <a href="https:\/\/dealroom\.co\/x"/);
+  // The round row still cites its own source, with no "Reported" before it.
+  assert.match(html, /<small><a href="https:\/\/dealroom\.co\/x"/);
+  assert.doesNotMatch(html, /Reported/);
 });
 test('the drawer is the whole profile: every source, no second page to open', () => {
   const html = renderProfile(base);
@@ -79,11 +80,15 @@ test('acquired companies explain that the figure is not an exit price', () => {
   assert.doesNotMatch(deal, /last private-round valuation/);
   assert.match(deal, /<p>Acquired · /);
 });
-test('a hand-entered funding total is labelled; an unrecorded source says so', () => {
+test('a hand-entered funding total is labelled; no total shows a link', () => {
   assert.match(renderProfile({ ...base, raisedConf: 'manual' }), /Total funding<\/dt><dd>\$5\.2M<small>Cumulative figure · <span class="confidence manual">Entered manually/);
-  assert.match(renderProfile(base), /Cumulative figure · source not recorded/);
+  // Total funding never shows a link or a missing-source note (owner, December 15, 2026).
+  assert.match(renderProfile(base), /Total funding<\/dt><dd>\$5\.2M<small>Cumulative figure<\/small>/);
   const sourced = renderProfile({ ...base, raisedConf: 'reported', raisedSrc: { p: 'Wire', u: 'https://wire.example/total', d: '2026-08-01' } });
-  assert.match(sourced, /Cumulative figure · Reported · <a href="https:\/\/wire\.example\/total"/);
+  assert.match(sourced, /<small>Cumulative figure<\/small>/);
+  assert.doesNotMatch(sourced, /wire\.example|not recorded/);
+  assert.match(renderProfile({ ...base, raisedConf: 'rumored' }), /Cumulative figure · <span class="confidence rumored">Rumored/);
+  assert.doesNotMatch(sourced, /Reported/);
 });
 test('a link that is not http(s) renders as text, never as an href', () => {
   const html = renderProfile({ ...base, site: 'javascript:alert(1)', news: [{ t: 'Story', p: 'Pub', d: '2026-01-01', u: 'data:text/html,x' }] });
@@ -123,14 +128,23 @@ test('a company with a logo shows it, with its dark-page version when there is o
   const both = renderProfile({ ...base, logo: 'a.png', logoDark: 'a-dark.png' });
   assert.match(both, /class="avatar has-logo has-dark"[^>]*><img class="logo-light" src="a\.png"[^>]*><img class="logo-dark" src="a-dark\.png"/);
 });
-test('a manual round is never credited to the public page that dates it', () => {
+test('a manual round shows its label and no link', () => {
   const html = renderProfile({ ...base, conf: 'manual', lastAmount: 5e6, src: { p: 'Draper Associates', u: 'https://www.draper.vc/x', d: '2025-04-10' } });
-  assert.match(html, /<small><span class="confidence manual">Entered manually<\/span><\/small><small>Public announcement · <a href="https:\/\/www\.draper\.vc\/x"/);
-  assert.doesNotMatch(html, /Entered manually · <a /);
+  assert.match(html, /<small><span class="confidence manual">Entered manually<\/span><\/small><\/dd>/);
+  assert.doesNotMatch(html, /draper\.vc|Public announcement/);
 });
-test('a lower-bound total reads "at least" in the profile', () => {
+test('a lower bound reads "+" with no "at least" label', () => {
   const html = renderProfile({ ...base, raisedConf: 'minimum', raisedSrc: { p: 'Fortune', u: 'https://fortune.example/b', d: '2026-05-28' } });
-  assert.match(html, /Total funding<\/dt><dd>\$5\.2M\+<small>Cumulative figure · At least · <a href="https:\/\/fortune\.example\/b"/);
+  assert.match(html, /Total funding<\/dt><dd>\$5\.2M\+<small>Cumulative figure<\/small>/);
+  const round = renderProfile({ ...base, conf: 'minimum', valConf: 'minimum', lastAmount: 5e6 });
+  assert.match(round, /· \$5M\+<small>/);
+  assert.doesNotMatch(round + html, /At least/);
+});
+test('only "Entered manually" and "Rumored" are shown as labels', () => {
+  for (const level of ['reported', 'minimum', 'estimated']) assert.doesNotMatch(renderProfile({ ...base, conf: level, valConf: level }), /class="confidence /, level);
+  const rumored = renderProfile({ ...base, conf: 'rumored', valConf: 'rumored' });
+  assert.match(rumored, /<span class="confidence rumored">Rumored<\/span><\/div>/);
+  assert.match(rumored, /<small><span class="confidence rumored">Rumored<\/span> · <a href="https:\/\/dealroom\.co\/x"/);
 });
 
 // SITE-4: every explanation ended "On the map, bubble size grows with it.",

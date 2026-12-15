@@ -82,7 +82,7 @@ export function toPagePayload(m, { logo = () => null } = {}) {
       site: c.website, desc: c.description, founded: c.founded, aliases: c.aliases ?? [],
       founders: (c.founders || []).map(p => ({ n: p.name, r: p.role, li: p.linkedin })), parent: c.parent ?? null, traction: c.traction,
       valuation: c.lastRound.postMoneyUsd, raised: c.metrics?.totalRaisedUsd ?? null,
-      raisedConf: c.metrics?.totalRaisedConfidence ?? null, raisedSrc: src(c.metrics?.totalRaisedSource),
+      raisedConf: c.metrics?.totalRaisedConfidence ?? null,
       lastAmount: c.lastRound.amountUsd, lastSeries: c.lastRound.series,
       // Round investors stay in the data file; no page shows them.
       lastDate: c.lastRound.date,

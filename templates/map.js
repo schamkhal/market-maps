@@ -62,7 +62,7 @@ function syncUrl(push = false) {
   } catch { return false; }
 }
 const muted = (text = '—') => `<span class="cell-muted">${text}</span>`;
-// A figure carries a chip only when it is a caveat: an estimate or a rumour.
+// A figure carries a chip only when it is a rumour.
 const caveatChip = level => isCaveat(level) ? `<span class="cell-secondary"><span class="confidence ${level}">${esc(CONFIDENCE[level])}</span></span>` : '';
 function valuationMarkup(company) {
   if (company.valuation == null) return '<span class="cell-secondary">Unknown</span>';
@@ -580,7 +580,7 @@ function renderLegend({ max, maxRadius, compact, hiddenLabels = 0, nameOnly = 0,
     : hiddenLabels ? `${hiddenLabels} ${hiddenLabels === 1 ? 'label is' : 'labels are'} hidden to avoid overlap; hover or focus a mark for its figures. `
     : nameOnly ? 'Where a figure would not fit beside its mark, the label shows the name only; hover or focus a mark for its figures. ' : '';
   note.innerHTML = labelNote + (state.size === 'valuation'
-    ? (DATA.some(isDealPrice) ? 'Estimates, rumored figures and announced acquisition prices' : 'Estimates and rumored figures') + ' say so in their tooltips and profiles. Platform values are excluded. <a href="#methodology">Scoring &amp; data notes ↗</a>'
+    ? (DATA.some(isDealPrice) ? 'Rumored figures and announced acquisition prices' : 'Rumored figures') + ' say so in their tooltips and profiles. Platform values are excluded. <a href="#methodology">Scoring &amp; data notes ↗</a>'
     : 'Total funding is cumulative capital recorded in the dataset, not a company valuation. Platform parent funding is excluded. <a href="#methodology">Data notes ↗</a>');
   const refs = legendReferences(max);
   const radii = refs.map(value => bubbleRadius({ [state.size]: value }, state.size, max, maxRadius) * scale);
