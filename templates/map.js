@@ -33,13 +33,6 @@ let currentRows = [];
 let selectedTrigger = null;
 let mapSignature = '';
 let layoutWidth = 0;
-// The tooltip's company, the one Escape dismissed (closed until the pointer
-// leaves it or focus moves), a pending switch to another mark, and the timer
-// behind both the switch and a delayed close.
-let tooltipFor = null;
-let dismissed = null;
-let pendingFor = null;
-let tooltipTimer = 0;
 // The local arranging tool (npm run admin, never deployed) sets this before
 // the page runs: it supplies hand-placed labels as they are being arranged
 // and reads each layout back. On the live site it is undefined.
@@ -51,6 +44,9 @@ let closingFromHistory = false;
 // The company whose row or mark should take focus back once the list has
 // re-rendered after a history step.
 let refocusId = null;
+// Set while a profile is open and until the reader acts after it closes: focus
+// landing on a mark then is the page giving it back.
+let returningFocus = false;
 const dialog = $('#companyDialog');
 const tooltip = $('#tooltip');
 const plot = $('#plot');
@@ -202,16 +198,7 @@ function initialize() {
     else if (refocusId) triggerFor(refocusId)?.focus({ preventScroll: true });
     refocusId = null;
   });
-  // Tabbing to a mark scrolls it into view: its tooltip follows it while it
-  // stays on screen. Any other tooltip closes when the page scrolls.
-  window.addEventListener('scroll', () => {
-    const focused = document.activeElement;
-    if (!tooltip.hidden && plot.contains(focused) && focused.dataset?.company === tooltipFor) {
-      const box = focused.getBoundingClientRect();
-      if (box.bottom > 0 && box.top < innerHeight) { placeTooltip(box); return; }
-    }
-    hideTooltip();
-  }, { passive: true });
+  window.addEventListener('scroll', () => { tooltip.hidden = true; }, { passive: true });
   // The masthead's company search opens a company on this map in place.
   window.addEventListener('companysearch', event => {
     const { map, id } = event.detail ?? {};
@@ -232,35 +219,28 @@ function initialize() {
   let hovered = null;
   const hover = id => { if (id !== hovered) highlight(hovered = id); };
   plot.addEventListener('pointerover', event => hover(companyAt(event)?.dataset.company ?? null));
-  plot.addEventListener('pointerleave', () => { hover(null); hideTooltipSoon(); });
+  plot.addEventListener('pointerleave', () => { hover(null); tooltip.hidden = true; });
   plot.addEventListener('pointermove', event => {
     const node = companyAt(event);
-    const id = node?.dataset.company ?? null;
     // One hit area can hold the point for two marks; the nearest wins as the pointer moves.
-    hover(id);
-    if (id !== dismissed) dismissed = null;
-    if (event.pointerType === 'touch') { if (!node) hideTooltip(); return; }
-    if (node) pointTooltip(node); else hideTooltipSoon();
+    hover(node?.dataset.company ?? null);
+    if (event.pointerType === 'touch' || !node) { if (!node) tooltip.hidden = true; return; }
+    showTooltip(node.dataset.company, event.clientX + 14, event.clientY + 15);
   });
-  // The tooltip can be hovered (WCAG 1.4.13): it stays open while the
-  // pointer is on it, and its company stays highlighted.
-  tooltip.addEventListener('pointerenter', () => { clearTimeout(tooltipTimer); pendingFor = null; if (tooltipFor) hover(tooltipFor); });
-  tooltip.addEventListener('pointerleave', () => { hover(null); hideTooltipSoon(); });
-  // Escape dismisses it without moving focus or the pointer.
-  document.addEventListener('keydown', event => {
-    if (event.key !== 'Escape' || tooltip.hidden) return;
-    dismissed = tooltipFor;
-    hideTooltip();
-  });
+  // A closed profile hands focus back to its company's mark, so a keyboard
+  // reader keeps their place, but the map comes back as it was: nothing
+  // highlighted or faded and no tooltip. The reader's next key or click on
+  // the page ends that.
+  for (const type of ['keydown', 'pointerdown']) document.addEventListener(type, () => { if (!dialog.open) returningFocus = false; }, true);
   // Keyboard users get the same figures a mouse hover shows.
   plot.addEventListener('focusin', event => {
     const node = event.target.closest('[role="button"][data-company]');
-    if (!node) return;
+    if (!node || returningFocus) return;
     highlight(node.dataset.company);
-    dismissed = null;
-    showTooltipFor(node);
+    const box = node.getBoundingClientRect();
+    showTooltip(node.dataset.company, box.right + 8, box.top);
   });
-  plot.addEventListener('focusout', () => { highlight(null); hideTooltip(); });
+  plot.addEventListener('focusout', () => { highlight(null); tooltip.hidden = true; });
 
   // Crossing the phone breakpoint swaps between the list-only phone page and
   // the reader's chosen view.
@@ -320,7 +300,7 @@ function revealCategory() {
 }
 
 function render() {
-  hideTooltip();
+  tooltip.hidden = true;
   currentRows = sortCompanies(filterCompanies(DATA, state), state.sort, state.reverse);
   $('#search').value = state.query;
   $('#ownership').value = state.ownership;
@@ -359,58 +339,18 @@ function highlight(id) {
   for (const node of plot.querySelectorAll('.is-active')) node.classList.remove('is-active');
   if (id) for (const node of plot.querySelectorAll(`[data-company="${CSS.escape(id)}"]`)) node.classList.add('is-active');
 }
-// The tooltip sits beside the mark it describes, never over it, on whichever
-// side has room. It closes a moment after the pointer has left both the mark
-// and the tooltip, so the pointer can move onto it (WCAG 1.4.13).
-function showTooltipFor(node) {
-  clearTimeout(tooltipTimer);
-  pendingFor = null;
-  const id = node.dataset.company;
-  if (id === dismissed) return;
-  if (id !== tooltipFor || tooltip.hidden) {
-    const company = DATA.find(c => c.id === id);
-    if (!company) return;
-    tooltip.innerHTML = `<b>${esc(company.name)}</b>${tooltipLines(company, state.size).map(line => `<span>${esc(line)}</span>`).join('')}`;
-    tooltip.hidden = false;
-    tooltipFor = id;
-  }
-  placeTooltip(node.getBoundingClientRect());
-}
-// On the way to an open tooltip the pointer can cross a neighbour's mark: the
-// tooltip switches only if the pointer stays there a moment.
-function pointTooltip(node) {
-  const id = node.dataset.company;
-  if (tooltip.hidden || id === tooltipFor) { showTooltipFor(node); return; }
-  if (id === pendingFor) return;
-  clearTimeout(tooltipTimer);
-  pendingFor = id;
-  tooltipTimer = setTimeout(() => showTooltipFor(node), 120);
-}
-function placeTooltip(box) {
-  const { width, height } = tooltip.getBoundingClientRect();
-  const gap = 6, edge = 8;
-  let left = box.right + gap + width <= innerWidth - edge ? box.right + gap
-    : box.left - gap - width >= edge ? box.left - gap - width : null;
-  let top;
-  if (left !== null) top = box.top + box.height / 2 - height / 2;
-  else {
-    // No room on either side: above the mark, or below it.
-    left = box.left + box.width / 2 - width / 2;
-    top = box.top - gap - height >= edge ? box.top - gap - height : box.bottom + gap;
-  }
-  tooltip.style.left = Math.max(edge, Math.min(left, innerWidth - width - edge)) + 'px';
-  tooltip.style.top = Math.max(edge, Math.min(top, innerHeight - height - edge)) + 'px';
-}
-function hideTooltip() {
-  clearTimeout(tooltipTimer);
-  pendingFor = null;
-  tooltip.hidden = true;
-  tooltipFor = null;
-}
-function hideTooltipSoon() {
-  clearTimeout(tooltipTimer);
-  pendingFor = null;
-  tooltipTimer = setTimeout(hideTooltip, 200);
+// The tooltip follows the pointer, just below and to its right, and lets the
+// pointer through. The owner chose this behaviour (December 15, 2026, after
+// trying a version pinned beside the mark): do not change how it looks, where
+// it sits or how it opens and closes without asking the owner directly.
+function showTooltip(id, left, top) {
+  const company = DATA.find(c => c.id === id);
+  if (!company) return;
+  tooltip.innerHTML = `<b>${esc(company.name)}</b>${tooltipLines(company, state.size).map(line => `<span>${esc(line)}</span>`).join('')}`;
+  tooltip.hidden = false;
+  const bounds = tooltip.getBoundingClientRect();
+  tooltip.style.left = Math.max(8, Math.min(left, innerWidth - bounds.width - 8)) + 'px';
+  tooltip.style.top = Math.max(8, Math.min(top, innerHeight - bounds.height - 8)) + 'px';
 }
 
 // The chart frame the map is laid out in. On desktop that is one design
@@ -716,12 +656,12 @@ function openProfile(id, trigger, { push = true } = {}) {
   const wasOpen = dialog.open;
   state.selected = id;
   selectedTrigger = triggerFor(id) || trigger || selectedTrigger;
-  hideTooltip();
+  tooltip.hidden = true;
   $('#companyContent').innerHTML = renderProfile(company);
   const rows = profileRows(), index = rows.findIndex(c => c.id === id);
   $('#dialogPosition').textContent = index >= 0 ? `${index + 1} of ${rows.length}` : '';
   $('#prevCompany').disabled = $('#nextCompany').disabled = rows.length < 2;
-  if (!wasOpen) dialog.showModal();
+  if (!wasOpen) { returningFocus = true; dialog.showModal(); }
   dialog.scrollTop = 0;
   if (!wasOpen) $('#closeDialog').focus({ preventScroll: true });
   if (push && !wasOpen) profilePushed = syncUrl(true); else syncUrl();
