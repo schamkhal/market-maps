@@ -1,0 +1,1041 @@
+{
+ "market": "robot-training-data",
+ "runs": [
+  {
+   "date": "2026-12-15",
+   "pages": 66,
+   "counts": {
+    "unanchored": 44,
+    "thin": 6,
+    "new": 9,
+    "blocked": 4,
+    "error": 1,
+    "fact-missing": 2
+   }
+  }
+ ],
+ "pages": {
+  "config.inc": {
+   "url": "https://config.inc/",
+   "company": "config",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "068d88d60fc39fed",
+   "length": 2446,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "xdof.ai": {
+   "url": "https://www.xdof.ai/",
+   "company": "xdof",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4edbdd4163ee8a3b",
+   "length": 105,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "microagi.ai": {
+   "url": "https://www.microagi.ai/",
+   "company": "microagi",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "54cc885945b8f2f2",
+   "length": 8,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "prismax.ai/blog": {
+   "url": "https://www.prismax.ai/blog",
+   "company": "prismax",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cc5c10846212ee59",
+   "length": 1279,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "build.ai": {
+   "url": "https://www.build.ai/",
+   "company": "build-ai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "22c052fa9f49d2d0",
+   "length": 3255,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ropedia.com": {
+   "url": "https://ropedia.com/",
+   "company": "ropedia",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "18d0a931081e32cb",
+   "length": 6480,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "prismax.ai": {
+   "url": "https://prismax.ai/",
+   "company": "prismax",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "43e17f803b67ed49",
+   "length": 10153,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "mecka.ai": {
+   "url": "https://www.mecka.ai/",
+   "company": "mecka",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "238631b1674b7ff6",
+   "length": 4417,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "humanarchive.ai": {
+   "url": "https://www.humanarchive.ai/",
+   "company": "human-archive",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "da810592cc428562",
+   "length": 296,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "micro1.ai": {
+   "url": "https://www.micro1.ai/",
+   "company": "micro1-robotics",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "27d588393a43d2fe",
+   "length": 3289,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lightwheel.ai": {
+   "url": "https://www.lightwheel.ai/",
+   "company": "lightwheel",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "88fb964fd24c4fb1",
+   "length": 2504,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "doordash.com": {
+   "url": "https://www.doordash.com/",
+   "company": "doordash-tasks",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "scale.com/physical-ai": {
+   "url": "https://scale.com/physical-ai",
+   "company": "scale-physical-ai",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "eb6ed8a200c1e37a",
+   "length": 4425,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "about.doordash.com/en-us/news/how-we-made-dashing-better-in-2026": {
+   "url": "https://about.doordash.com/en-us/news/how-we-made-dashing-better-in-2026",
+   "company": "doordash-tasks",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0a5388fc9007a4d3",
+   "length": 12890,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "nvidianews.nvidia.com/news": {
+   "url": "https://nvidianews.nvidia.com/news",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a60e15133fa74ecd",
+   "length": 5236,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://nvidianews.nvidia.com/rss.xml"
+   ]
+  },
+  "developer.doordash.com/en-US/tasks/TrainingData": {
+   "url": "https://developer.doordash.com/en-US/tasks/TrainingData/",
+   "company": "doordash-tasks",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d0f0f238e67a8938",
+   "length": 1021,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://developer.doordash.com/en-US/blog/rss.xml",
+    "https://developer.doordash.com/en-US/blog/atom.xml"
+   ]
+  },
+  "xdof.ai/about": {
+   "url": "https://www.xdof.ai/about",
+   "company": "xdof",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7c47e8a70e63fa24",
+   "length": 1111,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blogs.nvidia.com/blog": {
+   "url": "https://blogs.nvidia.com/blog",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 404,
+   "status": "error",
+   "reason": "HTTP 404"
+  },
+  "prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding": {
+   "url": "https://www.prismax.ai/blog/prismax-raises-11m-a16z-robotics-funding",
+   "company": "prismax",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4d87f2ebb938b505",
+   "length": 1275,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.nvidia.com/blog": {
+   "url": "https://developer.nvidia.com/blog",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7c98af30d8bcb802",
+   "length": 33857,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lightwheel.ai/blogs": {
+   "url": "https://www.lightwheel.ai/blogs",
+   "company": "lightwheel",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "77fbaed49cf310f1",
+   "length": 9864,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "hub.xyz": {
+   "url": "https://hub.xyz/",
+   "company": "hub",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "036d5c1709c37270",
+   "length": 1736,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "cortexrobot.ai": {
+   "url": "https://cortexrobot.ai/",
+   "company": "cortex-ai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f788769b71d4df99",
+   "length": 2710,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries": {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f0f2555e9273a88e",
+   "length": 21966,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://nvidianews.nvidia.com/rss.xml"
+   ]
+  },
+  "maxinsights.ai": {
+   "url": "https://www.maxinsights.ai/",
+   "company": "maxinsights",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "76e8c0e3e70f77c9",
+   "length": 51,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "blogs.nvidia.com/blog/robotics-simulation-advancements-corl": {
+   "url": "https://blogs.nvidia.com/blog/robotics-simulation-advancements-corl/",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2ef62e9d1c079cd5",
+   "length": 13048,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blogs.nvidia.com/feed/",
+    "https://blogs.nvidia.com/comments/feed/"
+   ]
+  },
+  "appen.com/physical-ai": {
+   "url": "https://appen.com/physical-ai",
+   "company": "appen-physical-ai",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2da4bb250c228df4",
+   "length": 8235,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "toloka.ai/physical-ai": {
+   "url": "https://toloka.ai/physical-ai",
+   "company": "toloka-physical-ai",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c0f7f5769c9257e0",
+   "length": 8586,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "imerit.ai": {
+   "url": "https://imerit.ai/",
+   "company": "imerit-physical-ai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a6a0df00040780c7",
+   "length": 10811,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://imerit.ai/feed/"
+   ]
+  },
+  "huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset": {
+   "url": "https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset",
+   "company": "galaxea-open-world",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2299d50b734b7e97",
+   "length": 11740,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "genrobot.ai": {
+   "url": "https://www.genrobot.ai/",
+   "company": "genrobot",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "04b3f33a36af38f9",
+   "length": 4653,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "hub.xyz/datasets": {
+   "url": "https://hub.xyz/datasets",
+   "company": "hub",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "33201da4d79abaff",
+   "length": 1991,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "praxisrobotics.io": {
+   "url": "https://www.praxisrobotics.io/",
+   "company": "praxis-robotics",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7f55cd4bcec5d5c2",
+   "length": 57,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "developer.nvidia.com/isaac": {
+   "url": "https://developer.nvidia.com/isaac",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9352b5324558e8f0",
+   "length": 4332,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "axonnic.com": {
+   "url": "https://www.axonnic.com/",
+   "company": "axonnic",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f0202c17f1584534",
+   "length": 7234,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "midcentury.xyz": {
+   "url": "https://www.midcentury.xyz/",
+   "company": "midcentury",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "75e7501503c93dfe",
+   "length": 3130,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "huggingface.co/humyn-labs": {
+   "url": "https://huggingface.co/humyn-labs",
+   "company": "humyn-labs",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e60f9e0bbd1f75d5",
+   "length": 1624,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "toloka.ai/robotics": {
+   "url": "https://toloka.ai/robotics",
+   "company": "toloka-physical-ai",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c0f7f5769c9257e0",
+   "length": 8586,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agibot-world.com": {
+   "url": "https://agibot-world.com/",
+   "company": "agibot-world",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7fe0d08fdee1314a",
+   "length": 12,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "memories.ai": {
+   "url": "https://memories.ai/",
+   "company": "memories-ai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "luel.ai": {
+   "url": "https://www.luel.ai/",
+   "company": "luel-egocentric-video",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bc50a5194691f87b",
+   "length": 665,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "genrobot.ai/data/open-dataset": {
+   "url": "https://www.genrobot.ai/data/open-dataset/",
+   "company": "genrobot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4c412bb862070462",
+   "length": 1731,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "midcentury.xyz/blog": {
+   "url": "https://www.midcentury.xyz/blog",
+   "company": "midcentury",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "742dcccec3616b57",
+   "length": 2477,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.midcentury.xyz/blog/rss.xml"
+   ]
+  },
+  "huggingface.co/axisrobotics": {
+   "url": "https://huggingface.co/axisrobotics",
+   "company": "axis-robotics",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "018547d7dcc6b265",
+   "length": 1958,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "memories.ai/press": {
+   "url": "https://memories.ai/press",
+   "company": "memories-ai",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "luel.ai/blog": {
+   "url": "https://www.luel.ai/blog",
+   "company": "luel-egocentric-video",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "48035e2dc7b02dbd",
+   "length": 4413,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter": {
+   "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7d68f52993d84127",
+   "length": 14364,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "humynlabs.ai": {
+   "url": "https://humynlabs.ai/",
+   "company": "humyn-labs",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0b2901f9d1aa1088",
+   "length": 7577,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "axisrobotics.ai": {
+   "url": "https://axisrobotics.ai/",
+   "company": "axis-robotics",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "106bb7adbc1caf55",
+   "length": 4978,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    2
+   ],
+   "status": "fact-missing"
+  },
+  "midcentury.xyz/datasets/catalog": {
+   "url": "https://www.midcentury.xyz/datasets/catalog",
+   "company": "midcentury",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1a52639ae2831fbf",
+   "length": 5124,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "memories.ai/data-catalogue": {
+   "url": "https://memories.ai/data-catalogue",
+   "company": "memories-ai",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "luel.ai/datasets/egocentric-video": {
+   "url": "https://www.luel.ai/datasets/egocentric-video",
+   "company": "luel-egocentric-video",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "152b29baa841514e",
+   "length": 5895,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos": {
+   "url": "https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "741a7f295729e981",
+   "length": 18261,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "humynlabs.ai/datasets": {
+   "url": "https://humynlabs.ai/datasets",
+   "company": "humyn-labs",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ea48acfbcbb9bea2",
+   "length": 768,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "midcentury.xyz/blog/post-training-pi05": {
+   "url": "https://www.midcentury.xyz/blog/post-training-pi05",
+   "company": "midcentury",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0f36bc96c4c8a45c",
+   "length": 16601,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ego.axisrobotics.ai": {
+   "url": "https://ego.axisrobotics.ai/",
+   "company": "axis-robotics",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e12694022816aa2e",
+   "length": 5958,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "axisrobotics.ai/data/simulation": {
+   "url": "https://axisrobotics.ai/data/simulation",
+   "company": "axis-robotics",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1cfa41ab4f8cde8c",
+   "length": 7102,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "luel.ai/marketplace": {
+   "url": "https://www.luel.ai/marketplace",
+   "company": "luel-egocentric-video",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5976e469649cc778",
+   "length": 2919,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "humynlabs.ai/about": {
+   "url": "https://humynlabs.ai/about",
+   "company": "humyn-labs",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "df8c0aeb1bcd212e",
+   "length": 2020,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "midcentury.xyz/blog/steam": {
+   "url": "https://www.midcentury.xyz/blog/steam",
+   "company": "midcentury",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "777e3d36fcd572ec",
+   "length": 14690,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "axisrobotics.ai/blogs": {
+   "url": "https://axisrobotics.ai/blogs",
+   "company": "axis-robotics",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "47cbee4f0d7d31e8",
+   "length": 9259,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "luel.ai/blog/one-million-contributors": {
+   "url": "https://www.luel.ai/blog/one-million-contributors",
+   "company": "luel-egocentric-video",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4c5054d9ab6e7f3f",
+   "length": 5434,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.nvidia.com/blog/enhance-robot-learning-with-synthetic-trajectory-data-generated-by-world-foundation-models": {
+   "url": "https://developer.nvidia.com/blog/enhance-robot-learning-with-synthetic-trajectory-data-generated-by-world-foundation-models",
+   "company": "nvidia-gr00t-dreams",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "061c097e463584b0",
+   "length": 16014,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "humynlabs.ai/blog": {
+   "url": "https://humynlabs.ai/blog",
+   "company": "humyn-labs",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9516b5d22be8c536",
+   "length": 2269,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "axisrobotics.ai/education/faq": {
+   "url": "https://axisrobotics.ai/education/faq",
+   "company": "axis-robotics",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "05e086a321587c4e",
+   "length": 17342,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    2
+   ],
+   "status": "fact-missing"
+  },
+  "luel.ai/blog/pii-redaction-that-keeps-the-recording-intact": {
+   "url": "https://www.luel.ai/blog/pii-redaction-that-keeps-the-recording-intact",
+   "company": "luel-egocentric-video",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9594085730f9ffd5",
+   "length": 3748,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  }
+ }
+}
