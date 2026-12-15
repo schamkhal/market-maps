@@ -721,11 +721,11 @@ The rest of a new map, in order:
 
 US-headquartered companies only. A company is included if it acts on behalf of an *individual* (not a team), spans at least two life surfaces, and *takes actions* rather than only answering questions.
 
-Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada), Sones (UK).
+Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada), Sones (UK), Emergent's Wingman (India).
 
 ### Judged and excluded
 
-Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Fambot and Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy and Pine (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, and Pine its assistant to owner-led businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), Ollie (still operating: it shut down on November 6, 2026), and Martin (an active product: its founders now run Letterbook, and Martin, though still sold, is no longer developed).
+Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy and Pine (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, and Pine its assistant to owner-led businesses), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), Ollie (still operating: it shut down on November 6, 2026), and Martin (an active product: its founders now run Letterbook, and Martin, though still sold, is no longer developed).
 
 Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman (formerly Grammarly) that drafts, sorts, schedules and updates across work apps, each action on your approval; **Microsoft Copilot**, the consumer assistant that books and buys through partner sites with your confirmation; and **Genspark**, a general agent that makes calls, handles email and produces documents. **Comet (Perplexity)** was judged *in* and added earlier: it acts across every authenticated site. Cora and Motion were on the map and moved to the judged list. **Manus** qualified on the criteria but is Singapore-based, so it falls to the US-only scope rule. **Muse** was already on the map.
 
@@ -751,7 +751,17 @@ it had been held back while its agent was still to come. **Ambi**, from Mistlabs
 San Francisco, which follows your conversations when you switch listening on and runs
 Tasks and Routines across your mail, calendar and messages, after $26M led by
 Luminous Ventures and Huaqin; it waited until its privacy notice confirmed it is
-based in the United States. That makes 30.
+based in the United States. That makes 30. On December 14, at the owner's go, three
+more joined. **Fambot**, which turns school email into a daily plan and updates your
+calendar when plans change, moved from the judged list: Ohai, which does the same, is
+on the map, so those calendar updates count as taking actions. **Aside**, an AI
+browser for Mac and Windows whose agent works in the accounts you are signed in to,
+after a $6M seed with Vercel Ventures and Pioneer Fund. **Color**, a proactive
+assistant that books, checks you in and pays with your OK, after a $12.5M seed. That
+makes 33. Emergent's Wingman, an agent in WhatsApp, Telegram and iMessage, meets the
+criteria, but Emergent calls itself Bengaluru-based. The same day Instinct's breadth
+rose from 75 to 80 for paying bills, Maple's distribution fell from 25 to 0 on Maple
+Work alone, and the inclusion rule lost "or credibly intends to".
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 

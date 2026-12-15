@@ -53,6 +53,12 @@
         "company": "Sones",
         "hq": "United Kingdom",
         "note": "London personal agent reached over iMessage, WhatsApp or phone that books, chases, negotiates and cancels for you; €920.6K pre-seed led by Future Present (Dealroom). Qualifies on the criteria but is British."
+      },
+      {
+        "name": "Wingman",
+        "company": "Emergent",
+        "hq": "India",
+        "note": "Emergent’s messaging-first agent in WhatsApp, Telegram and iMessage meets the criteria, but Emergent calls itself Bengaluru-based."
       }
     ],
     "judgedExcluded": [
@@ -90,11 +96,6 @@
         "name": "Microsoft Copilot Autopilot",
         "fails": "scope",
         "why": "Persistent agent inside Microsoft 365 Copilot, in private preview for enterprise customers: an enterprise copilot, explicitly out of scope"
-      },
-      {
-        "name": "Fambot",
-        "fails": "takes actions",
-        "why": "Family reminders and calendar summaries; no bookings, purchases or other transactions. Has raised a $3.5M pre-seed, so it is funded but still fails the criterion."
       },
       {
         "name": "Miso",
@@ -2676,6 +2677,19 @@
             "why": "Maple Work is a desktop app for Mac, Windows and Linux that pairs computers, not phones: its own app on one platform, the 0 anchor. The web, iPhone and Android apps that set 25 are Maple Chat’s."
           }
         ]
+      },
+      {
+        "date": "2026-12-14",
+        "note": "Instinct’s site now shows it sorting out and paying bills with Link or a credit card. Its autonomy stays 80 on the flight-delay example: it tells you a flight is late and reschedules your ride to the airport on its own.",
+        "changes": [
+          {
+            "id": "instinct",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Paying bills is payments, one piece of the 100 anchor, which lifts the 75 anchor by 5, as for Tasks in Gemini; travel bookings count within the 75 anchor, as for Muse."
+          }
+        ]
       }
     ]
   },
@@ -2851,7 +2865,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://instinct.com",
-      "description": "A personal assistant you text or call, with nothing new to install: it works in iMessage, SMS, Google Messages over RCS, Signal, Telegram and email, and now also has its own mobile app. It connects to email, messaging and other apps, uses personal context to manage schedules, bookings and everyday errands, and orders from restaurants, grocery stores and shops through DoorDash.",
+      "description": "A personal assistant you text or call, with nothing new to install: it works in iMessage, SMS, Google Messages over RCS, Signal, Telegram and email, and now also has its own mobile app. It connects to email, messaging and other apps, uses personal context to manage schedules, bookings, trips and everyday errands, sorts out and pays bills, and orders from restaurants, grocery stores and shops through DoorDash.",
       "founded": 2025,
       "founders": [
         {
@@ -2865,11 +2879,19 @@
       "axes": {
         "autonomy": {
           "score": 80,
-          "rationale": "Instinct works across connected apps and real-world errands, joins group chats to plan and buy, and follows up on its own, reaching out first: the 80 anchor. Invite-only, and untested outside early access."
+          "rationale": "Instinct (December 2026) works across connected apps and real-world errands, joins group chats to plan and buy, and follows up on its own, reaching out first: it tells you when your flight is delayed and reschedules your ride to the airport without being asked, working toward your plans on its own initiative: the 80 anchor. Running around the clock on standing goals is not described, so not above it.",
+          "product": "Instinct (December 2026)",
+          "evidence": [
+            "https://instinct.com/"
+          ]
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Instinct works across email, messaging, calendars and other connected apps plus real-world errands such as bookings, tickets, carpools and, through DoorDash, orders from restaurants, grocery stores and shops: work and personal life together with bookings and purchases, the 75 anchor. It has no payments of its own, health or home, so nothing lifts it above."
+          "score": 80,
+          "rationale": "Instinct (December 2026) works across email, messaging, calendars and other connected apps plus real-world errands such as booking tables, finding flights, planning trips and, through DoorDash, orders from restaurants, grocery stores and shops: work and personal life together with bookings and purchases, the 75 anchor. It also sorts out and pays this month’s bills, with Link or a credit card, payments, one piece of the 100 anchor, which lifts it by 5, as for Tasks in Gemini. Travel bookings count within the 75 anchor, as for Muse; health and the home are not covered, so short of 100.",
+          "product": "Instinct (December 2026)",
+          "evidence": [
+            "https://instinct.com/"
+          ]
         },
         "distribution": {
           "score": 75,
@@ -3045,10 +3067,16 @@
           "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
           "publisher": "TechCrunch",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Instinct home page: pays bills with Link or a card; flight-delay rescheduling; iOS and Android apps",
+          "url": "https://instinct.com/",
+          "publisher": "Instinct",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-14"
     },
     {
       "id": "town",
@@ -6863,10 +6891,381 @@
           "url": "https://siliconangle.com/2026/10/12/mistlabs-takes-its-ambi-ai-system-out-of-beta-on-apple-devices-with-26m-in-funding/",
           "publisher": "SiliconANGLE",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Ambi features: Action Spotter, Tasks and Routines",
+          "url": "https://www.ambi.ai/en/features",
+          "publisher": "Ambi",
+          "date": "2026-12-14"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "fambot",
+      "name": "Fambot",
+      "company": "Fambot",
+      "aliases": [],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://fambot.com",
+      "description": "An AI “chief of staff” for parents. It reads school emails and newsletters in Gmail and works with Google Calendar, then texts a daily plan of what to do, bring and decide, with to-dos and a look at the week ahead. When plans change it updates your calendar, with your permission, and you can text it questions or ask it to handle something. Free while in beta on iOS, Android and the web.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "David Reich",
+          "role": "Co-founder & CEO; former president of UnitedMasters and head of Uber Transit",
+          "linkedin": null
+        },
+        {
+          "name": "Greg Karlin",
+          "role": "Co-founder & CTO; former Instagram engineer",
+          "linkedin": null
+        },
+        {
+          "name": "Jason Morrow",
+          "role": "Co-founder; formerly of Google and LinkedIn",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Launched on September 1, 2026 with more than 1,000 families using it; free while in beta.",
+      "axes": {
+        "autonomy": {
+          "score": 25,
+          "rationale": "Fambot (beta) turns school emails and newsletters into a daily plan and to-dos, and updates your calendar only with your permission: multi-step work it does for you, the 20 anchor. Its evening plan goes out by text on its own, the 40 anchor’s working on its own shown in part, which lifts it by 5, as for Ohai. It runs no errands end to end on its own, so short of 40.",
+          "product": "Fambot (beta)",
+          "evidence": [
+            "https://fambot.com/",
+            "https://fambot.com/faqs"
+          ]
+        },
+        "distribution": {
+          "score": 50,
+          "rationale": "Fambot (beta) is its own app on iOS, Android and the web, and it texts you the daily plan and answers your texts: reachable through a channel you already use, the 50 anchor, as for Littlebird. Its to-dos and calendar live in the app, which TechCrunch says sets it apart from agents that only work over text, so it does not live inside your messaging apps (75), and nothing lifts it.",
+          "product": "Fambot (beta)",
+          "evidence": [
+            "https://fambot.com/",
+            "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/"
+          ]
+        },
+        "breadth": {
+          "score": 25,
+          "rationale": "Fambot (beta) reads school emails and newsletters in Gmail and works with Google Calendar for school, activities and family plans: several surfaces within home life, the 25 anchor. Chores and groceries, which the 50 anchor names beside school and the family calendar, are not covered, and it does not read your screen, so nothing lifts it.",
+          "product": "Fambot (beta)",
+          "evidence": [
+            "https://fambot.com/faqs"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Pre-seed",
+        "amountUsd": 3500000,
+        "postMoneyUsd": null,
+        "date": "2026-09-01",
+        "leads": [
+          "NextView Ventures",
+          "Baukunst"
+        ],
+        "otherInvestors": [
+          "Correlation Ventures",
+          "Karman Ventures",
+          "Founders Network"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced with the launch on September 1, 2026. Valuation not disclosed.",
+        "source": {
+          "url": "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/",
+          "publisher": "TechCrunch",
+          "date": "2026-09-01"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 3500000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/",
+          "publisher": "TechCrunch",
+          "date": "2026-09-01"
+        }
+      },
+      "news": [
+        {
+          "title": "Fambot introduces an 'AI chief of staff' for families",
+          "url": "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/",
+          "publisher": "TechCrunch",
+          "date": "2026-09-01"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Fambot home page: daily plan by text; updates your calendar when plans change",
+          "url": "https://fambot.com/",
+          "publisher": "Fambot",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Fambot FAQ: Gmail and Google Calendar; calendar edits only with your permission",
+          "url": "https://fambot.com/faqs",
+          "publisher": "Fambot",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "TechCrunch: $3.5M pre-seed co-led by NextView and Baukunst; three founders; iOS, Android and web",
+          "url": "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "PR Newswire launch release (Webull copy): San Francisco, September 1, 2026",
+          "url": "https://www.webull.com/news/15503345659143168",
+          "publisher": "PR Newswire via Webull",
+          "date": "2026-12-14"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "aside",
+      "name": "Aside",
+      "company": "Aside",
+      "aliases": [],
+      "class": "independent",
+      "category": "workflow",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://aside.com",
+      "description": "An AI browser for Mac and Windows whose agent works inside the accounts you are already signed in to, from email and dashboards to docs and spreadsheets, each task in a tab you can watch. Payments, posts and messages wait for your approval, and a built-in password manager signs the agent in without showing passwords to the AI. Aside Agent, cloud agents that keep working, is in early access; a mobile app is planned.",
+      "founded": 2024,
+      "founders": [
+        {
+          "name": "Jun Kim",
+          "role": "Co-founder & CEO; founding member of Airbridge",
+          "linkedin": null
+        },
+        {
+          "name": "Chanhee Lee",
+          "role": "Co-founder & CPO; founding engineer at Airbridge",
+          "linkedin": null
+        },
+        {
+          "name": "Sanghun Lee",
+          "role": "Co-founder & CTO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "More than 250,000 users since it launched as an AI browser in June 2026, and $4M in annualized revenue in November 2026, the company says.",
+      "axes": {
+        "autonomy": {
+          "score": 20,
+          "rationale": "Aside 2.0’s agent carries out multi-step tasks you start across the sites you are signed in to, and payments, posts and messages wait for your approval: the 20 anchor, as for Comet. Aside Agent’s cloud agents, in early access, run around the clock, but running continuously belongs to a later anchor and no scheduled or recurring tasks are described, so nothing lifts it.",
+          "product": "Aside 2.0",
+          "evidence": [
+            "https://aside.com/blog/aside-raises-6m-seed-round",
+            "https://aside.com/changelog"
+          ]
+        },
+        "distribution": {
+          "score": 0,
+          "rationale": "Aside 2.0 is its own browser on Mac and Windows, which you switch to: its own app on one platform, the 0 anchor, as for Maple Work. Its mobile app is planned and not scored, and other agents such as Muse and Grok Bot can use its browser, a route for agents rather than a channel you already use, so nothing lifts it.",
+          "product": "Aside 2.0",
+          "evidence": [
+            "https://aside.com/blog/aside-raises-6m-seed-round"
+          ]
+        },
+        "breadth": {
+          "score": 55,
+          "rationale": "Aside 2.0 works in whatever you are signed in to on the web, and its own pages show email, dashboards, internal tools, docs and spreadsheets: all of work, the 50 anchor. It pays, with your approval, purchases, one piece of the 75 anchor, which lifts it by 5. Its pages show no personal life or bookings, unlike Comet’s shopping and travel, so short of 60.",
+          "product": "Aside 2.0",
+          "evidence": [
+            "https://aside.com/blog/aside-raises-6m-seed-round",
+            "https://www.ycombinator.com/companies/aside"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 6000000,
+        "postMoneyUsd": null,
+        "date": "2026-12-04",
+        "reportedOn": "2026-12-03",
+        "leads": [],
+        "otherInvestors": [
+          "Y Combinator",
+          "Vercel Ventures",
+          "Transpose Platform",
+          "Pioneer Fund",
+          "Bass Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced on Aside’s blog on December 4, 2026; Axios reported it first on December 3. Angels include Guillermo Rauch, Bryan Kim, Tuomas Artman and Dane Knecht. No lead was named, and the valuation was not disclosed.",
+        "source": {
+          "url": "https://aside.com/blog/aside-raises-6m-seed-round",
+          "publisher": "Aside",
+          "date": "2026-12-04"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 6000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://aside.com/blog/aside-raises-6m-seed-round",
+          "publisher": "Aside",
+          "date": "2026-12-04"
+        }
+      },
+      "news": [
+        {
+          "title": "Aside raises $6M from Y Combinator and the leaders of Vercel, Linear and Cloudflare",
+          "url": "https://aside.com/blog/aside-raises-6m-seed-round",
+          "publisher": "Aside",
+          "date": "2026-12-04"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Aside blog: $6M seed, December 4, 2026; Aside 2.0; 250,000 users",
+          "url": "https://aside.com/blog/aside-raises-6m-seed-round",
+          "publisher": "Aside",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "YC company page: founded 2024, San Francisco, three founders",
+          "url": "https://www.ycombinator.com/companies/aside",
+          "publisher": "Y Combinator",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Aside changelog: Aside 2.0, December 4, 2026",
+          "url": "https://aside.com/changelog",
+          "publisher": "Aside",
+          "date": "2026-12-14"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-14"
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "company": "Color Technologies",
+      "aliases": [
+        "Color Technologies"
+      ],
+      "class": "independent",
+      "category": "executive",
+      "region": "US",
+      "hq": "San Francisco, CA",
+      "website": "https://colorapp.com",
+      "description": "A proactive personal AI you talk to or text, in the browser on Mac or Windows and in an iPhone app. It sends a morning brief, remembers your life and speaks up on its own about birthdays, bills and plans, and in a browser of its own it researches, books, checks you in and buys things with your OK. Paid plans only, from $24.99 a month; Android is on a waitlist.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Kevin Jiang",
+          "role": "CEO",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Sells Pro and Max subscriptions with a seven-day free trial, on the web and iPhone.",
+      "axes": {
+        "autonomy": {
+          "score": 70,
+          "rationale": "Color (December 2026) runs errands in a browser of its own, signing in and checking you in, and buys with your OK: the 40 anchor. Its daily morning brief, the reminders you schedule and the work it does while you sleep are background tasks, the 60 anchor. It speaks up on its own about what is coming, reaching out first, and takes care of things before you ask, working on its own initiative: two pieces of the 80 anchor, a lift of 10. Following up is not described, so short of 80.",
+          "product": "Color (December 2026)",
+          "evidence": [
+            "https://colorapp.com/",
+            "https://live.withcolor.com/terms"
+          ]
+        },
+        "distribution": {
+          "score": 30,
+          "rationale": "Color (December 2026) is its own app in the browser on Mac or Windows and on iPhone, which you go to: the 25 anchor. Its terms list the reminders you schedule among the emails it sends, so reminders reach you by email, a channel you already use, which lifts it by 5, as for Yutori’s reports; you still go to Color to talk to it, so short of 50.",
+          "product": "Color (December 2026)",
+          "evidence": [
+            "https://colorapp.com/",
+            "https://live.withcolor.com/terms"
+          ]
+        },
+        "breadth": {
+          "score": 80,
+          "rationale": "Color (December 2026) covers work and personal life together, from meetings, notes and presentations to birthdays and gifts, with research, bookings and errands in its own browser and purchases with your OK: the 75 anchor. It pays for you with your card, payments, one piece of the 100 anchor, which lifts it by 5, as for Wajo. Health and the home are not covered, so short of 100.",
+          "product": "Color (December 2026)",
+          "evidence": [
+            "https://colorapp.com/"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 12500000,
+        "postMoneyUsd": null,
+        "date": "2026-12-07",
+        "leads": [],
+        "otherInvestors": [
+          "NFX"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "CEO Kevin Jiang told Axios Pro on December 7, 2026 that Color is launching with a $12.5M seed round. NFX lists Color among its seed investments; Unite.AI reports that NFX led and that a16z speedrun took part, which neither the company nor a tier-1 outlet confirms. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+          "publisher": "Axios Pro",
+          "date": "2026-12-07"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 12500000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+          "publisher": "Axios Pro",
+          "date": "2026-12-07"
+        }
+      },
+      "news": [
+        {
+          "title": "Exclusive: Voice AI assistant startup Color launches with $12.5M",
+          "url": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+          "publisher": "Axios Pro",
+          "date": "2026-12-07"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Color home page: morning brief, its own browser, pays with your OK; web and iPhone; plans",
+          "url": "https://colorapp.com/",
+          "publisher": "Color",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Color terms: Color Technologies, Inc., 300 Grant Ave, San Francisco; reminder emails",
+          "url": "https://live.withcolor.com/terms",
+          "publisher": "Color",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "Axios Pro, December 7, 2026: $12.5M seed",
+          "url": "https://www.axios.com/pro/all-deals/2026/12/07/color-voice-ai-seed",
+          "publisher": "Axios Pro",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "NFX AI portfolio: Color, founded 2025, backed at seed",
+          "url": "https://www.nfx.com/generative-ai",
+          "publisher": "NFX",
+          "date": "2026-12-14"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-14"
     }
   ]
 }

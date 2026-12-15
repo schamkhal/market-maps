@@ -5,12 +5,24 @@
     "file": "alexa.png",
     "fetched": "2026-10-07"
   },
+  "aside": {
+    "page": "https://aside.com",
+    "light": "https://aside.com/icon.png?icon.2_302fhptu28g.png",
+    "file": "aside.png",
+    "fetched": "2026-12-15"
+  },
   "chatgpt": {
     "page": "https://apps.apple.com",
     "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/79/89/c77989be-de98-6c64-b2e0-425d52fa86bc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
     "file": "chatgpt.jpg",
     "fetched": "2026-10-07",
     "via": "App Store icon, published by OpenAI OpCo, LLC"
+  },
+  "color": {
+    "page": "https://colorapp.com",
+    "light": "https://colorapp.com/icon/apple-touch-icon.png",
+    "file": "color.png",
+    "fetched": "2026-12-15"
   },
   "comet": {
     "page": "https://apps.apple.com",
@@ -30,6 +42,12 @@
     "light": "https://getduckbill.com/apple-icon.png",
     "file": "duckbill.png",
     "fetched": "2026-10-07"
+  },
+  "fambot": {
+    "page": "https://fambot.com",
+    "light": "https://fambot.com/apple-touch-icon.png",
+    "file": "fambot.png",
+    "fetched": "2026-12-15"
   },
   "folk": {
     "page": "https://www.folk.com",
