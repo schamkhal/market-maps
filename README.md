@@ -1180,15 +1180,16 @@ Axes: **always-on capture** (press to record → always-on audio and camera),
 (announced → mainstream retail in many countries). Focus groups: pendants, bands
 and rings, and AI glasses.
 
-19 entries, 8 US-based; the edition also covers Even Realities, Rokid, RayNeo,
-Memoket, Xiaomi, Alibaba and Baidu (China), Samsung (South Korea), NeoSapien (India), and Brilliant Labs and Halliday (Singapore). Added in November
+23 entries, 8 US-based; the edition also covers Even Realities, Rokid, RayNeo,
+Memoket, INMO, Xiaomi, Alibaba, Baidu, SwitchBot and Anker (China), Samsung (South Korea), NeoSapien (India), Looki (Canada), and Brilliant Labs and Halliday (Singapore). Added in November
 2026: Brilliant Labs, Halliday, Baidu's Xiaodu AI Glasses, RayNeo iO and Looktech.
 Judged and excluded: the OpenAI and Hark devices, Limitless Pendant, Humane Ai Pin,
-Nirva and Lingverse's iKairos (on sale or open for preorder), Rabbit r1 (worn on the
-body), Mentra (for a person's own use), XREAL, Legato, RayNeo X3 Pro and Snap Specs
-(the AI is the point), Pebble Index 01 and Solos AirGo (funding: no outside
-funding or sales figures shown), and Looktech (funding: Kickstarter preorders
-only).
+Nirva and Lingverse's iKairos (on sale or open for preorder), Rabbit r1 and Meta's
+Muse Charm (worn on the body), Mentra (for a person's own use), XREAL, Legato,
+RayNeo X3 Pro, Snap Specs and NIMO (the AI is the point), Pebble Index 01 (funding:
+no investors, and its 13,000 preorders at $75 come to under $1M), Solos AirGo
+(funding: no outside funding or sales figures shown), and Looktech (funding:
+Kickstarter preorders only).
 
 Changed in December 2026: **Samsung Intelligent Eyewear**, camera glasses with Gemini
 built in, sold in Gentle Monster and Warby Parker frames and on preorder in the US
@@ -1257,6 +1258,26 @@ shop gives a shipping window rather than saying its rings have shipped. The agen
 Xiaomi and TAYA, the capture of TAYA and RayNeo iO, and the
 availability of Even Realities and Rokid already followed the criteria and keep their
 scores.
+
+**December 15 refresh** (approved by the owner). Four rows joined, taking the map to
+23: **Looki L1**, a clip-on camera wearable from Toronto backed by a Series A of more
+than $20M led by Ant Group; **INMO GO3**, translation and meeting glasses from Chengdu,
+whose C rounds came to nearly RMB 1 billion in 2026; and two platform products,
+**SwitchBot AI MindClip** (OneRobotics, HKEX: 6600) and **Anker soundcore Work**
+(Anker Innovations, SZSE: 300866), clip recorders like Plaud's NotePin. Looki is at
+65 for capture: one press records video, and Auto Mode samples clips all day once
+switched on, all-day capture shown in part. NIMO's display glasses were judged and
+excluded, and Meta's Muse Charm is carried, not worn. Six scores moved: Samsung's
+availability rose from 25 to 80 (on sale since December 10, online and in shops),
+Sandbar's from 25 to 50 (shipping in the US only) and RayNeo iO's from 75 to 80
+(official stores in seven markets); Rokid's agency rose from 25 to 85, since its China
+app pays, buys movie tickets, hails rides and shops on JD.com, the same evidence as
+Qwen's; Xiaomi's rose from 55 to 60 for voice control of Xiaomi devices; and Bee's
+capture fell from 80 to 70, since a press turns it on. Plaud, RayNeo and Rokid now show
+valuations of at least $1B (Plaud's CEO to the WSJ; RayNeo's unicorn announcement;
+Conant Optical's HKEX filing), the Agent Band's $100M became reported with TBPN
+Digest's interview, Friend's $5.31M seed amount was entered by hand, and the
+pendants group's description no longer says "without a camera".
 
 ## Scope of map 06: AI Scientists
 

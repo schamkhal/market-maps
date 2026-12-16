@@ -29,6 +29,18 @@
     "file": "halliday.png",
     "fetched": "2026-11-07"
   },
+  "inmo": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/3c/7d/7a3c7d5c-892f-1c82-c195-232a94e0dc94/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "file": "inmo.png",
+    "fetched": "2026-12-16"
+  },
+  "looki": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/20/e2/a120e2f6-0023-cab6-123d-b837c9f515b2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "file": "looki.png",
+    "fetched": "2026-12-16"
+  },
   "looktech": {
     "page": "https://www.looktech.ai",
     "light": "https://www.looktech.ai/cdn/shop/files/favicon_fba1baac-5a54-4f14-a976-0f160ceea3db.png?v=1753431457&width=256",
@@ -108,6 +120,18 @@
     "light": "https://cdn.prod.website-files.com/688ce18b1758f3ea44331657/68c4441cb725b9101c12ffb0_webclip.png",
     "file": "sandbar.png",
     "fetched": "2026-11-05"
+  },
+  "soundcore-work": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/e9/95/46e99599-11c1-3b00-6760-3ba23ca3d3c3/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "file": "soundcore-work.png",
+    "fetched": "2026-12-16"
+  },
+  "switchbot-mindclip": {
+    "page": "https://is1-ssl.mzstatic.com",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/4e/88/784e881c-a124-d441-c729-2eb6cd596407/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+    "file": "switchbot-mindclip.png",
+    "fetched": "2026-12-16"
   },
   "taya": {
     "page": "https://tayanecklace.com",
