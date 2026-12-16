@@ -51,7 +51,7 @@ keeps working.
 Every masthead (hub, maps, 404) also carries a company search. Typing lists
 the best matches across all maps as you type, by the name on the map or any other
 name the data knows (`shortName`, `company`, `brand`, `aliases`: "Gyges" finds
-Halliday, "Perplexity" finds Comet). The whole name ranks first, then its start,
+Halliday, "Comet" finds Perplexity Computer). The whole name ranks first, then its start,
 a later word, the initials, a match inside a word, and last a match with a typo
 (one in queries of 4 letters or more, two from 7, never in the first letter).
 ↑/↓ and Enter choose, Esc clears, and `/` jumps to the box from anywhere on a
@@ -412,7 +412,7 @@ and features", dated the day it was checked). Checks stay in the data as the rec
 behind `lastVerified`; the site does not show them or ship them to the browser.
 Validation rule 10 fails any news title that reads like a check.
 
-`shortName` is an optional compact map label (`Comet` for Comet (Perplexity));
+`shortName` is an optional compact map label (`Copilot` for Microsoft Copilot);
 `brand` is the consumer-facing parent a platform product is labelled with.
 
 The market itself carries its presentation facts: `edition` (the map's number,
@@ -785,6 +785,15 @@ runs automations and makes suggestions); Genspark to 60 and 50 (Workflows, and C
 WhatsApp, Telegram, Teams and Slack); and Siri AI's autonomy to 20 with iOS 27.3. Siri
 AI's breadth stays 50: health and the home are pieces of the 100 anchor. Eight
 candidates were judged and left off, and Minds joined the non-US list. The map stays at 32.
+
+On **December 16** the Comet row became **Perplexity Computer**, read from pages the owner
+saved in Safari since perplexity.ai refuses scripted reading. Perplexity's site now lists
+Computer and its Teammates ahead of the Comet browser, so the row scores that agent, as
+ChatGPT's scores dots and Claude's scores Duet. Teammates (a research preview since
+November 6) keep a role, start work when something arrives, follow up and reach out
+first: autonomy 85, from 20. You tag them in Slack, GitHub or Linear, use Computer by
+email and call them by voice: distribution 50, from 25. Perplexity's pages show work
+only, so breadth is 50, from 75, which the owner kept.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 

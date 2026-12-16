@@ -1264,7 +1264,231 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "asOf": "2026-12-15",
+    "labelPins": {
+      "distribution": {
+        "valuation": {
+          "hello-haven": {
+            "form": "name",
+            "x": "right 1",
+            "y": "above 12"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "middle 11",
+            "y": "below 0"
+          }
+        },
+        "raised": {
+          "chatgpt": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "hello-haven": {
+            "form": "inline",
+            "x": "middle 62",
+            "y": "above 8"
+          },
+          "spark": {
+            "form": "stacked",
+            "x": "middle 42",
+            "y": "below 0"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "middle 20",
+            "y": "middle 28"
+          }
+        }
+      },
+      "breadth": {
+        "valuation": {
+          "chatgpt": {
+            "form": "stacked",
+            "x": "right 7",
+            "y": "middle -14"
+          },
+          "comet": {
+            "form": "stacked",
+            "x": "right 6",
+            "y": "middle 3"
+          },
+          "cowork": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle -12"
+          },
+          "genspark": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 7"
+          },
+          "grok-bot": {
+            "form": "stacked",
+            "x": "right 7",
+            "y": "middle 11"
+          },
+          "hark": {
+            "form": "stacked",
+            "x": "middle -30",
+            "y": "middle -32"
+          },
+          "hello-haven": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle -5"
+          },
+          "microsoft-copilot": {
+            "form": "stacked",
+            "x": "middle 8",
+            "y": "above 1"
+          },
+          "mistlabs-ambi": {
+            "form": "name",
+            "x": "right 6",
+            "y": "middle 0"
+          },
+          "ohai": {
+            "form": "stacked",
+            "x": "middle 22",
+            "y": "below 2"
+          },
+          "poke": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "middle 31"
+          },
+          "tab": {
+            "form": "stacked",
+            "x": "middle -19",
+            "y": "middle 17"
+          },
+          "town": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -14"
+          }
+        },
+        "raised": {
+          "aside": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "above 1"
+          },
+          "chatgpt": {
+            "form": "inline",
+            "x": "right 11",
+            "y": "middle -8"
+          },
+          "comet": {
+            "form": "stacked",
+            "x": "right 8",
+            "y": "middle 7"
+          },
+          "cowork": {
+            "form": "stacked",
+            "x": "right 7",
+            "y": "middle -12"
+          },
+          "duckbill": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -9"
+          },
+          "grok-bot": {
+            "form": "inline",
+            "x": "right 10",
+            "y": "middle 4"
+          },
+          "hello-haven": {
+            "form": "stacked",
+            "x": "middle -9",
+            "y": "middle -16"
+          },
+          "littlebird": {
+            "form": "inline",
+            "x": "right 5",
+            "y": "middle 3"
+          },
+          "maple": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "below 0"
+          },
+          "microsoft-copilot": {
+            "form": "stacked",
+            "x": "middle -6",
+            "y": "above 4"
+          },
+          "mistlabs-ambi": {
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle 0"
+          },
+          "ohai": {
+            "form": "stacked",
+            "x": "middle 12",
+            "y": "below 1"
+          },
+          "persona": {
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle 0"
+          },
+          "poke": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "siri": {
+            "form": "inline",
+            "x": "left 6",
+            "y": "middle -2"
+          },
+          "spark": {
+            "form": "inline",
+            "x": "right 9",
+            "y": "middle -2"
+          },
+          "superhuman-go": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 6"
+          },
+          "tab": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 5"
+          },
+          "tomo": {
+            "form": "stacked",
+            "x": "middle 7",
+            "y": "below 0"
+          },
+          "town": {
+            "form": "stacked",
+            "x": "right 8",
+            "y": "middle -17"
+          },
+          "underdog": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 1"
+          },
+          "wabi": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 7"
+          },
+          "wajo": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 8"
+          }
+        }
+      }
+    },
+    "asOf": "2026-12-16",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -2615,6 +2839,33 @@
             "from": 5,
             "to": 20,
             "why": "iOS 27.3, released December 14, acts on up to 1,000 items in one request and runs several home actions at once: multi-step tasks you start, the 20 anchor."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-16",
+        "note": "The Comet row moves to Perplexity Computer, the agent Perplexity now lists ahead of its Comet browser, as ChatGPT's row moved to dots and Claude's to Duet. Scored on Perplexity's Teammates help pages and changelog.",
+        "changes": [
+          {
+            "id": "comet",
+            "axis": "autonomy",
+            "from": 20,
+            "to": 85,
+            "why": "The row now scores Perplexity Computer, whose Teammates (research preview since November 6, 2026) keep a role, start work when something arrives, follow up and reach out first: the 80 anchor, lifted 5 by running continuously, as for Claude Duet. Sensitive actions still need approval."
+          },
+          {
+            "id": "comet",
+            "axis": "distribution",
+            "from": 25,
+            "to": 50,
+            "why": "Teammates can be tagged in Slack, GitHub and Linear, Computer takes tasks by email and Teammates take voice calls: reachable through channels you use, the 50 anchor itself, as for ChatGPT's dots. Comet was its own app (25)."
+          },
+          {
+            "id": "comet",
+            "axis": "breadth",
+            "from": 75,
+            "to": 50,
+            "why": "Perplexity's Teammates pages show work only (Slack, Gmail, GitHub, Linear, support tickets, metrics): all of work, the 50 anchor. Comet's 75 rested on browsing your own sites; bookings and purchases in Computer are not shown on the pages read."
           }
         ]
       }
@@ -4130,33 +4381,52 @@
     },
     {
       "id": "comet",
-      "name": "Comet (Perplexity)",
-      "shortName": "Comet",
+      "name": "Perplexity Computer",
       "company": "Perplexity",
-      "aliases": [],
+      "aliases": [
+        "Comet",
+        "Comet (Perplexity)",
+        "Perplexity Teammates",
+        "Teammates",
+        "Personal Computer"
+      ],
       "class": "platform",
       "category": "workflow",
       "brand": "Perplexity",
       "region": "US",
       "hq": "San Francisco, CA",
-      "website": "https://comet.perplexity.ai",
-      "description": "Perplexity's agentic browser. It works through the sessions you are already logged into, so it can research a trip, compare options, fill in forms, and book, buy, send or pay on your behalf across any site. Launched July 2025, free since October 2025.",
+      "website": "https://www.perplexity.ai/hub/products/computer",
+      "description": "Perplexity's agent, which its site now lists ahead of the Comet browser. Computer works on its own computer and browser, and since November 6, 2026 its Teammates take on ongoing work: each keeps a role until you change it, watches the tools you connect, starts work when something arrives, follows up and reaches out when it needs you. You tag Teammates in Slack, GitHub or Linear, use Computer by email, and call Teammates by voice on iOS, Android, CarPlay and the web. Comet, the AI browser launched in July 2025, is still Perplexity's browser for Mac, Windows, iOS and Android.",
       "founded": 2022,
       "founders": [],
       "parent": "Perplexity — private, and valued as an answer engine and search business rather than as a personal-agent product. The June 2026 round was raised specifically to fund Comet, but the company's headline valuation prices everything Perplexity does.",
-      "traction": "$200M raised for Comet in June 2026; total funding ~$1.7B",
+      "traction": "Teammates in research preview since November 6, 2026 on individual Max and Enterprise plans (Pro isn't included); $200M raised for Comet in June 2026; total funding ~$1.7B",
       "axes": {
         "autonomy": {
-          "score": 20,
-          "rationale": "Comet carries out multi-step errands across every site you are signed into, but writes such as booking and paying ask before they fire: the 20 anchor exactly."
+          "score": 85,
+          "rationale": "Perplexity Computer with Teammates (research preview, December 2026): a Teammate keeps a role until you change it, starts work when something arrives in the tools it watches, follows up and reaches out when it needs you: the 80 anchor. Watching those tools until you change its role is running continuously, one piece of the 100 anchor, which lifts it by 5, as for Claude Duet. Sensitive actions still wait for your approval, so it stops short of 100's minimal oversight.",
+          "product": "Perplexity Computer with Teammates (research preview, December 2026)",
+          "evidence": [
+            "https://www.perplexity.ai/help-center/en/articles/2026102601-perplexity-teammates",
+            "https://www.perplexity.ai/help-center/en/articles/2026120202-multiplayer-teammates"
+          ]
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Anything you can do on a website you are signed into: shopping, travel, forms, email in the browser."
+          "score": 50,
+          "rationale": "Perplexity Computer with Teammates (research preview, December 2026) works from the tools you connect, such as Slack, Gmail, GitHub and Linear, and on its own desktop and browser for sites without a connector. Perplexity's examples are bug reports, metrics, market research, support tickets and pull requests: all of work, the 50 anchor. Personal errands, bookings and purchases are not shown on Perplexity's Teammates pages, so nothing lifts it.",
+          "product": "Perplexity Computer with Teammates (research preview, December 2026)",
+          "evidence": [
+            "https://www.perplexity.ai/help-center/en/articles/2026102601-perplexity-teammates"
+          ]
         },
         "distribution": {
-          "score": 25,
-          "rationale": "Comet is Perplexity’s own browser, which you switch to: its own app that you go to, the 25 anchor. Working inside every site you are signed into happens inside that app; it is not reachable through channels you already use (50), so nothing lifts it."
+          "score": 50,
+          "rationale": "Perplexity Computer with Teammates (research preview, December 2026) lives in Perplexity's own apps on the web, desktop and phone, and you can also tag a Teammate in Slack, GitHub or Linear, use Computer by email and call a Teammate by voice, CarPlay included: reachable through channels you already use, the 50 anchor itself, as for ChatGPT's dots. The Chrome extension brings Computer into a browser, not into a messaging app, so it does not lift the score.",
+          "product": "Perplexity Computer with Teammates (research preview, December 2026)",
+          "evidence": [
+            "https://www.perplexity.ai/help-center/en/articles/2026102601-perplexity-teammates",
+            "https://www.perplexity.ai/changelog"
+          ]
         }
       },
       "lastRound": {
@@ -4186,26 +4456,50 @@
           "date": "2026-11-30"
         },
         {
-          "title": "Perplexity raises $200 million for Comet: the AI browser is the agent economy front door",
-          "url": "https://www.techtimes.com/articles/318028/20260608/perplexity-raises-200-million-comet-ai-browser-agent-economy-front-door.htm",
-          "publisher": "TechTimes",
-          "date": "2026-06-08"
+          "title": "Multiagent in Computer, teammates on mobile, and the Perplexity Chrome extension",
+          "url": "https://www.perplexity.ai/changelog/multiagent-teammates-on-mobile-and-chrome-extension",
+          "publisher": "Perplexity",
+          "date": "2026-11-24"
         },
         {
-          "title": "Perplexity raises $200M for Comet as AI browsers become the agent-economy front door",
-          "url": "https://opentools.ai/news/perplexity-raises-200m-comet-ai-browser-agent-economy-front-door",
-          "publisher": "OpenTools",
-          "date": "2026-06-08"
+          "title": "Teammates, fully local Computer on Mac, and Voice mode",
+          "url": "https://www.perplexity.ai/changelog/teammates-fully-local-computer-on-mac-and-voice-mode",
+          "publisher": "Perplexity",
+          "date": "2026-11-06"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-16",
       "checks": [
         {
           "title": "Latest Comet coverage: no news since the June 2026 round found",
           "url": "https://www.techtimes.com/articles/318028/20260608/perplexity-raises-200-million-comet-ai-browser-agent-economy-front-door.htm",
           "publisher": "Tech Times",
           "date": "2026-11-06"
+        },
+        {
+          "title": "Teammates help: own ongoing work, watch connected tools, follow up and reach out; tag in Slack, GitHub and Linear; voice on iOS, Android and CarPlay; research preview on Max and Enterprise",
+          "url": "https://www.perplexity.ai/help-center/en/articles/2026102601-perplexity-teammates",
+          "publisher": "Perplexity Help Center",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Multiplayer Teammates: group work in Projects and Slack channels; sensitive actions need the owner's approval",
+          "url": "https://www.perplexity.ai/help-center/en/articles/2026120202-multiplayer-teammates",
+          "publisher": "Perplexity Help Center",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Perplexity changelog: Teammates (November 6, 2026); Multiagent, voice calls from phone and CarPlay, Chrome extension (November 24); Computer by email (August)",
+          "url": "https://www.perplexity.ai/changelog",
+          "publisher": "Perplexity",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Comet page: AI browser for Mac, Windows, iOS and Android; personal assistant for inboxes, groceries, trips and calendars",
+          "url": "https://www.perplexity.ai/comet",
+          "publisher": "Perplexity",
+          "date": "2026-12-16"
         }
       ]
     },

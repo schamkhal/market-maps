@@ -26,9 +26,9 @@
   },
   "comet": {
     "page": "https://apps.apple.com",
-    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/5b/19/ce5b1989-c250-9bfc-8a78-936acdaa3fa8/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-    "file": "comet.jpg",
-    "fetched": "2026-10-07",
+    "light": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/7a/b2/677ab271-6701-8d57-1a2a-1db736f82fe1/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+    "file": "comet.png",
+    "fetched": "2026-12-16",
     "via": "App Store icon, published by Perplexity AI, Inc."
   },
   "cowork": {
