@@ -11,6 +11,12 @@
     "file": "agentcard.png",
     "fetched": "2026-12-05"
   },
+  "agentcash": {
+    "page": "https://agentcash.dev",
+    "light": "https://agentcash.dev/icon.svg",
+    "file": "agentcash.svg",
+    "fetched": "2026-12-16"
+  },
   "agentcore-payments": {
     "page": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
     "light": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-ipad-144-smile.png",
@@ -217,6 +223,12 @@
     "light": "https://www.t54.ai/favicon.ico",
     "file": "t54-labs.ico",
     "fetched": "2026-11-07"
+  },
+  "tollbit": {
+    "page": "https://tollbit.com",
+    "light": "https://tollbit.com/icons/apple-touch-icon.png",
+    "file": "tollbit.png",
+    "fetched": "2026-12-16"
   },
   "visa": {
     "page": "https://usa.visa.com",

@@ -1,0 +1,1891 @@
+{
+ "market": "agentic-commerce",
+ "runs": [
+  {
+   "date": "2026-12-15",
+   "pages": 117,
+   "counts": {
+    "unanchored": 99,
+    "fact-missing": 1,
+    "error": 1,
+    "new": 3,
+    "blocked": 11,
+    "thin": 2
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "pages": 117,
+   "counts": {
+    "unanchored": 99,
+    "fact-missing": 1,
+    "error": 1,
+    "new": 3,
+    "blocked": 11,
+    "thin": 2
+   }
+  }
+ ],
+ "pages": {
+  "catena.com": {
+   "url": "https://catena.com/",
+   "company": "catena-labs",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "22ac26e1b11ab8ae",
+   "length": 3081,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "natural.com": {
+   "url": "https://www.natural.com/",
+   "company": "natural",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0143840efdac320b",
+   "length": 7379,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.natural.com/rss.xml"
+   ]
+  },
+  "docs.catena.com": {
+   "url": "https://docs.catena.com/",
+   "company": "catena-labs",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c0688c6e467c5a6e",
+   "length": 4075,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "gokite.ai": {
+   "url": "https://gokite.ai/",
+   "company": "kite",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "182375bfb3b24d48",
+   "length": 2163,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sapiom.ai": {
+   "url": "https://www.sapiom.ai/",
+   "company": "sapiom",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "76af998d9540c972",
+   "length": 5580,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "monid.ai": {
+   "url": "https://monid.ai/",
+   "company": "monid",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "76c02bb3101c6d19",
+   "length": 2737,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "docs.gokite.ai/kite-agent-passport/service-provider-guide": {
+   "url": "https://docs.gokite.ai/kite-agent-passport/service-provider-guide",
+   "company": "kite",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "71791ba66b7420cd",
+   "length": 6401,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "crossmint.com/announcement/confidential-onramping-solana": {
+   "url": "https://www.crossmint.com/announcement/confidential-onramping-solana",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bc1ad8143155c048",
+   "length": 13871,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.crossmint.com/rss.xml",
+    "https://www.crossmint.com/announcement/rss.xml"
+   ]
+  },
+  "skyfire.xyz": {
+   "url": "https://skyfire.xyz/",
+   "company": "skyfire",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "43fe76103ccc514b",
+   "length": 4507,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rye.com": {
+   "url": "https://rye.com/",
+   "company": "rye",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f5f09b5ad11d8ab7",
+   "length": 3911,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "docs.skyfire.xyz/docs/platform-structure": {
+   "url": "https://docs.skyfire.xyz/docs/platform-structure",
+   "company": "skyfire",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2a96b3273626f511",
+   "length": 4531,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "catena.com/blog": {
+   "url": "https://catena.com/blog",
+   "company": "catena-labs",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bd6ee3fa0b57f9e2",
+   "length": 2269,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "docs.catena.com/changelog.md": {
+   "url": "https://docs.catena.com/changelog.md",
+   "company": "catena-labs",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "status": "error",
+   "reason": "not a page (text/markdown)"
+  },
+  "natural.com/blog": {
+   "url": "https://www.natural.com/blog",
+   "company": "natural",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "676a5e06cdc41273",
+   "length": 6040,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.natural.com/rss.xml"
+   ]
+  },
+  "crossmint.com/announcement/introducing-menta": {
+   "url": "https://www.crossmint.com/announcement/introducing-menta",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "74809cf1e864080a",
+   "length": 11974,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.crossmint.com/rss.xml",
+    "https://www.crossmint.com/announcement/rss.xml"
+   ]
+  },
+  "rye.com/blog": {
+   "url": "https://rye.com/blog",
+   "company": "rye",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "513677aef2e1e07b",
+   "length": 8621,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "catena.com/blog/banking-governance-platform-for-ai-agents-open": {
+   "url": "https://catena.com/blog/banking-governance-platform-for-ai-agents-open",
+   "company": "catena-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fcaf46ee68c0cd9e",
+   "length": 4749,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "docs.catena.com/llms.txt": {
+   "url": "https://docs.catena.com/llms.txt",
+   "company": "catena-labs",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2604a66d443954c0",
+   "length": 10377,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "docs.skyfire.xyz/docs/wallet-funding": {
+   "url": "https://docs.skyfire.xyz/docs/wallet-funding",
+   "company": "skyfire",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "77119a26253aa063",
+   "length": 2906,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "natural.com/blog/accept": {
+   "url": "https://www.natural.com/blog/accept",
+   "company": "natural",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6cceba6951c69767",
+   "length": 8360,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.natural.com/rss.xml"
+   ]
+  },
+  "nevermined.ai": {
+   "url": "https://nevermined.ai/",
+   "company": "nevermined",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d10b3f90b2aa478b",
+   "length": 6899,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "crossmint.com/announcement/introducing-quorum-signers": {
+   "url": "https://www.crossmint.com/announcement/introducing-quorum-signers",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6fe1cd44051fa349",
+   "length": 10158,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.crossmint.com/rss.xml",
+    "https://www.crossmint.com/announcement/rss.xml"
+   ]
+  },
+  "firmly.ai": {
+   "url": "https://www.firmly.ai/",
+   "company": "firmly",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "97c50471676172b7",
+   "length": 4738,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rye.com/blog/agentic-commerce-startups": {
+   "url": "https://rye.com/blog/agentic-commerce-startups",
+   "company": "rye",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d27dbb81f521d02d",
+   "length": 31393,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "catena.com/blog/catena-receives-conditional-occ-approval-for-a-national-trust-bank-built-for-ai-agents": {
+   "url": "https://catena.com/blog/catena-receives-conditional-occ-approval-for-a-national-trust-bank-built-for-ai-agents",
+   "company": "catena-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d7981758231d3e46",
+   "length": 2929,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "natural.com/blog/voice": {
+   "url": "https://www.natural.com/blog/voice",
+   "company": "natural",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "81121e1a6f00fbfb",
+   "length": 12141,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.natural.com/rss.xml"
+   ]
+  },
+  "solvapay.com": {
+   "url": "https://www.solvapay.com/",
+   "company": "solvapay",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4bd47c85ea8cf5aa",
+   "length": 9945,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "nevermined.ai/blog": {
+   "url": "https://nevermined.ai/blog",
+   "company": "nevermined",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ed39cee3036d22b6",
+   "length": 3948,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "firmly.ai/blog": {
+   "url": "https://www.firmly.ai/blog",
+   "company": "firmly",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e8fc17125021fcc3",
+   "length": 1722,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "crossmint.com/solutions/agentic-payments": {
+   "url": "https://www.crossmint.com/solutions/agentic-payments",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5f00c6f26e6d7e1a",
+   "length": 3632,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "usa.visa.com": {
+   "url": "https://usa.visa.com/",
+   "company": "visa",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "84afbe42adcccce9",
+   "length": 1537,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "catena.com/blog/introducing-catena-assure": {
+   "url": "https://catena.com/blog/introducing-catena-assure",
+   "company": "catena-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b651ecefc62a3b49",
+   "length": 4680,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "natural.com/blog/welcoming-ai-agents-into-banking": {
+   "url": "https://www.natural.com/blog/welcoming-ai-agents-into-banking",
+   "company": "natural",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "83f4332b0651d80d",
+   "length": 17776,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.natural.com/rss.xml"
+   ]
+  },
+  "firmly.ai/about": {
+   "url": "https://www.firmly.ai/about",
+   "company": "firmly",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bcd80c0da66142b1",
+   "length": 2911,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "nevermined.ai/docs/getting-started/ai-agent-purchase": {
+   "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
+   "company": "nevermined",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "dd9b5d55efd1855a",
+   "length": 14258,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "crossmint.com/solutions/ai-agents": {
+   "url": "https://www.crossmint.com/solutions/ai-agents",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5f00c6f26e6d7e1a",
+   "length": 3632,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.visa.com/capabilities/visa-intelligent-commerce": {
+   "url": "https://developer.visa.com/capabilities/visa-intelligent-commerce",
+   "company": "visa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "86e7c7c0e777f6c8",
+   "length": 12264,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "mastercard.com": {
+   "url": "https://www.mastercard.com/",
+   "company": "mastercard",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html": {
+   "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
+   "company": "mastercard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "mastercard.com/global/en/news-and-trends/stories/2026/36-hours-to-build-trust-in-machine-driven-commerce.html": {
+   "url": "https://www.mastercard.com/global/en/news-and-trends/stories/2026/36-hours-to-build-trust-in-machine-driven-commerce.html",
+   "company": "mastercard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html": {
+   "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html",
+   "company": "mastercard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay/insights/agentic-tokenization-explained.html": {
+   "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay/insights/agentic-tokenization-explained.html",
+   "company": "mastercard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "catena.com/blog/x402-on-catena-dollar-accounts-controls-and-evidence": {
+   "url": "https://catena.com/blog/x402-on-catena-dollar-accounts-controls-and-evidence",
+   "company": "catena-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "122bb001440e9734",
+   "length": 6205,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://catena.com/rss.xml"
+   ]
+  },
+  "stripe.com": {
+   "url": "https://stripe.com/",
+   "company": "stripe",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "45d394deb79e4162",
+   "length": 13810,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "firmly.ai/blog/holiday-ai-ready": {
+   "url": "https://www.firmly.ai/blog/holiday-ai-ready",
+   "company": "firmly",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "71a001d79cc8e2da",
+   "length": 4498,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "usa.visa.com/about-visa/newsroom/press-releases.releaseId.21961.html": {
+   "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21961.html",
+   "company": "visa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "27f462b733f7ffa6",
+   "length": 6410,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "crossmint.com/team": {
+   "url": "https://www.crossmint.com/team",
+   "company": "crossmint",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a02be7906cf26605",
+   "length": 4230,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "nevermined.ai/blog/agent-spending-limits": {
+   "url": "https://nevermined.ai/blog/agent-spending-limits",
+   "company": "nevermined",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "547bc47b9c9ae614",
+   "length": 6929,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "paypal.com": {
+   "url": "https://www.paypal.com/",
+   "company": "paypal",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "coinbase.com": {
+   "url": "https://www.coinbase.com/",
+   "company": "coinbase-x402",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "google.com": {
+   "url": "https://www.google.com/",
+   "company": "google-ucp",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ab126c45afbc74d8",
+   "length": 124,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "developers.google.com/merchant/ucp": {
+   "url": "https://developers.google.com/merchant/ucp",
+   "company": "google-ucp",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "33209fda41ad366f",
+   "length": 7276,
+   "changed": "2026-12-15",
+   "changedAt": "2026-12-16T00:29:56.334Z",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens": {
+   "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens",
+   "company": "stripe",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ea176442db8d17b8",
+   "length": 13279,
+   "changed": "2026-12-15",
+   "changedAt": "2026-12-16T00:29:55.494Z",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "shopify.com": {
+   "url": "https://www.shopify.com/",
+   "company": "shopify",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "18276d8c3433d6bd",
+   "length": 7144,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "stripe.com/blog": {
+   "url": "https://stripe.com/blog",
+   "company": "stripe",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3b5f53f12d19556f",
+   "length": 22553,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "alipay.com": {
+   "url": "https://www.alipay.com/",
+   "company": "alipay-ai-pay",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "276a8bc458036a1a",
+   "length": 3,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "nevermined.ai/blog/zinc-in-the-catalog": {
+   "url": "https://nevermined.ai/blog/zinc-in-the-catalog",
+   "company": "nevermined",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bc43ef9c5106ada7",
+   "length": 8236,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "coinbase.com/blog": {
+   "url": "https://www.coinbase.com/blog",
+   "company": "coinbase-x402",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "adyen.com": {
+   "url": "https://www.adyen.com/",
+   "company": "adyen-agentic",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3d23a73256af72a2",
+   "length": 3977,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "razorpay.com": {
+   "url": "https://razorpay.com/",
+   "company": "razorpay-agentic",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e1343e3951fff885",
+   "length": 42455,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html": {
+   "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22276.html",
+   "company": "visa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "de3897cb2f4c93b5",
+   "length": 4114,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "stripe.com/use-cases/agentic-commerce": {
+   "url": "https://stripe.com/use-cases/agentic-commerce",
+   "company": "stripe",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a4a0dde982428ad8",
+   "length": 12018,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "shopify.com/news": {
+   "url": "https://www.shopify.com/news",
+   "company": "shopify",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "24d763156ca11aaf",
+   "length": 2258,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "coinbase.com/blog/coinbase-and-aws-let-publishers-accept-agents-as-customers-via-x402": {
+   "url": "https://www.coinbase.com/blog/coinbase-and-aws-let-publishers-accept-agents-as-customers-via-x402",
+   "company": "coinbase-x402",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "adyen.com/press-and-media": {
+   "url": "https://www.adyen.com/press-and-media",
+   "company": "adyen-agentic",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "45b8e4e1aae7ab17",
+   "length": 1114,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "razorpay.com/newsroom": {
+   "url": "https://razorpay.com/newsroom",
+   "company": "razorpay-agentic",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2b668fbec2f11b78",
+   "length": 4411,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://razorpay.com/newsroom/feed/"
+   ]
+  },
+  "moonpay.com/newsroom": {
+   "url": "https://www.moonpay.com/newsroom",
+   "company": "moonpay-agents",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9d625f6ae6985b08",
+   "length": 11757,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "stripe.com/blog/everything-we-announced-at-sessions-2026": {
+   "url": "https://stripe.com/blog/everything-we-announced-at-sessions-2026",
+   "company": "stripe",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "afdfb8ed0b842f8b",
+   "length": 59673,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "shopify.com/agentic": {
+   "url": "https://www.shopify.com/agentic",
+   "company": "shopify",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e5c99dc3f7e5bcb3",
+   "length": 5446,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "adyen.com/press-and-media/adyen-agentic": {
+   "url": "https://www.adyen.com/press-and-media/adyen-agentic",
+   "company": "adyen-agentic",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ab232ca440b2881d",
+   "length": 6602,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "razorpay.com/agentic-payments": {
+   "url": "https://razorpay.com/agentic-payments/",
+   "company": "razorpay-agentic",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "84e89abc925b256c",
+   "length": 18876,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents": {
+   "url": "https://support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents",
+   "company": "moonpay-agents",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8bddc876f76c48dd",
+   "length": 15752,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds": {
+   "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+   "company": "stripe",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d9aabade426965f0",
+   "length": 13020,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga": {
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+   "company": "agentcore-payments",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ffac25b5e9f9a566",
+   "length": 7099,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "moonpay.com/newsroom/moonpay-agents": {
+   "url": "https://www.moonpay.com/newsroom/moonpay-agents",
+   "company": "moonpay-agents",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3798f6753fc36383",
+   "length": 8215,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developer.americanexpress.com/products/nextgen-agentic-payments/overview": {
+   "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+   "company": "amex-ace",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "shopify.com/news/a-stronger-network": {
+   "url": "https://www.shopify.com/news/a-stronger-network",
+   "company": "shopify",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2cc82b3153b0dc6a",
+   "length": 8260,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "razorpay.com/newsroom/razorpay-goes-live-on-meta-business-agent-enabling-payments-inside-whatsapp-business-app": {
+   "url": "https://razorpay.com/newsroom/razorpay-goes-live-on-meta-business-agent-enabling-payments-inside-whatsapp-business-app/",
+   "company": "razorpay-agentic",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "067f833e3ee79812",
+   "length": 5008,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://razorpay.com/newsroom/feed/"
+   ]
+  },
+  "americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html": {
+   "url": "https://www.americanexpress.com/en-us/newsroom/articles/innovation/american-express-debuts-agentic-commerce-experiences--ace--devel.html",
+   "company": "amex-ace",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f475d13dea3efc97",
+   "length": 18926,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale": {
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-payments-is-now-generally-available-enabling-agents-to-transact-safely-and-autonomously-at-scale/",
+   "company": "agentcore-payments",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "427fa1c7b7b7540c",
+   "length": 19802,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit": {
+   "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/",
+   "company": "razorpay-agentic",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5749f4539fb4af7c",
+   "length": 6483,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://razorpay.com/newsroom/feed/"
+   ]
+  },
+  "blog.cloudflare.com": {
+   "url": "https://blog.cloudflare.com/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3b9675b69c4e6a03",
+   "length": 8661,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.cloudflare.com/rss/"
+   ]
+  },
+  "shopify.com/news/ai-commerce-at-scale": {
+   "url": "https://www.shopify.com/news/ai-commerce-at-scale",
+   "company": "shopify",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "514f02cd3bf9a074",
+   "length": 9063,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members": {
+   "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/",
+   "company": "amex-ace",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1248c69c51eb8aa5",
+   "length": 14040,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "moonpay.com/newsroom/open-wallet-standard": {
+   "url": "https://www.moonpay.com/newsroom/open-wallet-standard",
+   "company": "moonpay-agents",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1e79523593f5dd67",
+   "length": 11772,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl": {
+   "url": "https://developers.cloudflare.com/ai-crawl-control/features/pay-per-crawl/what-is-pay-per-crawl/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e04ac7ffcd3c002f",
+   "length": 4720,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments": {
+   "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+   "company": "agentcore-payments",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "948daf256ae3bce2",
+   "length": 18113,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "t54.ai": {
+   "url": "https://www.t54.ai/",
+   "company": "t54-labs",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "32dec3ae1f9d5f61",
+   "length": 4665,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html": {
+   "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22866.html",
+   "company": "visa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "77211df5c54afaad",
+   "length": 7086,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.cloudflare.com/monetization-gateway": {
+   "url": "https://blog.cloudflare.com/monetization-gateway/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6ff9547acf9a0c5c",
+   "length": 22863,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "shopify.com/news/bfcm-data-2026": {
+   "url": "https://www.shopify.com/news/bfcm-data-2026",
+   "company": "shopify",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "21a511ae0741123f",
+   "length": 6836,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "americanexpress.com/us/merchant/accept-the-card.html": {
+   "url": "https://www.americanexpress.com/us/merchant/accept-the-card.html",
+   "company": "amex-ace",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fc3c810f4fbe33b4",
+   "length": 19839,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.com": {
+   "url": "https://agentcard.com/",
+   "company": "agentcard",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "007e623f0ea4b57c",
+   "length": 15964,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "antom.com": {
+   "url": "https://www.antom.com/",
+   "company": "antom-agentic",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e98a51f492c776d9",
+   "length": 11277,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "paysponge.com": {
+   "url": "https://paysponge.com/",
+   "company": "sponge",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4d8054a0bdaacbe8",
+   "length": 2134,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "t54.ai/blog": {
+   "url": "https://www.t54.ai/blog",
+   "company": "t54-labs",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7816f3043452bb63",
+   "length": 1531,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "docs.agentcard.com": {
+   "url": "https://docs.agentcard.com/",
+   "company": "agentcard",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5aa7ee6296980311",
+   "length": 5037,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.cloudflare.com/pay-per-use": {
+   "url": "https://blog.cloudflare.com/pay-per-use/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4c4b786690f7fcdd",
+   "length": 19758,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.ai": {
+   "url": "https://agentcard.ai/",
+   "company": "alchemy-agentcard",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "dfac8378211d296d",
+   "length": 6194,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "agentcard.com/blog": {
+   "url": "https://agentcard.com/blog",
+   "company": "agentcard",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b3beaef9460fe5e4",
+   "length": 4793,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html": {
+   "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+   "company": "visa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fd5a0388c57f2934",
+   "length": 18314,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "t54.ai/docs/products/claw-credit/payments": {
+   "url": "https://www.t54.ai/docs/products/claw-credit/payments",
+   "company": "t54-labs",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4128f08f684a7821",
+   "length": 3701,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "snaplii.com": {
+   "url": "https://www.snaplii.com/",
+   "company": "snaplii-a2m",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "65ecfdc9bbcc136d",
+   "length": 4864,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.ai/blog": {
+   "url": "https://agentcard.ai/blog",
+   "company": "alchemy-agentcard",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cb6516d7f9fb457c",
+   "length": 1862,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.cloudflare.com/tag/payments": {
+   "url": "https://blog.cloudflare.com/tag/payments/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2366371339c95c5a",
+   "length": 3162,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.cloudflare.com/tag/payments/rss"
+   ]
+  },
+  "antom.com/news": {
+   "url": "https://www.antom.com/news",
+   "company": "antom-agentic",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "076f90abcf06a077",
+   "length": 4346,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.com/pricing": {
+   "url": "https://agentcard.com/pricing",
+   "company": "agentcard",
+   "kind": "pricing",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ee6ef928148387bb",
+   "length": 4561,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ralio.ai": {
+   "url": "https://ralio.ai/",
+   "company": "ralio",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt unreachable (ENOTFOUND)"
+  },
+  "t54.ai/blog/t54-labs-raises-5m-seed-round": {
+   "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+   "company": "t54-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5f09a93cb353d7d3",
+   "length": 5089,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "snaplii.com/blog": {
+   "url": "https://www.snaplii.com/blog",
+   "company": "snaplii-a2m",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fa44490d20b6dda8",
+   "length": 4884,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.snaplii.com/feed.xml"
+   ]
+  },
+  "blog.cloudflare.com/tag/x402": {
+   "url": "https://blog.cloudflare.com/tag/x402/",
+   "company": "cloudflare-pay-per-use",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9d3cdc89ca8f5733",
+   "length": 3432,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.cloudflare.com/tag/x402/rss"
+   ]
+  },
+  "agentcard.com/about": {
+   "url": "https://agentcard.com/about",
+   "company": "agentcard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1f301eefe57ce3ca",
+   "length": 2299,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions": {
+   "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
+   "company": "antom-agentic",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "601bfb8ad1d4e0a2",
+   "length": 9113,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "snaplii.com/a2m": {
+   "url": "https://www.snaplii.com/a2m",
+   "company": "snaplii-a2m",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bc08abae5603a611",
+   "length": 7686,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.com/get-started": {
+   "url": "https://agentcard.com/get-started",
+   "company": "agentcard",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "29e3a8132daa2f04",
+   "length": 1601,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "snaplii.com/blog/why-ai-agents-need-their-own-payment-layer": {
+   "url": "https://www.snaplii.com/blog/why-ai-agents-need-their-own-payment-layer",
+   "company": "snaplii-a2m",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "204e7c8abac82103",
+   "length": 8179,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agentcard.com/blog/agentcard-raises-8m": {
+   "url": "https://agentcard.com/blog/agentcard-raises-8m",
+   "company": "agentcard",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c5dc6a7cc5a1fcfa",
+   "length": 2262,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  }
+ }
+}

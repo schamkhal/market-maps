@@ -73,14 +73,6 @@
         }
       ]
     },
-    "monid": {
-      "pages": [
-        {
-          "url": "https://monid.ai/",
-          "kind": "home"
-        }
-      ]
-    },
     "kite": {
       "pages": [
         {
@@ -592,8 +584,32 @@
     "ralio": {
       "pages": [
         {
-          "url": "https://ralio.ai/",
+          "url": "https://ralio.co/",
           "kind": "home"
+        }
+      ]
+    },
+    "tollbit": {
+      "pages": [
+        {
+          "url": "https://tollbit.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://tollbit.com/blog/",
+          "kind": "blog"
+        }
+      ]
+    },
+    "agentcash": {
+      "pages": [
+        {
+          "url": "https://agentcash.dev/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.merit.systems/blog",
+          "kind": "blog"
         }
       ]
     }

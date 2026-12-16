@@ -940,15 +940,16 @@ LingBot-World 2.0 fell from 65 to 60.
 
 Infrastructure built for AI agents to pay and buy. A company is included if it
 *lets AI agents pay or buy* (moves money, issues credentials or completes checkout
-for an agent), is *built for agents* (the product exists because software, not a
-person, is the buyer), and is *offered to others*.
+for an agent, paying a payee the agent chooses; a service that holds providers' keys
+and resells their calls does not qualify), is *built for agents* (the product exists
+because software, not a person, is the buyer), and is *offered to others*.
 
 Axes: **spending autonomy** (completes checkout with each payment approved → agents pay one another
 with no person in the loop), **reach** (one merchant → any merchant on any payment
 method) and, as the alternative vertical axis, **availability** (announced →
 live at scale). Focus groups: payments and wallets, and checkout and catalog.
 
-32 entries, 23 of them US-based. The edition also covers Shopify and Snaplii A2M
+33 entries, 24 of them US-based. The edition also covers Shopify and Snaplii A2M
 (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore),
 SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Added in November 2026: MoonPay
 Agents, Amazon's AgentCore Payments, American Express ACE, Cloudflare Pay Per Use,
@@ -956,18 +957,22 @@ Antom Agentic Payments, t54 Labs, Sponge, Locus and Alchemy's AgentCard. Nekuda 
 the map on December 5, 2026: its site and docs now offer only WebMCP tools for
 merchants, with no wallet or payment product. Henry Labs left it on December 8, 2026:
 its site and docs name no investor or round, the round a data provider lists could not
-be confirmed, and two named app customers are not material traction. Judged and excluded: Basis Theory,
-Lithic, Marqeta, Highnote, Forter, Checkout.com, Paymove, Tempo and the Machine
-Payments Protocol (covered on Stripe's row), PayOS and Pliant (built for agents:
-Pliant's business cards are open to agents as one more channel), Payman, and
-Microsoft's Copilot Checkout and ChatGPT's Instant Checkout, and Causa Prima
+be confirmed, and two named app customers are not material traction. Monid left it on
+December 15, 2026 under the reseller line (see below). Judged and excluded: Basis Theory,
+Lithic, Marqeta, Highnote, Rain, Forter, Checkout.com, Klarna, Google Pay, Tempo and
+the Machine Payments Protocol (covered on Stripe's row) and Pliant (built for agents:
+Pliant's business cards are open to agents as one more channel, Klarna is a payment
+option inside others' agent checkouts, and Google Pay is covered on Google's row),
+Payman, and Microsoft's Copilot Checkout and ChatGPT's Instant Checkout, and Causa Prima
 (offered to others: Causa Prima's agents pay a company's own supplier invoices, and
-agent builders cannot use it), ShopAgentic, Azoma, Klarna, Channel3, Nekuda, AIsa,
-Nava, Lava and Beltic (lets agents pay or buy: Channel3's checkout is still coming
-soon, AIsa resells data and APIs to agents, Nava checks agents' onchain trades, Lava
-now sells an AI assistant for office work, and Beltic verifies agents arriving at a
-business's sites rather than letting them pay), Henry Labs (funding: not yet shown), and Prava and Locus (funding:
-a grant and an accelerator only).
+agent builders cannot use it), ShopAgentic, AgentShop, Azoma, Paymove, Channel3,
+Nekuda, AIsa, Orthogonal, Monid, Nava, Lava and Beltic (lets agents pay or buy:
+Paymove's agents sell rather than pay, Channel3's checkout is still coming soon, AIsa,
+Orthogonal and Monid resell other providers' APIs to agents, Nava checks agents'
+onchain trades, Lava now sells an AI assistant for office work, and Beltic verifies
+agents arriving at a business's sites rather than letting them pay), Henry Labs and
+PayOS (funding: not yet shown), X Pay (funding: $1M), and Prava and Locus (funding: a
+grant and an accelerator only).
 
 Changed in December 2026: **Agentcard**, a Y Combinator company that lets agents pay
 with their users' own cards or cards it issues (not Alchemy's AgentCard, which the
@@ -991,6 +996,20 @@ grant program and an accelerator are not venture investment, leaving 32. Sponge'
 May 2026 seed, from 645 Ventures, Founders Future, Leonis Capital, Multimodal
 Ventures and Kevin Moore, amount undisclosed, was entered by hand.
 
+Changed on December 15, 2026 (refresh): **the reseller line.** The first criterion now
+requires that the agent pay a payee it chooses, through a wallet, card, account or
+protocol. A service that holds providers' keys and resells their calls to agents does
+not qualify. AIsa was already judged this way; Monid, which sells agents third-party
+tools from one workspace balance, left the map (`excluded`, its full row kept on its
+entry), and Orthogonal stays off it. **TollBit**, which lets sites charge AI bots and
+agents per use for their content (over 10,000 sites), joined at 60, 30 and 75 (reach
+held to one category, content, at the owner's call), and
+**AgentCash**, Merit Systems' local USDC wallet that agents pay x402 and MPP sellers
+from, at 80, 50 and 75. Sapiom now offers only card purchases within a budget the user
+sets, so its spending autonomy went from 60 to 40. Ralio's site, now at ralio.co, names
+Faster Payments, Bacs and SEPA, so its reach went from 50 to 60, as for Natural and
+Catena. The map has 33 entries.
+
 Also on December 6, **spending autonomy moved to six steps** and its 0 was re-anchored. No company on the map only hands off to a person to pay, so 0 is now checkout with each payment approved; 20 pays without approval at one merchant or for one product a person budgeted for, or with any limits left to the app built on it; 40 spends within limits set in advance; 60 also pays per call or from cards or a balance funded in advance; 80 holds its own funded balance or wallet; 100 is unchanged. Razorpay moved from the limits step to 20 alongside Prava, because its UPI Reserve Pay limit is approved for one merchant, and Cloudflare Pay Per Use moved up to 60 with the other per-request payments.
 
 **Between anchors** (December 7, 2026). As on AI Scientists, a score between two
@@ -1001,9 +1020,11 @@ that next anchor, never as far as reaching it. Each piece of the next anchor lif
 when shown in full but for one stated limit. A score is not held below an anchor it
 meets, plans do not lift, and more of the anchor already met does not lift.
 
-- *Spending autonomy* (steps of 20). Toward 80, a funded wallet or account that
-  agents pay from by policy, owned by the person or organization rather than by the
-  agent, lifts by 10. Toward 100, agents being paid into their own wallets and needing
+- *Spending autonomy* (steps of 20). Toward 80, a funded wallet or account for each
+  agent, which it pays from by policy, owned by the person or organization rather than
+  by the agent, lifts by 10. One balance that all of a user's agents or keys draw on
+  does not lift (Snaplii A2M, Ralio), and an account opened for each agent does
+  (Catena). Toward 100, agents being paid into their own wallets and needing
   no account, limit or approval from a person each lift by 5.
 - *Merchant reach* (steps of 25). Toward 50, an opted-in network, or a set of more
   than 50 merchants or services, not shown to number in the thousands, lifts by 5.

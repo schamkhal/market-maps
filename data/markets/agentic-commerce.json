@@ -22,7 +22,7 @@
     ],
     "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers Shopify and Snaplii A2M (Canada), Alipay (China), Razorpay (India), Adyen (Netherlands), Antom (Singapore), SolvaPay (Sweden), Nevermined (Switzerland) and Ralio (UK). Each profile gives the headquarters.",
     "inclusion": [
-      "Lets AI agents pay or buy: moves money, issues credentials, or completes checkout for an agent",
+      "Lets AI agents pay or buy: moves money, issues credentials, or completes checkout for an agent, paying a payee the agent chooses; a service that holds providers’ keys and resells their calls does not qualify",
       "Built for agents: the product exists because software, not a person, is the buyer",
       "Offered to others: developers, merchants or agent builders can use it"
     ],
@@ -65,8 +65,8 @@
       },
       {
         "name": "Klarna",
-        "fails": "lets AI agents pay or buy",
-        "why": "Its Agentic Product Protocol (December 2025) is a product catalog for agents to search and compare; it does not complete checkout or move money"
+        "fails": "built for agents",
+        "why": "Klarna’s pay-later is a payment option agents use inside others’ checkouts, such as Stripe’s Shared Payment Tokens, and its Agentic Product Protocol is a product catalog for agents to search and compare. It has no agent payment product of its own, as for Checkout.com."
       },
       {
         "name": "Checkout.com",
@@ -75,8 +75,8 @@
       },
       {
         "name": "Paymove",
-        "fails": "built for agents",
-        "why": "Polish QR-code payments for parking, transit and invoices (a €2.1M seed); agent payments are a later plan"
+        "fails": "lets AI agents pay or buy",
+        "why": "Polish QR-code payments for parking, transit and invoices (a €2.1M seed). Its MCP server lets a merchant’s AI agent create a checkout and close the sale, which the customer pays: agents sell through it rather than pay."
       },
       {
         "name": "Channel3",
@@ -274,18 +274,18 @@
       },
       {
         "name": "PayOS",
-        "fails": "built for agents",
-        "why": "A payments-data API for any business: card, bank and business data, screening and retry signals. Paying with Mastercard agent tokens is one use. Outside funding is not yet shown."
+        "fails": "funding",
+        "why": "A payments-data API for any business that now also sells agent products: PayOS Wallet, a self-serve card vault for agentic commerce, and Agent Tokens. Outside funding is not yet shown."
       },
       {
         "name": "Pliant",
         "fails": "built for agents",
-        "why": "A Berlin provider of commercial cards and spend management for businesses, which opened its cards to AI agents over MCP. Agents are one more channel for cards built for people."
+        "why": "A Berlin provider of commercial cards and spend management for businesses. Its Agentic Payments, cards and accounts for AI agents, are in early access inside the same card platform: agents are one more channel for cards built for people."
       },
       {
         "name": "AIsa",
         "fails": "lets AI agents pay or buy",
-        "why": "Its site sells agents a resource layer of premium data and more than 6,000 APIs, billed per result: agents pay AIsa for what it resells rather than paying others through it."
+        "why": "Its site sells agents more than 6,000 APIs and premium data behind one key, billed per call or result: agents pay AIsa for what it resells rather than paying a payee they choose. It has raised $6.5M, including a seed co-led by Alibaba and Tribe Capital (July 2026)."
       },
       {
         "name": "Nava",
@@ -295,7 +295,7 @@
       {
         "name": "Lava",
         "fails": "lets AI agents pay or buy",
-        "why": "Formerly Lava Payments, an agent-payments startup; its site, lava.so, now sells an AI teammate for office work."
+        "why": "Formerly Lava Payments, an agent-payments startup; its site, lava.so, now sells an AI teammate for office work, and its old Lava Build page is retired."
       },
       {
         "name": "Henry Labs",
@@ -619,6 +619,192 @@
         "name": "Beltic",
         "fails": "lets AI agents pay or buy",
         "why": "Know-your-agent verification for businesses that receive AI agent traffic on their sites, APIs and MCP servers: it identifies each agent, applies the business’s rules and flags risky actions ($7.3M seed led by Norwest, 2026). It checks agents rather than letting them pay, like Nava."
+      },
+      {
+        "name": "Monid",
+        "fails": "lets AI agents pay or buy",
+        "why": "A marketplace that sells AI agents more than 4,500 third-party tools: a workspace tops up one balance with Monid, which holds the providers’ access and makes each call, so agents pay Monid for what it resells rather than paying a payee they choose, the line AIsa and Orthogonal are judged on. It raised a $7.7M seed led by Long Journey Ventures (October 2026), $9.8M in all, and was on this map until this edition.",
+        "removedOn": "2026-12-15",
+        "outcome": "excluded",
+        "record": {
+          "id": "monid",
+          "name": "Monid",
+          "company": "Monid",
+          "aliases": [],
+          "class": "independent",
+          "category": "payments",
+          "region": "US",
+          "hq": "San Francisco, CA",
+          "website": "https://monid.ai",
+          "description": "Marketplace and router where AI agents find third-party tools and pay for them per call at runtime, with no human checkout; failed calls are not billed. It is often described as OpenRouter for tools rather than models.",
+          "founded": null,
+          "founders": [
+            {
+              "name": "Shengkun Ye",
+              "role": null,
+              "linkedin": "https://www.linkedin.com/in/shengkun-ye/"
+            },
+            {
+              "name": "Feiyou Guo",
+              "role": null,
+              "linkedin": "https://www.linkedin.com/in/feiyouguo/"
+            }
+          ],
+          "parent": null,
+          "traction": "Its site lists 4,540 tools from more than 113 providers (December 15, 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
+          "axes": {
+            "autonomy": {
+              "score": 80,
+              "rationale": "Monid agents pay per call from a funded account as they use tools, with no person approving each payment: the 80 anchor word for word."
+            },
+            "reach": {
+              "score": 25,
+              "rationale": "Limited to the tools listed in its own marketplace."
+            },
+            "availability": {
+              "score": 75,
+              "rationale": "Live and self-serve for agent developers: the 75 anchor."
+            }
+          },
+          "lastRound": {
+            "series": "Seed",
+            "amountUsd": 7700000,
+            "postMoneyUsd": null,
+            "date": "2026-10-06",
+            "leads": [
+              "Long Journey Ventures"
+            ],
+            "otherInvestors": [
+              "Madrona",
+              "Essence VC",
+              "Pioneer Fund",
+              "1984 Ventures"
+            ],
+            "confidence": "reported",
+            "postMoneyConfidence": "undisclosed",
+            "note": "Follows a $2.1M pre-seed in September 2026 led by 1984 Ventures. Valuation not disclosed.",
+            "source": {
+              "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
+              "publisher": "Dealroom",
+              "date": "2026-10-06"
+            }
+          },
+          "earlierRounds": [
+            {
+              "series": "Pre-seed",
+              "amountUsd": 2100000,
+              "date": "2026-09-01",
+              "leads": [],
+              "confidence": "reported",
+              "note": null,
+              "source": {
+                "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
+                "publisher": "Dealroom",
+                "date": "2026-09-01"
+              }
+            }
+          ],
+          "metrics": {
+            "totalRaisedUsd": 9800000,
+            "totalRaisedConfidence": "reported",
+            "totalRaisedSource": {
+              "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
+              "publisher": "Dealroom",
+              "date": "2026-10-06"
+            }
+          },
+          "news": [
+            {
+              "title": "Monid raises $7.7M seed to be the checkout counter for AI agents",
+              "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
+              "publisher": "Dealroom",
+              "date": "2026-10-06"
+            },
+            {
+              "title": "Monid raises $7.7 million to plug AI agents into pay-per-use tools",
+              "url": "https://cryptobriefing.com/monid-raises-7-7-million-ai-agents-tools/",
+              "publisher": "Crypto Briefing",
+              "date": "2026-10-06"
+            }
+          ],
+          "checks": [
+            {
+              "title": "Monid site: 4,300+ tools across 110+ providers",
+              "url": "https://monid.ai",
+              "publisher": "Monid",
+              "date": "2026-12-05"
+            },
+            {
+              "title": "Monid $2.1M pre-seed, September 1, 2026",
+              "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
+              "publisher": "Dealroom",
+              "date": "2026-12-07"
+            },
+            {
+              "title": "Monid site: 4,500+ tools across 113+ providers; no funding post on the site or blog",
+              "url": "https://monid.ai",
+              "publisher": "Monid",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Forkast: $7.7M seed led by Long Journey Ventures, announced October 6, 2026; $9.8M in total",
+              "url": "https://forkast.news/monids-7-7m-seed-signals-the-first-dedicated-infrastructure-raise-for-agent-commerce/",
+              "publisher": "Forkast",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Monid site: 4,540 tools across 113+ providers; one balance for all tools",
+              "url": "https://monid.ai/",
+              "publisher": "Monid",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Monid docs: wallet is the workspace’s balance, topped up through Stripe",
+              "url": "https://docs.monid.ai/api/wallet.html",
+              "publisher": "Monid",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Monid docs: introduction",
+              "url": "https://docs.monid.ai/",
+              "publisher": "Monid",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Dealroom: Monid $7.7M seed",
+              "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
+              "publisher": "Dealroom",
+              "date": "2026-12-15"
+            }
+          ],
+          "locked": [],
+          "lastVerified": "2026-12-15"
+        }
+      },
+      {
+        "name": "Orthogonal",
+        "fails": "lets AI agents pay or buy",
+        "why": "Resells 97 APIs to agents through one connection: Orthogonal holds each provider’s key and makes the call, so agents pay Orthogonal for what it resells rather than paying a payee they choose. It raised a $4.3M seed led by Pantera Capital (June 2026)."
+      },
+      {
+        "name": "Google Pay",
+        "fails": "built for agents",
+        "why": "Google’s general-purpose wallet. It is the way to pay inside Google’s UCP checkout for agents, which is covered on Google’s row."
+      },
+      {
+        "name": "AgentShop",
+        "fails": "lets AI agents pay or buy",
+        "why": "Brazilian startup ($2M) whose single agent runs a retailer’s own sales, marketing and customer service; it does not let outside agents buy."
+      },
+      {
+        "name": "X Pay",
+        "fails": "funding",
+        "why": "Amsterdam; per-call payments for API sellers over x402. Its reported $1M (October 2026) is below $2M, and no investors are named."
+      },
+      {
+        "name": "Rain",
+        "fails": "built for agents",
+        "why": "A stablecoin card-issuing platform for businesses; it issues Sponge’s Visa card. Agent Vaults (November 10, 2026) let agents spend stablecoin balances through single-use Visa and Mastercard cards: general card issuing that adds an agent feature, like Lithic, Marqeta and Highnote."
       }
     ],
     "axes": {
@@ -665,222 +851,148 @@
     "labelPins": {
       "reach": {
         "valuation": {
-          "adyen-agentic": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 10"
-          },
           "agentcard": {
             "form": "name",
-            "x": "right 4",
-            "y": "middle -1"
+            "x": "left 2",
+            "y": "middle 8"
           },
           "agentcore-payments": {
             "form": "stacked",
-            "x": "left 3",
-            "y": "middle 15"
-          },
-          "alchemy-agentcard": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -12"
-          },
-          "alipay-ai-pay": {
-            "form": "inline",
-            "x": "right 4",
-            "y": "middle 0"
-          },
-          "antom-agentic": {
-            "form": "inline",
-            "x": "right 0",
-            "y": "middle -1"
-          },
-          "cloudflare-pay-per-use": {
-            "form": "stacked",
-            "x": "left 4",
-            "y": "middle 6"
-          },
-          "google-ucp": {
-            "form": "stacked",
-            "x": "left 0",
-            "y": "middle 1"
-          },
-          "kite": {
-            "form": "name",
-            "x": "left 0",
-            "y": "middle -10"
-          },
-          "mastercard": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 1"
-          },
-          "monid": {
-            "form": "name",
-            "x": "right 0",
-            "y": "middle 11"
-          },
-          "moonpay-agents": {
-            "form": "stacked",
-            "x": "middle -15",
+            "x": "middle -27",
             "y": "middle -21"
           },
-          "paypal": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -9"
-          },
-          "sapiom": {
-            "form": "name",
-            "x": "middle -28",
-            "y": "middle 8"
-          },
-          "shopify": {
-            "form": "inline",
-            "x": "right 1",
-            "y": "middle 6"
-          },
-          "skyfire": {
-            "form": "name",
-            "x": "right 0",
-            "y": "middle 7"
-          },
-          "snaplii-a2m": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -13"
-          },
-          "solvapay": {
-            "form": "name",
-            "x": "middle 22",
-            "y": "below 3"
-          },
-          "stripe": {
-            "form": "stacked",
-            "x": "middle -17",
-            "y": "middle -22"
-          },
-          "t54-labs": {
-            "form": "name",
-            "x": "middle 23",
-            "y": "below 0"
-          }
-        },
-        "raised": {
-          "adyen-agentic": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle 20"
-          },
-          "agentcard": {
-            "form": "stacked",
-            "x": "left 3",
-            "y": "middle 7"
-          },
-          "agentcore-payments": {
-            "form": "stacked",
-            "x": "left 3",
-            "y": "middle 20"
-          },
           "alchemy-agentcard": {
             "form": "stacked",
-            "x": "right 2",
-            "y": "middle -8"
+            "x": "right 7",
+            "y": "middle -15"
           },
           "alipay-ai-pay": {
-            "form": "stacked",
+            "form": "inline",
             "x": "right 3",
-            "y": "middle 8"
+            "y": "middle 3"
           },
           "amex-ace": {
             "form": "stacked",
-            "x": "middle 13",
+            "x": "middle 33",
             "y": "above 6"
           },
           "antom-agentic": {
             "form": "inline",
-            "x": "right 6",
-            "y": "middle 1"
-          },
-          "catena-labs": {
-            "form": "stacked",
-            "x": "middle 29",
-            "y": "above 1"
-          },
-          "crossmint": {
-            "form": "stacked",
-            "x": "middle -12",
-            "y": "middle -22"
+            "x": "right 5",
+            "y": "middle -2"
           },
           "google-ucp": {
             "form": "stacked",
             "x": "left 4",
-            "y": "middle -4"
-          },
-          "kite": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -5"
+            "y": "middle 3"
           },
           "mastercard": {
             "form": "stacked",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "monid": {
-            "form": "stacked",
-            "x": "middle -19",
-            "y": "middle -12"
+            "x": "right 8",
+            "y": "middle -1"
           },
           "moonpay-agents": {
-            "form": "stacked",
-            "x": "middle -20",
-            "y": "middle -19"
+            "form": "inline",
+            "x": "middle 86",
+            "y": "above 6"
           },
-          "nevermined": {
-            "form": "stacked",
-            "x": "middle 7",
-            "y": "middle 22"
+          "natural": {
+            "form": "name",
+            "x": "middle 4",
+            "y": "above 6"
           },
           "paypal": {
             "form": "inline",
-            "x": "right 3",
-            "y": "middle -3"
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "sapiom": {
+            "form": "name",
+            "x": "left 1",
+            "y": "middle 9"
           },
           "shopify": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 6"
-          },
-          "skyfire": {
-            "form": "stacked",
-            "x": "middle 6",
-            "y": "below 2"
-          },
-          "snaplii-a2m": {
-            "form": "stacked",
-            "x": "middle 27",
-            "y": "above 1"
-          },
-          "solvapay": {
-            "form": "stacked",
-            "x": "middle 19",
-            "y": "below 0"
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 3"
           },
           "stripe": {
             "form": "stacked",
-            "x": "middle -15",
+            "x": "middle -18",
+            "y": "middle -19"
+          }
+        },
+        "raised": {
+          "agentcard": {
+            "form": "stacked",
+            "x": "middle -23",
+            "y": "middle 20"
+          },
+          "agentcash": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 6"
+          },
+          "agentcore-payments": {
+            "form": "stacked",
+            "x": "middle -8",
+            "y": "middle -18"
+          },
+          "alchemy-agentcard": {
+            "form": "stacked",
+            "x": "right 8",
             "y": "middle -15"
+          },
+          "alipay-ai-pay": {
+            "form": "inline",
+            "x": "right 7",
+            "y": "middle 2"
+          },
+          "catena-labs": {
+            "form": "stacked",
+            "x": "middle -11",
+            "y": "middle -31"
+          },
+          "coinbase-x402": {
+            "form": "stacked",
+            "x": "middle 21",
+            "y": "below 0"
+          },
+          "mastercard": {
+            "form": "stacked",
+            "x": "right 8",
+            "y": "middle -1"
+          },
+          "moonpay-agents": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -16",
+            "keep": true
+          },
+          "natural": {
+            "form": "stacked",
+            "x": "middle 6",
+            "y": "above 7"
+          },
+          "paypal": {
+            "form": "inline",
+            "x": "right 8",
+            "y": "middle -1"
+          },
+          "shopify": {
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle 2"
+          },
+          "stripe": {
+            "form": "stacked",
+            "x": "middle -31",
+            "y": "middle -19"
           },
           "t54-labs": {
             "form": "stacked",
-            "x": "right 3",
-            "y": "middle 11"
-          },
-          "visa": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 16"
+            "x": "middle -4",
+            "y": "below 0"
           }
         }
       },
@@ -896,20 +1008,25 @@
             "x": "middle 0",
             "y": "above 4"
           },
+          "agentcash": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "above 56"
+          },
           "agentcore-payments": {
             "form": "stacked",
-            "x": "left 2",
-            "y": "middle 0"
+            "x": "middle -8",
+            "y": "below 3"
           },
           "alchemy-agentcard": {
-            "form": "inline",
+            "form": "stacked",
             "x": "right 2",
             "y": "middle 0"
           },
           "alipay-ai-pay": {
             "form": "stacked",
             "x": "right 2",
-            "y": "middle 13"
+            "y": "middle 10"
           },
           "amex-ace": {
             "form": "stacked",
@@ -923,28 +1040,28 @@
           },
           "catena-labs": {
             "form": "name",
-            "x": "middle -3",
-            "y": "above 8"
+            "x": "middle -26",
+            "y": "above 5"
           },
           "cloudflare-pay-per-use": {
             "form": "stacked",
-            "x": "right 3",
-            "y": "middle 15"
+            "x": "middle 23",
+            "y": "middle 26"
           },
           "coinbase-x402": {
             "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
+            "x": "right 5",
+            "y": "middle -7"
           },
           "crossmint": {
-            "form": "name",
-            "x": "middle -38",
-            "y": "above 2"
+            "form": "stacked",
+            "x": "middle -25",
+            "y": "middle -25"
           },
           "firmly": {
             "form": "name",
-            "x": "middle 20",
-            "y": "middle 12"
+            "x": "right 4",
+            "y": "below 4"
           },
           "google-ucp": {
             "form": "stacked",
@@ -952,34 +1069,29 @@
             "y": "above 2"
           },
           "kite": {
-            "form": "name",
+            "form": "inline",
             "x": "right 3",
-            "y": "middle 5"
+            "y": "middle 1"
           },
           "mastercard": {
-            "form": "stacked",
-            "x": "left 10",
-            "y": "middle 0"
-          },
-          "monid": {
-            "form": "name",
-            "x": "middle 18",
-            "y": "below 39"
+            "form": "inline",
+            "x": "left 4",
+            "y": "middle 4"
           },
           "moonpay-agents": {
             "form": "stacked",
-            "x": "middle -32",
-            "y": "below 2"
+            "x": "left 9",
+            "y": "above 15"
           },
           "natural": {
             "form": "name",
-            "x": "right 5",
-            "y": "middle 6"
+            "x": "right 4",
+            "y": "middle 7"
           },
           "nevermined": {
-            "form": "name",
-            "x": "middle -4",
-            "y": "below 4"
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
           },
           "paypal": {
             "form": "stacked",
@@ -998,13 +1110,13 @@
           },
           "rye": {
             "form": "name",
-            "x": "right 4",
+            "x": "right 2",
             "y": "middle 0"
           },
           "sapiom": {
             "form": "name",
-            "x": "middle -3",
-            "y": "above 0"
+            "x": "left 4",
+            "y": "middle -2"
           },
           "shopify": {
             "form": "stacked",
@@ -1013,33 +1125,38 @@
           },
           "skyfire": {
             "form": "name",
-            "x": "middle 11",
-            "y": "below 4"
+            "x": "middle 1",
+            "y": "below 0"
           },
           "snaplii-a2m": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
+            "form": "inline",
+            "x": "left 5",
+            "y": "middle -6"
           },
           "solvapay": {
             "form": "name",
-            "x": "middle 0",
-            "y": "below 4"
+            "x": "right 4",
+            "y": "middle 0"
           },
           "sponge": {
             "form": "name",
-            "x": "middle -2",
-            "y": "above 18"
+            "x": "middle 21",
+            "y": "above 20"
           },
           "stripe": {
             "form": "stacked",
-            "x": "middle -17",
+            "x": "middle -19",
             "y": "middle -18"
           },
           "t54-labs": {
             "form": "name",
             "x": "right 4",
             "y": "middle 0"
+          },
+          "tollbit": {
+            "form": "name",
+            "x": "middle 12",
+            "y": "below 1"
           },
           "visa": {
             "form": "stacked",
@@ -1050,28 +1167,33 @@
         "raised": {
           "adyen-agentic": {
             "form": "stacked",
-            "x": "right 4",
-            "y": "middle 19"
+            "x": "right 2",
+            "y": "middle 0"
           },
           "agentcard": {
-            "form": "stacked",
+            "form": "inline",
             "x": "left 1",
-            "y": "middle 6"
+            "y": "middle 0"
+          },
+          "agentcash": {
+            "form": "stacked",
+            "x": "middle -30",
+            "y": "middle -6"
           },
           "agentcore-payments": {
             "form": "stacked",
-            "x": "left 0",
-            "y": "middle 6"
+            "x": "middle -35",
+            "y": "middle -20"
           },
           "alchemy-agentcard": {
             "form": "stacked",
-            "x": "right 4",
-            "y": "middle 2"
+            "x": "right 7",
+            "y": "middle 3"
           },
           "alipay-ai-pay": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 15"
+            "form": "inline",
+            "x": "right 7",
+            "y": "middle 10"
           },
           "amex-ace": {
             "form": "stacked",
@@ -1085,28 +1207,29 @@
           },
           "catena-labs": {
             "form": "stacked",
-            "x": "middle 20",
-            "y": "middle -38"
+            "x": "middle -10",
+            "y": "middle -27"
           },
           "cloudflare-pay-per-use": {
             "form": "stacked",
-            "x": "right 4",
-            "y": "middle 14"
+            "x": "middle 30",
+            "y": "below 5"
           },
           "coinbase-x402": {
             "form": "stacked",
-            "x": "middle 6",
-            "y": "above 3"
+            "x": "right 2",
+            "y": "middle 0"
           },
           "crossmint": {
             "form": "stacked",
-            "x": "middle -25",
-            "y": "middle -28"
+            "x": "middle 7",
+            "y": "above 52",
+            "keep": true
           },
           "firmly": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 16"
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 10"
           },
           "google-ucp": {
             "form": "stacked",
@@ -1115,39 +1238,33 @@
           },
           "kite": {
             "form": "inline",
-            "x": "right 2",
-            "y": "middle 0"
+            "x": "right 4",
+            "y": "middle 3"
           },
           "mastercard": {
-            "form": "stacked",
-            "x": "middle 36",
-            "y": "above 1"
-          },
-          "monid": {
-            "form": "stacked",
-            "x": "middle 12",
-            "y": "above 51",
-            "keep": true
+            "form": "inline",
+            "x": "left 6",
+            "y": "middle -1"
           },
           "moonpay-agents": {
             "form": "stacked",
-            "x": "middle -46",
+            "x": "middle -35",
             "y": "below 2"
           },
           "natural": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
+            "form": "inline",
+            "x": "right 5",
+            "y": "middle 4"
           },
           "nevermined": {
             "form": "stacked",
-            "x": "middle -27",
-            "y": "middle 19"
+            "x": "middle -21",
+            "y": "below 2"
           },
           "paypal": {
             "form": "stacked",
             "x": "right 2",
-            "y": "middle 11"
+            "y": "middle 0"
           },
           "ralio": {
             "form": "stacked",
@@ -1166,43 +1283,48 @@
           },
           "sapiom": {
             "form": "stacked",
-            "x": "middle 0",
-            "y": "below 2"
+            "x": "middle -43",
+            "y": "middle -15"
           },
           "shopify": {
             "form": "stacked",
-            "x": "right 4",
-            "y": "middle 1"
+            "x": "right 2",
+            "y": "middle 0"
           },
           "skyfire": {
             "form": "stacked",
-            "x": "middle -1",
-            "y": "below 3"
+            "x": "middle 4",
+            "y": "below 4"
           },
           "snaplii-a2m": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 16"
+            "form": "inline",
+            "x": "left 8",
+            "y": "middle -3"
           },
           "solvapay": {
-            "form": "inline",
-            "x": "left 2",
-            "y": "middle -3"
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle 0"
           },
           "sponge": {
             "form": "name",
-            "x": "middle -2",
-            "y": "above 2"
+            "x": "middle 0",
+            "y": "above 5"
           },
           "stripe": {
             "form": "stacked",
-            "x": "middle -31",
-            "y": "middle -21"
+            "x": "middle 34",
+            "y": "above 5"
           },
           "t54-labs": {
             "form": "stacked",
-            "x": "middle -4",
-            "y": "below 2"
+            "x": "middle 7",
+            "y": "below 3"
+          },
+          "tollbit": {
+            "form": "stacked",
+            "x": "middle -15",
+            "y": "below 0"
           },
           "visa": {
             "form": "stacked",
@@ -1212,7 +1334,7 @@
         }
       }
     },
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-15",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1939,6 +2061,26 @@
             "why": "Under the written criteria a score sits on the anchor it meets: UCP checkout is live with named retailers in the US and Canada, a limited release (50). Plans neither lift nor hold a score down."
           }
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "Refresh of December 15, 2026. Sapiom now offers only card purchases within a budget the user sets, so its spending autonomy moved from 60 to 40, as for Visa and American Express. Ralio’s own site, now readable at ralio.co, names Faster Payments, Bacs and SEPA, bank transfers that reach any account, so its reach moved from 50 to 60, as for Natural and Catena. The inclusion rule now requires that an agent pay a payee it chooses: services that hold providers’ keys and resell their calls do not qualify, so Monid left the map, as AIsa and Orthogonal stay off it. TollBit joined at spending autonomy 60, reach 30 and availability 75, and Merit Systems’ AgentCash at 80, 50 and 75. No score moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "sapiom",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 40,
+            "why": "Sapiom’s site and docs now describe only purchases with the user’s own card within a 30-day budget; the per-call payments for APIs and compute behind the 60 are no longer offered. Limits set in advance on the user’s card are the 40 anchor."
+          },
+          {
+            "id": "ralio",
+            "axis": "reach",
+            "from": 50,
+            "to": 60,
+            "why": "Its site names Faster Payments, Bacs and SEPA, bank transfers that reach any account without the payee joining: the 75 anchor’s reach in full but for one stated limit, no card checkout, a lift of 10 from 50."
+          }
+        ]
       }
     ]
   },
@@ -1973,7 +2115,7 @@
         }
       ],
       "parent": null,
-      "traction": "Six products live at the Series A (July 2026), with agent-issued cards, per-call billing and credit lines on the roadmap; 17 employees at the time.",
+      "traction": "Six products were live at the Series A (July 2026), with 17 employees. Since then it has added Sandbox (October 7), Natural Direct for ACH, wire and real-time payments (October 29), Natural Accept for card payments by link, in an app or by phone (November 19) and Natural Voice, by request (November 23). Agent cards and credit are still marked as coming soon.",
       "axes": {
         "autonomy": {
           "score": 85,
@@ -2070,10 +2212,82 @@
           "url": "https://www.natural.com/blog/natural-series-a",
           "publisher": "Natural",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Natural home: cards and credit still marked Soon",
+          "url": "https://www.natural.com/",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Natural blog: Sandbox (Oct 7), Direct (Oct 29), Accept (Nov 19), Voice (Nov 23)",
+          "url": "https://www.natural.com/blog",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Natural Accept: available today",
+          "url": "https://www.natural.com/blog/accept",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Natural Voice launch: access by request",
+          "url": "https://www.natural.com/blog/voice",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Natural: $9.8M seed (October 23, 2025)",
+          "url": "https://www.natural.com/blog/natural-seed-round",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Business Wire release: Natural seed co-led by Abstract and Human Capital",
+          "url": "https://finance.yahoo.com/news/fintech-natural-launches-9-8m-130000758.html",
+          "publisher": "Natural / Business Wire (Yahoo Finance)",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Natural: $30M Series A, total over $40M",
+          "url": "https://www.natural.com/blog/natural-series-a",
+          "publisher": "Natural",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "The Next Web: Natural Series A",
+          "url": "https://thenextweb.com/news/natural-series-a-agentic-payments-ai-agents",
+          "publisher": "The Next Web",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15",
+      "earlierRounds": [
+        {
+          "series": "Seed",
+          "amountUsd": 9800000,
+          "date": "2025-10-23",
+          "leads": [
+            "Abstract",
+            "Human Capital"
+          ],
+          "otherInvestors": [
+            "Forerunner Ventures",
+            "Terrain",
+            "Restive Ventures",
+            "Genius Ventures"
+          ],
+          "confidence": "reported",
+          "note": "Natural came out of stealth with this round. Its own post lists the investors; the Business Wire release names Abstract and Human Capital as co-leads. Valuation not disclosed.",
+          "source": {
+            "url": "https://www.natural.com/blog/natural-seed-round",
+            "publisher": "Natural",
+            "date": "2025-10-23"
+          }
+        }
+      ]
     },
     {
       "id": "catena-labs",
@@ -2240,10 +2454,28 @@
           "url": "https://www.theblock.co/news/deals/2026-05-20-catena-labs-lands-30-million-series-a-files-for-national-trust-bank-charter-to-underpin-agentic-finance-402029",
           "publisher": "The Block",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Catena changelog through December 12, 2026",
+          "url": "https://docs.catena.com/changelog.md",
+          "publisher": "Catena",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Catena blog: posts through Catena Assure and OUSD; bank not yet open",
+          "url": "https://catena.com/blog",
+          "publisher": "Catena",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "FinSMEs: Catena $30M Series A (read in the browser)",
+          "url": "https://www.finsmes.com/2026/05/catena-labs-raises-30m-in-series-a-funding.html",
+          "publisher": "FinSMEs",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "sapiom",
@@ -2255,7 +2487,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://www.sapiom.ai",
-      "description": "Financial infrastructure for AI agents, founded by Shopify's former head of payments engineering. Owners connect a card, set spending rules and approval thresholds, and agents then pay for online purchases, API calls, compute and paid tools through one integration; it has since added a router, build environment and runtime.",
+      "description": "Payment infrastructure for platforms whose AI agents shop for their users, founded by Shopify’s former head of payments engineering. Each user adds a card and sets a 30-day budget on a page Sapiom hosts; within it the agent buys on its own, through UCP checkout or in a browser, with a single-use stand-in card so that neither the agent nor the platform sees the real number. Card issuing, voice payments, payment recovery and insurance are in early access.",
       "founded": 2025,
       "founders": [
         {
@@ -2265,15 +2497,26 @@
         }
       ],
       "parent": null,
-      "traction": "Acquired Fewsats in June 2026. Company-reported: more than 270 million transactions processed and over 100,000 agent runs a day.",
+      "traction": "Acquired Fewsats in June 2026. Company-reported earlier in 2026: more than 270 million transactions processed and over 100,000 agent runs a day. Checkout supports 30 currencies; its docs say issued cards and Shop Pay are coming.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Sapiom agents spend on the owner’s connected card within rules and approval thresholds, without approving each purchase, and pay per call for APIs and compute: the 60 anchor. They hold no balance of their own."
+          "score": 40,
+          "rationale": "Sapiom Checkout lets an agent buy with its user’s own Visa or Mastercard within a 30-day budget, and per-purchase or one-merchant limits, that the user sets on a page Sapiom hosts, without approving each purchase: limits set in advance, the 40 anchor, as for Visa and American Express. The per-call payments for APIs and compute it described before are no longer offered, and the cards it will issue are in early access and not scored. The card is the user’s, not one funded in advance, so it does not meet 60.",
+          "product": "Sapiom Checkout",
+          "evidence": [
+            "https://www.sapiom.ai/",
+            "https://docs.sapiom.ai/how-an-agent-pays.md",
+            "https://docs.sapiom.ai/coming-soon/whats-next.md"
+          ]
         },
         "reach": {
           "score": 75,
-          "rationale": "Visa, Mastercard and American Express cards at online merchants with no merchant integration, plus paid APIs, tools and compute through its own layer: the 75 anchor."
+          "rationale": "Sapiom Checkout pays with a single-use stand-in for the user’s Visa or Mastercard at online merchants, through UCP checkout or in a browser, with no merchant integration: the 75 anchor. Cards are its only rail, and more than one major region is not shown, so not above 75.",
+          "product": "Sapiom Checkout",
+          "evidence": [
+            "https://www.sapiom.ai/",
+            "https://docs.sapiom.ai/how-an-agent-pays.md"
+          ]
         },
         "availability": {
           "score": 75,
@@ -2372,140 +2615,34 @@
           "url": "https://siliconangle.com/2026/02/06/sapiom-reels-15-75m-equip-ai-agents-payment-features/",
           "publisher": "SiliconANGLE",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Sapiom home: card budgets for agent purchases; Issuing, Voice, Recovery and Insurance in early access",
+          "url": "https://www.sapiom.ai/",
+          "publisher": "Sapiom",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Sapiom docs: how an agent pays (card and budget, UCP or browser checkout)",
+          "url": "https://docs.sapiom.ai/how-an-agent-pays.md",
+          "publisher": "Sapiom",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Sapiom docs: what’s next (issued cards and Shop Pay coming)",
+          "url": "https://docs.sapiom.ai/coming-soon/whats-next.md",
+          "publisher": "Sapiom",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Sapiom: $35M Series A, $50M total",
+          "url": "https://www.sapiom.ai/blog/the-next-trillion-agents/",
+          "publisher": "Sapiom",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
-    },
-    {
-      "id": "monid",
-      "name": "Monid",
-      "company": "Monid",
-      "aliases": [],
-      "class": "independent",
-      "category": "payments",
-      "region": "US",
-      "hq": "San Francisco, CA",
-      "website": "https://monid.ai",
-      "description": "Marketplace and router where AI agents find third-party tools and pay for them per call at runtime, with no human checkout; failed calls are not billed. It is often described as OpenRouter for tools rather than models.",
-      "founded": null,
-      "founders": [
-        {
-          "name": "Shengkun Ye",
-          "role": null,
-          "linkedin": "https://www.linkedin.com/in/shengkun-ye/"
-        },
-        {
-          "name": "Feiyou Guo",
-          "role": null,
-          "linkedin": "https://www.linkedin.com/in/feiyouguo/"
-        }
-      ],
-      "parent": null,
-      "traction": "Its site lists more than 4,500 tools from over 113 providers (December 2026), up from about 1,400 in October; over 4 million agent transactions, company-reported.",
-      "axes": {
-        "autonomy": {
-          "score": 80,
-          "rationale": "Monid agents pay per call from a funded account as they use tools, with no person approving each payment: the 80 anchor word for word."
-        },
-        "reach": {
-          "score": 25,
-          "rationale": "Limited to the tools listed in its own marketplace."
-        },
-        "availability": {
-          "score": 75,
-          "rationale": "Live and self-serve for agent developers: the 75 anchor."
-        }
-      },
-      "lastRound": {
-        "series": "Seed",
-        "amountUsd": 7700000,
-        "postMoneyUsd": null,
-        "date": "2026-10-06",
-        "leads": [
-          "Long Journey Ventures"
-        ],
-        "otherInvestors": [
-          "Madrona",
-          "Essence VC",
-          "Pioneer Fund",
-          "1984 Ventures"
-        ],
-        "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Follows a $2.1M pre-seed in September 2026 led by 1984 Ventures. Valuation not disclosed.",
-        "source": {
-          "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
-          "publisher": "Dealroom",
-          "date": "2026-10-06"
-        }
-      },
-      "earlierRounds": [
-        {
-          "series": "Pre-seed",
-          "amountUsd": 2100000,
-          "date": "2026-09-01",
-          "leads": [],
-          "confidence": "reported",
-          "note": null,
-          "source": {
-            "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
-            "publisher": "Dealroom",
-            "date": "2026-09-01"
-          }
-        }
-      ],
-      "metrics": {
-        "totalRaisedUsd": 9800000,
-        "totalRaisedConfidence": "reported",
-        "totalRaisedSource": {
-          "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
-          "publisher": "Dealroom",
-          "date": "2026-10-06"
-        }
-      },
-      "news": [
-        {
-          "title": "Monid raises $7.7M seed to be the checkout counter for AI agents",
-          "url": "https://dealroom.co/news/160477-monid-raises-7-7m-seed-to-be-the-checkout-counter-for-ai-agents/",
-          "publisher": "Dealroom",
-          "date": "2026-10-06"
-        },
-        {
-          "title": "Monid raises $7.7 million to plug AI agents into pay-per-use tools",
-          "url": "https://cryptobriefing.com/monid-raises-7-7-million-ai-agents-tools/",
-          "publisher": "Crypto Briefing",
-          "date": "2026-10-06"
-        }
-      ],
-      "checks": [
-        {
-          "title": "Monid site: 4,300+ tools across 110+ providers",
-          "url": "https://monid.ai",
-          "publisher": "Monid",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Monid $2.1M pre-seed, September 1, 2026",
-          "url": "https://dealroom.co/news/148133-monid-raises-2-1m-to-let-ai-agents-buy-tools-on-demand/",
-          "publisher": "Dealroom",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Monid site: 4,500+ tools across 113+ providers; no funding post on the site or blog",
-          "url": "https://monid.ai",
-          "publisher": "Monid",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "Forkast: $7.7M seed led by Long Journey Ventures, announced October 6, 2026; $9.8M in total",
-          "url": "https://forkast.news/monids-7-7m-seed-signals-the-first-dedicated-infrastructure-raise-for-agent-commerce/",
-          "publisher": "Forkast",
-          "date": "2026-12-14"
-        }
-      ],
-      "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "kite",
@@ -2632,13 +2769,37 @@
           "url": "https://gokite.ai",
           "publisher": "Kite",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Kite home: mainnet live; Passport budgets set up front",
+          "url": "https://gokite.ai/",
+          "publisher": "Kite",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Kite docs: service provider guide (x402 payments into the provider’s wallet)",
+          "url": "https://docs.gokite.ai/kite-agent-passport/service-provider-guide",
+          "publisher": "Kite",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "PayPal: Kite $18M Series A",
+          "url": "https://newsroom.paypal-corp.com/2025-09-02-Kite-Raises-18M-in-Series-A-Funding-To-Enforce-Trust-in-the-Agentic-Web",
+          "publisher": "PayPal",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Kite launch release: $35M total",
+          "url": "https://www.theblock.co/press-releases/399534/kite-launches-kite-chain-and-kite-agent-passport-enabling-autonomous-ai-agent-payments",
+          "publisher": "Kite / Chainwire via The Block",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "crossmint",
@@ -2762,6 +2923,18 @@
           "url": "https://www.crossmint.com/solutions/agentic-payments",
           "publisher": "Crossmint",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Crossmint agentic payments: wallets, cards and checkout",
+          "url": "https://www.crossmint.com/solutions/agentic-payments",
+          "publisher": "Crossmint",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Crossmint: strategic investment from Circle Ventures (September 24, 2025)",
+          "url": "https://www.crossmint.com/announcement/announcing-a-strategic-investment-from-circle-ventures",
+          "publisher": "Crossmint",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -2772,8 +2945,24 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
+        {
+          "series": "Strategic investment",
+          "amountUsd": null,
+          "date": "2025-09-24",
+          "leads": [],
+          "otherInvestors": [
+            "Circle Ventures"
+          ],
+          "confidence": "undisclosed",
+          "note": "Crossmint announced a strategic investment of undisclosed size from Circle Ventures, the venture arm of Circle. Circle is also among the investors of the round entered here as closing on December 30, 2025, so this investment may be part of it.",
+          "source": {
+            "url": "https://www.crossmint.com/announcement/announcing-a-strategic-investment-from-circle-ventures",
+            "publisher": "Crossmint",
+            "date": "2025-09-24"
+          }
+        },
         {
           "series": "Series A",
           "amountUsd": 23600000,
@@ -2832,7 +3021,7 @@
         }
       ],
       "parent": null,
-      "traction": "Widened its partnership with Forter in October 2026 so merchants can approve verified agent purchases; Jomashop piloted it. Integrated with F5's bot defense from April 2026.",
+      "traction": "Widened its partnership with Forter in October 2026 so merchants can approve verified agent purchases; Jomashop piloted it. Integrated with F5's bot defense from April 2026. Over Black Friday 2026 it ran a live-money agent shopping pilot with Cross River, and hCaptcha now recognizes agents verified with Skyfire’s Know Your Agent.",
       "axes": {
         "autonomy": {
           "score": 85,
@@ -2904,6 +3093,18 @@
           "url": "https://docs.skyfire.xyz/docs/wallet-funding",
           "publisher": "Skyfire",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Skyfire blog: Black Friday 2026 pilot with Cross River; hCaptcha integration",
+          "url": "https://skyfire.xyz/blog",
+          "publisher": "Skyfire",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Skyfire docs: platform structure (a wallet for every agent account)",
+          "url": "https://docs.skyfire.xyz/docs/platform-structure",
+          "publisher": "Skyfire",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -2913,7 +3114,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Venture round",
@@ -3111,12 +3312,30 @@
           "url": "https://docs.commerce.jolly.dev/faq",
           "publisher": "Rye / Jolly",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Rye home: universal agentic checkout",
+          "url": "https://rye.com/",
+          "publisher": "Rye",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Rye blog: Stripe approved agent, Returns API, AgentCash and Skyfire partnerships",
+          "url": "https://rye.com/blog",
+          "publisher": "Rye",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Jolly: acquisition of Rye (no price)",
+          "url": "https://jolly.com/employers/newsroom/jolly-to-acquire-rye",
+          "publisher": "Jolly",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.series"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "firmly",
@@ -3128,7 +3347,7 @@
       "region": "US",
       "hq": "Seattle, WA",
       "website": "https://www.firmly.ai",
-      "description": "No-code platform that connects a merchant's catalog, inventory, payments and checkout to AI agents, marketplaces and shoppable media through one integration, with the merchant staying merchant of record. It powers native checkout in Perplexity's shopping and launched Ask Agent, a conversational shopping assistant for merchant sites.",
+      "description": "No-code platform that connects a merchant's catalog, inventory, payments and checkout to AI agents, marketplaces and shoppable media through one integration, with the merchant staying merchant of record. Through firmly Connect it runs each merchant's integration and approves it before launch, and it launched Ask Agent, a conversational shopping assistant for merchant sites.",
       "founded": null,
       "founders": [
         {
@@ -3148,7 +3367,7 @@
         }
       ],
       "parent": null,
-      "traction": "Founded by former Samsung executives; in stealth for five years before its Perplexity partnership.",
+      "traction": "Founded by former Samsung executives; in stealth for five years before its Perplexity partnership. firmly Connect, its no-code platform for merchants, is live: firmly runs each merchant’s integration and gives the final approval before launch.",
       "axes": {
         "autonomy": {
           "score": 0,
@@ -3160,7 +3379,7 @@
         },
         "availability": {
           "score": 75,
-          "rationale": "Generally available to merchants, live in Perplexity."
+          "rationale": "firmly Connect, its no-code platform, is live for merchants on Shopify, Salesforce Commerce Cloud, Adobe Commerce and other platforms, with firmly running each integration and approving it before launch: generally available to merchants, the 75 anchor. Use at scale inside widely used agents is not shown on its own site, so not above 75."
         }
       },
       "lastRound": {
@@ -3238,10 +3457,34 @@
           "url": "https://www.firmly.ai/about",
           "publisher": "Firmly",
           "date": "2026-12-09"
+        },
+        {
+          "title": "firmly Connect: live; firmly runs integration and final approval",
+          "url": "https://www.firmly.ai/connect",
+          "publisher": "firmly",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "firmly newsroom: Series A (Nov 5, 2026); Perplexity integration dated March 2025",
+          "url": "https://www.firmly.ai/news",
+          "publisher": "firmly",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "firmly blog: December 2026 posts",
+          "url": "https://www.firmly.ai/blog",
+          "publisher": "firmly",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "firmly: $15M Series A release",
+          "url": "https://www.manilatimes.net/2026/11/05/tmt-newswire/globenewswire/firmly-raises-15-million-series-a-and-launches-ask-agent-to-help-merchants-more-easily-adopt-agentic-commerce/2463079",
+          "publisher": "firmly / GlobeNewswire",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "nevermined",
@@ -3263,7 +3506,7 @@
         }
       ],
       "parent": null,
-      "traction": "Self-serve for agent builders, with an MCP server for Claude Code, Codex and Cursor; company-reported ISO 27001 and SOC 2 Type II.",
+      "traction": "Self-serve for agent builders, with an MCP server for Claude Code, Codex and Cursor; company-reported ISO 27001 and SOC 2 Type II. Its Catalog of paid AI services opened on October 7, 2026, and on November 19 it added spending limits per day, month and call, and on which services an agent may pay.",
       "axes": {
         "autonomy": {
           "score": 70,
@@ -3361,13 +3604,31 @@
           "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
           "publisher": "Nevermined",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Nevermined blog: spending limits (Nov 19), Catalog (Oct 7)",
+          "url": "https://nevermined.ai/blog",
+          "publisher": "Nevermined",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Nevermined docs: agent purchase flow",
+          "url": "https://nevermined.ai/docs/getting-started/ai-agent-purchase",
+          "publisher": "Nevermined",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Finovate: Nevermined $4M",
+          "url": "https://finovate.com/nevermined-raises-4-million-for-decentralized-ai-payments-protocol/",
+          "publisher": "Finovate",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "solvapay",
@@ -3483,10 +3744,22 @@
           "url": "https://tech.eu/2026/04/15/solvapay-raises-eur24m-to-build-payment-infrastructure-for-agentic-commerce/",
           "publisher": "Tech.eu",
           "date": "2026-12-08"
+        },
+        {
+          "title": "SolvaPay home: selling live, buying in early access",
+          "url": "https://www.solvapay.com/",
+          "publisher": "SolvaPay",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "FinTech Global: SolvaPay €2.4M pre-seed",
+          "url": "https://fintech.global/2026/04/15/solvapay-raises-e2-4m-for-agentic-payment-layer/",
+          "publisher": "FinTech Global",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "visa",
@@ -3622,10 +3895,16 @@
           "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
           "publisher": "Visa",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Visa: Agentic Ready expanded to acceptance (Nov 17, 2026)",
+          "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22986.html",
+          "publisher": "Visa",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "mastercard",
@@ -3751,10 +4030,16 @@
           "url": "https://www.mastercard.com/global/en/news-and-trends/press/2026/october/Mastercard-Agent-Pay-for-Machines-in-action.html",
           "publisher": "Mastercard",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Mastercard Agent Pay page (read in the browser)",
+          "url": "https://www.mastercard.com/us/en/business/artificial-intelligence/mastercard-agent-pay.html",
+          "publisher": "Mastercard",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "stripe",
@@ -3772,7 +4057,7 @@
       "founded": null,
       "founders": [],
       "parent": "Stripe — private. The Agentic Commerce Suite is one product line; Stripe's company valuation is not a standalone product valuation.",
-      "traction": "Launched with brands including URBN, Etsy, Coach and Revolve. At Sessions in April 2026 Stripe let any merchant sell through agents from its Dashboard, added Meta checkout inside Facebook ads and Google partnerships, and gave Link an agent wallet; tokens support Visa and Mastercard agent tokens plus Affirm and Klarna.",
+      "traction": "Launched with brands including URBN, Etsy, Coach and Revolve. At Sessions in April 2026 Stripe let any merchant sell through agents from its Dashboard, added Meta checkout inside Facebook ads and Google partnerships, and gave Link an agent wallet; tokens support Visa and Mastercard agent tokens plus Affirm and Klarna. On November 19, 2026 Stripe Treasury began letting agents transfer funds, convert currencies and pay vendors within limits a business sets, in public preview; outbound transfers need a person’s approval by default.",
       "axes": {
         "autonomy": {
           "score": 60,
@@ -3868,10 +4153,22 @@
           "url": "https://stripe.com/use-cases/agentic-commerce",
           "publisher": "Stripe",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Stripe: Treasury for agents, public preview (Nov 19, 2026)",
+          "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+          "publisher": "Stripe",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Stripe blog: posts through December 10, 2026",
+          "url": "https://stripe.com/blog",
+          "publisher": "Stripe",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "paypal",
@@ -3963,10 +4260,16 @@
           "url": "https://newsroom.paypal-corp.com/news",
           "publisher": "PayPal",
           "date": "2026-12-05"
+        },
+        {
+          "title": "PayPal newsroom: no agentic news through December 15 (read in the browser)",
+          "url": "https://newsroom.paypal-corp.com/news",
+          "publisher": "PayPal",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "coinbase-x402",
@@ -4064,10 +4367,16 @@
           "url": "https://www.x402.org/",
           "publisher": "x402 Foundation",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Coinbase blog: no x402 news since August (read in the browser)",
+          "url": "https://www.coinbase.com/blog",
+          "publisher": "Coinbase",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "google-ucp",
@@ -4089,7 +4398,7 @@
       "founded": null,
       "founders": [],
       "parent": "Alphabet — public (NASDAQ: GOOGL). UCP and AP2 are open protocols, and checkout is part of Google Search and Gemini; the parent's market capitalization is not a standalone product valuation.",
-      "traction": "Universal Cart announced May 19, 2026, starting in the US with Walmart, Target, Wayfair, Sephora and many Shopify merchants. UCP checkout reached Canada on November 4, 2026 with lululemon, Shoppers Drug Mart and Simons; simplified UCP setup in Merchant Center is due in 2027. Google moved AP2 to the FIDO Alliance in April 2026.",
+      "traction": "Universal Cart announced May 19, 2026, starting in the US with Walmart, Target, Wayfair, Sephora and many Shopify merchants. UCP checkout reached Canada on November 4, 2026 with lululemon, Shoppers Drug Mart and Simons; simplified UCP setup in Merchant Center is due in 2027. Google moved AP2 to the FIDO Alliance in April 2026. Google’s merchant help now lists UCP checkout for eligible products in the US, Canada and Australia, for select merchants, and waitlists are open for lodging and food.",
       "axes": {
         "autonomy": {
           "score": 40,
@@ -4167,10 +4476,22 @@
           "url": "https://developers.google.com/merchant/ucp",
           "publisher": "Google",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Google Merchant Center help: UCP checkout in US, Canada, Australia; select merchants",
+          "url": "https://support.google.com/merchants/answer/16837055?hl=en",
+          "publisher": "Google",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Google UCP guide: lodging and food waitlists",
+          "url": "https://developers.google.com/merchant/ucp?hl=en",
+          "publisher": "Google",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "shopify",
@@ -4191,7 +4512,7 @@
       "founded": null,
       "founders": [],
       "parent": "Shopify — public (NASDAQ: SHOP). Agentic Storefronts are part of its merchant platform; the parent's market capitalization is not a standalone product valuation. Founded and headquartered in Ottawa, Canada, and listed on Nasdaq and the TSX.",
-      "traction": "Agentic Storefronts began rolling out on March 24, 2026, on by default for Shopify merchants; direct checkout with Shop Pay is live in Microsoft Copilot. Since September 28, 2026 browser-based agents can read, update and submit checkouts on eligible stores with the buyer’s authorization.",
+      "traction": "Agentic Storefronts began rolling out on March 24, 2026, on by default for Shopify merchants; direct checkout with Shop Pay is live in Microsoft Copilot. Since September 28, 2026 browser-based agents can read, update and submit checkouts on eligible stores with the buyer’s authorization. The Fall ’26 Edition (October 28, 2026) gave any agent or app one connection, with no key, to Shopify Catalog (more than a billion products), cart, checkout and Shop Pay through Shop.dev, and put WebMCP tools on every storefront and checkout; checkout still completes once the buyer approves.",
       "axes": {
         "autonomy": {
           "score": 0,
@@ -4263,10 +4584,22 @@
           "url": "https://www.shopify.com/agentic",
           "publisher": "Shopify",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Shopify Fall ’26 Edition for developers (Oct 28, 2026)",
+          "url": "https://www.shopify.com/news/fall-26-edition-developer",
+          "publisher": "Shopify",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Shopify newsroom: posts through December 1, 2026",
+          "url": "https://www.shopify.com/news",
+          "publisher": "Shopify",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "aliases": [
@@ -4280,7 +4613,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-15",
       "id": "alipay-ai-pay",
       "name": "Alipay AI Pay",
       "shortName": "AI Pay",
@@ -4385,6 +4718,12 @@
           "url": "https://technode.com/2026/09/11/alipay-to-launch-an-ai-wallet-agent-for-trusted-ai-payments/",
           "publisher": "TechNode",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Ant Group press releases through November 22 (read in the browser)",
+          "url": "https://www.antgroup.com/en/news-media/press-releases",
+          "publisher": "Ant Group",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4397,7 +4736,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-15",
       "id": "adyen-agentic",
       "name": "Adyen Agentic",
       "shortName": "Agentic",
@@ -4466,6 +4805,12 @@
           "url": "https://www.adyen.com/press-and-media",
           "publisher": "Adyen",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Adyen Agentic launch page: limited availability",
+          "url": "https://www.adyen.com/press-and-media/adyen-agentic",
+          "publisher": "Adyen",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4478,7 +4823,7 @@
         "totalRaisedUsd": null
       },
       "locked": [],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-15",
       "id": "razorpay-agentic",
       "name": "Razorpay Agentic Payments",
       "shortName": "Agentic Payments",
@@ -4547,6 +4892,12 @@
           "url": "https://razorpay.com/agentic-payments/",
           "publisher": "Razorpay",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Razorpay newsroom: posts through December 15, 2026",
+          "url": "https://razorpay.com/newsroom",
+          "publisher": "Razorpay",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4635,10 +4986,16 @@
           "url": "https://www.moonpay.com/newsroom",
           "publisher": "MoonPay",
           "date": "2026-12-05"
+        },
+        {
+          "title": "MoonPay help: CLI, MCP server and MoonAgents app for AI agents",
+          "url": "https://support.moonpay.com/en/articles/586583-moonpay-cli-for-ai-agents",
+          "publisher": "MoonPay",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "agentcore-payments",
@@ -4659,7 +5016,7 @@
       "founded": null,
       "founders": [],
       "parent": "Amazon — public (Nasdaq: AMZN). AgentCore Payments is one AWS capability; the parent’s market capitalization is not a standalone product valuation.",
-      "traction": "In preview from May 2026; generally available since August 18, 2026.",
+      "traction": "In preview from May 2026; generally available since August 18, 2026. At re:Invent in December 2026 AWS added checkout for merchants’ own shopping agents with Stripe, PayPal and Amazon Pay, where the buyer approves every charge.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -4719,10 +5076,22 @@
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
           "publisher": "AWS",
           "date": "2026-11-07"
+        },
+        {
+          "title": "AWS: AgentCore payments adds agentic commerce checkout (Dec 9, 2026)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "publisher": "AWS",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "AWS What’s New: AgentCore payments GA",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/08/bedrock-agentcore-payments-ga/",
+          "publisher": "AWS",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "amex-ace",
@@ -4822,10 +5191,16 @@
           "url": "https://www.americanexpress.com/us/merchant/accept-the-card.html",
           "publisher": "American Express",
           "date": "2026-12-07"
+        },
+        {
+          "title": "ACE developer kit: access by request (read in the browser)",
+          "url": "https://developer.americanexpress.com/products/nextgen-agentic-payments/overview",
+          "publisher": "American Express",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "cloudflare-pay-per-use",
@@ -4931,10 +5306,16 @@
           "url": "https://blog.cloudflare.com/tag/payments/",
           "publisher": "Cloudflare",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Cloudflare blog, Payments tag: latest September 30, 2026",
+          "url": "https://blog.cloudflare.com/tag/payments/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "antom-agentic",
@@ -5047,10 +5428,16 @@
           "url": "https://fxnewsgroup.com/forex-news/payments/ant-international-launches-full-stack-of-ai-native-solutions-for-payment-account-fx-treasury-and-growth-operations/",
           "publisher": "FX News Group",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Antom agentic payment launch page",
+          "url": "https://www.antom.com/news/ant-internationals-antom-debuts-agentic-payment-solution-pioneering-apm-checkout-solution-and-trusted-ai-for-secure-transactions",
+          "publisher": "Antom",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "t54-labs",
@@ -5076,7 +5463,7 @@
         }
       ],
       "parent": null,
-      "traction": "t54 lists Amazon Bedrock AgentCore as a Trustline customer and Mastercard Agent Pay for Machines as a partner.",
+      "traction": "t54 lists Amazon Bedrock AgentCore as a Trustline customer and Mastercard Agent Pay for Machines as a partner. Its blog reports more than 10 million x402 payments on the XRP Ledger through its facilitator, and partnerships since its seed with Cline, Hecto Financial, Arco Financial and RiskX.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -5151,10 +5538,28 @@
           "url": "https://www.t54.ai",
           "publisher": "t54 Labs",
           "date": "2026-12-05"
+        },
+        {
+          "title": "t54 blog: 10M+ x402 payments on XRPL; Cline, Hecto, Arco, RiskX partnerships",
+          "url": "https://www.t54.ai/blog",
+          "publisher": "t54 Labs",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "t54 docs: Claw Credit payments",
+          "url": "https://www.t54.ai/docs/products/claw-credit/payments",
+          "publisher": "t54 Labs",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "t54 Labs: $5M seed post",
+          "url": "https://www.t54.ai/blog/t54-labs-raises-5m-seed-round",
+          "publisher": "t54 Labs",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "sponge",
@@ -5244,13 +5649,19 @@
           "url": "https://www.ycombinator.com/companies/sponge",
           "publisher": "Y Combinator",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Sponge home: wallet, Rain-issued Visa card, Gateway",
+          "url": "https://paysponge.com/",
+          "publisher": "Sponge",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.series",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "agentcard",
@@ -5266,7 +5677,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://agentcard.com",
-      "description": "Payments for companies that build AI agents. Vault stores their users' own cards so an agent can pay without seeing the number, with each purchase approved by passkey, Face ID or voice, or automatically within limits; Issuing creates one-time and multi-use cards for agents; opencommerce gives agents one tool to search, buy and track orders across thousands of online stores.",
+      "description": "Payments for companies that build AI agents. Vault stores their users' own cards so an agent can pay without seeing the number, with each purchase approved by passkey, Face ID or voice, or automatically within limits; Issuing creates one-time and multi-use cards for agents; opencommerce gives agents one tool to search, buy and track orders across millions of online stores, mostly in the US.",
       "founded": 2026,
       "founders": [
         {
@@ -5375,10 +5786,34 @@
           "url": "https://www.ycombinator.com/companies/agentcard",
           "publisher": "Y Combinator",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Agentcard get started: sign-ups by invitation",
+          "url": "https://agentcard.com/get-started",
+          "publisher": "Agentcard",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Agentcard home: Vault, Issuing, opencommerce across millions of stores; Voice in early access",
+          "url": "https://agentcard.com/",
+          "publisher": "Agentcard",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Agentcard blog",
+          "url": "https://agentcard.com/blog",
+          "publisher": "Agentcard",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Agentcard: $8M seed post",
+          "url": "https://agentcard.com/blog/agentcard-raises-8m",
+          "publisher": "Agentcard",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "alchemy-agentcard",
@@ -5488,10 +5923,16 @@
           "url": "https://agentpay.alchemy.com/",
           "publisher": "Alchemy",
           "date": "2026-12-14"
+        },
+        {
+          "title": "AgentCard site: live, no waitlist",
+          "url": "https://agentcard.ai/",
+          "publisher": "Alchemy",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "snaplii-a2m",
@@ -5602,10 +6043,16 @@
           "url": "https://www.snaplii.com/blog",
           "publisher": "Snaplii",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Snaplii A2M page: live at 500K+ locations",
+          "url": "https://www.snaplii.com/a2m",
+          "publisher": "Snaplii",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "ralio",
@@ -5616,8 +6063,8 @@
       "category": "payments",
       "region": "UK",
       "hq": "London, UK",
-      "website": "https://ralio.ai",
-      "description": "A trust layer for business payments made by AI agents: paying suppliers and invoices, payroll and moving cash. A company connects its agents and its payment providers to Ralio and sets rules for each agent; when an agent starts a payment, through Ralio’s MCP server or command-line tool, Ralio checks its intent against those rules, sends anything outside them to a person, keeps an audit trail, and passes the payment to the company’s own provider to carry out.",
+      "website": "https://ralio.co",
+      "description": "A trust layer for business payments made by AI agents: paying suppliers and invoices, payroll and moving cash. A company connects its agents and its payment providers to Ralio and sets rules for each agent; when an agent starts a payment, through Ralio’s MCP server or command-line tool, Ralio checks its intent against those rules, sends anything outside them to a person, keeps an audit trail, and passes the payment to the company’s own provider to carry out. Its site lists bank transfers (Faster Payments, Bacs and SEPA), cards (Visa, Mastercard, Amex), stablecoins (EURC, USDT, USDC) and a Ralio Wallet as rails, and takes businesses through early access.",
       "founded": 2025,
       "founders": [
         {
@@ -5639,12 +6086,16 @@
           "rationale": "Ralio’s autonomous agents pay invoices, suppliers and payroll from the company’s own connected accounts within rules and limits set for each agent, with no person approving payments inside them; supervised agents ask a person only beyond their limits: paying from a balance funded in advance, within limits, the 60 anchor, as for Sapiom. The accounts are the company’s, not a balance the agent holds, so short of 80."
         },
         "reach": {
-          "score": 50,
-          "rationale": "Ralio’s agents pay by account-to-account transfer through the banking-as-a-service and business-banking providers integrated with it, which can pay any supplier’s bank account: one payment network that has opted in, the 50 anchor. Ralio does not name its providers or the rails and countries they cover, and cards are still in development, so short of Natural and Catena at 60."
+          "score": 60,
+          "rationale": "Ralio’s site names the bank rails its agents pay by, Faster Payments, Bacs and SEPA, which reach any bank account in the UK and the euro area without the payee joining: beyond one opted-in network (50), the 75 anchor’s reach in full but for one stated limit, since Ralio pays by bank transfer rather than at merchants’ card checkouts, a lift of 10, as for Natural and Catena. Cards and stablecoins are listed on its site but not shown live, so they do not lift it toward 100.",
+          "product": "Ralio",
+          "evidence": [
+            "https://ralio.co/"
+          ]
         },
         "availability": {
           "score": 25,
-          "rationale": "Ralio says it launched in April 2026 and works with integration partners on production rails, “moving toward the first live agentic transactions”; no public sign-up or live customer is shown, and its own site could not be read: pilots with design partners, the 25 anchor."
+          "rationale": "Ralio says it launched in April 2026 and works with integration partners on production rails, “moving toward the first live agentic transactions”; its site, ralio.co, takes businesses through early access, and no public sign-up or live customer is shown: pilots with design partners, the 25 anchor."
         }
       },
       "lastRound": {
@@ -5734,10 +6185,292 @@
           "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
           "publisher": "Ralio",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Ralio site (ralio.co): rails listed; early access",
+          "url": "https://ralio.co/",
+          "publisher": "Ralio",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Ralio posts: none since May 13, 2026",
+          "url": "https://ralio.substack.com/archive",
+          "publisher": "Ralio",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Ralio: $2.5M pre-seed post",
+          "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
+          "publisher": "Ralio",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "MindFlair RNS: investment in Ralio",
+          "url": "https://www.investegate.co.uk/announcement/rns/mindflair--mfai/new-investment-in-agentic-payments-company/9518911",
+          "publisher": "MindFlair plc (RNS via Investegate)",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "tollbit",
+      "name": "TollBit",
+      "company": "TollBit",
+      "aliases": [
+        "Novoscribe",
+        "TollBit Bot Paywall"
+      ],
+      "class": "independent",
+      "category": "payments",
+      "region": "US",
+      "hq": "New York, NY",
+      "website": "https://tollbit.com",
+      "description": "Lets AI bots and agents pay websites for their content. A site sets prices for AI access by bot, page, directory and time window, and keeps its rates; AI developers get access through TollBit’s developer platform and pay each site’s rate as they use its content, and TollBit moves the money. Sites can also give agents a separate, machine-readable agent site.",
+      "founded": null,
+      "founders": [
+        {
+          "name": "Toshit Panigrahi",
+          "role": "Co-founder",
+          "linkedin": null
+        },
+        {
+          "name": "Olivia Joslin",
+          "role": "Co-founder",
+          "linkedin": null
+        }
+      ],
+      "parent": null,
+      "traction": "Over 10,000 sites use TollBit to manage how bots and agents reach their content, among them Thomson Reuters, the Associated Press, Forbes and TIME (its site, December 15, 2026). Its Series A announcement in October 2024 said transactions were live on the product.",
+      "axes": {
+        "autonomy": {
+          "score": 60,
+          "rationale": "Under TollBit Bot Paywall an AI developer’s bots and agents pay each site’s usage-based rate through TollBit as they fetch content, with no approval of each payment: paying per request at prices set in advance, the 60 anchor, as for Cloudflare Pay Per Use. They pay through the developer’s account, not a funded wallet or account for each agent, so it is not lifted toward 80.",
+          "product": "TollBit Bot Paywall",
+          "evidence": [
+            "https://tollbit.com/bot-paywall/",
+            "https://docs.tollbit.com/"
+          ]
+        },
+        "reach": {
+          "score": 30,
+          "rationale": "TollBit Bot Paywall reaches the sites that have opted in to TollBit, but only for one thing, their content: one category, the 25 anchor, as for Cloudflare Pay Per Use. They form an opted-in network, which lifts it by 5. TollBit counts more than 10,000 of them, but all are sites selling content, and agents can buy nothing else there, so the network is held to the one-category reading below 50 (the owner’s call, December 15, 2026).",
+          "product": "TollBit Bot Paywall",
+          "evidence": [
+            "https://tollbit.com/network/",
+            "https://tollbit.com/"
+          ]
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "TollBit Bot Paywall has been live with transactions since 2024; sites and AI developers sign up and set up their accounts on its dashboards: generally available and self-serve, the 75 anchor, where Cloudflare Pay Per Use is still a beta.",
+          "product": "TollBit Bot Paywall",
+          "evidence": [
+            "https://docs.tollbit.com/",
+            "https://tollbit.com/blog/series-a/"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 24000000,
+        "postMoneyUsd": null,
+        "date": "2024-10-22",
+        "leads": [
+          "Lightspeed"
+        ],
+        "otherInvestors": [
+          "Section 32"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "TollBit’s founders announced the round, led by Lightspeed with Section 32 as the other new investor and industry figures among the angels. Valuation not disclosed.",
+        "source": {
+          "url": "https://tollbit.com/blog/series-a/",
+          "publisher": "TollBit",
+          "date": "2024-10-22"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 24000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://tollbit.com/blog/series-a/",
+          "publisher": "TollBit",
+          "date": "2024-10-22"
+        }
+      },
+      "news": [
+        {
+          "title": "What every website will look like in 2 years",
+          "url": "https://tollbit.com/blog/what-every-website-will-look-like-in-2-years/",
+          "publisher": "TollBit",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Introducing the TollBit CLI",
+          "url": "https://tollbit.com/blog/introducing-the-tollbit-cli/",
+          "publisher": "TollBit",
+          "date": "2026-11-19"
+        }
+      ],
+      "checks": [
+        {
+          "title": "TollBit home: over 10,000 sites, each with an agent site powered by TollBit",
+          "url": "https://tollbit.com/",
+          "publisher": "TollBit",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "TollBit Bot Paywall: usage-based pricing set by the site per bot, page, directory and time window",
+          "url": "https://tollbit.com/bot-paywall/",
+          "publisher": "TollBit",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "TollBit network: over 10,000 sites manage bot and agent access through it",
+          "url": "https://tollbit.com/network/",
+          "publisher": "TollBit",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "TollBit docs: developer dashboard, tokens and rates; content-owner sign-up",
+          "url": "https://docs.tollbit.com/",
+          "publisher": "TollBit",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "TollBit Series A: $24M led by Lightspeed (October 22, 2024)",
+          "url": "https://tollbit.com/blog/series-a/",
+          "publisher": "TollBit",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "agentcash",
+      "name": "AgentCash",
+      "company": "Merit Systems",
+      "aliases": [
+        "Merit Systems"
+      ],
+      "class": "independent",
+      "category": "payments",
+      "region": "US",
+      "hq": "Brooklyn, NY",
+      "website": "https://agentcash.dev",
+      "description": "A wallet and command-line tool from Merit Systems that lets AI agents pay for APIs as they use them. It creates a local USDC wallet on Base, Tempo and Solana that the user funds, and the agent pays third-party sellers from it per call over x402 and the Machine Payments Protocol, through an MCP server or skills for Claude Code, Codex, Cursor and other agents. Sellers list their APIs on it to reach agents.",
+      "founded": null,
+      "founders": [],
+      "parent": null,
+      "traction": "Agents have made more than 1.6 million paid tool calls on AgentCash (its site, December 15, 2026). Rye announced a partnership that lets agents buy from online stores with AgentCash over x402.",
+      "axes": {
+        "autonomy": {
+          "score": 80,
+          "rationale": "AgentCash creates a USDC wallet for the agent, funded by its user, and the agent pays third-party sellers from it per call over x402 and MPP with no person approving each payment: the 80 anchor, as for Sponge. Agents being paid, or needing no account, limit or approval from a person, are not shown, so it is not lifted toward 100.",
+          "product": "AgentCash",
+          "evidence": [
+            "https://agentcash.dev/docs/wallet/overview",
+            "https://agentcash.dev/"
+          ]
+        },
+        "reach": {
+          "score": 50,
+          "rationale": "AgentCash pays the sellers that accept x402 and the Machine Payments Protocol, an opted-in protocol network, the 50 anchor, as for Catena. Its Rye partnership for buying from online stores is not shown live on AgentCash’s own pages, so it does not lift it.",
+          "product": "AgentCash",
+          "evidence": [
+            "https://agentcash.dev/"
+          ]
+        },
+        "availability": {
+          "score": 75,
+          "rationale": "Anyone can install AgentCash with one command, fund the wallet and start paying, with no waitlist: generally available and self-serve for developers, the 75 anchor.",
+          "product": "AgentCash",
+          "evidence": [
+            "https://agentcash.dev/",
+            "https://agentcash.dev/docs/wallet/funding"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 10000000,
+        "postMoneyUsd": null,
+        "date": "2025-01-16",
+        "leads": [
+          "a16z crypto",
+          "Blockchain Capital"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "Announced when Merit Systems launched, then to build an economy for open source; it now calls itself an agentic commerce product house and builds AgentCash. Valuation not disclosed.",
+        "source": {
+          "url": "https://www.merit.systems/blog/fundraise",
+          "publisher": "Merit Systems",
+          "date": "2025-01-16"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 10000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.merit.systems/blog/fundraise",
+          "publisher": "Merit Systems",
+          "date": "2025-01-16"
+        }
+      },
+      "news": [
+        {
+          "title": "Introducing @agentcash/router",
+          "url": "https://www.merit.systems/blog/introducing-router",
+          "publisher": "Merit Systems",
+          "date": "2026-07-15"
+        },
+        {
+          "title": "State of Agentic Commerce: July 2026",
+          "url": "https://www.merit.systems/blog/state-of-agentic-commerce-july-2026",
+          "publisher": "Merit Systems",
+          "date": "2026-07-01"
+        }
+      ],
+      "checks": [
+        {
+          "title": "AgentCash home: 1.6M+ paid tool calls; works in Claude Code, Codex, Cursor and other agents",
+          "url": "https://agentcash.dev/",
+          "publisher": "Merit Systems",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "AgentCash docs: local USDC wallet on Base, Tempo and Solana",
+          "url": "https://agentcash.dev/docs/wallet/overview",
+          "publisher": "Merit Systems",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "AgentCash docs: funding the wallet; no minimum balance",
+          "url": "https://agentcash.dev/docs/wallet/funding",
+          "publisher": "Merit Systems",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Merit Systems: $10M seed from a16z crypto and Blockchain Capital (January 16, 2025)",
+          "url": "https://www.merit.systems/blog/fundraise",
+          "publisher": "Merit Systems",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Merit Systems home: an agentic commerce product house",
+          "url": "https://www.merit.systems/",
+          "publisher": "Merit Systems",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
     }
   ]
 }
