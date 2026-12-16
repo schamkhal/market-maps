@@ -727,11 +727,11 @@ The rest of a new map, in order:
 
 US-headquartered companies only. A company is included if it acts on behalf of an *individual* (not a team), spans at least two life surfaces, and *takes actions* rather than only answering questions.
 
-Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada), Sones (UK), Emergent's Wingman (India).
+Out of scope: coding agents, enterprise and vertical copilots, companionship AI, and agent infrastructure. Notable non-US players tracked but excluded: Manus (Singapore), Today AI (China), Fyxer (UK), Orbits (Canada), Sones (UK), Emergent's Wingman (India), Animoca Brands' Minds (Hong Kong).
 
 ### Judged and excluded
 
-Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy, Pine and Yutori (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, Pine its assistant to owner-led businesses, and Yutori Navigator, a computer-use model for companies and developers), Dia (takes actions), Caddy, Comma, Iris and Rene (no funding shown yet), Ollie (still operating: it shut down on November 6, 2026), and Martin (an active product: its founders now run Letterbook, and Martin, though still sold, is no longer developed).
+Kept in the data (`market.judgedExcluded`) and shown on the site under Methodology, so the boundary stays falsifiable — each name fails a stated criterion, not a mood: Notion AI (two surfaces), Granola (takes actions), Glean and Sierra (on behalf of an individual), Replit Agent, tldraw computers, Microsoft Copilot Autopilot and Stanley (scope), Photon and Linq (scope: agent infrastructure), folk (scope: it is now a feed of AI characters, which is companionship AI), Skye (takes actions), Miso (two surfaces), Cora, Superhuman Mail and DoorDash's iMessage agent (two surfaces), Motion, Szn, Lindy, Pine and Yutori (on behalf of an individual: Motion now sells AI employees to businesses, Lindy an AI employee for the whole team, Pine its assistant to owner-led businesses, and Yutori Navigator, a computer-use model for companies and developers), Dia (takes actions), Voyage Labs (two surfaces: travel only), Jarvie and Continua (on behalf of an individual: assistants for whole group chats), Gemini agent and minis (on behalf of an individual: Workspace agents for business plans), Aesona (takes actions), AgentPhone (scope: agent infrastructure), Caddy, Comma, Iris, Rene, Ask Proxy and Maverick (no funding shown yet), Ollie (still operating: it shut down on November 6, 2026), and Martin (an active product: its founders now run Letterbook, and Martin, though still sold, is no longer developed).
 
 Added in October 2026: **Superhuman Go**, a proactive assistant from Superhuman (formerly Grammarly) that drafts, sorts, schedules and updates across work apps, each action on your approval; **Microsoft Copilot**, the consumer assistant that books and buys through partner sites with your confirmation; and **Genspark**, a general agent that makes calls, handles email and produces documents. **Comet (Perplexity)** was judged *in* and added earlier: it acts across every authenticated site. Cora and Motion were on the map and moved to the judged list. **Manus** qualified on the criteria but is Singapore-based, so it falls to the US-only scope rule. **Muse** was already on the map.
 
@@ -771,6 +771,19 @@ Work alone, and the inclusion rule lost "or credibly intends to". On December 15
 the owner's call, **Yutori** left the map as pivoted: Scouts, its iPhone app and
 Delegate are gone from its site, and it now sells Navigator, a computer-use model for
 companies and developers, so it fails "on behalf of an individual". That leaves 32.
+
+The **December 15 refresh** read every row again (Comet excepted: perplexity.ai refused
+every route) and, at the owner's go, moved twelve scores. Grok Bot's autonomy rose from
+60 to 85, since Bots have taken initiative and followed up since Grok Bot 1.0 and keep
+working 24/7, and its breadth from 55 to 75 with restaurant, flight and hotel bookings.
+Hark rose on all three axes (autonomy 60 with Scheduled Tasks, breadth 80 with bill pay
+and Hark Card, distribution 50 with iMessage and RCS); Town to 65 and 60 (it texts you
+first; group-chat reservations and family routines); Littlebird's breadth to 55 (Gmail,
+Teams and files, at work and at home); Pally's autonomy to 65 (it books and buys itself,
+runs automations and makes suggestions); Genspark to 60 and 50 (Workflows, and Claw in
+WhatsApp, Telegram, Teams and Slack); and Siri AI's autonomy to 20 with iOS 27.3. Siri
+AI's breadth stays 50: health and the home are pieces of the 100 anchor. Eight
+candidates were judged and left off, and Minds joined the non-US list. The map stays at 32.
 
 Also on December 6, **autonomy moved to six steps**: 0 acts when asked; 20 runs multi-step tasks but asks before anything goes out; 40 runs an errand end to end; 60 also runs background work you set up, such as schedules, routines and watches; 80 also works toward longer goals on its own initiative, following up and reaching out first; 100 is unchanged. Eleven agents had sat between 70 and 80. Scheduled and watching agents (Tab, Yutori, Town, Grok Bot, Simular) are now at 60–65, Poke and Martin, which also reach out first, at 70, Claude Duet and Instinct at 80, and Muse, Tasks in Gemini and ChatGPT at 85. Alexa+'s self-directed Thumbtack booking is still to come on Amazon's own page, so it is no longer counted.
 

@@ -1,0 +1,1571 @@
+{
+ "market": "personal-ai-agents",
+ "runs": [
+  {
+   "date": "2026-12-15",
+   "pages": 96,
+   "counts": {
+    "new": 9,
+    "blocked": 6,
+    "unanchored": 76,
+    "unchanged": 1,
+    "thin": 3,
+    "fact-missing": 1
+   }
+  }
+ ],
+ "pages": {
+  "instinct.com": {
+   "url": "https://instinct.com/",
+   "company": "instinct",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5a8ad15e2a51df63",
+   "length": 1729,
+   "changed": "2026-12-15",
+   "facts": [
+    3,
+    3
+   ],
+   "status": "new"
+  },
+  "help.superhuman.com/hc/en-us/articles/46242137727757-About-Superhuman-Go-agents-and-connectors": {
+   "url": "https://help.superhuman.com/hc/en-us/articles/46242137727757-About-Superhuman-Go-agents-and-connectors",
+   "company": "superhuman-go",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "hark.com": {
+   "url": "https://hark.com/",
+   "company": "hark",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1b625a5a7fe0435e",
+   "length": 2937,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.superhuman.com": {
+   "url": "https://blog.superhuman.com/",
+   "company": "superhuman-go",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "72026541a50e89d2",
+   "length": 6391,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.superhuman.com/rss/"
+   ]
+  },
+  "town.com": {
+   "url": "https://www.town.com/",
+   "company": "town",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9129d8fbced12d07",
+   "length": 7321,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "superhuman.com/products/go-ai-assistant": {
+   "url": "https://superhuman.com/products/go-ai-assistant",
+   "company": "superhuman-go",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d80306bddd5056fd",
+   "length": 12556,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lp.getduckbill.com/blog": {
+   "url": "https://lp.getduckbill.com/blog",
+   "company": "duckbill",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0adbbb729961694f",
+   "length": 18157,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "littlebird.ai": {
+   "url": "https://littlebird.ai/",
+   "company": "littlebird",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1e961a1bf58f4333",
+   "length": 17507,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "getduckbill.com": {
+   "url": "https://www.getduckbill.com/",
+   "company": "duckbill",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "59be50c3348286c1",
+   "length": 12180,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ohai.ai": {
+   "url": "https://www.ohai.ai/",
+   "company": "ohai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "51f3d604768d514b",
+   "length": 11066,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "pally.com": {
+   "url": "https://pally.com/",
+   "company": "pally",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9b4071adcdea4fbe",
+   "length": 26546,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "comet.perplexity.ai": {
+   "url": "https://comet.perplexity.ai/",
+   "company": "comet",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt unreachable (ECONNREFUSED)"
+  },
+  "meta.ai": {
+   "url": "https://meta.ai/",
+   "company": "muse",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt disallows https://meta.ai/"
+  },
+  "blog.superhuman.com/superhuman-acquires-hoop": {
+   "url": "https://blog.superhuman.com/superhuman-acquires-hoop/",
+   "company": "superhuman-go",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7d95415897f1f474",
+   "length": 8501,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.superhuman.com/rss/"
+   ]
+  },
+  "hark.com/articles/hark-announces-multi-year-partnership-with-nvidia": {
+   "url": "https://hark.com/articles/hark-announces-multi-year-partnership-with-nvidia",
+   "company": "hark",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4f0e4e5e84d0accd",
+   "length": 3087,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "town.com/press": {
+   "url": "https://www.town.com/press",
+   "company": "town",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "334b6ca58965e17c",
+   "length": 2424,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "research.meta.ai/blog": {
+   "url": "https://research.meta.ai/blog",
+   "company": "muse",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3db2e5c94dec32b3",
+   "length": 2126,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler": {
+   "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
+   "company": "duckbill",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8e49eeb36f0c7709",
+   "length": 4607,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "unchanged"
+  },
+  "littlebird.ai/blog": {
+   "url": "https://littlebird.ai/blog",
+   "company": "littlebird",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "95986808280fe00e",
+   "length": 10963,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "gemini.google.com": {
+   "url": "https://gemini.google.com/",
+   "company": "spark",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b1b9debec24d5cac",
+   "length": 34,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "chatgpt.com": {
+   "url": "https://chatgpt.com/",
+   "company": "chatgpt",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6b85cafbb57b1c19",
+   "length": 1522,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid": {
+   "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
+   "company": "spark",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "44b99f476b6453dd",
+   "length": 12065,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "learn.chatgpt.com/docs/dots/channels": {
+   "url": "https://learn.chatgpt.com/docs/dots/channels",
+   "company": "chatgpt",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "822f4eac0469a8f2",
+   "length": 22836,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://developers.openai.com/rss.xml"
+   ]
+  },
+  "claude.com/blog": {
+   "url": "https://claude.com/blog",
+   "company": "cowork",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "86ed8a2b9e495958",
+   "length": 6919,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://claude.com/resources/articles/rss.xml"
+   ]
+  },
+  "blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant": {
+   "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
+   "company": "superhuman-go",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "50cf824e03b8c178",
+   "length": 16024,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://blog.superhuman.com/rss/"
+   ]
+  },
+  "support.claude.com/en/articles/12650343-use-claude-for-excel": {
+   "url": "https://support.claude.com/en/articles/12650343-use-claude-for-excel",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e50a5b1c4b46d0af",
+   "length": 12822,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "littlebird.ai/features/mobile": {
+   "url": "https://littlebird.ai/features/mobile",
+   "company": "littlebird",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "039cf96073c4f0c1",
+   "length": 17917,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "town.com/updates": {
+   "url": "https://www.town.com/updates",
+   "company": "town",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c0f9be7852442932",
+   "length": 91802,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "research.meta.ai/blog/muse-ember": {
+   "url": "https://research.meta.ai/blog/muse-ember",
+   "company": "muse",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c4e74aabb71b63aa",
+   "length": 13843,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "learn.chatgpt.com/docs/use-chatgpt": {
+   "url": "https://learn.chatgpt.com/docs/use-chatgpt",
+   "company": "chatgpt",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "28802f9dd13d623a",
+   "length": 26411,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://developers.openai.com/rss.xml"
+   ]
+  },
+  "claude.com/changelog": {
+   "url": "https://claude.com/changelog",
+   "company": "cowork",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b5761cac4c60f630",
+   "length": 9527,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://claude.com/changelog/rss.xml"
+   ]
+  },
+  "amazon.com/alexaplus": {
+   "url": "https://www.amazon.com/alexaplus",
+   "company": "alexa",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cd008af1adb74e57",
+   "length": 19109,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai": {
+   "url": "https://littlebird.ai/blog/littlebird-raises-11m-to-build-the-first-full-context-ai",
+   "company": "littlebird",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ac8a4fdf72a60a92",
+   "length": 4906,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "support.claude.com/en/articles/17631495-get-started-with-claude-duet": {
+   "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "62365c2523c4f9f1",
+   "length": 19147,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "wajo.ai": {
+   "url": "https://wajo.ai/",
+   "company": "wajo",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f2d852ea7a0e33d5",
+   "length": 7135,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "apple.com/newsroom": {
+   "url": "https://www.apple.com/newsroom",
+   "company": "siri",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ef92a4f54dd5b66a",
+   "length": 1807,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.apple.com/newsroom/rss-feed.rss"
+   ]
+  },
+  "learn.chatgpt.com/docs/whats-new": {
+   "url": "https://learn.chatgpt.com/docs/whats-new",
+   "company": "chatgpt",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4d7caede23444c55",
+   "length": 66456,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://developers.openai.com/rss.xml"
+   ]
+  },
+  "town.com/docs": {
+   "url": "https://www.town.com/docs",
+   "company": "town",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "73c606d49dfa886a",
+   "length": 11355,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "claude.com/claude-in-chrome": {
+   "url": "https://claude.com/claude-in-chrome",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "64c824dbbc38dbd1",
+   "length": 12996,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "wajo.ai/blog": {
+   "url": "https://wajo.ai/blog",
+   "company": "wajo",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1c910aa07fbaa85d",
+   "length": 2354,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://wajo.ai/blog/rss.xml"
+   ]
+  },
+  "apple.com/apple-intelligence": {
+   "url": "https://www.apple.com/apple-intelligence/",
+   "company": "siri",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d8490470b79560c2",
+   "length": 18018,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet": {
+   "url": "https://support.claude.com/en/articles/17666489-how-to-use-shop-pay-with-claude-duet",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d36a28c21c4a3a4a",
+   "length": 4310,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "learn.chatgpt.com/docs/whats-new/dots-october-28-2026": {
+   "url": "https://learn.chatgpt.com/docs/whats-new/dots-october-28-2026",
+   "company": "chatgpt",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "772b27c14eb5c334",
+   "length": 14430,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://developers.openai.com/rss.xml"
+   ]
+  },
+  "claude.com/product/claude-duet": {
+   "url": "https://claude.com/product/claude-duet",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "63f164ddec78187b",
+   "length": 11730,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x.ai/news": {
+   "url": "https://x.ai/news",
+   "company": "grok-bot",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "town.com/press/introducing-town-for-business": {
+   "url": "https://www.town.com/press/introducing-town-for-business",
+   "company": "town",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "437bcf6eecba17b9",
+   "length": 4695,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "poke.com": {
+   "url": "https://poke.com/",
+   "company": "poke",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ea430f0184797fbe",
+   "length": 9063,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "docs.x.ai/x-subscription/grok-bot": {
+   "url": "https://docs.x.ai/x-subscription/grok-bot",
+   "company": "grok-bot",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5d6cc986e365ad8a",
+   "length": 3285,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "copilot.microsoft.com": {
+   "url": "https://copilot.microsoft.com/",
+   "company": "microsoft-copilot",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4e3c4c160a5c5f95",
+   "length": 14696,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "wajo.ai/about": {
+   "url": "https://wajo.ai/about",
+   "company": "wajo",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cf747c2ef034d570",
+   "length": 2307,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "support.microsoft.com/en-us/microsoft-copilot/connecting-microsoft-copilot-to-other-services": {
+   "url": "https://support.microsoft.com/en-us/microsoft-copilot/connecting-microsoft-copilot-to-other-services",
+   "company": "microsoft-copilot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "10c9d36bf56d77fc",
+   "length": 6775,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "apple.com/siri": {
+   "url": "https://www.apple.com/siri/",
+   "company": "siri",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d8490470b79560c2",
+   "length": 18018,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "town.com/press/series-a": {
+   "url": "https://www.town.com/press/series-a",
+   "company": "town",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2e31d7dabbbb43e2",
+   "length": 8188,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "claude.com/product/cowork": {
+   "url": "https://claude.com/product/cowork",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6982d5fe1b417dd2",
+   "length": 19483,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x.ai/bot": {
+   "url": "https://x.ai/bot",
+   "company": "grok-bot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f04574ce687fb809",
+   "length": 8068,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent": {
+   "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
+   "company": "microsoft-copilot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "063528117260bceb",
+   "length": 8518,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.microsoft.com/en-us/copilot/blog/feed/",
+    "https://www.microsoft.com/en-us/copilot/blog/comments/feed/"
+   ]
+  },
+  "genspark.ai": {
+   "url": "https://www.genspark.ai/",
+   "company": "genspark",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt unreachable (ECONNREFUSED)"
+  },
+  "tab.bot": {
+   "url": "https://tab.bot/",
+   "company": "tab",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "507a1f90d2a6d9f6",
+   "length": 6422,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "wajo.ai/support": {
+   "url": "https://wajo.ai/support",
+   "company": "wajo",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "aeb6e26dda3c5e84",
+   "length": 1960,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "town.com/press/series-b": {
+   "url": "https://www.town.com/press/series-b",
+   "company": "town",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "10cb02386add1b8b",
+   "length": 6455,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "claude.com/resources/articles/claude-duet": {
+   "url": "https://claude.com/resources/articles/claude-duet",
+   "company": "cowork",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2c19da3b7821e4ce",
+   "length": 15945,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x.ai/bot/guides/grok-bot-101": {
+   "url": "https://x.ai/bot/guides/grok-bot-101",
+   "company": "grok-bot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5088a3883241a5ae",
+   "length": 8799,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here": {
+   "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+   "company": "siri",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3d919c189414de2e",
+   "length": 50648,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "meetagent.com": {
+   "url": "https://meetagent.com/",
+   "company": "persona",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "94c598a226bd219f",
+   "length": 1540,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "tomo.ai": {
+   "url": "https://tomo.ai/",
+   "company": "tomo",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "30fd9fa55b04a5c0",
+   "length": 3017,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "tomo.ai/blog": {
+   "url": "https://www.tomo.ai/blog",
+   "company": "tomo",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8f9e63a8bd62e68e",
+   "length": 608,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://tomo.ai/blog/rss.xml"
+   ]
+  },
+  "wajo.ai/blog/trust-and-task-completion": {
+   "url": "https://wajo.ai/blog/trust-and-task-completion/",
+   "company": "wajo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0c120d0106926cf8",
+   "length": 11125,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://wajo.ai/blog/rss.xml"
+   ]
+  },
+  "x.ai/legal/faq": {
+   "url": "https://x.ai/legal/faq",
+   "company": "grok-bot",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "claude.com/blog/claude-duet": {
+   "url": "https://claude.com/blog/claude-duet",
+   "company": "cowork",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9cbda02ea9317969",
+   "length": 15249,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "tab.bot/article/a16z-consumer-agent-market-map-explained": {
+   "url": "https://tab.bot/article/a16z-consumer-agent-market-map-explained",
+   "company": "tab",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d22bc37cf76a84af",
+   "length": 12585,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "meetagent.com/band": {
+   "url": "https://meetagent.com/band",
+   "company": "persona",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6a5944aba70c16e3",
+   "length": 18288,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sai.work": {
+   "url": "https://www.sai.work/",
+   "company": "simular",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e8c0b0e504fd5d40",
+   "length": 7879,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "loyal.ai": {
+   "url": "https://loyal.ai/",
+   "company": "underdog",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "05cccb270ccb6981",
+   "length": 10307,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "wajo.ai/blog/unveiling-wajo": {
+   "url": "https://wajo.ai/blog/unveiling-wajo/",
+   "company": "wajo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4f4da89302acc920",
+   "length": 4864,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://wajo.ai/blog/rss.xml"
+   ]
+  },
+  "tomo.ai/blog/dachi-1-0": {
+   "url": "https://www.tomo.ai/blog/dachi-1-0",
+   "company": "tomo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e7f2b49e7a80e842",
+   "length": 7452,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://tomo.ai/blog/rss.xml"
+   ]
+  },
+  "wabi.ai": {
+   "url": "https://wabi.ai/",
+   "company": "wabi",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b48c8026225720d8",
+   "length": 1570,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x.ai/news/grok-bot-more-plans": {
+   "url": "https://x.ai/news/grok-bot-more-plans",
+   "company": "grok-bot",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "72118d5d66c452f0",
+   "length": 4959,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "claude.com/blog/cowork-is-now-claude": {
+   "url": "https://claude.com/blog/cowork-is-now-claude",
+   "company": "cowork",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "66d58450244851ed",
+   "length": 9481,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "my.hellohaven.ai": {
+   "url": "https://my.hellohaven.ai/",
+   "company": "hello-haven",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4b4802c64109959a",
+   "length": 412,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "tab.bot/article/olivia-ferney-travelwithlivii-tab-ai-assistant": {
+   "url": "https://tab.bot/article/olivia-ferney-travelwithlivii-tab-ai-assistant",
+   "company": "tab",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bbd0cb2668af333e",
+   "length": 6408,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "maple.ai": {
+   "url": "https://maple.ai/",
+   "company": "maple",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7aff375380283ade",
+   "length": 3843,
+   "changed": "2026-12-15",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new"
+  },
+  "tomo.ai/blog/tomo-acquires-fae": {
+   "url": "https://www.tomo.ai/blog/tomo-acquires-fae",
+   "company": "tomo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5d734c222663eb1f",
+   "length": 2452,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://tomo.ai/blog/rss.xml"
+   ]
+  },
+  "wabi.ai/download": {
+   "url": "https://wabi.ai/download",
+   "company": "wabi",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "eec22d6fe0ba73e9",
+   "length": 168,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "x.ai/news/introducing-grok-bot": {
+   "url": "https://x.ai/news/introducing-grok-bot",
+   "company": "grok-bot",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "22042c66d694b368",
+   "length": 7321,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant": {
+   "url": "https://my.hellohaven.ai/press/hello-haven-your-digital-twin-not-just-an-assistant",
+   "company": "hello-haven",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fd0e835a8192b929",
+   "length": 69,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "claude.com/changelog/claude-duet-research-preview": {
+   "url": "https://claude.com/changelog/claude-duet-research-preview",
+   "company": "cowork",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ed3eac597a677335",
+   "length": 7314,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ambi.ai/en": {
+   "url": "https://www.ambi.ai/en",
+   "company": "mistlabs-ambi",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ed3ed4e3e826ac50",
+   "length": 5990,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "maple.ai/work": {
+   "url": "https://maple.ai/work",
+   "company": "maple",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "96a631543f73545a",
+   "length": 18500,
+   "changed": "2026-12-15",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new"
+  },
+  "wabi.ai/terms": {
+   "url": "https://wabi.ai/terms",
+   "company": "wabi",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "42295d1ceb9ba82b",
+   "length": 40658,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "tomo.ai/blog/tomo-x-link": {
+   "url": "https://www.tomo.ai/blog/tomo-x-link",
+   "company": "tomo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e969b3b5b895dc6e",
+   "length": 1512,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://tomo.ai/blog/rss.xml"
+   ]
+  },
+  "my.hellohaven.ai/support": {
+   "url": "https://my.hellohaven.ai/support",
+   "company": "hello-haven",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6858a140240e456f",
+   "length": 445,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "ambi.ai/en/features": {
+   "url": "https://www.ambi.ai/en/features",
+   "company": "mistlabs-ambi",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "068a3966e1a859af",
+   "length": 5484,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "maple.ai/blog": {
+   "url": "https://maple.ai/blog",
+   "company": "maple",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "bea418e2b1557c3d",
+   "length": 34134,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://maple.ai/blog/rss.xml"
+   ]
+  },
+  "tomo.ai/blog/tomobench": {
+   "url": "https://www.tomo.ai/blog/tomobench",
+   "company": "tomo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8655001a5b9e368d",
+   "length": 8807,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://tomo.ai/blog/rss.xml"
+   ]
+  },
+  "maple.ai/changelog": {
+   "url": "https://maple.ai/changelog",
+   "company": "maple",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2fdaebc2080f8d3b",
+   "length": 15160,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new",
+   "feeds": [
+    "https://maple.ai/changelog/rss.xml"
+   ]
+  },
+  "ambi.ai/en/privacy": {
+   "url": "https://www.ambi.ai/en/privacy",
+   "company": "mistlabs-ambi",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "380489b4e8ae260d",
+   "length": 40189,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  }
+ }
+}

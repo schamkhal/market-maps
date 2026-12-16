@@ -59,6 +59,12 @@
         "company": "Emergent",
         "hq": "India",
         "note": "Emergent’s messaging-first agent in WhatsApp, Telegram and iMessage meets the criteria, but Emergent calls itself Bengaluru-based."
+      },
+      {
+        "name": "Minds",
+        "company": "Animoca Brands",
+        "hq": "Hong Kong",
+        "note": "Always-on personal agents that work in messaging apps; $5M seed on a SAFE with an $88.88M valuation cap (December 9, 2026). Built by Animoca Brands, which is based in Hong Kong."
       }
     ],
     "judgedExcluded": [
@@ -1178,6 +1184,46 @@
           ],
           "lastVerified": "2026-12-15"
         }
+      },
+      {
+        "name": "Voyage Labs",
+        "fails": "two surfaces",
+        "why": "Atlas, its travel-planning assistant in private beta, plans, books and manages trips only. Raised a $12M seed led by Kleiner Perkins (TechCrunch, November 17, 2026)."
+      },
+      {
+        "name": "Jarvie",
+        "fails": "on behalf of an individual",
+        "why": "An assistant added to iMessage group chats that works for the whole group. Raised $8.3M from Andreessen Horowitz, Base10 and Lightspeed (June 30, 2026)."
+      },
+      {
+        "name": "Continua",
+        "fails": "on behalf of an individual",
+        "why": "Raised $8M (August 12, 2025) to bring AI agents to group chats on SMS, iMessage and Discord; its site now shows a Chrome extension."
+      },
+      {
+        "name": "Aesona",
+        "fails": "takes actions",
+        "why": "Reported on December 15, 2026 to have raised a $6.2M seed; Dealroom describes it as a platform for queryable behavioural personas of individuals. It models how a person thinks rather than acting for them."
+      },
+      {
+        "name": "AgentPhone",
+        "fails": "scope",
+        "why": "Phone numbers for AI agents to call and text from: infrastructure for other agents, not a personal agent. Raised a $4.5M seed in December 2026."
+      },
+      {
+        "name": "Gemini agent and minis",
+        "fails": "on behalf of an individual",
+        "why": "Workspace agents for business plans (December 9, 2026): Personal minis first, Team minis next. Google’s personal agent is on the map as Tasks in Gemini."
+      },
+      {
+        "name": "Ask Proxy",
+        "fails": "funding",
+        "why": "Outside funding not yet shown; small products without it are left off. SMS assistant at $1 a day, with a version for employers."
+      },
+      {
+        "name": "Maverick",
+        "fails": "funding",
+        "why": "Outside funding not yet shown; small products without it are left off. iMessage assistant in beta, with a €27-a-month Pro plan."
       }
     ],
     "axes": {
@@ -1218,27 +1264,6 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
-    "labelPins": {
-      "distribution": {
-        "valuation": {
-          "comet": {
-            "form": "stacked",
-            "x": "middle -24",
-            "y": "above 3"
-          },
-          "simular": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "spark": {
-            "form": "stacked",
-            "x": "middle 40",
-            "y": "below 2"
-          }
-        }
-      }
-    },
     "asOf": "2026-12-15",
     "scoreLog": [
       {
@@ -2502,6 +2527,96 @@
             "why": "Paying bills is payments, one piece of the 100 anchor, which lifts the 75 anchor by 5, as for Tasks in Gemini; travel bookings count within the 75 anchor, as for Muse."
           }
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "December 15 refresh of Personal AI Agents: shipped features read on each company’s own pages and changelogs, scored against the anchors and the written lift criteria. Siri AI’s breadth stays 50: health and the home are pieces of the 100 anchor, which do not lift a score sitting on 50.",
+        "changes": [
+          {
+            "id": "grok-bot",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 85,
+            "why": "Since Grok Bot 1.0 Bots take initiative, offer to take on work and follow up, and since 1.10.2 they start messages on their own: the 80 anchor. Keeping going 24/7 is running continuously, one piece of 100, as for Claude Duet. The old rationale said initiative was not described."
+          },
+          {
+            "id": "grok-bot",
+            "axis": "breadth",
+            "from": 55,
+            "to": 75,
+            "why": "Restaurant reservations, flight booking and cancellation (changelog 1.9.0 to 1.10.0) and personal Bots add bookings and the other part of life to purchases: all three pieces, so the 75 anchor."
+          },
+          {
+            "id": "hark",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 60,
+            "why": "Scheduled Tasks, which Hark’s help page describes as recurring jobs you set up by asking, are background tasks you set up: the 60 anchor."
+          },
+          {
+            "id": "hark",
+            "axis": "breadth",
+            "from": 75,
+            "to": 80,
+            "why": "Paying bills through Action Buttons and Hark Card (November 16) are payments, one piece of the 100 anchor, as for Instinct."
+          },
+          {
+            "id": "hark",
+            "axis": "distribution",
+            "from": 25,
+            "to": 50,
+            "why": "Texting over iMessage and RCS since November 9 makes it reachable through channels you already use; set up and used mainly in its apps, so 50, as for Littlebird."
+          },
+          {
+            "id": "town",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 65,
+            "why": "Since December 10 a Townie texts you first with a plan when something cannot wait: reaching out first, one piece of the 80 anchor."
+          },
+          {
+            "id": "town",
+            "axis": "breadth",
+            "from": 50,
+            "to": 60,
+            "why": "Reservations made from group chats (September 3) are bookings, and family routines such as the Family Event Tracker are the other part of life: two pieces of the 75 anchor."
+          },
+          {
+            "id": "littlebird",
+            "axis": "breadth",
+            "from": 30,
+            "to": 55,
+            "why": "Its changelog now connects Gmail, Teams, calendars, OneDrive and SharePoint, so it is no longer one window at a time: all of work (50). “At work and at home” is the other part of life, one piece of 75."
+          },
+          {
+            "id": "pally",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 65,
+            "why": "Pally’s pricing page now says it completes bookings and purchases and checks first only on what you have not asked for (40); automations that fire on events are the 60 anchor; its suggestions are reaching out first. The approvals the old rationale cited are no longer described."
+          },
+          {
+            "id": "genspark",
+            "axis": "autonomy",
+            "from": 40,
+            "to": 60,
+            "why": "Genspark Workflows (March 12, 2026) automate repetitive tasks across about 20 apps: background tasks you set up, the 60 anchor."
+          },
+          {
+            "id": "genspark",
+            "axis": "distribution",
+            "from": 25,
+            "to": 50,
+            "why": "Genspark Claw (March 12, 2026) takes work by message in WhatsApp, Telegram, Teams and Slack: reachable through channels you already use."
+          },
+          {
+            "id": "siri",
+            "axis": "autonomy",
+            "from": 5,
+            "to": 20,
+            "why": "iOS 27.3, released December 14, acts on up to 1,000 items in one request and runs several home actions at once: multi-step tasks you start, the 20 anchor."
+          }
+        ]
       }
     ]
   },
@@ -2516,7 +2631,7 @@
       "region": "US",
       "hq": "United States",
       "website": "https://hark.com",
-      "description": "AI lab building 'personal intelligence': an app now, its own devices in 2027. Hark Pro, released October 6, 2026 on the web, iOS and Android, is built to be proactive and carries out tasks such as buying groceries, booking a car or building a spreadsheet, with persistent memory. In August Hark showed Handoff, a browser agent for ordering gifts and booking appointments.",
+      "description": "AI lab building 'personal intelligence': an app now, its own devices in 2027. Hark Pro, released October 6, 2026 on the web, iOS and Android and since added on the Mac, is built to be proactive: it buys groceries, books a car or builds a spreadsheet, runs Scheduled Tasks you set up by asking, and through Handoff, its computer-use agent, books appointments and shops on the web. Since November 9 you can also text it over iMessage and RCS, and Hark Card, a prepaid Visa card in Hark Wallet, followed on November 16.",
       "founded": 2025,
       "founders": [
         {
@@ -2526,26 +2641,41 @@
         }
       ],
       "parent": null,
-      "traction": "Hark Pro launched October 6, 2026: free to try, with $20 and $100 monthly plans, and the paid plan free for the first 100,000 sign-ups. Devices are planned for 2027. Multi-year partnership with NVIDIA announced in August 2026.",
+      "traction": "Hark Pro launched October 6, 2026: free to try, with $20, $100 and $200 monthly plans. Hark says Handoff logged more than 5.6M browsing sessions and handled more than $20M of purchases in its first weeks; Handoff², about twice as fast, followed on November 12. Hark Card (November 16) is invitation-only for 10,000 people in the US, with cash back on paid plans. Devices are planned for 2027. Multi-year partnership with NVIDIA announced in August 2026, and an investment and device partnership with AT&T on August 20.",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "Hark Pro (October 6, 2026) runs errands such as buying groceries and booking rides end to end: the 40 anchor. It is pitched as proactive, but background work is not yet shown, so short of 60."
+          "score": 60,
+          "rationale": "Hark Pro (December 2026) runs errands such as buying groceries and booking rides end to end (40), and runs Scheduled Tasks you set up by asking, such as a daily coffee delivery or a weekly reminder: background tasks you set up, the 60 anchor. Its audits of incoming bills for sudden increases are more of that anchor and do not lift it; working toward longer goals on its own initiative and reaching out first are not shown, so short of 80.",
+          "product": "Hark Pro (December 2026)",
+          "evidence": [
+            "https://hark.com/using-hark",
+            "https://hark.com/articles/hark-card",
+            "https://hark.com/pricing"
+          ]
         },
         "breadth": {
-          "score": 75,
-          "rationale": "Hark Pro books rides, shops and works with your documents at launch: work and personal life together, including bookings and purchases, the 75 anchor. Payments, health, home and travel are not shown, so not above it."
+          "score": 80,
+          "rationale": "Hark Pro (December 2026) books rides, shops and works with your documents: work and personal life together, including bookings and purchases, the 75 anchor. It also pays bills through Action Buttons and, since November 16, spends from Hark Card, a prepaid Visa card in Hark Wallet: payments, one piece of the 100 anchor, which lifts it by 5, as for Instinct. Travel bookings count within the 75 anchor, as for Muse; health and the home are not shown, so short of 100.",
+          "product": "Hark Pro (December 2026)",
+          "evidence": [
+            "https://hark.com/using-hark",
+            "https://hark.com/articles/hark-card"
+          ]
         },
         "distribution": {
-          "score": 25,
-          "rationale": "Its own app on the web, iOS and Android; the devices meant to put it everywhere arrive in 2027."
+          "score": 50,
+          "rationale": "Hark Pro (December 2026) has its own apps on the web, iOS, Android and the Mac, and since November 9, 2026 you can also text it over iMessage and RCS: reachable through channels you already use, the 50 anchor. Texting is set up inside Hark Pro and the apps stay the main way to use it, so it does not live inside those channels as the 75 anchor describes, and nothing lifts it.",
+          "product": "Hark Pro (December 2026)",
+          "evidence": [
+            "https://hark.com/articles/hark-arrives-on-imessage-and-rcs"
+          ]
         }
       },
       "lastRound": {
         "series": "Series A",
         "amountUsd": 700000000,
         "postMoneyUsd": 6000000000,
-        "date": "2026-05-21",
+        "date": "2026-05-20",
         "leads": [
           "Parkway Venture Capital"
         ],
@@ -2557,11 +2687,14 @@
           "Salesforce Ventures",
           "ARK Invest",
           "Brookfield",
-          "Greycroft"
+          "Greycroft",
+          "Align Ventures",
+          "Prime Movers Lab",
+          "Tamarack Global"
         ],
         "confidence": "reported",
         "postMoneyConfidence": null,
-        "note": "Total funding of about $800M counts the $700M Series A, led by Parkway Venture Capital, and the $100M Brett Adcock put in himself when he launched Hark in late 2025 (TechCrunch).",
+        "note": "Hark announced the Series A on its own site on May 20, 2026; TechCrunch reported it on May 21. Total funding of about $800M counts the $700M Series A, led by Parkway Venture Capital, and the $100M Brett Adcock put in himself when he launched Hark in late 2025 (TechCrunch). AT&T also invested an undisclosed amount with a device-connectivity partnership announced on August 20, 2026.",
         "source": {
           "url": "https://techcrunch.com/2026/05/21/hark-raises-700m-series-a-for-its-secretive-universal-ai-interface/",
           "publisher": "TechCrunch",
@@ -2595,6 +2728,24 @@
         }
       },
       "news": [
+        {
+          "title": "Hark arrives on iMessage and RCS",
+          "url": "https://hark.com/articles/hark-arrives-on-imessage-and-rcs",
+          "publisher": "Hark",
+          "date": "2026-11-09"
+        },
+        {
+          "title": "Introducing Hark Handoff², now 2x faster",
+          "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster",
+          "publisher": "Hark",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Meet Hark Card, the world’s first intelligent card",
+          "url": "https://hark.com/articles/hark-card",
+          "publisher": "Hark",
+          "date": "2026-11-16"
+        },
         {
           "title": "AI Startup Hark Debuts 'Proactive' Hark Pro App Ahead of 2027 Hardware Launch",
           "url": "https://www.bloomberg.com/news/articles/2026-10-06/ai-startup-hark-debuts-proactive-hark-pro-app-ahead-of-2027-hardware-launch",
@@ -2662,10 +2813,52 @@
           "url": "https://techcrunch.com/2026/03/24/meet-the-former-apple-designer-building-a-new-ai-interface-at-hark/",
           "publisher": "TechCrunch",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Hark on iMessage and RCS (November 9, 2026); set up inside Hark Pro; new macOS app",
+          "url": "https://hark.com/articles/hark-arrives-on-imessage-and-rcs",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Using Hark Pro: Scheduled Tasks, Action Buttons that pay bills or cancel subscriptions, Handoff",
+          "url": "https://hark.com/using-hark",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Hark Card (November 16, 2026): prepaid Visa card, invitation only, bill audits; $20M+ in purchases",
+          "url": "https://hark.com/articles/hark-card",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Hark Handoff² (November 12, 2026): 5.6M browsing sessions, $20M+ in purchases",
+          "url": "https://hark.com/articles/introducing-hark-handoff-now-2x-faster",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Hark Series A post: over $700M at $6B post-money, led by Parkway; full investor list",
+          "url": "https://hark.com/articles/hark-announces-usd700-million-fundraising-round",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Hark and AT&T partnership (August 20, 2026): AT&T invests, amount not disclosed",
+          "url": "https://hark.com/articles/at-and-t-and-hark-formalize-strategic-partnership",
+          "publisher": "Hark",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Hark pricing: free, Pro² $20, Pro³ $100; creates scheduled tasks",
+          "url": "https://hark.com/pricing",
+          "publisher": "Hark",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "instinct",
@@ -2885,10 +3078,16 @@
           "url": "https://instinct.com/",
           "publisher": "Instinct",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Instinct home page: books, plans trips, pays bills with Link or a card",
+          "url": "https://instinct.com/",
+          "publisher": "Instinct",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "town",
@@ -2915,19 +3114,29 @@
         }
       ],
       "parent": null,
-      "traction": "Public product. With the Series B (October 19, 2026), Townies can ask each other questions and hand off work across a team, each still working for its own person and sharing only what that person would share; they can also deal with customers, partners and candidates outside the company over email and text.",
+      "traction": "Public product since June 2026; Town says it reached seven figures of annual recurring revenue within weeks of that launch. With the Series B (October 19, 2026), Townies can ask each other questions and hand off work across a team, each still working for its own person and sharing only what that person would share; they can also deal with customers, partners and candidates outside the company over email and text. Since December 10, 2026 a Townie texts you first with a plan when something cannot wait. Named to Inc.’s 2026 Best in Business list on December 8.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Town runs recurring routines and cross-tool tasks in the background, across email, Slack, the browser and phone, within the permissions you set: the 60 anchor."
+          "score": 65,
+          "rationale": "Town (December 2026) runs recurring routines and cross-tool tasks in the background across email, Slack, the browser and phone, within the permissions you set: the 60 anchor. Since December 10 a Townie texts you first with a plan when something cannot wait, which you approve by replying yes: reaching out first, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative is not described, so short of 80.",
+          "product": "Town (December 2026)",
+          "evidence": [
+            "https://www.town.com/updates",
+            "https://www.town.com/routines"
+          ]
         },
         "breadth": {
-          "score": 50,
-          "rationale": "Town covers professional life: email, calendar, documents, Slack, phone, browser tasks and maps, all of work, the 50 anchor; payments and home are not described."
+          "score": 60,
+          "rationale": "Town (December 2026) covers professional life: email, calendar, documents, Slack, phone, browser tasks and maps, all of work, the 50 anchor. Townies added to a group chat use a browser to make reservations (September 3), bookings, and its routine library includes family routines such as the Family Event Tracker, the other part of life: two pieces of the 75 anchor, each lifting it by 5. Purchases are not described, so short of 75.",
+          "product": "Town (December 2026)",
+          "evidence": [
+            "https://www.town.com/updates",
+            "https://www.town.com/routines"
+          ]
         },
         "distribution": {
           "score": 50,
-          "rationale": "Reached on the web, by email, in Slack and by phone; mostly through its own surfaces rather than the apps you already live in."
+          "rationale": "Town is reached in its iOS and macOS apps and on the web, by email, in Slack, by iMessage or RCS text, on Telegram and on WhatsApp: reachable through channels you already use, the 50 anchor. The apps remain where you set Townies up and review their work, so it does not live inside those channels as the 75 anchor describes, and nothing lifts it."
         }
       },
       "lastRound": {
@@ -2971,6 +3180,30 @@
             "url": "https://www.town.com/press/series-a",
             "publisher": "Town",
             "date": "2026-06-03"
+          },
+          "otherInvestors": [
+            "Forerunner Ventures",
+            "First Round Capital",
+            "Alt Capital",
+            "Conviction"
+          ]
+        },
+        {
+          "series": "Seed",
+          "amountUsd": 18000000,
+          "date": "2025-03-17",
+          "leads": [
+            "First Round Capital"
+          ],
+          "otherInvestors": [
+            "Conviction"
+          ],
+          "confidence": "reported",
+          "note": "Raised while Town was a small-business tax service, before it became a personal assistant; announced in its press release of March 17, 2025 as recently closed.",
+          "source": {
+            "url": "https://ffnews.com/news/town-raises-18m-to-make-taxes-painless-for-small-businesses",
+            "publisher": "FF News (Town press release)",
+            "date": "2025-03-17"
           }
         }
       ],
@@ -2978,8 +3211,8 @@
         "totalRaisedUsd": 181000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://dealroom.co/news/163936-town-raises-108m-at-1b-valuation-to-make-ai-assistants-work-as-a-team/",
-          "publisher": "Dealroom",
+          "url": "https://www.town.com/press/series-b",
+          "publisher": "Town",
           "date": "2026-10-19"
         }
       },
@@ -3087,10 +3320,52 @@
           "url": "https://www.town.com/press/introducing-town-for-business",
           "publisher": "Town",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Town updates: Townies text you first (December 10); group chats with reservations (September 3); Plaid, 1Password",
+          "url": "https://www.town.com/updates",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town routines: 79 stock routines, including Family Event Tracker and Monthly Money Review",
+          "url": "https://www.town.com/routines",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town docs: WhatsApp through WhatsApp Agents (updated December 15, 2026), Telegram, iMessage and RCS texting",
+          "url": "https://www.town.com/docs/integrations/whatsapp",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town Series B release: $108M co-led by Forerunner and Menlo, $1B valuation, seven-figure ARR",
+          "url": "https://www.town.com/press/series-b",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town Series A post (June 3, 2026): $55M led by a16z; Forerunner, First Round, Alt Capital, Conviction",
+          "url": "https://www.town.com/press/series-a",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town press page: no round since the Series B; Inc. Best in Business, December 8",
+          "url": "https://www.town.com/press",
+          "publisher": "Town",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Town press release (March 17, 2025, via FF News): $18M seed led by First Round Capital",
+          "url": "https://ffnews.com/news/town-raises-18m-to-make-taxes-painless-for-small-businesses",
+          "publisher": "FF News (Town press release)",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "superhuman-go",
@@ -3111,7 +3386,7 @@
       "founded": 2009,
       "founders": [],
       "parent": "Superhuman (formerly Grammarly) — private, and valued as a writing and productivity-software business rather than as a personal-agent product. Go is one of four products in its suite, alongside Grammarly, Coda and Superhuman Mail.",
-      "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack. More than 1 million monthly active users (November 2026). A personal assistant inside Go was announced on November 19, 2026; it has not shipped and is not scored.",
+      "traction": "Launched October 29, 2025 with the rebrand; included in every Superhuman plan, with a free tier. Works as Chrome and Edge extensions, Windows and Mac apps, iOS and Android apps, on the web and in Slack. More than 1 million monthly active users (November 2026). A personal assistant inside Go was announced on November 19, 2026; it has not shipped beyond a selective early-access program, closed to new people until early 2027, and is not scored.",
       "axes": {
         "autonomy": {
           "score": 20,
@@ -3207,10 +3482,16 @@
           "url": "https://blog.superhuman.com/superhuman-expands-go-unveils-personal-ai-assistant/",
           "publisher": "Superhuman",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Superhuman Community (December 15, 2026): Go early access closed until early 2027",
+          "url": "https://connect.superhuman.com/t/12-15-2026-event-recap-superhuman-assembly-retrospect-whats-next/62348",
+          "publisher": "Superhuman",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "duckbill",
@@ -3232,7 +3513,7 @@
         }
       ],
       "parent": null,
-      "traction": "Direct app signup is available; execution infrastructure is also offered to other AI products.",
+      "traction": "Direct app signup is available; execution infrastructure is also offered to other AI products, as a Human API and for enterprises. Duckbill says it has handled more than 30 million real-world interactions.",
       "axes": {
         "autonomy": {
           "score": 30,
@@ -3332,6 +3613,12 @@
           "url": "https://lp.getduckbill.com/blog/introducing-duckbill-the-ultimate-to-do-tackler",
           "publisher": "Duckbill",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Duckbill home page: 30M+ interactions; Human API, enterprise",
+          "url": "https://www.getduckbill.com/",
+          "publisher": "Duckbill",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -3339,7 +3626,7 @@
         "metrics.totalRaisedUsd",
         "lastRound.amountUsd"
       ],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "littlebird",
@@ -3351,7 +3638,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://littlebird.ai",
-      "description": "Context-aware assistant that reads active-window content and transcribes meetings, then drafts work and takes actions through connected apps. Scheduled Routines produce briefs and updates; on mobile you can text it in iMessage or WhatsApp, in beta.",
+      "description": "Context-aware assistant that reads active-window content and transcribes meetings, then drafts work and takes actions through connected apps, showing drafts as cards for your approval. Scheduled Routines produce briefs and updates. It runs on Mac, Windows and the web, with phone apps on iOS and Android, and you can text it in iMessage or WhatsApp, in beta.",
       "founded": 2025,
       "founders": [
         {
@@ -3371,19 +3658,24 @@
         }
       ],
       "parent": null,
-      "traction": "Free download and mobile companions are advertised; users can pause capture, exclude sources and delete stored context.",
+      "traction": "Free to start: Basic is free, with Plus from $17 a month, Power from $42.50 and Pro from $100. Users can pause capture, exclude sources and delete stored context.",
       "axes": {
         "autonomy": {
           "score": 25,
           "rationale": "Littlebird reads your screen and meetings for context, then drafts work and acts through connected apps on tasks you start: the 20 anchor. Its scheduled Routines run on their own to produce briefs and updates, the 40 anchor’s working on its own shown in part, which lifts it by 5. It does not run errands end to end on its own, so short of 40."
         },
         "breadth": {
-          "score": 30,
-          "rationale": "Littlebird sees your active window and meetings and works through connected apps: several surfaces within work, the 25 anchor. It reads whatever is on screen, all of work shown in part, which lifts it by 5; it sees one window at a time rather than your whole mail, calendar and documents, so short of 50."
+          "score": 55,
+          "rationale": "Littlebird (November 2026) reads your active window and meetings and connects Gmail, Google and Apple Calendar, Microsoft Teams, OneDrive and SharePoint, drafting emails, invites and messages as cards for your approval: your mail, calendar, documents and chat, all of work, the 50 anchor. Its everyday-life page puts it to work “at work and at home”, the other part of life, one piece of the 75 anchor, which lifts it by 5. Bookings and purchases are not described, so short of 75.",
+          "product": "Littlebird (November 2026)",
+          "evidence": [
+            "https://littlebird.ai/changelog",
+            "https://littlebird.ai/use-cases/personal-and-productivity"
+          ]
         },
         "distribution": {
           "score": 50,
-          "rationale": "A Mac app that you can also text in iMessage or WhatsApp, in beta after sign-up and a short code: reachable through channels you already use, the 50 anchor. Its core still runs on the desktop app you install, so it does not live inside those apps as the 75 anchor describes, and nothing lifts it."
+          "rationale": "Littlebird’s apps on Mac, Windows, the web and phones, and you can also text it in iMessage or WhatsApp, in beta: reachable through channels you already use, the 50 anchor. Its core still runs in its own apps, so it does not live inside those messaging apps as the 75 anchor describes, and nothing lifts it."
         }
       },
       "lastRound": {
@@ -3460,10 +3752,40 @@
           "url": "https://littlebird.ai",
           "publisher": "Littlebird",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Littlebird changelog (November 27, 2026): drafts for approval, routines page, OneDrive and SharePoint, apps from your phone",
+          "url": "https://littlebird.ai/changelog",
+          "publisher": "Littlebird",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Littlebird for everyday life: email, calendar and screen, at work and at home",
+          "url": "https://littlebird.ai/use-cases/personal-and-productivity",
+          "publisher": "Littlebird",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Littlebird mobile: iOS and Android apps; iMessage and WhatsApp texting in beta",
+          "url": "https://littlebird.ai/features/mobile",
+          "publisher": "Littlebird",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Littlebird pricing: Basic free, Plus $17, Power $42.50, Pro $100",
+          "url": "https://littlebird.ai/pricing",
+          "publisher": "Littlebird",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Littlebird home page: Mac, Windows and web; Feed, Routines, meeting notes",
+          "url": "https://littlebird.ai/",
+          "publisher": "Littlebird",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "ohai",
@@ -3511,7 +3833,7 @@
         ],
         "confidence": "manual",
         "postMoneyConfidence": "manual",
-        "note": "Entered manually: a $3M seed from Emmeline Ventures and others on August 31, 2026, not announced. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $6M seed led by Eniac Ventures and LifeX Ventures, announced in January 2024, entered manually at a $19M pre-money valuation, so $25M post-money; plus this $3M. The August 2025 strategic round led by Muse Capital was not sized. Total funding is at least $9M.",
+        "note": "Entered manually: a $3M seed from Emmeline Ventures and others on August 31, 2026, not announced. Its price is not known, so the valuation shown is the last known one plus the money raised since: the $6M seed led by Eniac Ventures and LifeX Ventures, announced in January 2024 (public), at a $19M pre-money valuation entered manually, so $25M post-money; plus this $3M. The August 2025 strategic round led by Muse Capital was not sized. Total funding is at least $9M.",
         "source": null,
         "postMoneyBasis": "carried"
       },
@@ -3569,6 +3891,18 @@
           "url": "https://www.axios.com/2024/01/22/ohai-ai-virtual-assistant-startup-sheila-lirio-marcelo-care",
           "publisher": "Axios",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Ohai home page: household manager by text or voice; no new round shown",
+          "url": "https://www.ohai.ai/",
+          "publisher": "Ohai.ai",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Pillsbury: Ohai.ai $6M seed co-led by Eniac Ventures and LifeX Ventures (February 16, 2024)",
+          "url": "https://www.pillsburylaw.com/en/news-and-insights/ohaiai-6-million-seed-funding-round.html",
+          "publisher": "Pillsbury Winthrop Shaw Pittman",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -3579,7 +3913,7 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Strategic investment",
@@ -3631,11 +3965,15 @@
             "Wisdom Ventures",
             "Rethink Capital Partners"
           ],
-          "confidence": "manual",
+          "confidence": "reported",
           "postMoneyUsd": 25000000,
           "postMoneyConfidence": "manual",
-          "note": "Entered manually: $6M at a $19M pre-money valuation, so $25M post-money. Announced on January 22, 2024, in an Axios exclusive; the round closed on December 5, 2023.",
-          "source": null
+          "note": "The $6M, co-led by Eniac Ventures and LifeX Ventures, is public: Axios reported it on January 22, 2024 and Pillsbury, which advised on it, confirmed it. Entered manually: the $19M pre-money valuation, so $25M post-money, and the closing on December 5, 2023.",
+          "source": {
+            "url": "https://www.pillsburylaw.com/en/news-and-insights/ohaiai-6-million-seed-funding-round.html",
+            "publisher": "Pillsbury Winthrop Shaw Pittman",
+            "date": "2024-02-16"
+          }
         }
       ]
     },
@@ -3664,11 +4002,16 @@
         }
       ],
       "parent": null,
-      "traction": "Free plan; Pro $25/month; Max $100/month. Calling allowances and connected-app limits vary by plan.",
+      "traction": "Free, with almost unlimited use; the $25 Pro and $100 Max plans have been dropped. Paid options are a Cloud Mac at $95 a month and Pally VIP, by invitation, at $1,000 a month.",
       "axes": {
         "autonomy": {
-          "score": 25,
-          "rationale": "Pally makes calls, bookings and purchases but asks before sending messages, paying or creating invitations: the 20 anchor. Its briefs, reminders and automations run on their own, the 40 anchor’s working on its own shown in part, which lifts it by 5, as for Littlebird. Those approvals hold it below 40."
+          "score": 65,
+          "rationale": "Pally (December 2026) completes bookings and purchases on the web for you, checking first only on anything you have not already asked for or approved: a delegated errand end to end (40). Its custom automations fire when something happens, such as an email from your landlord, alongside a morning brief and alerts: background tasks you set up, the 60 anchor. It also makes occasional suggestions when it spots something worth doing, reaching out first, one piece of the 80 anchor, which lifts it by 5. Working toward longer goals on its own initiative is not described, so short of 80.",
+          "product": "Pally (December 2026)",
+          "evidence": [
+            "https://pally.com/pricing",
+            "https://pally.com/"
+          ]
         },
         "breadth": {
           "score": 75,
@@ -3676,7 +4019,7 @@
         },
         "distribution": {
           "score": 75,
-          "rationale": "Lives in your text messages with no app to install: the 75 anchor, through one messaging channel."
+          "rationale": "Lives in your text messages with no app to install, over iMessage, RCS, WhatsApp and Telegram: inside the messaging apps you already use, the 75 anchor. Being added as a contact is not being built in (100), so nothing lifts it."
         }
       },
       "lastRound": {
@@ -3695,10 +4038,10 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "Business Insider reported that Pally said the seed financing valued it at $30M (as cited by RuntimeWire, August 6, 2026). Dealroom lists a $19.4M valuation for the same round, which appears to be its own estimate. The $5.2M raise is corroborated by the founder; August 6 is the reporting date, not a confirmed closing date.",
+        "note": "Business Insider reported that Pally said the seed financing valued it at $30M (as cited by RuntimeWire, August 6, 2026). Dealroom lists a $19.4M valuation for the same round, which appears to be its own estimate. The $5.2M raise is stated by the co-founder; August 6 is the day it was announced, not a confirmed closing date.",
         "source": {
-          "url": "https://dealroom.co/news/143591-pally-raises-5-2m-seed-for-an-ai-assistant-that-lives-in-your-texts/",
-          "publisher": "Dealroom",
+          "url": "https://www.linkedin.com/posts/hazhubble_weve-raised-52m-to-build-the-default-ai-activity-7491167428010463233-3Pwo",
+          "publisher": "Pally co-founder on LinkedIn",
           "date": "2026-08-06"
         },
         "postMoneySource": {
@@ -3711,8 +4054,8 @@
         "totalRaisedUsd": 5200000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://dealroom.co/news/143591-pally-raises-5-2m-seed-for-an-ai-assistant-that-lives-in-your-texts/",
-          "publisher": "Dealroom",
+          "url": "https://www.linkedin.com/posts/hazhubble_weve-raised-52m-to-build-the-default-ai-activity-7491167428010463233-3Pwo",
+          "publisher": "Pally co-founder on LinkedIn",
           "date": "2026-08-06"
         }
       },
@@ -3766,12 +4109,24 @@
           "url": "https://pally.com",
           "publisher": "Pally",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Pally pricing: free; Cloud Mac $95 a month; VIP by invitation; automations, bookings, purchases, calls",
+          "url": "https://pally.com/pricing",
+          "publisher": "Pally",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Pally home page: iMessage, WhatsApp, Telegram; remembers, books, chases and calls; own number and email",
+          "url": "https://pally.com/",
+          "publisher": "Pally",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "comet",
@@ -3871,7 +4226,7 @@
       "founded": 2004,
       "founders": [],
       "parent": "Meta Platforms — public (NASDAQ: META). Muse is a first-party personal agent, available through its own app and WhatsApp; the parent’s market capitalization is not a standalone product valuation.",
-      "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026; voice and expressive avatars arrived in the Muse app on November 5. Spaces, custom views you build by describing them, arrived on November 6. Muse Charm, a $299 pocket device for Muse, went on sale in the US in the first week of December 2026.",
+      "traction": "Launched September 8, 2026. Meta said on September 23 that Muse is coming to its AI glasses, and on September 30 launched Muse for Small Business. Prior app-chart and pricing claims were not reverified. On October 12 Meta introduced Muse Wonder models for agentic tasks, which it says will soon power Muse, starting with subscribers. Muse reached Canada in September, Japan on October 23 and Singapore on October 27, 2026, more countries from November 23 and the EU on December 7; voice and expressive avatars arrived in the Muse app on November 5. Spaces, custom views you build by describing them, arrived on November 6. Muse Charm, a $299 pocket device for Muse, went on sale in the US in the first week of December 2026.",
       "axes": {
         "autonomy": {
           "score": 80,
@@ -3906,6 +4261,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "publisher": "Meta",
+          "date": "2026-12-07"
+        },
         {
           "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
           "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
@@ -4070,7 +4431,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-15",
       "checks": [
         {
           "title": "Meta: Muse gets a voice and avatars (November 5, 2026)",
@@ -4089,6 +4450,18 @@
           "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
           "publisher": "Meta",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Meta: Muse in the EU (December 7, 2026), app and WhatsApp; approvals before purchases",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "publisher": "Meta",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Meta: Muse rolling out to more countries (November 23, 2026); purchases need approval every time",
+          "url": "https://about.fb.com/news/2026/11/muse-is-rolling-out-to-more-people-around-the-world-muse-does-the-work-you-stay-in-control/",
+          "publisher": "Meta",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4184,7 +4557,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-15",
       "checks": [
         {
           "title": "Google: Gemini Spark works in Chrome",
@@ -4221,6 +4594,12 @@
           "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
           "publisher": "Google Gemini Apps Help",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Gemini help: background tasks and proactive updates in one thread with your Gemini agent",
+          "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
+          "publisher": "Google",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4239,7 +4618,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://chatgpt.com",
-      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, draw on more than 10,000 plugins and bring results back for review. ChatGPT Work still covers multi-step research, files and scheduled workflows. You reach your dot in the ChatGPT apps, in Slack and, for Pro users in North America, by text.",
+      "description": "OpenAI’s assistant now includes dots: always-on agents, each with its own cloud computer and browser, that pursue a goal in the background, draw on more than 10,000 plugins and bring results back for review. Since December 14, 2026 chat and longer work, from research and files to scheduled workflows, happen in one ChatGPT conversation instead of separate Chat and Work tabs. You reach your dot in the ChatGPT apps, in Slack and, for Pro users in North America, by text.",
       "founded": 2015,
       "founders": [],
       "parent": "OpenAI — private. ChatGPT is a product within the broader company, not a separately valued personal-agent business.",
@@ -4393,10 +4772,16 @@
           "url": "https://help.openai.com/en/articles/10193193-1-800-chatgpt-calling-and-messaging-chatgpt-with-your-phone",
           "publisher": "OpenAI Help Center",
           "date": "2026-12-07"
+        },
+        {
+          "title": "ChatGPT what's new: Chat and Work in one conversation (December 14, 2026); no new dots features since November",
+          "url": "https://learn.chatgpt.com/docs/whats-new",
+          "publisher": "OpenAI",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "cowork",
@@ -4474,7 +4859,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-15",
       "checks": [
         {
           "title": "Anthropic announcement: Cowork merged into Claude",
@@ -4541,6 +4926,12 @@
           "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
           "publisher": "Anthropic",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Claude changelog: no Duet change since December 10, 2026",
+          "url": "https://claude.com/changelog",
+          "publisher": "Anthropic",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4632,7 +5023,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-15",
       "checks": [
         {
           "title": "Alexa+ page: Update 12 rolling out",
@@ -4645,6 +5036,12 @@
           "url": "https://www.aboutamazon.com/news/devices/new-alexa-generative-artificial-intelligence",
           "publisher": "Amazon",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Alexa+ page: free with Prime; Update 12 rolling out",
+          "url": "https://www.amazon.com/alexaplus",
+          "publisher": "Amazon",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4666,11 +5063,16 @@
       "founded": 1976,
       "founders": [],
       "parent": "Apple — public (NASDAQ: AAPL). Siri is integrated into Apple operating systems; access to the new Siri AI beta depends on compatible hardware, software and region.",
-      "traction": "English beta in the 27-series operating systems from September 14, 2026. Device, language and regional restrictions apply. iOS 27.3, in developer beta since November 3, 2026, extends Siri AI’s actions across Apple’s own apps; it is not scored until it ships.",
+      "traction": "English beta in the 27-series operating systems from September 14, 2026. Device, language and regional restrictions apply, and Siri AI is not offered in the EU or mainland China. iOS 27.3, released December 14, 2026, lets Siri AI find and act on up to 1,000 emails, messages, photos and files in one request, extends its actions in Messages, Mail and Safari and its personal context to Health and Fitness, and controls several smart home accessories and scenes at once; daily usage limits apply to some features.",
       "axes": {
         "autonomy": {
-          "score": 5,
-          "rationale": "In the shipping beta, Siri looks up personal context across Messages, Mail and Photos and acts in supported apps (WhatsApp and Audible today), but only on request, one request at a time: the 0 anchor. It chains a lookup to an action, the 20 anchor’s multi-step work in part, which lifts it by 5."
+          "score": 20,
+          "rationale": "Siri AI in iOS 27.3 (released December 14, 2026) finds up to 1,000 emails, messages, photos and files in one request and moves, labels or shares them, and controls several smart home accessories and scenes at once: multi-step tasks you start, the 20 anchor. It acts only when asked and does not run errands end to end, so short of 40.",
+          "product": "Siri AI in iOS 27.3",
+          "evidence": [
+            "https://support.apple.com/en-us/149076",
+            "https://developer.apple.com/news/releases/"
+          ]
         },
         "breadth": {
           "score": 50,
@@ -4775,7 +5177,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-15",
       "checks": [
         {
           "title": "Apple Siri page: Siri AI",
@@ -4788,6 +5190,18 @@
           "url": "https://www.apple.com/apple-intelligence/",
           "publisher": "Apple",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Apple developer releases: iOS 27.3 released December 14, 2026",
+          "url": "https://developer.apple.com/news/releases/",
+          "publisher": "Apple",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "About iOS 27 Updates: iOS 27.3 Siri AI actions, Health context, smart home; not in the EU or mainland China",
+          "url": "https://support.apple.com/en-us/149076",
+          "publisher": "Apple",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -4905,6 +5319,12 @@
           "url": "https://techcrunch.com/2026/10/06/vinod-khosla-believes-ex-deepmind-engineers-wajo-will-win-agent-market-on-trust",
           "publisher": "TechCrunch",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Wajo home page: Fo calls, books and pays; For businesses page",
+          "url": "https://wajo.ai/",
+          "publisher": "Wajo",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -4912,7 +5332,7 @@
         "metrics.totalRaisedUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "poke",
@@ -5054,10 +5474,16 @@
           "url": "https://poke.com",
           "publisher": "Poke",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Poke home page: Messages, WhatsApp, Telegram; Free, Pro $19, Ultra $199; Devin Bots",
+          "url": "https://poke.com/",
+          "publisher": "Poke",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "grok-bot",
@@ -5077,15 +5503,25 @@
       "founded": null,
       "founders": [],
       "parent": "SpaceXSI (formerly SpaceXAI) — US-based provider of Grok and related products. Grok Bot has no separately disclosed financing or product valuation; parent-company financing is not a comparable market-map value.",
-      "traction": "Beta launched August 11, 2026; access expanded August 26 to SuperGrok and Cursor Pro and Teams plans. Online purchases through Stripe Link for US users from August 28, 2026; each purchase needs your approval. Since October 12, 2026 it is included in the Premium ($30 a month), Super and Ultra tiers of the X Subscription, which bundles Grok, Grok Bot, Cursor and X Premium. Grok Bot 1.0 (November 11, 2026) lets you share Bots with a team in Slack, Microsoft Teams and video calls and has them offer to take on work unprompted; on December 2 small-business connectors such as QuickBooks, Gusto, HubSpot and Shopify followed. You can still create a Bot just for yourself.",
+      "traction": "Beta launched August 11, 2026; access expanded August 26 to SuperGrok and Cursor Pro and Teams plans. Online purchases through Stripe Link for US users from August 28, 2026; each purchase needs your approval. Since October 12, 2026 it is included in the Premium ($30 a month), Super and Ultra tiers of the X Subscription, which bundles Grok, Grok Bot, Cursor and X Premium. Grok Bot 1.0 (November 11, 2026) lets you share Bots with a team in Slack, Microsoft Teams and video calls and has them offer to take on work unprompted; on December 2 small-business connectors such as QuickBooks, Gusto, HubSpot and Shopify followed. Since November 30 routines can buy within a limit you set; December releases added hotel and rental-car comparisons, flight booking and cancellation, an in-chat cart, restaurant reservations and, on December 11, purchase auto-approve. You can still create a Bot just for yourself.",
       "axes": {
         "autonomy": {
-          "score": 60,
-          "rationale": "Editorial estimate: Grok Bot runs scheduled routines on persistent cloud computers and connected apps: the 60 anchor. Each purchase waits for your approval, and work on its own initiative is not described, so short of 80."
+          "score": 85,
+          "rationale": "Grok Bot 1.11 (December 2026) runs scheduled routines on always-on cloud computers (60). Since Grok Bot 1.0 (November 11) Bots notice work that needs doing, offer to take it on and follow up on unfinished tasks, and since December 10 you can set rules for the messages a Bot starts on its own: longer goals on its own initiative, following up and reaching out first, the 80 anchor. Bots keep working 24/7, running continuously, one piece of the 100 anchor, which lifts it by 5, as for Claude Duet. Purchases wait for your approval unless you turn on auto-approve, so it does not yet act with minimal oversight and stays short of 100.",
+          "product": "Grok Bot 1.11 (December 2026)",
+          "evidence": [
+            "https://grok.com/news/grok-bot-1-0",
+            "https://grok.com/product/bot/changelog"
+          ]
         },
         "breadth": {
-          "score": 55,
-          "rationale": "Grok Bot covers research, inbox, calendar and scheduled routines, all of work (50). Since August 28, 2026 it buys online for US users through Stripe Link single-use cards, with your approval for each purchase, one piece of the 75 anchor, which lifts it by 5, as for Claude Duet. Bookings and the rest of personal life are not described."
+          "score": 75,
+          "rationale": "Grok Bot 1.11 (December 2026) covers research, inbox, calendar and scheduled routines, all of work (50), and personal Bots work for you alone. It buys online through Stripe Link single-use cards (since August 28), and December releases added restaurant reservations, flight booking and cancellation, and hotel and rental-car comparisons: work and personal life together, including bookings and purchases, the 75 anchor. Payments, health and the home are not covered, so short of 100.",
+          "product": "Grok Bot 1.11 (December 2026)",
+          "evidence": [
+            "https://grok.com/news/grok-bot-1-0",
+            "https://grok.com/product/bot/changelog"
+          ]
         },
         "distribution": {
           "score": 60,
@@ -5112,6 +5548,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "Grok Bot Can Now Book Your Dinner Reservations",
+          "url": "https://teslanorth.com/2026/12/12/grok-bot-restaurant-reservations/",
+          "publisher": "Tesla North",
+          "date": "2026-12-12"
+        },
         {
           "title": "Grok Bot adding Apple Health integration in latest update",
           "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
@@ -5251,10 +5693,22 @@
           "url": "https://grok.com/news/grok-bot-small-business-connectors",
           "publisher": "SpaceX Super Intelligence",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Grok Bot changelog: restaurant and flight booking (1.10.0), purchase auto-approve (1.11.1), messages it starts on its own (1.10.2)",
+          "url": "https://grok.com/product/bot/changelog",
+          "publisher": "SpaceXSI",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Grok Bot 1.0: Bots take initiative, offer to take on work, follow up on unfinished tasks",
+          "url": "https://grok.com/news/grok-bot-1-0",
+          "publisher": "SpaceXSI",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "microsoft-copilot",
@@ -5343,10 +5797,16 @@
           "url": "https://www.microsoft.com/en-us/copilot/blog/2026/06/02/introducing-microsoft-scout-your-always-on-personal-agent/",
           "publisher": "Microsoft",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Microsoft Copilot blog: no consumer Copilot news since Ignite (November 17, 2026)",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/",
+          "publisher": "Microsoft",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "genspark",
@@ -5385,16 +5845,24 @@
       "traction": "Grew to about $250M in annualized revenue within a year of its April 2025 relaunch as an agent, per reports. Call For Me places calls in more than 40 countries, through Twilio.",
       "axes": {
         "autonomy": {
-          "score": 40,
-          "rationale": "Genspark’s Super Agent runs multi-step tasks on its own, including outbound phone calls to businesses and people (Call For Me), and sends or schedules email; you start each task: the 40 anchor."
+          "score": 60,
+          "rationale": "In Genspark AI Workspace 3.0 (March 2026), Genspark’s Super Agent runs multi-step tasks on its own, including outbound phone calls to businesses and people (Call For Me), and sends or schedules email (40). Genspark Workflows, released with it on March 12, 2026, automate repetitive tasks across about 20 apps from templates or workflows you build: background tasks you set up, the 60 anchor. Working on its own initiative and reaching out first are not shown, so short of 80.",
+          "product": "Genspark AI Workspace 3.0 (March 2026)",
+          "evidence": [
+            "https://www.businesswire.com/news/home/20260312641003/en/Genspark-Claw-Launches-as-Gensparks-First-AI-Employee-Alongside-Genspark-AI-Workspace-3.0-as-the-Company-Surpasses-%24200M-Annual-Run-Rate-and-Extends-Series-B-to-%24385M-and-Reaches-near-%241.6B-Valuation"
+          ]
         },
         "breadth": {
           "score": 55,
           "rationale": "Genspark’s Super Agent works across email, calendar, phone calls, documents and the web: all of work (50). Its phone calls book appointments and reservations, one piece of the 75 anchor, which lifts it by 5. No purchases or personal life, so short of 75."
         },
         "distribution": {
-          "score": 25,
-          "rationale": "Genspark’s own web, browser and mobile apps: you go to it to hand over each task, the 25 anchor. It reaches other people by phone, but you still come to Genspark."
+          "score": 50,
+          "rationale": "Genspark AI Workspace 3.0 (March 2026) runs in Genspark’s own web, browser and mobile apps (25), and since March 12, 2026 Genspark Claw takes work by message in WhatsApp, Telegram, Teams and Slack: reachable through channels you already use, the 50 anchor. The rest of Genspark still runs in its own apps, so it does not live inside those channels as the 75 anchor describes, and nothing lifts it.",
+          "product": "Genspark AI Workspace 3.0 (March 2026)",
+          "evidence": [
+            "https://www.businesswire.com/news/home/20260312641003/en/Genspark-Claw-Launches-as-Gensparks-First-AI-Employee-Alongside-Genspark-AI-Workspace-3.0-as-the-Company-Surpasses-%24200M-Annual-Run-Rate-and-Extends-Series-B-to-%24385M-and-Reaches-near-%241.6B-Valuation"
+          ]
         }
       },
       "lastRound": {
@@ -5410,7 +5878,7 @@
         "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "Genspark announced the extension on June 17, 2026; Axios Pro reported it on June 11. It brings the Series B, which opened with $275M at $1.3B in November 2025 led by Emergence Capital, to $485M, and lifts the valuation from $1.6B in March. Dealroom reports total funding of more than $645M.",
+        "note": "Genspark announced the extension on June 17, 2026; Axios Pro reported it on June 11. It brings the Series B, which opened with $275M at $1.3B in November 2025 led by Emergence Capital, to $485M, and lifts the valuation from $1.6B in March. Axios Pro reports total funding of more than $645M.",
         "source": {
           "url": "https://www.01net.it/genspark-ai-extends-series-b-to-485m-at-2-6b-post-money-valuation-appoints-jamison-powell-as-chief-revenue-officer/",
           "publisher": "Genspark / Business Wire",
@@ -5421,8 +5889,8 @@
         "totalRaisedUsd": 645000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
-          "url": "https://dealroom.co/news/134547-genspark-raises-100m-series-b-extension-at-2-6b-valuation/",
-          "publisher": "Dealroom",
+          "url": "https://www.axios.com/pro/enterprise-software-deals/2026/06/11/genspark-extension",
+          "publisher": "Axios Pro",
           "date": "2026-06-11"
         }
       },
@@ -5452,10 +5920,49 @@
           "url": "https://www.01net.it/genspark-ai-extends-series-b-to-485m-at-2-6b-post-money-valuation-appoints-jamison-powell-as-chief-revenue-officer/",
           "publisher": "Genspark / Business Wire",
           "date": "2026-11-08"
+        },
+        {
+          "title": "Axios Pro (June 11, 2026): $100M extension at $2.6B post-money; more than $645M raised to date",
+          "url": "https://www.axios.com/pro/enterprise-software-deals/2026/06/11/genspark-extension-agentic-workplace",
+          "publisher": "Axios Pro",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Genspark release (March 12, 2026): Series B extended to $385M at about $1.6B; Genspark Claw in WhatsApp, Telegram, Teams and Slack",
+          "url": "https://www.businesswire.com/news/home/20260312641003/en/Genspark-Claw-Launches-as-Gensparks-First-AI-Employee-Alongside-Genspark-AI-Workspace-3.0-as-the-Company-Surpasses-%24200M-Annual-Run-Rate-and-Extends-Series-B-to-%24385M-and-Reaches-near-%241.6B-Valuation",
+          "publisher": "Genspark / Business Wire",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-11-08"
+      "lastVerified": "2026-12-15",
+      "earlierRounds": [
+        {
+          "series": "Series B extension",
+          "amountUsd": 385000000,
+          "newMoneyUsd": 110000000,
+          "postMoneyUsd": 1600000000,
+          "postMoneyConfidence": "reported",
+          "date": "2026-03-12",
+          "leads": [
+            "Emergence Capital"
+          ],
+          "otherInvestors": [
+            "SBI",
+            "Mirae Asset",
+            "HartBeat Ventures",
+            "Markham Valley Ventures",
+            "Keisuke Honda"
+          ],
+          "confidence": "reported",
+          "note": "Genspark extended its Series B to $385M, from the $275M it raised in November 2025, so $110M was new money; it put the valuation at around $1.6B, the figure recorded here, and total funding then at $545M.",
+          "source": {
+            "url": "https://www.businesswire.com/news/home/20260312641003/en/Genspark-Claw-Launches-",
+            "publisher": "Genspark / Business Wire",
+            "date": "2026-03-12"
+          }
+        }
+      ]
     },
     {
       "id": "tab",
@@ -5467,7 +5974,7 @@
       "region": "US",
       "hq": "San Francisco, CA",
       "website": "https://tab.bot",
-      "description": "Personal agent you text on iMessage or WhatsApp. Tab has its own phone number, computing environment and digital wallet, so it can book flights, order groceries, place calls, draft emails or turn a PDF into a spreadsheet, and it watches prices and ticket resales, then asks before it buys; spending needs your approval.",
+      "description": "Personal agent you text in iMessage, SMS or RCS, and on WhatsApp in the UK, the EU and EEA, Turkey and Brazil. Tab has its own phone number, computing environment and digital wallet, so it can book flights, order groceries, place calls, draft emails or turn a PDF into a spreadsheet, and it watches prices and ticket resales, then asks before it buys; spending needs your approval.",
       "founded": 2026,
       "founders": [
         {
@@ -5587,10 +6094,22 @@
           "url": "https://techcrunch.com/2026/10/07/another-personal-ai-assistant-has-launched-meet-tab-which-emerged-from-stealth-with-a-300m-valuation/",
           "publisher": "TechCrunch",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Tab site: iMessage, SMS and RCS; WhatsApp only in the UK, EU/EEA, Turkey and Brazil; private beta",
+          "url": "https://tab.bot/",
+          "publisher": "Tab",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Tab article (December 4, 2026): background watching of deliveries and flights; texts when something changes",
+          "url": "https://tab.bot/article/a16z-consumer-agent-market-map-explained",
+          "publisher": "Tab",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "persona",
@@ -5606,7 +6125,7 @@
       "region": "US",
       "hq": "Miami, FL",
       "website": "https://meetagent.com",
-      "description": "Personal agent from Cal AI co-founder Zach Yadegari, called Persona until late 2026. You ask it in the Agent app on iOS or Android, in iMessage or WhatsApp, or on the $179 Agent Band: it makes calls, books tables and appointments, handles bills and subscriptions, writes and sends messages, plans trips and keeps your calendar straight. Anything that spends money, speaks in your name or cannot be undone waits for your yes. No subscription is required.",
+      "description": "Personal agent from Cal AI co-founder Zach Yadegari, called Persona until late 2026. Its site now leads with the $179 Agent Band, which needs no subscription and works with ChatGPT, Claude, Grok Bot, Muse, Instinct and Hark. Agent’s own agent comes with an optional Pro plan, in the Agent app on iOS and Android: it makes calls, books tables and appointments, handles bills and subscriptions, writes and sends messages, plans trips and keeps your calendar straight. Anything that spends money, speaks in your name or cannot be undone waits for your yes.",
       "founded": 2026,
       "founders": [
         {
@@ -5707,13 +6226,25 @@
           "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
           "publisher": "TechCrunch",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Agent Band page: works with third-party AIs; Agent's own agent is optional Pro; ships early January",
+          "url": "https://meetagent.com/band",
+          "publisher": "Agent",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Agent terms of service: Iris Assistant, Inc.; service through SMS, iMessage and its app",
+          "url": "https://meetagent.com/legal/terms",
+          "publisher": "Agent",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "tomo",
@@ -5742,7 +6273,7 @@
         }
       ],
       "parent": null,
-      "traction": "More than 100,000 users (October 2026), grown by word of mouth from more than 10,000 paying subscribers in about 3.5 months in stealth; users text it on average 20 days a month. Plans from $19.99 a month. In October 2026 it agreed to acquire Fae, an iMessage agent for Gen Z, whose users began moving to Tomo on November 2; on November 6 it introduced Dachi 1.0, its first in-house model. A companion app for its most active users generates personalized trackers. Named to Newcomer and Felicis’s Emergent list in November 2026.",
+      "traction": "More than 100,000 users (October 2026), grown by word of mouth from more than 10,000 paying subscribers in about 3.5 months in stealth; users text it on average 20 days a month. Plans from $19.99 a month. In October 2026 it agreed to acquire Fae, an iMessage agent for Gen Z, whose users began moving to Tomo on November 2; on November 6 it introduced Dachi 1.0, its first in-house model. A companion app for its most active users generates personalized trackers. Named to Newcomer and Felicis’s Emergent list in November 2026. On December 3 it released TomoBench, a benchmark for personal agents, in Fireworks’ Specialized Intelligence Index.",
       "axes": {
         "autonomy": {
           "score": 45,
@@ -5877,10 +6408,16 @@
           "url": "https://www.tomo.ai/blog/tomo-x-link",
           "publisher": "Tomo",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Tomo blog: TomoBench (December 3, 2026)",
+          "url": "https://www.tomo.ai/blog/tomobench",
+          "publisher": "Tomo",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "simular",
@@ -6016,6 +6553,18 @@
           "url": "https://www.basisset.com/insights/human-level-computer-use-agents-have-arrived",
           "publisher": "Basis Set Ventures",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Sai home page: schedules; iMessage and Telegram notifications",
+          "url": "https://www.sai.work/",
+          "publisher": "Simular",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Simular: $21.5M Series A led by Felicis (December 2, 2025); $5M seed led by Basis Set",
+          "url": "https://www.simular.ai/articles/simular-raises-21-5m-to-build-autonomous-computer-agents",
+          "publisher": "Simular",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -6024,7 +6573,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Grant",
@@ -6065,7 +6614,7 @@
         }
       ],
       "parent": null,
-      "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; renamed Loyal (loyal.ai) by December 2026. On November 6 it demonstrated a 32MB on-device speech model.",
+      "traction": "Invite-only beta on Apple devices and Windows since October 5, 2026, with Linux and Android planned; renamed Loyal (loyal.ai) by December 2026. On November 6 it demonstrated a 32MB on-device speech model, and it has since released Underdog Bark 3.0, a 163 MB speech model.",
       "axes": {
         "autonomy": {
           "score": 20,
@@ -6142,10 +6691,16 @@
           "url": "https://a16z.com/announcement/investing-in-conway-the-creator-of-underdog/",
           "publisher": "Andreessen Horowitz",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Loyal home page: invite-only beta; Bark 3.0 speech model; Apple devices and Windows",
+          "url": "https://loyal.ai/",
+          "publisher": "Loyal",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "wabi",
@@ -6199,7 +6754,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "TechCrunch reports $55M at a $1.25B valuation and does not name the series. Angel investors included Tobi Lütke, Marc Benioff, Marissa Mayer, Dick Costolo and Alex Pall.",
+        "note": "TechCrunch reports $55M at a $1.25B valuation and does not name the series. Angel investors included Tobi Lütke, Marc Benioff, Marissa Mayer, Dick Costolo and Alex Pall. Total funding of at least $75M adds the $20M pre-seed from angels that TechCrunch reported on November 5, 2025.",
         "source": {
           "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1.25b-after-latest-round/",
           "publisher": "TechCrunch",
@@ -6207,7 +6762,7 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 55000000,
+        "totalRaisedUsd": 75000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1.25b-after-latest-round/",
@@ -6241,10 +6796,39 @@
           "url": "https://wabi.ai/terms",
           "publisher": "Wabi",
           "date": "2026-12-05"
+        },
+        {
+          "title": "TechCrunch: Wabi $20M pre-seed from angels (November 5, 2025)",
+          "url": "https://techcrunch.com/2025/11/05/replika-founder-raises-20m-pre-seed-for-wabi-the-youtube-of-apps/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-05"
+      "lastVerified": "2026-12-15",
+      "earlierRounds": [
+        {
+          "series": "Pre-seed",
+          "amountUsd": 20000000,
+          "date": "2025-11-05",
+          "leads": [],
+          "otherInvestors": [
+            "Naval Ravikant",
+            "Garry Tan",
+            "Justin Kan",
+            "Amjad Masad",
+            "Akshay Kothari",
+            "DJ Seo"
+          ],
+          "confidence": "reported",
+          "note": "Angels only; no lead was named. Raised while Wabi was a prompt-to-app builder.",
+          "source": {
+            "url": "https://techcrunch.com/2025/11/05/replika-founder-raises-20m-pre-seed-for-wabi-the-youtube-of-apps/",
+            "publisher": "TechCrunch",
+            "date": "2025-11-05"
+          }
+        }
+      ]
     },
     {
       "id": "hello-haven",
@@ -6257,7 +6841,7 @@
       "category": "executive",
       "region": "US",
       "hq": "Park City, UT",
-      "website": "https://my.hellohaven.ai",
+      "website": "https://hellohaven.ai",
       "description": "Haven, a personal assistant you call, text or email, or use in its apps on iOS, Android and the web. It books restaurants, places orders and fills Instacart baskets, handles returns, makes calls, triages your inbox and adds dates to your calendar, and it runs recurring tasks you set in plain language, such as calling you before each appointment. It keeps a private memory of your preferences, people and routines.",
       "founded": null,
       "founders": [
@@ -6343,10 +6927,16 @@
           "url": "https://www.utahbusiness.com/press-releases/2026/09/21/hello-haven-launches-personal-ai-digital-twin-15-million-funding-entrepreneur/",
           "publisher": "Utah Business",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Hello Haven home page: call, email or text; site moved to hellohaven.ai",
+          "url": "https://hellohaven.ai/",
+          "publisher": "Hello Haven",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "maple",
@@ -6466,10 +7056,16 @@
           "url": "https://maple.ai/changelog",
           "publisher": "Maple",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Maple changelog: Maple Work 0.0.30 (December 15, 2026)",
+          "url": "https://maple.ai/changelog",
+          "publisher": "Maple",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "mistlabs-ambi",
@@ -6593,10 +7189,16 @@
           "url": "https://www.ambi.ai/en/features",
           "publisher": "Ambi",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Ambi features: Routines with a standing brief, Tasks, listening",
+          "url": "https://www.ambi.ai/en/features",
+          "publisher": "Mistlabs",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "fambot",

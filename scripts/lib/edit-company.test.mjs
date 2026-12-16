@@ -81,13 +81,15 @@ test('score fields follow the market axes', () => {
   }
 });
 test('a score change needs a reason and is logged, and the map date stays put', () => {
-  assert.throws(() => save('hark', { 'axes.autonomy.score': '60' }), /say why/);
   const hark = dataset.companies.find(c => c.id === 'hark');
+  // One step above whatever the data holds, so a refresh that moves Hark does not break the test.
+  const next = String(hark.axes.autonomy.score + 5);
+  assert.throws(() => save('hark', { 'axes.autonomy.score': next }), /say why/);
   // From December 15, 2026 a changed score also names its product and evidence (rule 8).
-  assert.match(save('hark', { 'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.' }).errors.map(e => e.msg).join(), /names its product and lists its evidence/);
+  assert.match(save('hark', { 'axes.autonomy.score': next, _scoreReason: 'Shows unprompted work now.', 'axes.autonomy.product': '', 'axes.autonomy.evidence': '' }).errors.map(e => e.msg).join(), /names its product and lists its evidence/);
   const product = hark.axes.autonomy.rationale.match(/\b(Hark)\b/i)?.[1] ?? 'Hark';
   const { doc, notes, errors } = save('hark', {
-    'axes.autonomy.score': '60', _scoreReason: 'Shows unprompted work now.',
+    'axes.autonomy.score': next, _scoreReason: 'Shows unprompted work now.',
     'axes.autonomy.rationale': `${product} now works unprompted. ${hark.axes.autonomy.rationale}`,
     'axes.autonomy.product': product, 'axes.autonomy.evidence': `${hark.checks[0].url}\n\n`,
   });
@@ -96,7 +98,7 @@ test('a score change needs a reason and is logged, and the map date stays put', 
   assert.equal(save('hark', { 'axes.autonomy.product': '', 'axes.autonomy.evidence': '' }).doc.companies.find(c => c.id === 'hark').axes.autonomy.product, undefined, 'left empty, the fields stay absent');
   const entry = doc.market.scoreLog.at(-1);
   assert.equal(entry.date, TODAY);
-  assert.deepEqual(entry.changes, [{ id: 'hark', axis: 'autonomy', from: dataset.companies.find(c => c.id === 'hark').axes.autonomy.score, to: 60, why: 'Shows unprompted work now.' }]);
+  assert.deepEqual(entry.changes, [{ id: 'hark', axis: 'autonomy', from: dataset.companies.find(c => c.id === 'hark').axes.autonomy.score, to: Number(next), why: 'Shows unprompted work now.' }]);
   assert.equal(doc.market.scoreLog.length, dataset.market.scoreLog.length + 1, 'earlier history is kept');
   assert.equal(doc.market.asOf, dataset.market.asOf, 'a save is not a refresh: the map date does not move');
   assert.match(notes.join('\n'), /logged in the score log/);
@@ -168,7 +170,7 @@ test('recording a new round moves the old one into the funding history', () => {
   assert.deepEqual(company.earlierRounds[0], { ...was.lastRound, source: was.lastRound.source ?? null });
   assert.equal(company.earlierRounds.length, (was.earlierRounds ?? []).length + 1);
   assert.equal(raisedInLastYear(doc).totalUsd, raisedInLastYear(dataset).totalUsd + 50000000, 'the 12-month total rose by the new round');
-  assert.match(notes.join('\n'), /Series A of 2026-05-21 moved into the funding history/);
+  assert.ok(notes.join('\n').includes(`${was.lastRound.series} of ${was.lastRound.date} moved into the funding history`));
   assert.match(notes.join('\n'), /Total raised still says/);
 });
 test('a new round typed without a source is manual and locked, like any figure', () => {
