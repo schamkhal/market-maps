@@ -98,6 +98,11 @@
     "labelPins": {
       "autonomy": {
         "valuation": {
+          "1x": {
+            "form": "name",
+            "x": "right 7",
+            "y": "middle -1"
+          },
           "agibot": {
             "form": "stacked",
             "x": "middle -38",
@@ -110,18 +115,23 @@
           },
           "dream-labs": {
             "form": "name",
-            "x": "right 2",
-            "y": "middle -1"
+            "x": "middle -3",
+            "y": "below 6"
           },
           "dyna-robotics": {
             "form": "name",
             "x": "middle -48",
             "y": "middle -13"
           },
+          "figure-ai": {
+            "form": "stacked",
+            "x": "middle 2",
+            "y": "above 3"
+          },
           "flux-3-action": {
             "form": "stacked",
-            "x": "middle 49",
-            "y": "below 1"
+            "x": "middle -45",
+            "y": "middle 9"
           },
           "galaxea": {
             "form": "stacked",
@@ -129,14 +139,14 @@
             "y": "middle -10"
           },
           "gemini-robotics": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle 0"
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -2"
           },
           "generalist-ai": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle -11"
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle -3"
           },
           "genesis-ai": {
             "form": "stacked",
@@ -170,7 +180,7 @@
           },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "middle -57",
+            "x": "middle -61",
             "y": "middle -11"
           }
         },

@@ -319,6 +319,179 @@
       }
     ],
     "defaultSize": "raised",
+    "labelPins": {
+      "breadth": {
+        "raised": {
+          "agibot-world": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "appen-physical-ai": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 8"
+          },
+          "axis-robotics": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 5"
+          },
+          "axonnic": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "build-ai": {
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle 0"
+          },
+          "claru": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "config": {
+            "form": "stacked",
+            "x": "left 24",
+            "y": "middle -27",
+            "keep": true
+          },
+          "cortex-ai": {
+            "form": "name",
+            "x": "right 18",
+            "y": "below 10",
+            "keep": true
+          },
+          "doordash-tasks": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "encord-data-collection": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "galaxea-open-world": {
+            "form": "inline",
+            "x": "middle 83",
+            "y": "below 7"
+          },
+          "genrobot": {
+            "form": "stacked",
+            "x": "middle -50",
+            "y": "middle -25"
+          },
+          "hub": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -2"
+          },
+          "human-archive": {
+            "form": "stacked",
+            "x": "middle 7",
+            "y": "middle -10"
+          },
+          "humyn-labs": {
+            "form": "stacked",
+            "x": "middle -17",
+            "y": "middle -16"
+          },
+          "imerit-physical-ai": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "labelbox-terra": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "lightwheel": {
+            "form": "stacked",
+            "x": "middle 20",
+            "y": "above 11"
+          },
+          "luel-egocentric-video": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          },
+          "maxinsights": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "mecka": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 2"
+          },
+          "memories-ai": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle 1"
+          },
+          "micro1-robotics": {
+            "form": "stacked",
+            "x": "middle 6",
+            "y": "below 0"
+          },
+          "microagi": {
+            "form": "stacked",
+            "x": "middle 9",
+            "y": "middle 29"
+          },
+          "midcentury": {
+            "form": "stacked",
+            "x": "left 6",
+            "y": "middle 10"
+          },
+          "nvidia-gr00t-dreams": {
+            "form": "stacked",
+            "x": "middle -23",
+            "y": "middle -19"
+          },
+          "physicl": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "praxis-robotics": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle -4"
+          },
+          "prismax": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "ropedia": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 6"
+          },
+          "scale-physical-ai": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "toloka-physical-ai": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "below 2"
+          },
+          "xdof": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "below 2"
+          }
+        }
+      }
+    },
     "asOf": "2026-12-15",
     "scoreLog": [
       {

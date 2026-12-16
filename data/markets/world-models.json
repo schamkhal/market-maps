@@ -152,6 +152,132 @@
         "description": "World models that train, test and plan for robots, vehicles and AI agents."
       }
     ],
+    "labelPins": {
+      "generality": {
+        "valuation": {
+          "abot-world": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 11"
+          },
+          "black-forest-labs": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "cosmos": {
+            "form": "stacked",
+            "x": "middle -30",
+            "y": "middle -15"
+          },
+          "decart": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "echo-wm": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "general-intuition": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "genie": {
+            "form": "stacked",
+            "x": "middle 6",
+            "y": "above 1"
+          },
+          "gigaai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "happy-oyster": {
+            "form": "stacked",
+            "x": "middle -5",
+            "y": "below 3"
+          },
+          "hy-world": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "lingbot-world": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "manifold-ai": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "middle -24",
+            "y": "middle -17"
+          },
+          "microsoft-muse": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "moonlake": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 0"
+          },
+          "noiz": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "odyssey": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          },
+          "overworld": {
+            "form": "name",
+            "x": "middle 0",
+            "y": "below 4"
+          },
+          "pixverse": {
+            "form": "inline",
+            "x": "left 3",
+            "y": "middle -3"
+          },
+          "runway": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "spaitial": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "v-jepa": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "world-labs": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "above 2"
+          },
+          "worldcrafter": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          }
+        }
+      }
+    },
     "asOf": "2026-12-15",
     "scoreLog": [
       {

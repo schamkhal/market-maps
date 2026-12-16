@@ -1218,6 +1218,27 @@
         "description": "Agents for email, planning, browsing, and recall across the tools you work in."
       }
     ],
+    "labelPins": {
+      "distribution": {
+        "valuation": {
+          "comet": {
+            "form": "stacked",
+            "x": "middle -24",
+            "y": "above 3"
+          },
+          "simular": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "spark": {
+            "form": "stacked",
+            "x": "middle 40",
+            "y": "below 2"
+          }
+        }
+      }
+    },
     "asOf": "2026-12-15",
     "scoreLog": [
       {
