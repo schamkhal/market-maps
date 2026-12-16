@@ -241,11 +241,12 @@ position in a view that was not changed is left as it was. The tool
 also warns when a leader crosses another or a name with no leader sits nearer
 another company's mark.
 
-Pins are the owner's, like locked fields, and are never moved for them. The one
-exception, at the owner's request since December 15, 2026: a refresh that changes
-any score or adds or removes a company deletes that map's `market.labelPins`, so
-every label is placed automatically until the owner arranges them again before the
-push.
+Pins are the owner's, like locked fields, and are never moved for them. When a change
+to a map moves a bubble or adds or removes a company (the owner's rule since December
+16, 2026), only the labels that need moving lose their pins: those of the changed
+companies, and any pin that `npm run validate` or the label tests now flag. The placer
+places those, and every other pin stays. If the placer cannot place a label cleanly,
+the problem goes to the owner, and nothing is pushed until it is resolved.
 `npm run validate` re-checks every view's pins at the design width,
 with text widths estimated from the fonts (`scripts/lib/text-widths.mjs`, within
 about a pixel), and warns about any that break, naming the company and the view: a

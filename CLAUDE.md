@@ -53,9 +53,12 @@ maps built by a static Node generator. Data lives in `data/markets/*.json`;
   or a confirmation). A valuation links a page that states it; it may be the round's.
   Total funding shows no link.
 - **Locked fields** are not changed without the owner's say.
-- **Labels after a refresh.** When a refresh changes any score or adds or removes a
-  company, delete that map's `market.labelPins` so every label is placed
-  automatically. The owner places them by hand again before the push.
+- **Labels after a change** (owner's rule, December 16). When a change to a map moves a
+  bubble or adds or removes a company, keep the owner's label pins and move only the
+  labels that need moving: unpin those of the changed companies, and any pin that
+  `npm run validate` or the label tests now flag, so the placer places them. If the
+  placer cannot place a label cleanly, flag the problem to the owner and do not push
+  until it is resolved.
 - **Inclusion.** An independent company needs disclosed outside funding or material
   traction. Small products that have not raised money are left off. Platform
   products qualify on the map's criteria. Excluded candidates go in
