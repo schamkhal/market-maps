@@ -337,6 +337,420 @@
       }
     ],
     "defaultSize": "raised",
+    "labelPins": {
+      "range": {
+        "valuation": {
+          "aemon": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle -1"
+          },
+          "altrove": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "atinary": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "autolab": {
+            "form": "name",
+            "x": "middle 29",
+            "y": "above 1"
+          },
+          "autopoiesis": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "autoscience": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "below 3"
+          },
+          "chemify": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "chemlex": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 8"
+          },
+          "chempilot": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 0"
+          },
+          "claude-science": {
+            "form": "stacked",
+            "x": "right 43",
+            "y": "above 18"
+          },
+          "computational-discovery": {
+            "form": "stacked",
+            "x": "middle 60",
+            "y": "above 2"
+          },
+          "discovery-loop": {
+            "form": "stacked",
+            "x": "middle 12",
+            "y": "below 6"
+          },
+          "dp-technology": {
+            "form": "stacked",
+            "x": "middle -10",
+            "y": "middle -17"
+          },
+          "drylab": {
+            "form": "name",
+            "x": "right 1",
+            "y": "above 2"
+          },
+          "dunia-innovations": {
+            "form": "name",
+            "x": "left 9",
+            "y": "middle -9"
+          },
+          "edison-scientific": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "hiverge": {
+            "form": "stacked",
+            "x": "middle 16",
+            "y": "above 1"
+          },
+          "iktos": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "right 6",
+            "y": "middle -8"
+          },
+          "intology": {
+            "form": "name",
+            "x": "left 1",
+            "y": "middle -4"
+          },
+          "labgenius": {
+            "form": "stacked",
+            "x": "middle 21",
+            "y": "below 7"
+          },
+          "lila-sciences": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "medra": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "microsoft-discovery": {
+            "form": "stacked",
+            "x": "middle 26",
+            "y": "below 3"
+          },
+          "orbital-industries": {
+            "form": "name",
+            "x": "middle 58",
+            "y": "middle 11"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 22",
+            "y": "below 2"
+          },
+          "periodic-labs": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "phylo": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 15"
+          },
+          "potato": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 3"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -6"
+          },
+          "sakana-ai-scientist": {
+            "form": "stacked",
+            "x": "middle 41",
+            "y": "below 2"
+          },
+          "synfini": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle 9"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -3"
+          },
+          "xtalpi-science": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -16"
+          }
+        },
+        "raised": {
+          "aemon": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle -1"
+          },
+          "altrove": {
+            "form": "inline",
+            "x": "right 5",
+            "y": "middle 1"
+          },
+          "atinary": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "middle 4"
+          },
+          "autolab": {
+            "form": "name",
+            "x": "right 3",
+            "y": "above 0"
+          },
+          "autoscience": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "below 0"
+          },
+          "chemlex": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 7"
+          },
+          "claude-science": {
+            "form": "stacked",
+            "x": "right 31",
+            "y": "above 10"
+          },
+          "computational-discovery": {
+            "form": "stacked",
+            "x": "right 6",
+            "y": "middle -4"
+          },
+          "dp-technology": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle -22"
+          },
+          "drylab": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -12"
+          },
+          "dunia-innovations": {
+            "form": "stacked",
+            "x": "right 8",
+            "y": "middle -16"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 4"
+          },
+          "intology": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -2"
+          },
+          "lila-sciences": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle -3"
+          },
+          "microsoft-discovery": {
+            "form": "stacked",
+            "x": "middle 19",
+            "y": "above 4"
+          },
+          "orbital-industries": {
+            "form": "inline",
+            "x": "middle 73",
+            "y": "middle 17"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 15",
+            "y": "below 3"
+          },
+          "phylo": {
+            "form": "stacked",
+            "x": "middle 11",
+            "y": "middle 22"
+          },
+          "radical-ai": {
+            "form": "stacked",
+            "x": "middle -18",
+            "y": "middle -19"
+          },
+          "sakana-ai-scientist": {
+            "form": "stacked",
+            "x": "middle 41",
+            "y": "below 5"
+          },
+          "synfini": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 8"
+          },
+          "synthetic-sciences": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -2"
+          },
+          "xtalpi-science": {
+            "form": "stacked",
+            "x": "middle -14",
+            "y": "middle -14"
+          }
+        }
+      },
+      "access": {
+        "valuation": {
+          "altrove": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle -2"
+          },
+          "chemlex": {
+            "form": "name",
+            "x": "right 1",
+            "y": "middle -12"
+          },
+          "chempilot": {
+            "form": "name",
+            "x": "middle -22",
+            "y": "above 0"
+          },
+          "claude-science": {
+            "form": "stacked",
+            "x": "middle 50",
+            "y": "above 1"
+          },
+          "discovery-loop": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle -22"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "middle 53",
+            "y": "above 3"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 28",
+            "y": "middle 29"
+          },
+          "synfini": {
+            "form": "name",
+            "x": "right 5",
+            "y": "middle 9"
+          },
+          "synthetic-sciences": {
+            "form": "name",
+            "x": "middle 60",
+            "y": "below 1"
+          }
+        },
+        "raised": {
+          "chemify": {
+            "form": "stacked",
+            "x": "middle -38",
+            "y": "middle -11"
+          },
+          "chemlex": {
+            "form": "stacked",
+            "x": "middle 11",
+            "y": "above 2"
+          },
+          "claude-science": {
+            "form": "stacked",
+            "x": "right 0",
+            "y": "middle -22"
+          },
+          "discovery-loop": {
+            "form": "stacked",
+            "x": "middle -11",
+            "y": "middle -29"
+          },
+          "drylab": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "dunia-innovations": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -4"
+          },
+          "insilico-labclaw": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -9"
+          },
+          "intology": {
+            "form": "stacked",
+            "x": "middle 16",
+            "y": "below 1"
+          },
+          "labgenius": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle 11"
+          },
+          "microsoft-discovery": {
+            "form": "stacked",
+            "x": "middle -19",
+            "y": "middle -17"
+          },
+          "owkin": {
+            "form": "stacked",
+            "x": "middle 34",
+            "y": "middle 25"
+          },
+          "radical-ai": {
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle 5"
+          },
+          "synfini": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 4"
+          },
+          "synthetic-sciences": {
+            "form": "inline",
+            "x": "middle 74",
+            "y": "below 1"
+          }
+        }
+      }
+    },
     "asOf": "2026-12-15",
     "scoreLog": [
       {
