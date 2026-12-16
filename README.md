@@ -1323,6 +1323,14 @@ Conant Optical's HKEX filing), the Agent Band's $100M became reported with TBPN
 Digest's interview, Friend's $5.31M seed amount was entered by hand, and the
 pendants group's description no longer says "without a camera".
 
+**December 16** (approved by the owner). The leads left after the refresh were read.
+Xiaodu's agency rose from 25 to 55: Baidu's own store page shows its glasses reminding
+you of what you asked them to keep and switching home devices and cameras by voice,
+the 50 anchor and one kind of action, as for Xiaomi. Persona's 85 stays: Agent's calls
+and bookings already run in its iMessage beta, before the band ships. Plaud's founding
+year (2021) and co-founder Charles Liu, Rokid's 2026 strategic investors, and Brilliant
+Labs' seed date (June 27, 2023) and fourth co-lead were added or corrected.
+
 ## Scope of map 06: AI Scientists
 
 Companies building AI that conducts research itself. A company is included if its

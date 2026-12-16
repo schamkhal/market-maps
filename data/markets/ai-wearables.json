@@ -340,42 +340,72 @@
     "labelPins": {
       "agency": {
         "valuation": {
-          "even-realities": {
-            "form": "stacked",
-            "x": "left 5",
-            "y": "middle 14"
-          },
-          "halliday": {
+          "bee": {
             "form": "name",
-            "x": "right 9",
-            "y": "middle -9"
-          },
-          "memoket": {
-            "form": "name",
-            "x": "middle 29",
-            "y": "above 3"
-          },
-          "sandbar": {
-            "form": "name",
-            "x": "middle 21",
-            "y": "above 4"
-          },
-          "soundcore-work": {
-            "form": "stacked",
             "x": "right 4",
             "y": "middle -3"
           },
-          "xiaomi-ai-glasses": {
+          "even-realities": {
             "form": "stacked",
-            "x": "middle -26",
-            "y": "middle -19"
+            "x": "left 1",
+            "y": "middle 28"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle 2"
+          },
+          "inmo": {
+            "form": "name",
+            "x": "right 5",
+            "y": "middle -5"
+          },
+          "looki": {
+            "form": "name",
+            "x": "middle 3",
+            "y": "below 0"
+          },
+          "memoket": {
+            "form": "name",
+            "x": "right 3",
+            "y": "middle -5"
+          },
+          "rayneo-io": {
+            "form": "stacked",
+            "x": "middle 32",
+            "y": "below 5"
+          },
+          "sandbar": {
+            "form": "name",
+            "x": "middle 27",
+            "y": "above 2"
+          },
+          "soundcore-work": {
+            "form": "stacked",
+            "x": "middle 36",
+            "y": "below 2"
+          },
+          "switchbot-mindclip": {
+            "form": "stacked",
+            "x": "middle 25",
+            "y": "below 2"
+          },
+          "xiaodu-ai-glasses": {
+            "form": "inline",
+            "x": "left 4",
+            "y": "middle -10"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle -5"
           }
         },
         "raised": {
           "bee": {
-            "form": "stacked",
+            "form": "inline",
             "x": "right 2",
-            "y": "above 2"
+            "y": "middle -6"
           },
           "brilliant-labs": {
             "form": "stacked",
@@ -384,8 +414,8 @@
           },
           "even-realities": {
             "form": "stacked",
-            "x": "left 7",
-            "y": "middle 8"
+            "x": "left 2",
+            "y": "middle 0"
           },
           "friend": {
             "form": "stacked",
@@ -394,23 +424,23 @@
           },
           "halliday": {
             "form": "name",
-            "x": "left 3",
-            "y": "middle -6"
+            "x": "left 1",
+            "y": "middle 4"
           },
           "inmo": {
             "form": "stacked",
-            "x": "left 2",
+            "x": "right 2",
             "y": "middle 0"
           },
           "looki": {
             "form": "stacked",
-            "x": "middle 7",
-            "y": "below 0"
+            "x": "middle 16",
+            "y": "middle 24"
           },
           "memoket": {
             "form": "name",
-            "x": "middle 27",
-            "y": "above 5"
+            "x": "right 3",
+            "y": "middle -2"
           },
           "meta-ai-glasses": {
             "form": "stacked",
@@ -434,8 +464,8 @@
           },
           "plaud": {
             "form": "name",
-            "x": "middle 0",
-            "y": "below 4"
+            "x": "right 1",
+            "y": "middle 9"
           },
           "qwen-glasses": {
             "form": "stacked",
@@ -460,17 +490,17 @@
           "sandbar": {
             "form": "stacked",
             "x": "middle 26",
-            "y": "above 1"
+            "y": "middle -27"
           },
           "soundcore-work": {
             "form": "stacked",
-            "x": "right 3",
-            "y": "middle 0"
+            "x": "middle 0",
+            "y": "below 2"
           },
           "switchbot-mindclip": {
             "form": "stacked",
-            "x": "middle 0",
-            "y": "below 2"
+            "x": "middle 15",
+            "y": "below 6"
           },
           "taya": {
             "form": "stacked",
@@ -478,14 +508,14 @@
             "y": "middle 0"
           },
           "xiaodu-ai-glasses": {
-            "form": "stacked",
-            "x": "middle 42",
-            "y": "below 4"
-          },
-          "xiaomi-ai-glasses": {
             "form": "inline",
             "x": "left 3",
-            "y": "middle -5"
+            "y": "middle -6"
+          },
+          "xiaomi-ai-glasses": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -10"
           }
         }
       },
@@ -493,8 +523,8 @@
         "valuation": {
           "bee": {
             "form": "name",
-            "x": "middle 16",
-            "y": "below 2"
+            "x": "right 2",
+            "y": "middle 8"
           },
           "brilliant-labs": {
             "form": "name",
@@ -503,8 +533,8 @@
           },
           "even-realities": {
             "form": "stacked",
-            "x": "middle -61",
-            "y": "middle -16",
+            "x": "middle -57",
+            "y": "middle -19",
             "keep": true
           },
           "friend": {
@@ -514,24 +544,25 @@
           },
           "halliday": {
             "form": "name",
-            "x": "left 1",
-            "y": "middle -9",
+            "x": "left 4",
+            "y": "middle -4",
             "keep": true
           },
           "inmo": {
             "form": "name",
             "x": "right 4",
-            "y": "middle -9"
+            "y": "middle -4",
+            "keep": true
           },
           "looki": {
             "form": "name",
-            "x": "middle 7",
-            "y": "below 2"
+            "x": "middle 14",
+            "y": "below 1"
           },
           "memoket": {
             "form": "name",
             "x": "middle 23",
-            "y": "above 3",
+            "y": "above 2",
             "keep": true
           },
           "meta-ai-glasses": {
@@ -541,13 +572,13 @@
           },
           "neosapien": {
             "form": "name",
-            "x": "middle 0",
-            "y": "below 4"
+            "x": "right 4",
+            "y": "middle 13"
           },
           "omi": {
             "form": "name",
-            "x": "middle 0",
-            "y": "above 4"
+            "x": "right 3",
+            "y": "middle -10"
           },
           "persona": {
             "form": "stacked",
@@ -555,143 +586,21 @@
             "y": "middle 0"
           },
           "plaud": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -9"
-          },
-          "qwen-glasses": {
-            "form": "stacked",
-            "x": "middle 36",
-            "y": "below 4",
-            "keep": true
-          },
-          "rayneo-io": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
-          },
-          "rokid": {
-            "form": "stacked",
-            "x": "middle 0",
-            "y": "middle 2"
-          },
-          "samsung-intelligent-eyewear": {
-            "form": "stacked",
-            "x": "left 2",
-            "y": "middle 0"
-          },
-          "sandbar": {
-            "form": "name",
-            "x": "right 4",
-            "y": "middle 0"
-          },
-          "soundcore-work": {
-            "form": "stacked",
-            "x": "left 4",
-            "y": "middle 9"
-          },
-          "switchbot-mindclip": {
-            "form": "inline",
-            "x": "left 5",
-            "y": "middle 0"
-          },
-          "taya": {
-            "form": "name",
-            "x": "right 4",
-            "y": "middle 0"
-          },
-          "xiaodu-ai-glasses": {
-            "form": "stacked",
-            "x": "middle -27",
-            "y": "below 43",
-            "keep": true
-          },
-          "xiaomi-ai-glasses": {
-            "form": "inline",
-            "x": "left 5",
-            "y": "middle -2"
-          }
-        },
-        "raised": {
-          "bee": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 21"
-          },
-          "brilliant-labs": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "even-realities": {
-            "form": "stacked",
-            "x": "middle -61",
-            "y": "middle -15"
-          },
-          "friend": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "halliday": {
-            "form": "name",
-            "x": "middle 26",
-            "y": "above 6"
-          },
-          "inmo": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle -10",
-            "keep": true
-          },
-          "looki": {
-            "form": "stacked",
-            "x": "middle 7",
-            "y": "middle 22",
-            "keep": true
-          },
-          "memoket": {
-            "form": "name",
-            "x": "middle 32",
-            "y": "below 19",
-            "keep": true
-          },
-          "meta-ai-glasses": {
-            "form": "stacked",
-            "x": "middle 0",
-            "y": "below 2"
-          },
-          "neosapien": {
-            "form": "stacked",
-            "x": "middle 22",
-            "y": "below 4"
-          },
-          "omi": {
-            "form": "stacked",
-            "x": "middle 13",
-            "y": "above 2"
-          },
-          "persona": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "plaud": {
-            "form": "name",
-            "x": "middle -2",
-            "y": "above 2"
-          },
-          "qwen-glasses": {
-            "form": "stacked",
-            "x": "middle 20",
-            "y": "below 16",
-            "keep": true
-          },
-          "rayneo-io": {
             "form": "stacked",
             "x": "right 2",
             "y": "middle 0",
             "keep": true
+          },
+          "qwen-glasses": {
+            "form": "inline",
+            "x": "middle 64",
+            "y": "below 0",
+            "keep": true
+          },
+          "rayneo-io": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
           },
           "rokid": {
             "form": "stacked",
@@ -704,6 +613,130 @@
             "y": "middle 0"
           },
           "sandbar": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "soundcore-work": {
+            "form": "stacked",
+            "x": "middle -3",
+            "y": "below 5",
+            "keep": true
+          },
+          "switchbot-mindclip": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle -1"
+          },
+          "taya": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "xiaodu-ai-glasses": {
+            "form": "inline",
+            "x": "left 15",
+            "y": "below 5",
+            "keep": true
+          },
+          "xiaomi-ai-glasses": {
+            "form": "inline",
+            "x": "left 1",
+            "y": "middle 1",
+            "keep": true
+          }
+        },
+        "raised": {
+          "bee": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle 10"
+          },
+          "brilliant-labs": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "even-realities": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "above 2"
+          },
+          "friend": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "halliday": {
+            "form": "name",
+            "x": "middle 27",
+            "y": "above 3"
+          },
+          "inmo": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -13",
+            "keep": true
+          },
+          "looki": {
+            "form": "stacked",
+            "x": "middle 19",
+            "y": "below 1",
+            "keep": true
+          },
+          "memoket": {
+            "form": "name",
+            "x": "right 19",
+            "y": "below 26"
+          },
+          "meta-ai-glasses": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          },
+          "neosapien": {
+            "form": "inline",
+            "x": "right 4",
+            "y": "middle 6"
+          },
+          "omi": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -5"
+          },
+          "persona": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle 0"
+          },
+          "plaud": {
+            "form": "name",
+            "x": "right 6",
+            "y": "middle 0"
+          },
+          "qwen-glasses": {
+            "form": "stacked",
+            "x": "middle -5",
+            "y": "below 6",
+            "keep": true
+          },
+          "rayneo-io": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -6",
+            "keep": true
+          },
+          "rokid": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "middle 2"
+          },
+          "samsung-intelligent-eyewear": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "sandbar": {
             "form": "stacked",
             "x": "right 2",
             "y": "middle 0"
@@ -724,9 +757,9 @@
             "y": "middle 0"
           },
           "xiaodu-ai-glasses": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "below 5",
+            "form": "inline",
+            "x": "left 4",
+            "y": "below 4",
             "keep": true
           },
           "xiaomi-ai-glasses": {
@@ -737,7 +770,7 @@
         }
       }
     },
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1177,6 +1210,19 @@
             "why": "Xiaomi AI Glasses Pro adds voice control of Xiaomi devices (TechNode, December 11, 2026), a second kind of action in a connected app beside Alipay payment: a further lift of 5."
           }
         ]
+      },
+      {
+        "date": "2026-12-16",
+        "note": "December 16 reading of the leads left after the December 15 refresh, approved by the owner. One score moved on Baidu’s own store page; the other changes correct facts and rationales.",
+        "changes": [
+          {
+            "id": "xiaodu-ai-glasses",
+            "axis": "agency",
+            "from": 25,
+            "to": 55,
+            "why": "Baidu’s store page shows Xiaodu AI Glasses Pro reminding you of what you asked it to keep and switching home devices and cameras by voice: reminders pushed to you, the 50 anchor, plus one kind of action in a connected app, a lift of 5, as for Xiaomi."
+          }
+        ]
       }
     ]
   },
@@ -1214,7 +1260,7 @@
         },
         "agency": {
           "score": 85,
-          "rationale": "Through the Agent Band, Agent makes calls, books tables and appointments, handles bills, and writes and sends messages: actions in connected apps with approval, the 75 anchor. It also runs errands and transactions, bookings and purchases, the 100 anchor’s capability in full but for one stated limit, since it asks first before anything that spends money or speaks in your name, which lifts it by 10. Running them on your behalf without asking is the 100 anchor, so short of it."
+          "rationale": "Agent already acts for people in its free iMessage beta, open since October 2026 with a few thousand users (TechCrunch), and its own agent now comes with the optional Pro plan: it makes calls, sends emails, books tables and appointments, pays bills, cancels subscriptions and handles returns and refunds: actions in connected apps with approval, the 75 anchor. These are errands and transactions, the 100 anchor’s capability in full but for one stated limit, since it asks first before anything that spends money, speaks in your name or can’t be undone, which lifts it by 10. Running them on your behalf without asking is the 100 anchor, so short of it. The Agent Band, which brings Agent to the wrist, ships in early January 2027."
         },
         "availability": {
           "score": 25,
@@ -1308,13 +1354,25 @@
           "url": "https://www.tbpndigest.com/story/2026-10-08/zach-yadegari-raises-10m-at-100m-valuation-for-a-new-ai-assistant-after-selling-cal-ai",
           "publisher": "TBPN Digest",
           "date": "2026-12-15"
+        },
+        {
+          "title": "TechCrunch (October 8, 2026): Persona launched as a free beta over iMessage with a few thousand beta users; the band to follow",
+          "url": "https://techcrunch.com/2026/10/08/cal-ais-19-year-old-founder-just-raised-10m-for-his-new-ai-startup/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Agent Band page and FAQ: optional Pro plan for the agent that calls, emails, books, cancels and gets refunds; asks before spending money; ships early January",
+          "url": "https://meetagent.com/band",
+          "publisher": "Agent",
+          "date": "2026-12-16"
         }
       ],
       "locked": [
         "lastRound.amountUsd",
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "plaud",
@@ -1330,12 +1388,17 @@
       "hq": "San Francisco, CA",
       "website": "https://www.plaud.ai",
       "description": "AI note-takers: the card-sized Plaud Note and Note Pro and the wearable NotePin and NotePin S record meetings, calls and conversations when switched on, then transcribe and summarize them in its app. Plaud Agent, part of Plaud Intelligence since November 2026, turns recordings into finished documents, runs Routines on a schedule or trigger, and posts to Slack, Notion, Linear, Google Calendar and Zapier after you confirm. Plaud One, a pair of AI earbuds, is on sale at $229.",
-      "founded": null,
+      "founded": 2021,
       "founders": [
         {
           "name": "Nathan Xu",
           "role": "Co-founder & CEO",
           "linkedin": "https://www.linkedin.com/in/nathan-xu-80b48755/"
+        },
+        {
+          "name": "Charles Liu",
+          "role": "Co-founder",
+          "linkedin": null
         }
       ],
       "parent": null,
@@ -1361,11 +1424,13 @@
         "date": null,
         "leads": [],
         "otherInvestors": [
-          "Vertex Holdings"
+          "Vertex Holdings",
+          "Carbide Ventures",
+          "Patrick Kavanagh"
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "minimum",
-        "note": "Plaud has not disclosed its funding rounds. Co-founder and CEO Nathan Xu told The Wall Street Journal in September 2026 that Plaud was valued at more than $1 billion in 2025 and is profitable, so the valuation shown is a lower bound; Vertex Holdings is its largest investor. Trackers list about $6M of outside funding, the latest a convertible note in April 2025, which Plaud has not confirmed. A May 2026 36Kr report of a Tencent investment at about $2B was denied by both companies.",
+        "note": "Plaud has not disclosed its funding rounds. Co-founder and CEO Nathan Xu told The Wall Street Journal in September 2026 that Plaud was valued at more than $1 billion in 2025 and is profitable, so the valuation shown is a lower bound; Vertex Holdings is its largest investor. Forbes reported in September 2025 that Xu and his co-founder Charles Liu had bootstrapped Plaud and raised only small amounts, from investors such as Carbide Ventures and angel Patrick Kavanagh. Trackers list about $6M of outside funding, the latest a convertible note in April 2025, which Plaud has not confirmed. A May 2026 36Kr report of a Tencent investment at about $2B was denied by both companies.",
         "source": null,
         "postMoneySource": {
           "url": "https://finance.yahoo.com/technology/ai/articles/plaud-ai-note-taker-startup-140149635.html",
@@ -1516,10 +1581,22 @@
           "url": "https://kr-asia.com/tencents-rumored-plaud-deal-points-to-looming-ai-hardware-contest",
           "publisher": "KrASIA",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Forbes (September 2, 2025): co-founder Charles Liu; small amounts from Carbide Ventures and angel Patrick Kavanagh; Izyrec relaunched as Plaud with a 2023 Kickstarter",
+          "url": "https://www.forbes.com/sites/iainmartin/2025/09/02/how-an-ai-notetaker-became-one-of-the-few-profitable-ai-startups/",
+          "publisher": "Forbes",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Plaud, Our Story: founded in 2021",
+          "url": "https://uae.plaud.ai/pages/our-story-1",
+          "publisher": "Plaud",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "sandbar",
@@ -2095,7 +2172,7 @@
         },
         "agency": {
           "score": 50,
-          "rationale": "Even G2’s Conversate pushes context into view unasked: when an unfamiliar name or reference comes up in a conversation, AI Cues show it in your line of sight, proactive insights pushed to you, the 50 anchor, as for Halliday. You edit calendar events and tasks yourself; the assistant takes no actions in other apps (75)."
+          "rationale": "Even G2’s Conversate pushes context into view unasked: when an unfamiliar name or reference comes up in a conversation, AI Cues show it in your line of sight, proactive insights pushed to you, the 50 anchor, as for Halliday. You edit calendar events and tasks yourself; the assistant takes no actions in other apps (75). Bring Your Own AI Agent (December 8, 2026) lets you talk through the glasses to agents you run yourself, such as Claude Code, Codex or OpenClaw; what they do is their own, not Even’s assistant’s, so it does not lift the score."
         },
         "availability": {
           "score": 85,
@@ -2224,10 +2301,22 @@
           "url": "https://techcrunch.com/2026/07/06/smart-glasses-maker-even-realities-hits-1b-valuation-with-150m-funding-led-by-meituan-tencent/",
           "publisher": "TechCrunch",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Even Realities on X (December 8, 2026): Bring Your Own AI Agent connects Muse, Grok Bot, Claude Code, Codex, OpenClaw or a custom agent to Even G2",
+          "url": "https://x.com/EvenRealities/status/2130346668948066706",
+          "publisher": "Even Realities on X",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Even Realities blog, Context without compromise: Bring Your Own Agent through the OpenClaw integration bypasses Even’s cloud",
+          "url": "https://www.evenrealities.com/blogs/even-insider/context-without-compromise",
+          "publisher": "Even Realities",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "rokid",
@@ -2277,20 +2366,25 @@
         "date": "2026-03-29",
         "leads": [],
         "otherInvestors": [
-          "Conant Optical"
+          "Conant Optical",
+          "Huace Film & TV",
+          "Highpower Technology",
+          "Awinic",
+          "Lens Technology",
+          "SenseTime"
         ],
         "confidence": "minimum",
         "postMoneyConfidence": "minimum",
-        "note": "Conant Optical (HKEX: 2276) announced on March 29, 2026 that it would invest RMB 180M (about $26M) in the latest round of Lingban Technology, Rokid’s parent, for ordinary shares of no more than 5% of the company after the round. The round’s total and other investors were not disclosed, so the amount shown is Conant’s part, a lower bound. From January 24 to 29, 2026, Lingban added about 39 shareholders, Lens Technology and SenseTime among them, in four capital increases ahead of a planned listing; no amounts were disclosed. Trackers that list a $2B round on January 28 appear to have taken Rokid’s lifetime funding in yuan for a round in dollars. Total funding is the more than RMB 2 billion (about $286M) Rokid has raised since 2014, as reported on 36Kr. Conant’s filing calls Lingban “a unicorn company”, so the valuation shown is $1B, a lower bound; Conant’s RMB 180M for no more than 5% alone implies at least RMB 3.6B (about $510M).",
+        "note": "Conant Optical (HKEX: 2276) announced on March 29, 2026 that it would invest RMB 180M (about $26M) in the latest round of Lingban Technology, Rokid’s parent, for ordinary shares of no more than 5% of the company after the round. The round’s total and other investors were not disclosed, so the amount shown is Conant’s part, a lower bound. From January 24 to 29, 2026, Lingban added about 39 shareholders, Lens Technology and SenseTime among them, in four capital increases ahead of a planned listing; no amounts were disclosed. 36Kr names Huace Film & TV, Highpower Technology and Awinic among its other strategic investors in the first half of 2026. Rokid’s C+ round of nearly RMB 500M, led by the Hefei government, was announced on January 8, 2024. Trackers that list a $2B round on January 28 appear to have taken Rokid’s lifetime funding in yuan for a round in dollars. Total funding is the more than RMB 2 billion (about $286M) Rokid has raised since 2014, as reported on 36Kr. 36Kr put Rokid’s valuation above $1 billion on April 2, 2026, and Conant’s filing calls Lingban “a unicorn company”, so the valuation shown is $1B, a lower bound; Conant’s RMB 180M for no more than 5% alone implies at least RMB 3.6B (about $510M).",
         "source": {
           "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900083.pdf",
           "publisher": "Conant Optical via HKEX",
           "date": "2026-03-29"
         },
         "postMoneySource": {
-          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0329/2026032900083.pdf",
-          "publisher": "Conant Optical via HKEX",
-          "date": "2026-03-29"
+          "url": "https://36kr.com/p/3749473406972678",
+          "publisher": "36Kr",
+          "date": "2026-04-02"
         }
       },
       "metrics": {
@@ -2388,10 +2482,28 @@
           "url": "https://global.rokid.com/",
           "publisher": "Rokid",
           "date": "2026-12-15"
+        },
+        {
+          "title": "36Kr (April 2, 2026): more than RMB 2 billion raised since 2014; valuation above $1 billion",
+          "url": "https://36kr.com/p/3749473406972678",
+          "publisher": "36Kr",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "36Kr (June 11, 2026): strategic investment in 2026 from Huace Film & TV, Conant, Highpower, Awinic, Lens Technology and SenseTime",
+          "url": "https://36kr.com/p/3847999586669571",
+          "publisher": "36Kr",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "36Kr (January 8, 2024): C+ round of nearly RMB 500M led by the Hefei government",
+          "url": "https://www.36kr.com/p/2591196321463175",
+          "publisher": "36Kr",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "bee",
@@ -2990,12 +3102,11 @@
         "date": "2026-10-29",
         "leads": [],
         "otherInvestors": [
-          "Goodwater Capital",
-          "Brendan Iribe"
+          "Goodwater Capital"
         ],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced October 29, 2026 with the Halo launch: new funding from Goodwater Capital, with Brendan Iribe taking part. No lead was named and the amount was not disclosed. Valuation not disclosed. The $3M seed of June 2023 was led by Brendan Iribe, Adam Cheyer and Eric Migicovsky.",
+        "note": "Announced October 29, 2026 with the Halo launch: new funding from Goodwater Capital. No lead was named and the amount was not disclosed. Valuation not disclosed. The release lists Brendan Iribe among the company’s backers without saying he joined this round. The $3M seed of June 2023 was led by Brendan Iribe, Adam Cheyer, Eric Migicovsky and Plug and Play Ventures.",
         "source": {
           "url": "https://venturebeat.com/business/brilliant-labs-launches-halo-glasses-a-new-generation-of-privacy-first-smartglasses",
           "publisher": "Brilliant Labs via VentureBeat",
@@ -3006,9 +3117,9 @@
         "totalRaisedUsd": 6000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
-          "url": "https://gamesbeat.com/brilliant-labs-is-betting-on-gamification-to-bring-smart-glasses-to-the-masses/",
-          "publisher": "GamesBeat",
-          "date": "2026-10-27"
+          "url": "https://techcrunch.com/2024/02/08/ar-glasses-with-multimodal-ai-attracts-funding-from-pokemon-go-founder/",
+          "publisher": "TechCrunch",
+          "date": "2024-02-08"
         }
       },
       "news": [
@@ -3028,7 +3139,7 @@
           "title": "AR Startup Brilliant Labs Secures $3M Seed Funding from Oculus & Siri Co-founders",
           "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
           "publisher": "Road to VR",
-          "date": "2023-06-01"
+          "date": "2023-06-29"
         }
       ],
       "checks": [
@@ -3085,30 +3196,54 @@
           "url": "https://brilliant.xyz/",
           "publisher": "Brilliant Labs",
           "date": "2026-12-15"
+        },
+        {
+          "title": "TechCrunch (June 27, 2023): $3M seed announced, led by Brendan Iribe, Adam Cheyer, Eric Migicovsky and Plug & Play Ventures",
+          "url": "https://techcrunch.com/2023/06/27/brilliant-labs-puts-ai-in-front-of-your-eye-with-its-tiny-open-source-ar-lens/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Road to VR (June 29, 2023): $3M seed and its co-leads",
+          "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
+          "publisher": "Road to VR",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "TechCrunch (February 8, 2024): undisclosed investment from John Hanke brings total financing to $6M",
+          "url": "https://techcrunch.com/2024/02/08/ar-glasses-with-multimodal-ai-attracts-funding-from-pokemon-go-founder/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Brilliant Labs release (October 29, 2026): new funding from Goodwater Capital; Brendan Iribe listed among backers",
+          "url": "https://venturebeat.com/business/brilliant-labs-launches-halo-glasses-a-new-generation-of-privacy-first-smartglasses",
+          "publisher": "Brilliant Labs via VentureBeat",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-16",
       "earlierRounds": [
         {
           "series": "Seed",
           "amountUsd": 3000000,
-          "date": "2023-06-01",
+          "date": "2023-06-27",
           "leads": [
             "Brendan Iribe",
             "Adam Cheyer",
-            "Eric Migicovsky"
+            "Eric Migicovsky",
+            "Plug and Play Ventures"
           ],
           "otherInvestors": [
-            "Plug and Play Ventures",
             "Steve Sarowitz"
           ],
           "confidence": "reported",
-          "note": "Valuation not disclosed.",
+          "note": "Announced June 27, 2023; Road to VR reported it on June 29. Valuation not disclosed.",
           "source": {
-            "url": "https://roadtovr.com/brilliant-labs-ar-funding-oculus-siri/",
-            "publisher": "Road to VR",
-            "date": "2023-06-01"
+            "url": "https://techcrunch.com/2023/06/27/brilliant-labs-puts-ai-in-front-of-your-eye-with-its-tiny-open-source-ar-lens/",
+            "publisher": "TechCrunch",
+            "date": "2023-06-27"
           }
         }
       ]
@@ -3336,8 +3471,12 @@
           "rationale": "Xiaodu AI Glasses Pro went on sale with recording among its AI features (Yicai), and its AI Meeting Minutes transcribe and summarize a meeting (36Kr); it also wakes on a word or a touch for short exchanges: records whole meetings when you switch it on, the 60 anchor. It does not listen by default, so not above it."
         },
         "agency": {
-          "score": 25,
-          "rationale": "Answers questions and describes what you see through Baidu’s assistant; actions in other apps are not described, so the 25 anchor."
+          "score": 55,
+          "rationale": "Xiaodu AI Glasses Pro answers questions and describes what you see through Baidu’s assistant (25). Its AI Memo reminds you of what you ask it to keep, such as a birthday a week ahead, and its AI Smart Control switches home devices and checks home cameras linked to the Xiaodu app by voice (Baidu’s store page): reminders pushed to you, the 50 anchor, and one kind of action in a connected app with approval, which lifts it by 5, as for Xiaomi. It takes no other actions in apps, so short of 75.",
+          "product": "Xiaodu AI Glasses Pro",
+          "evidence": [
+            "https://dumall.baidu.com/product/902971303493639?skuNo=S20201201010090"
+          ]
         },
         "availability": {
           "score": 75,
@@ -3355,9 +3494,9 @@
         "postMoneyConfidence": "undisclosed",
         "note": null,
         "source": {
-          "url": "https://pandaily.com/baidu-s-xiaodu-ai-glasses-pro-now-available-priced-at-2-299-yuan",
-          "publisher": "Pandaily",
-          "date": "2025-11-10"
+          "url": "https://dumall.baidu.com/product/902971303493639?skuNo=S20201201010090",
+          "publisher": "Baidu (Xiaodu store)",
+          "date": "2026-12-16"
         }
       },
       "metrics": {
@@ -3395,10 +3534,16 @@
           "url": "https://eu.36kr.com/en/p/3557012676623235",
           "publisher": "36Kr",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Baidu’s Xiaodu store: Xiaodu AI Glasses Pro at ¥2,299, sold and shipped by Baidu; AI Memo reminders and AI Smart Control of home devices and cameras",
+          "url": "https://dumall.baidu.com/product/902971303493639?skuNo=S20201201010090",
+          "publisher": "Baidu (Xiaodu store)",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "rayneo-io",
@@ -3414,7 +3559,7 @@
       "region": "China",
       "hq": "Shenzhen, China",
       "website": "https://www.rayneo.com",
-      "description": "Display glasses built as an everyday AI assistant: a 33-gram frame with a transparent monochrome display and no camera, a “Hey RayNeo” voice assistant running RayNeo AI and Gemini, live captions and translation in 55 languages, and Lifelog, which records audio all day once switched on and turns it into summaries, action items and to-dos. RayNeo, incubated by TCL, also sells AR and media glasses.",
+      "description": "Display glasses built as an everyday AI assistant: a 33-gram frame with a transparent monochrome display and no camera, a “Hey RayNeo” voice assistant running RayNeo AI and Gemini, live captions and translation in 55 languages, heads-up turn-by-turn navigation, and Lifelog, which records audio all day once switched on and turns it into summaries, action items and to-dos. RayNeo, incubated by TCL, also sells AR and media glasses.",
       "founded": 2021,
       "founders": [
         {
@@ -3615,10 +3760,16 @@
           "url": "http://news.10jqka.com.cn/20261209/c682702119.shtml",
           "publisher": "Hubei Venture Capital Association via 10jqka",
           "date": "2026-12-15"
+        },
+        {
+          "title": "RayNeo via PR Newswire (November 18, 2026): heads-up turn-by-turn navigation now on RayNeo iO",
+          "url": "https://www.prnewswire.com/news-releases/rayneo-finishes-2026-strong-unveils-black-friday-deals-across-smart-glasses-portfolio-announces-rayneo-io-navigation-updates-and-debuts-call-of-duty-modern-warfare-4-limited-edition-302943549.html",
+          "publisher": "RayNeo via PR Newswire",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "samsung-intelligent-eyewear",
@@ -3770,7 +3921,7 @@
         },
         "agency": {
           "score": 50,
-          "rationale": "Memoket Gem's app summarizes, pulls out action items and links each recording to earlier ones, and writes events and to-dos into your calendars by default: to-dos pushed to you, the 50 anchor, as for Omi. It files its own notes in Slack, Asana and other apps rather than taking actions you ask for there (75)."
+          "rationale": "Memoket Gem's app summarizes, pulls out action items and links each recording to earlier ones, and writes events and to-dos into your calendars by default, and Morning Memo (app 1.5.0, November 22, 2026) emails you context from your calendar and past conversations unasked: to-dos and insights pushed to you, the 50 anchor, as for Omi. It files its own notes in Slack, Asana and other apps rather than taking actions you ask for there (75)."
         },
         "availability": {
           "score": 80,
@@ -3879,10 +4030,16 @@
           "url": "https://eu.36kr.com/zh/p/4072342767047814",
           "publisher": "36Kr",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Memoket changelog: Morning Memo (app 1.5.0, November 22, 2026); Realtime Agent beta (app 1.7.0, December 16, 2026)",
+          "url": "https://docs.memoket.ai/en/changelog",
+          "publisher": "Memoket",
+          "date": "2026-12-16"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15"
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "neosapien",
