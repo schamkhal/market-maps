@@ -186,19 +186,34 @@
         },
         "raised": {
           "1x": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -1"
+          },
+          "agibot": {
+            "form": "name",
+            "x": "left 4",
+            "y": "middle 0"
+          },
+          "delta-intelligence": {
             "form": "stacked",
-            "x": "middle -13",
-            "y": "middle 10"
+            "x": "middle -43",
+            "y": "below 2"
           },
           "dream-labs": {
-            "form": "inline",
-            "x": "middle -64",
-            "y": "middle -8"
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle 26"
           },
           "dyna-robotics": {
             "form": "stacked",
-            "x": "middle -43",
-            "y": "middle -13"
+            "x": "right 1",
+            "y": "middle -8"
+          },
+          "fieldai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
           },
           "figure-ai": {
             "form": "stacked",
@@ -207,13 +222,18 @@
           },
           "flux-3-action": {
             "form": "stacked",
-            "x": "middle 52",
-            "y": "middle 24"
+            "x": "middle -44",
+            "y": "middle 14"
           },
           "galaxea": {
             "form": "stacked",
             "x": "right 1",
             "y": "middle -7"
+          },
+          "galbot": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
           },
           "gemini-robotics": {
             "form": "stacked",
@@ -227,8 +247,23 @@
           },
           "genesis-ai": {
             "form": "stacked",
+            "x": "right 3",
+            "y": "middle -13"
+          },
+          "lingbot-vla": {
+            "form": "inline",
             "x": "right 2",
-            "y": "middle -28"
+            "y": "middle 0"
+          },
+          "nvidia-gr00t": {
+            "form": "stacked",
+            "x": "middle 0",
+            "y": "below 2"
+          },
+          "physical-intelligence": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
           },
           "rhoda-ai": {
             "form": "stacked",
@@ -240,10 +275,30 @@
             "x": "middle -28",
             "y": "middle -8"
           },
+          "sereact": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "skild-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "smolvla": {
+            "form": "stacked",
+            "x": "middle 22",
+            "y": "below 1"
+          },
           "spirit-ai": {
             "form": "name",
             "x": "left 6",
             "y": "middle 8"
+          },
+          "tesla-optimus": {
+            "form": "stacked",
+            "x": "middle 23",
+            "y": "below 2"
           },
           "tri-lbm": {
             "form": "stacked",
@@ -252,13 +307,13 @@
           },
           "x-square-robot": {
             "form": "name",
-            "x": "right 0",
-            "y": "middle 1"
+            "x": "left 4",
+            "y": "middle 0"
           },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "left 0",
-            "y": "middle 17"
+            "x": "middle -53",
+            "y": "middle -13"
           }
         }
       },
@@ -270,14 +325,14 @@
             "y": "middle -10"
           },
           "dream-labs": {
-            "form": "inline",
-            "x": "right 3",
-            "y": "middle 2"
+            "form": "stacked",
+            "x": "middle 3",
+            "y": "below 2"
           },
           "flux-3-action": {
             "form": "stacked",
-            "x": "middle 50",
-            "y": "below 2"
+            "x": "middle -47",
+            "y": "middle 10"
           },
           "generalist-ai": {
             "form": "stacked",
@@ -321,6 +376,11 @@
             "x": "left 4",
             "y": "middle -11"
           },
+          "agibot": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle -3"
+          },
           "delta-intelligence": {
             "form": "stacked",
             "x": "middle -12",
@@ -343,8 +403,8 @@
           },
           "rhoda-ai": {
             "form": "stacked",
-            "x": "middle 36",
-            "y": "middle 30"
+            "x": "right 5",
+            "y": "middle 6"
           },
           "spirit-ai": {
             "form": "name",
@@ -353,8 +413,8 @@
           },
           "tesla-optimus": {
             "form": "stacked",
-            "x": "right 1",
-            "y": "middle -20"
+            "x": "middle 30",
+            "y": "above 5"
           },
           "tri-lbm": {
             "form": "stacked",

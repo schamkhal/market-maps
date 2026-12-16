@@ -275,6 +275,99 @@
             "x": "left 2",
             "y": "middle 0"
           }
+        },
+        "raised": {
+          "abot-world": {
+            "form": "stacked",
+            "x": "left 5",
+            "y": "middle 8"
+          },
+          "genie": {
+            "form": "stacked",
+            "x": "middle 4",
+            "y": "above 5"
+          },
+          "happy-oyster": {
+            "form": "stacked",
+            "x": "middle -5",
+            "y": "below 1"
+          },
+          "pixverse": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle -5"
+          }
+        }
+      },
+      "access": {
+        "valuation": {
+          "black-forest-labs": {
+            "form": "stacked",
+            "x": "middle -23",
+            "y": "middle -20"
+          },
+          "genie": {
+            "form": "stacked",
+            "x": "middle -1",
+            "y": "below 0"
+          },
+          "gigaai": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 17"
+          },
+          "manifold-ai": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle 2"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "middle -23",
+            "y": "below 1"
+          },
+          "microsoft-muse": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle -10"
+          },
+          "noiz": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 3"
+          },
+          "odyssey": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 1"
+          },
+          "overworld": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "worldcrafter": {
+            "form": "stacked",
+            "x": "middle 7",
+            "y": "below 3"
+          }
+        },
+        "raised": {
+          "gigaai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 13"
+          },
+          "matrix-game": {
+            "form": "stacked",
+            "x": "middle -29",
+            "y": "middle 25"
+          },
+          "noiz": {
+            "form": "name",
+            "x": "right 2",
+            "y": "middle 7"
+          }
         }
       }
     },
