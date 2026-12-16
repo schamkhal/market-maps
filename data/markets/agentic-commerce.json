@@ -856,10 +856,15 @@
             "x": "left 2",
             "y": "middle 8"
           },
+          "agentcash": {
+            "form": "name",
+            "x": "left 3",
+            "y": "middle 3"
+          },
           "agentcore-payments": {
             "form": "stacked",
-            "x": "middle -27",
-            "y": "middle -21"
+            "x": "middle -24",
+            "y": "middle -13"
           },
           "alchemy-agentcard": {
             "form": "stacked",
@@ -893,8 +898,8 @@
           },
           "moonpay-agents": {
             "form": "inline",
-            "x": "middle 86",
-            "y": "above 6"
+            "x": "middle 84",
+            "y": "above 4"
           },
           "natural": {
             "form": "name",
