@@ -1316,26 +1316,29 @@ pendants group's description no longer says "without a camera".
 ## Scope of map 06: AI Scientists
 
 Companies building AI that conducts research itself. A company is included if its
-system *runs research steps itself* (proposes, runs and learns from experiments,
-computational or physical), is *aimed at discovery*, and is a company or product
-line rather than a one-off paper.
+system *runs research steps itself* (the AI chooses the next experiment, computational
+or physical, from the last results, whoever runs it), is *aimed at discovery*, and is
+a company or product line rather than a one-off paper.
 
 Axes: **research autonomy** (runs one cycle for people to review → runs
 open-ended research programmes on its own, in software or in a lab), **scientific range** (one assay → any science) and
 **access** (in-house only → open source). Focus groups: lab in the loop, and
 computational.
 
-31 entries, 17 US-based; the edition also covers Chemify, Hiverge, LabGenius and
+34 entries, 19 US-based; the edition also covers Chemify, Hiverge, LabGenius and
 Orbital Industries (UK), ChemLex and Drylab (Singapore), Sakana AI (Japan), Atinary (Switzerland), Altrove, Iktos
-and Owkin (France) and XtalPi, DP Technology and Insilico Medicine's LabClaw (China).
+and Owkin (France), Dunia Innovations (Germany) and XtalPi, DP Technology and Insilico Medicine's LabClaw (China).
 Added in November 2026: Atinary, Chemix, Orbital Industries, Altrove, Owkin, XtalPi,
 Google's Computational Discovery, Iktos, Synfini, LabGenius, ChemLex, Insilico's
 LabClaw, Synthetic Sciences, ChemPilot, Autopoiesis, Aemon and DP Technology.
 Judged and excluded: CuspAI, Harmonic, Tetsuwan Scientific, Arctoris, Entalpic,
 Helical, Warp Sciences and Leash Biosciences (runs research steps itself), Google's AI co-scientist (runs research
-steps itself: it proposes hypotheses but runs no experiments), FutureHouse (a company: a non-profit lab
-whose AI scientist work moved to Edison Scientific), Kebotix (a company: its newest
-news is from 2022), Chemix (a company: its site is parked and its team now points to
+steps itself: it proposes hypotheses but runs no experiments), NanoForge AI, Tacit Labs,
+Mirendil, Polaron, Ginkgo Cloud Lab, Inherent and Discovered Materials (runs research
+steps itself, all judged December 15), C5R (funding: outside funding not yet shown),
+FutureHouse (a company: a non-profit lab
+whose AI scientist work moved to Edison Scientific), Kebotix (a company: it is still
+filing with the SEC but has shown no product, customer or result since 2022), Chemix (a company: its site is parked and its team now points to
 a data-center software company), Elicit and NeoCognition (aimed at discovery).
 
 Changed in December 2026: **Chemix** left the map, since chemix.ai now redirects to a
@@ -1415,7 +1418,10 @@ not lift.
   a named partner by 5 more and published results from that work by 5 more. From
   partnerships, invitation-only accounts on the product itself lift by 10. From 50, a
   free tier open to anyone lifts by 5, and software that companies set up and run
-  themselves, sold by quote, lifts by 10.
+  themselves, sold by quote, lifts by 10. A lab or service the company runs for its
+  clients by contract counts as partnerships (25), however many clients pay for it;
+  invited accounts where clients use the system themselves lift it by 10; 50 needs a
+  product researchers can apply for and use themselves (December 15, 2026).
 
 Every company was checked against these on its evidence, with first-party pages read
 again where a lift depended on them. Ten scores moved. Insilico's LabClaw rose from 0
@@ -1435,6 +1441,24 @@ rationales reworded to the criteria. The companies still on anchors match an anc
 description exactly; most self-driving labs, for instance, choose the next test toward a
 set target and nothing more, so they stay at 40. On December 7 the owner asked for the
 same practice on the other five maps; each scope section sets out its criteria.
+
+**December 15, 2026 refresh.** The inclusion rule now reads "the AI chooses the next
+experiment from the last results, whoever runs it": Potato stays, since in closed-loop
+mode it picks each next round and people run it, and Entalpic and Helical stay off,
+since each ranks candidates once and people decide what to test. Three entries joined:
+**Dunia Innovations** (Berlin, a closed-loop electrocatalyst lab with an $11.5M seed;
+40, 25, 25), **Microsoft Discovery** (a platform, generally available on Azure since
+June 2, 2026; 50, 60, 75) and Anthropic's **Claude Science** (a platform, on the same
+footing as Drylab; 0, 50, 75). Five scores moved under the criteria above: Phylo's
+autonomy fell from 65 to 60, since its hypothesis tournaments run outside Biomni
+Swarm's loop; Autolab's range fell from 15 to 0, since working on any of a customer's
+workloads is still one problem type; Discovery Loop's access fell from 10 to 0, since
+sharing results privately is neither outside work nor published results; and Synfini
+and ChemLex fell from 50 to 25 on access under the service rule. Discovery Loop's
+autonomy stays at 50: its code changes are stated for the whole loop without being
+described, which lifts it by 10. Radical AI's $10M round is now a pre-seed dated March
+2024, as AIM Media House reports, with the July 10, 2024 date kept as its closing day.
+The map has 34 entries.
 
 ## Scope of map 07: Robot Foundation Models
 

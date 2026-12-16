@@ -128,7 +128,7 @@
           "kind": "home"
         },
         {
-          "url": "https://edisonscientific.com/news",
+          "url": "https://edisonscientific.com/blog",
           "kind": "newsroom"
         },
         {
@@ -550,10 +550,6 @@
         {
           "url": "https://hiverge.ai/news",
           "kind": "newsroom"
-        },
-        {
-          "url": "https://hiverge.ai/blog",
-          "kind": "blog"
         },
         {
           "url": "https://docs.hiverge.ai/",

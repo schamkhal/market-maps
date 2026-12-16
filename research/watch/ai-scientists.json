@@ -1,0 +1,2099 @@
+{
+ "market": "ai-scientists",
+ "runs": [
+  {
+   "date": "2026-12-15",
+   "pages": 120,
+   "counts": {
+    "unanchored": 100,
+    "new": 2,
+    "error": 2,
+    "thin": 9,
+    "unchanged": 3,
+    "blocked": 3,
+    "fact-missing": 1
+   }
+  }
+ ],
+ "pages": {
+  "periodic.com": {
+   "url": "https://periodic.com/",
+   "company": "periodic-labs",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "de325a3603374d7d",
+   "length": 4212,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai": {
+   "url": "https://www.lila.ai/",
+   "company": "lila-sciences",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "55c2fb53b469b603",
+   "length": 4170,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "medra.ai": {
+   "url": "https://www.medra.ai/",
+   "company": "medra",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cba52cbafb76a5c3",
+   "length": 4201,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "potato.ai": {
+   "url": "https://www.potato.ai/",
+   "company": "potato",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3b70c9371498ec6e",
+   "length": 2503,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "radical-ai.com": {
+   "url": "https://www.radical-ai.com/",
+   "company": "radical-ai",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "512781c2ebb8430c",
+   "length": 1949,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "chemify.io": {
+   "url": "https://www.chemify.io/",
+   "company": "chemify",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1785da13a1eae57d",
+   "length": 4155,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "periodic.com/news": {
+   "url": "https://periodic.com/news",
+   "company": "periodic-labs",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "631cfeaa4c3e6d02",
+   "length": 1880,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai/news": {
+   "url": "https://www.lila.ai/news",
+   "company": "lila-sciences",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "684b946455990b96",
+   "length": 44985,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "medra.ai/blog": {
+   "url": "https://www.medra.ai/blog",
+   "company": "medra",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7c21cd0415b9fb6e",
+   "length": 1260,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "radical-ai.com/news": {
+   "url": "https://www.radical-ai.com/news",
+   "company": "radical-ai",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a6dbd32867573590",
+   "length": 5041,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "chemify.io/news": {
+   "url": "https://www.chemify.io/news/",
+   "company": "chemify",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ceb62d61d2cb2e02",
+   "length": 6210,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "potato.ai/pricing": {
+   "url": "https://www.potato.ai/pricing",
+   "company": "potato",
+   "kind": "pricing",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "eae0ce3907676499",
+   "length": 4660,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "edisonscientific.com": {
+   "url": "https://edisonscientific.com/",
+   "company": "edison-scientific",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4a124d1b008d15ec",
+   "length": 4544,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "autoscience.ai": {
+   "url": "https://www.autoscience.ai/",
+   "company": "autoscience",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "02a5169dccbe7011",
+   "length": 2197,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "periodic.com/news/building-labs-that-learn": {
+   "url": "https://periodic.com/news/building-labs-that-learn",
+   "company": "periodic-labs",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f7a2884606793eb4",
+   "length": 3731,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai/people-stories/meet-the-team-training-ai-to-run-its-own-experiments": {
+   "url": "https://www.lila.ai/people-stories/meet-the-team-training-ai-to-run-its-own-experiments",
+   "company": "lila-sciences",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f8474fb0155bd6c2",
+   "length": 14409,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "medra.ai/ai-experimentalist": {
+   "url": "https://www.medra.ai/ai-experimentalist",
+   "company": "medra",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7a60de3e246ff43f",
+   "length": 6656,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "radical-ai.com/news/radical-simulates-millions-of-atoms-with-coreweave": {
+   "url": "https://www.radical-ai.com/news/radical-simulates-millions-of-atoms-with-coreweave",
+   "company": "radical-ai",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3d2ba3f441954293",
+   "length": 2769,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.thedrylab.com": {
+   "url": "https://blog.thedrylab.com/",
+   "company": "drylab",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f2fe8b63a584f804",
+   "length": 3405,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "thedrylab.com": {
+   "url": "https://thedrylab.com/",
+   "company": "drylab",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5e08a67bd717731d",
+   "length": 6307,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "edisonscientific.com/news": {
+   "url": "https://edisonscientific.com/news",
+   "company": "edison-scientific",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 404,
+   "status": "error",
+   "reason": "HTTP 404"
+  },
+  "autoscience.ai/blog": {
+   "url": "https://www.autoscience.ai/blog",
+   "company": "autoscience",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "0ce725fd253bc54b",
+   "length": 28,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness": {
+   "url": "https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness",
+   "company": "lila-sciences",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "426ec99a1b3d63c1",
+   "length": 36775,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.lila.ai/news/rss.xml"
+   ]
+  },
+  "radical-ai.com/news/series-seed": {
+   "url": "https://www.radical-ai.com/news/series-seed",
+   "company": "radical-ai",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "805be0f7701dfe11",
+   "length": 3437,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "unchanged"
+  },
+  "blog.thedrylab.com/blog": {
+   "url": "https://blog.thedrylab.com/blog",
+   "company": "drylab",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f2fe8b63a584f804",
+   "length": 3405,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "edisonscientific.com/news/edison-scientific-hires-former-palantir-healthcare-leader-lewis-woolfson-as-head-of-forward-deployed-engineering": {
+   "url": "https://edisonscientific.com/news/edison-scientific-hires-former-palantir-healthcare-leader-lewis-woolfson-as-head-of-forward-deployed-engineering",
+   "company": "edison-scientific",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b513c757cbba35be",
+   "length": 2358,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "thedrylab.com/pricing": {
+   "url": "https://thedrylab.com/pricing",
+   "company": "drylab",
+   "kind": "pricing",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "132ed4c678eeccd5",
+   "length": 9787,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "phylo.bio": {
+   "url": "https://phylo.bio/",
+   "company": "phylo",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e32f0f0bd4f2a497",
+   "length": 2238,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "intology.ai": {
+   "url": "https://intology.ai/",
+   "company": "intology",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a418d2ae03464391",
+   "length": 8,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "autoscience.ai/get-started": {
+   "url": "https://www.autoscience.ai/get-started",
+   "company": "autoscience",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a64ca977a5e299a4",
+   "length": 35,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems": {
+   "url": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
+   "company": "lila-sciences",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9e9ac16b1a9d4258",
+   "length": 4802,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.lila.ai/news/rss.xml"
+   ]
+  },
+  "radical-ai.com/news/wiley-partners-with-radical-ai-to-superpower-materials-scientists": {
+   "url": "https://www.radical-ai.com/news/wiley-partners-with-radical-ai-to-superpower-materials-scientists",
+   "company": "radical-ai",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "11b70d2923b02f58",
+   "length": 2837,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "blog.thedrylab.com/blog/self-improving-intelligence": {
+   "url": "https://blog.thedrylab.com/blog/self-improving-intelligence",
+   "company": "drylab",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "83defccac8e36670",
+   "length": 12913,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "autolab.ai/own-intelligence-research.html": {
+   "url": "https://autolab.ai/own-intelligence-research.html",
+   "company": "autolab",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d39710e812d06f5f",
+   "length": 1208,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "autolab.ai": {
+   "url": "https://www.autolab.ai/",
+   "company": "autolab",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "fac3f4fd2b6d8e9e",
+   "length": 4793,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sakana.ai/blog": {
+   "url": "https://sakana.ai/blog/",
+   "company": "sakana-ai-scientist",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ada701b8a14052f2",
+   "length": 17461,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://sakana.ai/feed.xml"
+   ]
+  },
+  "phylo.bio/blog": {
+   "url": "https://phylo.bio/blog",
+   "company": "phylo",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "77c53b7649a977da",
+   "length": 545,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "intology.ai/blog": {
+   "url": "https://intology.ai/blog",
+   "company": "intology",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a418d2ae03464391",
+   "length": 8,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "autoscience.ai/mira": {
+   "url": "https://www.autoscience.ai/mira",
+   "company": "autoscience",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b4569f0f8b399243",
+   "length": 6921,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai/news/announcing-the-close-of-our-series-a": {
+   "url": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
+   "company": "lila-sciences",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "123eab1a3eedab64",
+   "length": 5226,
+   "changed": "2026-12-15",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new",
+   "feeds": [
+    "https://www.lila.ai/news/rss.xml"
+   ]
+  },
+  "autolab.ai/research": {
+   "url": "https://www.autolab.ai/research",
+   "company": "autolab",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d39710e812d06f5f",
+   "length": 1208,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sakana.ai/agentic-scientist": {
+   "url": "https://sakana.ai/agentic-scientist/",
+   "company": "sakana-ai-scientist",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "aea27c7a8d4ad208",
+   "length": 7514,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://sakana.ai/feed.xml"
+   ]
+  },
+  "phylo.bio/pricing": {
+   "url": "https://phylo.bio/pricing",
+   "company": "phylo",
+   "kind": "pricing",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "232749784394cdae",
+   "length": 2013,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "intology.ai/blog/automating-ai-rd-for-molecular-discovery": {
+   "url": "https://intology.ai/blog/automating-ai-rd-for-molecular-discovery",
+   "company": "intology",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6fb53f90b43867bb",
+   "length": 52,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "autoscience.ai/blog/introducing-mira": {
+   "url": "https://www.autoscience.ai/blog/introducing-mira",
+   "company": "autoscience",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8c4aedf91d7de9bc",
+   "length": 64,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "pub.sakana.ai/agentic-scientist": {
+   "url": "https://pub.sakana.ai/agentic-scientist/",
+   "company": "sakana-ai-scientist",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "694bbe8328959c92",
+   "length": 25099,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem": {
+   "url": "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
+   "company": "lila-sciences",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5612df3e55198bc2",
+   "length": 14475,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.lila.ai/news/rss.xml"
+   ]
+  },
+  "sakana.ai/ai-scientist": {
+   "url": "https://sakana.ai/ai-scientist/",
+   "company": "sakana-ai-scientist",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b690754ff89ab37a",
+   "length": 15401,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://sakana.ai/feed.xml"
+   ]
+  },
+  "intology.ai/blog/previewing-locus": {
+   "url": "https://intology.ai/blog/previewing-locus",
+   "company": "intology",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7ab09cfd307fd4d0",
+   "length": 27,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "autolab.ai/research/best-model": {
+   "url": "https://www.autolab.ai/research/best-model/",
+   "company": "autolab",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3913688afa3bc6a6",
+   "length": 2527,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "phylo.bio/blog/bayer-partnership": {
+   "url": "https://phylo.bio/blog/bayer-partnership",
+   "company": "phylo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "f6272eab6625d0c8",
+   "length": 3636,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "atinary.com": {
+   "url": "https://atinary.com/",
+   "company": "atinary",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "edc9c6dd52eb2ddd",
+   "length": 13373,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://atinary.com/feed/",
+    "https://atinary.com/comments/feed/"
+   ]
+  },
+  "lila.ai/news/seeing-molecules-from-any-direction": {
+   "url": "https://www.lila.ai/news/seeing-molecules-from-any-direction",
+   "company": "lila-sciences",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "064a79386af24c1e",
+   "length": 9897,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.lila.ai/news/rss.xml"
+   ]
+  },
+  "sakana.ai/applied-research-lab": {
+   "url": "https://sakana.ai/applied-research-lab/",
+   "company": "sakana-ai-scientist",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "cae791af9f918141",
+   "length": 7402,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://sakana.ai/feed.xml"
+   ]
+  },
+  "intology.ai/blog/scaling-automated-post-training": {
+   "url": "https://intology.ai/blog/scaling-automated-post-training",
+   "company": "intology",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "08d745d810942c7b",
+   "length": 42,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "autolab.ai/research/blog-1-how-to-pick-the-best-model": {
+   "url": "https://www.autolab.ai/research/blog-1-how-to-pick-the-best-model/",
+   "company": "autolab",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6fcaf6ecaa16284a",
+   "length": 15228,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "phylo.bio/blog/biomni-agent-swarm": {
+   "url": "https://phylo.bio/blog/biomni-agent-swarm",
+   "company": "phylo",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "b4ba8b6a95ec408b",
+   "length": 7850,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "altrove.ai": {
+   "url": "https://www.altrove.ai/",
+   "company": "altrove",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "552fec78f73f3ff6",
+   "length": 2723,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "lila.ai/news/rss.xml": {
+   "url": "https://www.lila.ai/news/rss.xml",
+   "company": "lila-sciences",
+   "kind": "rss",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "81347e28ecaf2062",
+   "length": 3362,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "items": [
+    {
+     "title": "Creating a home for AI and materials science",
+     "link": "https://www.lila.ai/news/creating-a-home-for-ai-and-materials-science",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Amazon taps Lila's autonomous labs for nine of its hardest problems",
+     "link": "https://www.lila.ai/news/amazon-taps-lilas-autonomous-labs-for-nine-of-its-hardest-problems",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "Seeing molecules from any direction",
+     "link": "https://www.lila.ai/news/seeing-molecules-from-any-direction",
+     "date": "2026-12-14"
+    },
+    {
+     "title": "Media coverage roundup for Amazon Discovery Labs",
+     "link": "https://www.lila.ai/news/media-coverage-roundup-for-amazon-discovery-labs",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "A new synthesis for the field of open-endedness",
+     "link": "https://www.lila.ai/news/a-new-synthesis-for-the-field-of-open-endedness",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Join Our Mission",
+     "link": "https://www.lila.ai/news/join-our-mission",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "How an AI-run lab cracked open green hydrogen's catalyst problem",
+     "link": "https://www.lila.ai/news/how-an-ai-run-lab-cracked-open-green-hydrogens-catalyst-problem",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Powering American science: Lila to join DOE's Genesis Mission",
+     "link": "https://www.lila.ai/news/powering-american-science-lila-to-join-does-genesis-mission",
+     "date": "2026-11-26"
+    },
+    {
+     "title": "Lila's CEO, Geoffrey von Maltzahn, named one of Fast Company's 2026 Tech Visionaries of the Year",
+     "link": "https://www.lila.ai/news/lilas-ceo-geoffrey-von-maltzahn-2026-tech-visionary-of-the-year",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Ben Kompa, Lila's Head of AI-Lab Innovation, named to MIT Technology Review's 35 Innovators Under 35",
+     "link": "https://www.lila.ai/news/ben-kompa-35-innovators-under-35",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "From prompt to CAR-T: Inside Lila's RNA discovery engine",
+     "link": "https://www.lila.ai/news/inside-lilas-rna-discovery-engine",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Lila Sciences Named #25 on the 2026 CNBC Disruptor 50 List",
+     "link": "https://www.lila.ai/news/2026-cnbc-disruptor-50---lila-sciences",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Scientific Superintelligence: The Deep Blue Moment",
+     "link": "https://www.lila.ai/news/scientific-superintelligence-the-deep-blue-moment",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Lila Named to Fast Company's Top 10 Most Innovative Artificial Intelligence Companies of 2026",
+     "link": "https://www.lila.ai/news/lila-named-to-fast-companys-top-10-most-innovative-artificial-intelligence-companies-of-2026",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "AI is not going to solve all the problems in the energy sector. But it might fix this one.",
+     "link": "https://www.lila.ai/news/ai-is-not-going-to-solve-all-the-problems-in-the-energy-sector-but-it-might-fix-this-one",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Our Investment in Lila Sciences",
+     "link": "https://www.lila.ai/news/our-investment-in-lila-sciences",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Lila Wants to Create 'Scientific Superintelligence'",
+     "link": "https://www.lila.ai/news/lila-wants-to-create-scientific-superintelligence",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Announcing Lila’s $350M Series A and Incredible Partners on Our Mission",
+     "link": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "Building the agent-driven era of science with NVIDIA BioNeMo agent toolkit",
+     "link": "https://www.lila.ai/news/building-the-agent-driven-era-of-science-with-nvidia-bionemo-agent-toolkit",
+     "date": "2026-10-21"
+    },
+    {
+     "title": "This \"scientific superintelligence\" platform just raised $200m in seed funding",
+     "link": "https://www.lila.ai/news/this-scientific-superintelligence-platform-just-raised-200m-in-seed-funding",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  "orbitalindustries.com": {
+   "url": "https://www.orbitalindustries.com/",
+   "company": "orbital-industries",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3205456187ddb6ea",
+   "length": 12444,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "owkin.com": {
+   "url": "https://www.owkin.com/",
+   "company": "owkin",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1656737ca97e4706",
+   "length": 8544,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sakana.ai/sakana-defense": {
+   "url": "https://sakana.ai/sakana-defense/",
+   "company": "sakana-ai-scientist",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "58c9cd57b598e09b",
+   "length": 5093,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://sakana.ai/feed.xml"
+   ]
+  },
+  "intology.ai/blog/zochi-acl": {
+   "url": "https://intology.ai/blog/zochi-acl",
+   "company": "intology",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9458c0e2fb35da79",
+   "length": 35,
+   "changed": "2026-12-15",
+   "status": "thin"
+  },
+  "en.xtalpi.com": {
+   "url": "https://en.xtalpi.com/",
+   "company": "xtalpi-science",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "393e58ea07159f2e",
+   "length": 9525,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://en.xtalpi.com/feed/",
+    "https://en.xtalpi.com/comments/feed/"
+   ]
+  },
+  "owkin.com/newsfeed/owkin-to-build-ai-agents-as-part-of-a-multi-year-k-pro-license-agreement-with-astrazeneca": {
+   "url": "https://owkin.com/newsfeed/owkin-to-build-ai-agents-as-part-of-a-multi-year-k-pro-license-agreement-with-astrazeneca",
+   "company": "owkin",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "abcd72712c7ec293",
+   "length": 4460,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "altrove.ai/resources": {
+   "url": "https://www.altrove.ai/resources",
+   "company": "altrove",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "feee917eae331105",
+   "length": 2271,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labs.google/science": {
+   "url": "https://labs.google/science",
+   "company": "computational-discovery",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4a92a0207400ac20",
+   "length": 5772,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "orbitalindustries.com/news": {
+   "url": "https://www.orbitalindustries.com/news",
+   "company": "orbital-industries",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e6f324cebfe42384",
+   "length": 1839,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "owkin.com/news": {
+   "url": "https://www.owkin.com/news",
+   "company": "owkin",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5c3b03ce13138839",
+   "length": 4807,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "iktos.ai": {
+   "url": "https://iktos.ai/",
+   "company": "iktos",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "25309110d4f327d8",
+   "length": 4612,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "en.xtalpi.com/category/news": {
+   "url": "https://en.xtalpi.com/category/news/",
+   "company": "xtalpi-science",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "1779ad3910d789a0",
+   "length": 5260,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://en.xtalpi.com/feed/",
+    "https://en.xtalpi.com/comments/feed/",
+    "https://en.xtalpi.com/category/news/feed/"
+   ]
+  },
+  "owkin.com/newsfeed/estonia-and-owkin-partner-to-advance-sovereign-ai-in-biology": {
+   "url": "https://www.owkin.com/newsfeed/estonia-and-owkin-partner-to-advance-sovereign-ai-in-biology",
+   "company": "owkin",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "2ba063b2cca26260",
+   "length": 5129,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "synfini.com": {
+   "url": "https://www.synfini.com/",
+   "company": "synfini",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "58077fc3836e633a",
+   "length": 7648,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform": {
+   "url": "https://iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform",
+   "company": "iktos",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8f5c5296ae999cea",
+   "length": 1966,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com": {
+   "url": "https://labgeniustx.com/",
+   "company": "labgenius",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8b5df3cbb8554a25",
+   "length": 5356,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/"
+   ]
+  },
+  "orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms": {
+   "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
+   "company": "orbital-industries",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6ee86a6dc46f4a6e",
+   "length": 3795,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges": {
+   "url": "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/",
+   "company": "xtalpi-science",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e9688a665a860ae5",
+   "length": 9293,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://en.xtalpi.com/feed/",
+    "https://en.xtalpi.com/comments/feed/",
+    "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/feed/"
+   ]
+  },
+  "synfini.com/press": {
+   "url": "https://synfini.com/press",
+   "company": "synfini",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5f92923468083f3d",
+   "length": 2933,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "owkin.com/newsfeed/owkin-launches-k-pro-the-first-agentic-ai-co-pilot-for-biopharma-powered-by-biological-reasoning-models": {
+   "url": "https://www.owkin.com/newsfeed/owkin-launches-k-pro-the-first-agentic-ai-co-pilot-for-biopharma-powered-by-biological-reasoning-models",
+   "company": "owkin",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4ce60919e035202b",
+   "length": 6678,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com/news": {
+   "url": "https://labgeniustx.com/news/",
+   "company": "labgenius",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "a85741fa69ab4303",
+   "length": 5730,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/"
+   ]
+  },
+  "orbitalindustries.com/news/announcements/press-release-orbital-materials-to-advance-materials-and-climate-technologies-with-ai-using-investment-from-nventures": {
+   "url": "https://www.orbitalindustries.com/news/announcements/press-release-orbital-materials-to-advance-materials-and-climate-technologies-with-ai-using-investment-from-nventures",
+   "company": "orbital-industries",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c7e72061645ae1a3",
+   "length": 3802,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "synfini.com/about": {
+   "url": "https://synfini.com/about/",
+   "company": "synfini",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6da70b46188bf4ca",
+   "length": 3974,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "en.xtalpi.com/xtalpis-intelligent-autonomous-lab-solution-platform-drives-multi-industry-innovation": {
+   "url": "https://en.xtalpi.com/xtalpis-intelligent-autonomous-lab-solution-platform-drives-multi-industry-innovation",
+   "company": "xtalpi-science",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9483f0027516022d",
+   "length": 8536,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://en.xtalpi.com/feed/",
+    "https://en.xtalpi.com/comments/feed/",
+    "https://en.xtalpi.com/xtalpis-intelligent-autonomous-lab-solution-platform-drives-multi-industry-innovation/feed/"
+   ]
+  },
+  "owkin.com/newsfeed/owkin-to-license-k-pro-and-multimodal-data-to-servier-to-advance-oncology-research": {
+   "url": "https://www.owkin.com/newsfeed/owkin-to-license-k-pro-and-multimodal-data-to-servier-to-advance-oncology-research",
+   "company": "owkin",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "363fc2670ea9aecd",
+   "length": 4554,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com/partnerships": {
+   "url": "https://labgeniustx.com/partnerships/",
+   "company": "labgenius",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9ddf20cb5e93904c",
+   "length": 8595,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/"
+   ]
+  },
+  "insilico.com": {
+   "url": "https://insilico.com/",
+   "company": "insilico-labclaw",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ea629e7ad2eb2f1c",
+   "length": 8778,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "chemlex.com": {
+   "url": "https://www.chemlex.com/",
+   "company": "chemlex",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "chemlex.com/news.html": {
+   "url": "https://www.chemlex.com/news.html",
+   "company": "chemlex",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "chemlex.com/our-approach.html": {
+   "url": "https://www.chemlex.com/our-approach.html",
+   "company": "chemlex",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "syntheticsciences.ai": {
+   "url": "https://syntheticsciences.ai/",
+   "company": "synthetic-sciences",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6a402d4b70a5f9b8",
+   "length": 3527,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "chempilot.ai": {
+   "url": "https://chempilot.ai/",
+   "company": "chempilot",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4b143bf65151bbb6",
+   "length": 2524,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "synfini.com/press-releases": {
+   "url": "https://synfini.com/press-releases/",
+   "company": "synfini",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5f92923468083f3d",
+   "length": 2933,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "autopoiesis.science": {
+   "url": "https://autopoiesis.science/",
+   "company": "autopoiesis",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9cc35406827d4447",
+   "length": 2960,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "orbitalindustries.com/news/blog/curieos-agent-harness-benchmarks": {
+   "url": "https://www.orbitalindustries.com/news/blog/curieos-agent-harness-benchmarks",
+   "company": "orbital-industries",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e022ae65f4d20c80",
+   "length": 8273,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "aemon.ai": {
+   "url": "https://aemon.ai/",
+   "company": "aemon",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "ed905e90b38910e3",
+   "length": 3112,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com/pipeline": {
+   "url": "https://labgeniustx.com/pipeline/",
+   "company": "labgenius",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9ad3a004123628ba",
+   "length": 6692,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/"
+   ]
+  },
+  "atinary.com/news": {
+   "url": "https://atinary.com/news/",
+   "company": "atinary",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "44c1b2f37e101115",
+   "length": 3597,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://atinary.com/feed/",
+    "https://atinary.com/comments/feed/",
+    "https://atinary.com/news/?feed=rss2"
+   ]
+  },
+  "hiverge.ai": {
+   "url": "https://hiverge.ai/",
+   "company": "hiverge",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3ae237ed96fdb2a5",
+   "length": 4187,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "synfini.com/press/seed-round-discovery-funding": {
+   "url": "https://synfini.com/press/seed-round-discovery-funding/",
+   "company": "synfini",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "69376bd476c1d1ef",
+   "length": 5929,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "autopoiesis.science/blog": {
+   "url": "https://autopoiesis.science/blog",
+   "company": "autopoiesis",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "5936fe7de1f23151",
+   "length": 750,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "orbitalindustries.com/news/press/basf-ecms-ai-materials-discovery-platform": {
+   "url": "https://www.orbitalindustries.com/news/press/basf-ecms-ai-materials-discovery-platform",
+   "company": "orbital-industries",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "76f239c26d66d3fd",
+   "length": 5743,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com/team": {
+   "url": "https://labgeniustx.com/team/",
+   "company": "labgenius",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "4097d7661bfd6cf6",
+   "length": 21760,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/",
+    "https://labgeniustx.com/team/?feed=rss2"
+   ]
+  },
+  "docs.hiverge.ai": {
+   "url": "https://docs.hiverge.ai/",
+   "company": "hiverge",
+   "kind": "docs",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8390ee604b3262e5",
+   "length": 1395,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "discoveryloop.com": {
+   "url": "https://www.discoveryloop.com/",
+   "company": "discovery-loop",
+   "kind": "home",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d2de081d31d641e7",
+   "length": 4473,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.discoveryloop.com/blog/feed.xml"
+   ]
+  },
+  "hiverge.ai/news": {
+   "url": "https://hiverge.ai/news",
+   "company": "hiverge",
+   "kind": "newsroom",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "838dcf36f875e0af",
+   "length": 1167,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "autopoiesis.science/blog/columbus-1": {
+   "url": "https://autopoiesis.science/blog/columbus-1/",
+   "company": "autopoiesis",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "9772f0c119c6225a",
+   "length": 26699,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "labgeniustx.com/technology": {
+   "url": "https://labgeniustx.com/technology/",
+   "company": "labgenius",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "92f9b758656973f5",
+   "length": 6021,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://labgeniustx.com/feed/",
+    "https://labgeniustx.com/comments/feed/"
+   ]
+  },
+  "synfini.com/press/synfini-opens-foundry-access": {
+   "url": "https://synfini.com/press/synfini-opens-foundry-access/",
+   "company": "synfini",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6000c0564061d8f9",
+   "length": 5430,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "dp.tech/en": {
+   "url": "https://www.dp.tech/en",
+   "company": "dp-technology",
+   "kind": "product",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "8be9d43b0de518c3",
+   "length": 1635,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "discoveryloop.com/blog": {
+   "url": "https://www.discoveryloop.com/blog",
+   "company": "discovery-loop",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c8fbe9e08c8a29a9",
+   "length": 784,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.discoveryloop.com/blog/feed.xml"
+   ]
+  },
+  "hiverge.ai/blog": {
+   "url": "https://hiverge.ai/blog",
+   "company": "hiverge",
+   "kind": "blog",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 404,
+   "status": "error",
+   "reason": "HTTP 404"
+  },
+  "synfini.com/press/transcripta-bio-synfini-collaborate-to-identify-lead-candidate-huntingtons-disease": {
+   "url": "https://synfini.com/press/transcripta-bio-synfini-collaborate-to-identify-lead-candidate-huntingtons-disease/",
+   "company": "synfini",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d51b05e05bc07da8",
+   "length": 7852,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://synfini.com/feed/",
+    "https://synfini.com/comments/feed/"
+   ]
+  },
+  "discoveryloop.com/blog/announcing-discovery-loop": {
+   "url": "https://www.discoveryloop.com/blog/announcing-discovery-loop/",
+   "company": "discovery-loop",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "7e83963a7f5a5325",
+   "length": 2641,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://www.discoveryloop.com/blog/feed.xml"
+   ]
+  },
+  "hiverge.ai/blog/accelerating-ai-training-made-simple": {
+   "url": "https://hiverge.ai/blog/accelerating-ai-training-made-simple",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "94bd5cb4aa32da86",
+   "length": 8802,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "discoveryloop.com/blog/our-seed-round": {
+   "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+   "company": "discovery-loop",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "e286b4a042546012",
+   "length": 4202,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "unchanged",
+   "feeds": [
+    "https://www.discoveryloop.com/blog/feed.xml"
+   ]
+  },
+  "hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on": {
+   "url": "https://hiverge.ai/blog/hiverge-raises-40-million-to-transform-the-algorithms-the-world-runs-on",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "d5af46dce5261bc3",
+   "length": 6903,
+   "changed": "2026-12-15",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "unchanged"
+  },
+  "hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results": {
+   "url": "https://hiverge.ai/blog/introducing-hiverge-our-mission-and-early-results",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "c2aadd85614cf2b5",
+   "length": 7884,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "hiverge.ai/blog/long-horizon-planning-with-hiverges-platform": {
+   "url": "https://hiverge.ai/blog/long-horizon-planning-with-hiverges-platform",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "318c01415bd085a7",
+   "length": 10011,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge": {
+   "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "6115c58c04e329ec",
+   "length": 5327,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "hiverge.ai/blog/quantinuum-nvidia-collaboration": {
+   "url": "https://hiverge.ai/blog/quantinuum-nvidia-collaboration",
+   "company": "hiverge",
+   "kind": "article",
+   "checked": "2026-12-15",
+   "firstSeen": "2026-12-15",
+   "http": 200,
+   "hash": "3ce11333fec65065",
+   "length": 2614,
+   "changed": "2026-12-15",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  }
+ }
+}

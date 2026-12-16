@@ -16,11 +16,12 @@
       "Japan",
       "China",
       "France",
-      "Switzerland"
+      "Switzerland",
+      "Germany"
     ],
-    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi, DP Technology and Insilico Medicine’s LabClaw (China), Altrove, Iktos and Owkin (France), Sakana AI (Japan), ChemLex and Drylab (Singapore), Atinary (Switzerland), and Chemify, Hiverge, LabGenius and Orbital Industries (UK). Each profile gives the headquarters.",
+    "scope": "Companies worldwide, judged on the same criteria. Most qualifying companies are US-based; this edition also covers XtalPi, DP Technology and Insilico Medicine’s LabClaw (China), Altrove, Iktos and Owkin (France), Dunia Innovations (Germany), Sakana AI (Japan), ChemLex and Drylab (Singapore), Atinary (Switzerland), and Chemify, Hiverge, LabGenius and Orbital Industries (UK). Each profile gives the headquarters.",
     "inclusion": [
-      "Runs research steps itself: proposes, runs and learns from experiments, computational or physical",
+      "Runs research steps itself: the AI chooses the next experiment, computational or physical, from the last results, whoever runs it",
       "Aimed at discovery: new findings in science or AI research, not writing help or search",
       "A company or product line pursuing it, not a one-off paper"
     ],
@@ -158,7 +159,7 @@
       {
         "name": "Kebotix",
         "fails": "a company",
-        "why": "Boston self-driving-lab company; the newest items in its own newsroom date from 2022, so it cannot yet be shown to be operating."
+        "why": "Boston self-driving-lab company. SEC filings show it is operating and raised $5.0M in 2024, and its site still offers a closed-loop lab, but it has shown no product, customer or result since 2022."
       },
       {
         "name": "Chemix",
@@ -252,7 +253,47 @@
       {
         "name": "Leash Biosciences",
         "fails": "runs research steps itself",
-        "why": "Salt Lake City company that screens millions of molecules against hundreds of proteins to build training data and environments for scientific AI and its own drug programs (an $11M round in November 2026). Its scientists run the machine-learning cycles, each taking months; no AI plans the next experiment."
+        "why": "Salt Lake City company that screens millions of molecules against hundreds of proteins to build training data for scientific AI and its own drug programs (an $11M round in November 2026). Minos (October 2026) gives other companies’ agents replayed screening experiments to learn from; Leash’s own AI runs no discovery loop."
+      },
+      {
+        "name": "NanoForge AI",
+        "fails": "runs research steps itself",
+        "why": "Korean startup planning an AI-run lab for materials, with a KRW 14.6B seed led by Mirae Asset Venture Investment (October 2026). Its lab is not yet built, so no experiment loop is shown."
+      },
+      {
+        "name": "C5R",
+        "fails": "funding",
+        "why": "San Francisco startup, founded by Michael Akilian, building facilities where AI plans experiments in biology, chemistry and materials. Outside funding is not yet shown."
+      },
+      {
+        "name": "Tacit Labs",
+        "fails": "runs research steps itself",
+        "why": "A research lab that works with frontier models to make them better at drug discovery; with OpenAI it published LifeSciBench (June 2026), a benchmark of AI on drug-development work, and it raised a $48M Series A led by a16z and Sequoia (December 2026). It improves and measures other labs’ models rather than running experiments itself."
+      },
+      {
+        "name": "Mirendil",
+        "fails": "runs research steps itself",
+        "why": "Raised a $200M seed at a $1B valuation led by a16z (June 2026) to build AI for scientific discovery, but has shown no product or experiment loop yet."
+      },
+      {
+        "name": "Polaron",
+        "fails": "runs research steps itself",
+        "why": "London startup whose AI designs material microstructures, such as battery electrodes, for engineers to make and test (an $8M round led by Racine2, February 2026). People choose and run the experiments."
+      },
+      {
+        "name": "Ginkgo Cloud Lab",
+        "fails": "runs research steps itself",
+        "why": "Ginkgo Bioworks rents its robotic lab by the run. In its autonomous-lab work with OpenAI, OpenAI’s model chose the experiments; Ginkgo’s own product runs experiments but does not choose them."
+      },
+      {
+        "name": "Inherent",
+        "fails": "runs research steps itself",
+        "why": "London startup building AI scientists, with a $50M seed co-led by Index Ventures and Radical Ventures (May 2026). Its Faraday system went to Callosum in December 2026 with no description of the experiments it runs, so the loop is not yet shown."
+      },
+      {
+        "name": "Discovered Materials",
+        "fails": "runs research steps itself",
+        "why": "San Francisco startup (Matforge Inc.) building AI agents for semiconductor materials, with a $9M seed led by Lightspeed (August 2026). It says it simulated, synthesized and tested thermal interface materials, but not whether its AI chose each round; it will be judged again at the next refresh."
       }
     ],
     "axes": {
@@ -296,416 +337,7 @@
       }
     ],
     "defaultSize": "raised",
-    "labelPins": {
-      "range": {
-        "valuation": {
-          "aemon": {
-            "form": "name",
-            "x": "left 2",
-            "y": "middle -2"
-          },
-          "altrove": {
-            "form": "name",
-            "x": "right 0",
-            "y": "middle -6"
-          },
-          "autolab": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "middle 13"
-          },
-          "autoscience": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle 1"
-          },
-          "chemlex": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle 0"
-          },
-          "discovery-loop": {
-            "form": "name",
-            "x": "middle 2",
-            "y": "below 1"
-          },
-          "dp-technology": {
-            "form": "name",
-            "x": "middle 0",
-            "y": "above 1"
-          },
-          "drylab": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle -6"
-          },
-          "iktos": {
-            "form": "name",
-            "x": "middle 20",
-            "y": "above 1"
-          },
-          "insilico-labclaw": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle -8"
-          },
-          "intology": {
-            "form": "name",
-            "x": "middle -30",
-            "y": "middle -9"
-          },
-          "labgenius": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "middle 11"
-          },
-          "lila-sciences": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 13"
-          },
-          "medra": {
-            "form": "name",
-            "x": "middle -4",
-            "y": "above 2"
-          },
-          "orbital-industries": {
-            "form": "name",
-            "x": "middle 55",
-            "y": "below 4"
-          },
-          "owkin": {
-            "form": "stacked",
-            "x": "middle 14",
-            "y": "middle 30"
-          },
-          "phylo": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle 6"
-          },
-          "potato": {
-            "form": "stacked",
-            "x": "middle 10",
-            "y": "middle 22"
-          },
-          "radical-ai": {
-            "form": "stacked",
-            "x": "middle -19",
-            "y": "middle -14"
-          },
-          "synfini": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle 6"
-          },
-          "synthetic-sciences": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle -1"
-          },
-          "xtalpi-science": {
-            "form": "stacked",
-            "x": "middle 48",
-            "y": "middle -24"
-          }
-        },
-        "raised": {
-          "aemon": {
-            "form": "name",
-            "x": "left 2",
-            "y": "middle -2"
-          },
-          "altrove": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -5"
-          },
-          "autolab": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "middle 13"
-          },
-          "autoscience": {
-            "form": "stacked",
-            "x": "middle 34",
-            "y": "below 0"
-          },
-          "chemlex": {
-            "form": "inline",
-            "x": "left 2",
-            "y": "middle -2"
-          },
-          "discovery-loop": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "above 3"
-          },
-          "dp-technology": {
-            "form": "stacked",
-            "x": "middle -10",
-            "y": "middle -25"
-          },
-          "drylab": {
-            "form": "name",
-            "x": "right 1",
-            "y": "middle -6"
-          },
-          "hiverge": {
-            "form": "stacked",
-            "x": "middle -24",
-            "y": "middle -11"
-          },
-          "iktos": {
-            "form": "name",
-            "x": "middle 20",
-            "y": "above 1"
-          },
-          "insilico-labclaw": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle -11"
-          },
-          "intology": {
-            "form": "stacked",
-            "x": "middle -12",
-            "y": "middle -12"
-          },
-          "labgenius": {
-            "form": "inline",
-            "x": "right 1",
-            "y": "middle 5"
-          },
-          "medra": {
-            "form": "name",
-            "x": "middle 0",
-            "y": "above 3"
-          },
-          "orbital-industries": {
-            "form": "name",
-            "x": "middle 56",
-            "y": "middle 19"
-          },
-          "owkin": {
-            "form": "stacked",
-            "x": "middle 25",
-            "y": "middle 27"
-          },
-          "phylo": {
-            "form": "stacked",
-            "x": "middle 2",
-            "y": "middle 23"
-          },
-          "potato": {
-            "form": "stacked",
-            "x": "middle 10",
-            "y": "middle 22"
-          },
-          "radical-ai": {
-            "form": "stacked",
-            "x": "middle -19",
-            "y": "middle -14"
-          },
-          "synfini": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 17"
-          },
-          "synthetic-sciences": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle -2"
-          },
-          "xtalpi-science": {
-            "form": "stacked",
-            "x": "middle 48",
-            "y": "middle -24"
-          }
-        }
-      },
-      "access": {
-        "valuation": {
-          "autoscience": {
-            "form": "name",
-            "x": "left 0",
-            "y": "middle -13"
-          },
-          "chemify": {
-            "form": "stacked",
-            "x": "middle -21",
-            "y": "middle -14"
-          },
-          "chemlex": {
-            "form": "name",
-            "x": "left 5",
-            "y": "middle -3"
-          },
-          "chempilot": {
-            "form": "name",
-            "x": "middle -25",
-            "y": "above 0"
-          },
-          "computational-discovery": {
-            "form": "stacked",
-            "x": "right 5",
-            "y": "middle -8"
-          },
-          "discovery-loop": {
-            "form": "name",
-            "x": "middle 3",
-            "y": "below 0"
-          },
-          "dp-technology": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle 19"
-          },
-          "drylab": {
-            "form": "name",
-            "x": "right 1",
-            "y": "middle -2"
-          },
-          "insilico-labclaw": {
-            "form": "stacked",
-            "x": "middle 22",
-            "y": "middle -26"
-          },
-          "intology": {
-            "form": "name",
-            "x": "middle 2",
-            "y": "below 1"
-          },
-          "labgenius": {
-            "form": "name",
-            "x": "right 0",
-            "y": "middle -8"
-          },
-          "orbital-industries": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle -2"
-          },
-          "owkin": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 10"
-          },
-          "periodic-labs": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 8"
-          },
-          "radical-ai": {
-            "form": "stacked",
-            "x": "middle -25",
-            "y": "middle 26"
-          },
-          "synfini": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle 6"
-          },
-          "synthetic-sciences": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "below 0"
-          }
-        },
-        "raised": {
-          "atinary": {
-            "form": "stacked",
-            "x": "middle -16",
-            "y": "middle -12"
-          },
-          "autoscience": {
-            "form": "name",
-            "x": "middle -40",
-            "y": "middle -12"
-          },
-          "chemify": {
-            "form": "stacked",
-            "x": "middle -23",
-            "y": "middle -20"
-          },
-          "chemlex": {
-            "form": "stacked",
-            "x": "right 4",
-            "y": "middle -1"
-          },
-          "chempilot": {
-            "form": "name",
-            "x": "middle -26",
-            "y": "middle -13"
-          },
-          "computational-discovery": {
-            "form": "stacked",
-            "x": "right 5",
-            "y": "middle -8"
-          },
-          "discovery-loop": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "middle 29"
-          },
-          "dp-technology": {
-            "form": "stacked",
-            "x": "left 1",
-            "y": "middle 6"
-          },
-          "drylab": {
-            "form": "name",
-            "x": "right 3",
-            "y": "middle 1"
-          },
-          "insilico-labclaw": {
-            "form": "stacked",
-            "x": "middle 12",
-            "y": "above 0"
-          },
-          "intology": {
-            "form": "name",
-            "x": "middle 2",
-            "y": "below 1"
-          },
-          "labgenius": {
-            "form": "name",
-            "x": "right 0",
-            "y": "middle -8"
-          },
-          "orbital-industries": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle -3"
-          },
-          "owkin": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle 18"
-          },
-          "periodic-labs": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 7"
-          },
-          "radical-ai": {
-            "form": "stacked",
-            "x": "middle -26",
-            "y": "below 4"
-          },
-          "synfini": {
-            "form": "name",
-            "x": "right 2",
-            "y": "middle 7"
-          },
-          "synthetic-sciences": {
-            "form": "name",
-            "x": "middle 1",
-            "y": "below 0"
-          }
-        }
-      }
-    },
-    "asOf": "2026-12-13",
+    "asOf": "2026-12-15",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -1506,6 +1138,52 @@
             "why": "Invited users get their own accounts on the Hive, an invitation-only preview of the product: a lift of 10, as for XtalPi Science."
           }
         ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "December 15, 2026 refresh. The written lift criteria were applied again to five scores. Phylo’s hypothesis tournaments run outside Biomni Swarm’s loop, so its autonomy falls to the 60 anchor; Autolab’s range falls to 0, since working on any of a customer’s workloads is still one problem type; and Discovery Loop’s access falls to 0, since sharing results privately is neither outside work nor published results. The access boundary for services is now written down: a lab a company runs for clients by contract is partnerships (25), so Synfini and ChemLex fall from 50 to 25. Discovery Loop’s autonomy stays at 50: its code changes are stated for the whole loop without description, which the criteria lift by 10. None moved to tidy the chart.",
+        "changes": [
+          {
+            "id": "phylo",
+            "axis": "autonomy",
+            "from": 65,
+            "to": 60,
+            "why": "Biomni Swarm’s hypothesis tournaments run as a separate mode, not inside the model-improvement loop that meets the 60 anchor, and the lift criteria count a piece only inside the product’s own loop."
+          },
+          {
+            "id": "autolab",
+            "axis": "range",
+            "from": 15,
+            "to": 0,
+            "why": "The 15 rested on working on any of a customer’s workloads, which is still one problem type and not a written lift; no further problem type is shown."
+          },
+          {
+            "id": "discovery-loop",
+            "axis": "access",
+            "from": 10,
+            "to": 0,
+            "why": "Sharing early results privately with a few companies is neither outside work nor published results under the lift criteria."
+          },
+          {
+            "id": "synfini",
+            "axis": "access",
+            "from": 50,
+            "to": 25,
+            "why": "A service the company runs for clients by contract counts as partnerships (25) under the boundary written down today; clients do not use the foundry themselves."
+          },
+          {
+            "id": "chemlex",
+            "axis": "access",
+            "from": 50,
+            "to": 25,
+            "why": "A service the company runs for clients by contract counts as partnerships (25) under the boundary written down today; clients do not use the system themselves."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "note": "Dunia Innovations (Berlin, a closed-loop catalyst lab) joined the map at research autonomy 40, scientific range 25 and access 25; Microsoft Discovery (Azure) as a platform at 50, 60 and 75; and Anthropic’s Claude Science as a platform at 0, 50 and 75, on the same footing as Drylab. No other score changed.",
+        "changes": []
       }
     ]
   },
@@ -1670,6 +1348,18 @@
           "url": "https://www.lila.ai/news/announcing-the-close-of-our-series-a",
           "publisher": "Lila Sciences",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Lila news: AI for Materials workshop at NeurIPS (December 10, 2026); nothing new on the platform or funding",
+          "url": "https://www.lila.ai/news/creating-a-home-for-ai-and-materials-science",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Lila: inside its RNA discovery engine, a closed loop over lab-tested mRNA sequences",
+          "url": "https://www.lila.ai/news/inside-lilas-rna-discovery-engine",
+          "publisher": "Lila Sciences",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -1677,7 +1367,7 @@
         "lastRound.date",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-13",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Series A extension",
@@ -1821,10 +1511,16 @@
           "url": "https://periodic.com",
           "publisher": "Periodic Labs",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Periodic Labs news: newest item still Periodic Neon (September 2026)",
+          "url": "https://periodic.com/news",
+          "publisher": "Periodic Labs",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "medra",
@@ -1954,6 +1650,12 @@
           "url": "https://www.medra.ai/darpa-collaboration",
           "publisher": "Medra",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Medra: AI Experimentalist page (updated December 1, 2026), booking an intro",
+          "url": "https://www.medra.ai/ai-experimentalist",
+          "publisher": "Medra",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -1961,7 +1663,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Pre-seed",
@@ -2047,7 +1749,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "manual",
-        "note": "The $152M post-money valuation ($55M at a $97M pre-money valuation), the $65M total funding and part of the investor list were entered manually, which dates the deal July 20, 2025 and records a $10M seed led by AlleyCorp in July 2024 at a $26M pre-money valuation. Radical has said it has raised more than $65M in total (Bulletin of the Atomic Scientists, September 2026). A later Series A of about $60M has been reported by R&D World but not confirmed.",
+        "note": "The $152M post-money valuation ($55M at a $97M pre-money valuation) and part of the investor list were entered manually, which dates the deal July 20, 2025. Total funding of $65M, first entered manually, is what CEO Joseph Krause says Radical has raised (SemiWiki, August 3, 2026); the Bulletin of the Atomic Scientists put it at more than $65M (September 2026). A later Series A of about $60M has been reported by R&D World but not confirmed.",
         "source": {
           "url": "https://www.radical-ai.com/news/series-seed",
           "publisher": "Radical AI",
@@ -2056,7 +1758,12 @@
       },
       "metrics": {
         "totalRaisedUsd": 65000000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://semiwiki.com/ceo-interviews/371353-ceo-interview-with-joseph-krause-of-radical-ai/",
+          "publisher": "SemiWiki",
+          "date": "2026-08-03"
+        }
       },
       "news": [
         {
@@ -2144,6 +1851,24 @@
           "url": "https://www.rdworldonline.com/how-radical-ai-is-building-a-self-driving-materials-lab/",
           "publisher": "R&D World",
           "date": "2026-12-09"
+        },
+        {
+          "title": "AIM Media House: $10M pre-seed inside AlleyCorp in March 2024",
+          "url": "https://aimmediahouse.com/ai-startups/radical-ai-lands-55-million-to-apply-ai-to-materials-science",
+          "publisher": "AIM Media House",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Radical AI news: CoreWeave simulation post newest; no new round",
+          "url": "https://www.radical-ai.com/news",
+          "publisher": "Radical AI",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "SemiWiki: CEO interview, 'We've raised $65 million' (August 3, 2026)",
+          "url": "https://semiwiki.com/ceo-interviews/371353-ceo-interview-with-joseph-krause-of-radical-ai/",
+          "publisher": "SemiWiki",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -2152,21 +1877,26 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
-          "series": "Seed",
+          "series": "Pre-seed",
           "amountUsd": 10000000,
-          "date": "2024-07-10",
+          "date": "2024-03-01",
+          "closedOn": "2024-07-10",
           "leads": [
             "AlleyCorp"
           ],
           "otherInvestors": [],
-          "confidence": "manual",
+          "confidence": "reported",
           "postMoneyUsd": 36000000,
           "postMoneyConfidence": "manual",
-          "note": "Entered manually: $10M led by AlleyCorp at a $26M pre-money valuation, so $36M post-money.",
-          "source": null
+          "note": "AIM Media House reports a $10M pre-seed, raised while Radical was incubated inside AlleyCorp, in March 2024, so the round is dated March 1, 2024; the July 10, 2024 date entered earlier is kept as its closing day. Entered manually: AlleyCorp as its lead and a $26M pre-money valuation, so $36M post-money.",
+          "source": {
+            "url": "https://aimmediahouse.com/ai-startups/radical-ai-lands-55-million-to-apply-ai-to-materials-science",
+            "publisher": "AIM Media House",
+            "date": "2025-07-22"
+          }
         }
       ]
     },
@@ -2279,13 +2009,19 @@
           "url": "https://www.chemify.io/",
           "publisher": "Chemify",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Chemify news: board appointment (October 22, 2026); Genesis unchanged",
+          "url": "https://www.chemify.io/news/",
+          "publisher": "Chemify",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "potato",
@@ -2425,13 +2161,19 @@
           "url": "https://www.biopharmatrend.com/post/1213-potato-grows-45m-to-automate-lab-work-with-ai-and-robots",
           "publisher": "BiopharmaTrend",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Potato pricing: Potato+ and PotatoPro through early access",
+          "url": "https://www.potato.ai/pricing",
+          "publisher": "Potato",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Pre-seed",
@@ -2553,10 +2295,22 @@
           "url": "https://edisonscientific.com",
           "publisher": "Edison Scientific",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Edison home page: Kosmos on the platform",
+          "url": "https://edisonscientific.com/",
+          "publisher": "Edison Scientific",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Edison: Lewis Woolfson hired (November 18, 2026)",
+          "url": "https://edisonscientific.com/news/edison-scientific-hires-former-palantir-healthcare-leader-lewis-woolfson-as-head-of-forward-deployed-engineering",
+          "publisher": "Edison Scientific",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "autoscience",
@@ -2690,6 +2444,18 @@
           "url": "https://www.autoscience.ai/mira",
           "publisher": "Autoscience",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Autoscience home page: access to its ML-R&D models; Mira",
+          "url": "https://www.autoscience.ai/",
+          "publisher": "Autoscience",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Autoscience: Mira page",
+          "url": "https://www.autoscience.ai/mira",
+          "publisher": "Autoscience",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -2697,7 +2463,7 @@
         "lastRound.amountUsd",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "drylab",
@@ -2803,10 +2569,22 @@
           "url": "https://blog.thedrylab.com/blog/self-improving-intelligence",
           "publisher": "Drylab",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Drylab pricing: free tier and paid Lab plans",
+          "url": "https://thedrylab.com/pricing",
+          "publisher": "Drylab",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Drylab blog: tool-choice benchmark post (November 1, 2026)",
+          "url": "https://blog.thedrylab.com/blog",
+          "publisher": "Drylab",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "phylo",
@@ -2839,8 +2617,12 @@
       "traction": "Biomni Lab launched in research preview in February 2026 and now has free, Pro ($100 a month), Team and Enterprise plans and an API (November 2026). Bayer, Chugai and Ono Pharmaceutical deploy it.",
       "axes": {
         "autonomy": {
-          "score": 65,
-          "rationale": "Biomni Swarm (beta, November 24, 2026) improves a model in rounds: agents read the literature for approaches and each tries a different idea, such as a new architecture, on the best model so far, the 60 anchor. Its hypothesis tournaments, which propose, refine and rank explanations for an open question and report them, lift it above 60; they are ranked by argument rather than tested by experiment, so short of 80."
+          "score": 60,
+          "rationale": "Biomni Swarm (beta, November 24, 2026) improves a model in rounds: agents read the literature for approaches and each tries a different idea, such as a new architecture, on the best model so far, the 60 anchor. Its hypothesis tournaments, which propose, refine and rank explanations for an open question, run as a separate mode outside that loop, and a piece counts only inside the product’s own loop, so they do not lift it.",
+          "product": "Biomni Swarm (beta, November 24, 2026)",
+          "evidence": [
+            "https://phylo.bio/blog/biomni-agent-swarm"
+          ]
         },
         "range": {
           "score": 50,
@@ -2952,13 +2734,25 @@
           "url": "https://phylo.bio/announcement",
           "publisher": "Phylo",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Phylo: Biomni Swarm post, model rounds and a separate hypothesis tournament",
+          "url": "https://phylo.bio/blog/biomni-agent-swarm",
+          "publisher": "Phylo",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Phylo pricing: Free, Pro, Team, Enterprise",
+          "url": "https://phylo.bio/pricing",
+          "publisher": "Phylo",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "intology",
@@ -3069,6 +2863,12 @@
           "url": "https://intology.ai/",
           "publisher": "Intology",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Intology: Automating AI R&D for Molecular Discovery (November 3, 2026), still the newest post",
+          "url": "https://intology.ai/blog/automating-ai-rd-for-molecular-discovery",
+          "publisher": "Intology",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -3077,7 +2877,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "autolab",
@@ -3102,8 +2902,13 @@
           "rationale": "Autolab’s research agents run experiment after experiment, comparing models and keeping the best, to train models that meet the evaluations the customer’s team defines: a closed loop toward an evaluation people set, the 40 anchor. Autolab’s engineers choose with the customer which failures to fix, and the agents changing their own methods is not described, so not above 40."
         },
         "range": {
-          "score": 15,
-          "rationale": "Autolab’s agents train and evaluate a customer’s own models against its chosen evaluations: one problem type, the 0 anchor, lifted because it works on any of a customer’s workloads. It covers no wider machine-learning research, so short of the 25 anchor’s subfield."
+          "score": 0,
+          "rationale": "Autolab’s research agents train and evaluate a customer’s own models against its chosen evaluations: one problem type, the 0 anchor. Working on any of a customer’s workloads is still that one problem type, and its research posts benchmark frontier models run through other tools rather than its own product, so nothing lifts it.",
+          "product": "Autolab’s research agents",
+          "evidence": [
+            "https://www.autolab.ai/research",
+            "https://autolab.ai/"
+          ]
         },
         "access": {
           "score": 25,
@@ -3161,13 +2966,19 @@
           "url": "https://autolab.ai/",
           "publisher": "Autolab",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Autolab research: post on models' ML intuition",
+          "url": "https://www.autolab.ai/research",
+          "publisher": "Autolab",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.leads",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "sakana-ai-scientist",
@@ -3314,10 +3125,22 @@
           "url": "https://sakana.ai/agentic-scientist/",
           "publisher": "Sakana AI",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Sakana AI: The Agentic Scientist page",
+          "url": "https://sakana.ai/agentic-scientist/",
+          "publisher": "Sakana AI",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Sakana AI: Sakana Defense subsidiary (November 30, 2026)",
+          "url": "https://sakana.ai/sakana-defense/",
+          "publisher": "Sakana AI",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "atinary",
@@ -3373,7 +3196,7 @@
         "otherInvestors": [],
         "confidence": "undisclosed",
         "postMoneyConfidence": "undisclosed",
-        "note": "Bruker’s minority investment, announced August 11, 2026; terms not disclosed. Entered manually: the investment dated August 14, 2026; a $2M round on October 31, 2022; a $2M Innosuisse grant on April 28, 2023; SAFE notes in July 2019, later converted to equity; about $3M of other grants, an estimate with no date; and total funding of $12M, which leaves out the undisclosed SAFE and Bruker amounts. Valuation not disclosed.",
+        "note": "Bruker’s minority investment, announced August 11, 2026; terms not disclosed. Entered manually: the investment dated August 14, 2026; the date of the pre-seed round, October 31, 2022, which AgFunder News puts at just over $2M; a $2M Innosuisse grant on April 28, 2023; SAFE notes in July 2019, later converted to equity; about $3M of other grants, an estimate with no date; and total funding of $12M, which leaves out the undisclosed SAFE and Bruker amounts. Valuation not disclosed.",
         "source": {
           "url": "https://ir.bruker.com/press-releases/press-release-details/2026/Bruker-Announces-Strategic-Collaboration-with-Atinary-Technologies-to-Advance-Self-Driving-Laboratories/default.aspx",
           "publisher": "Bruker",
@@ -3422,13 +3245,25 @@
           "url": "https://atinary.com",
           "publisher": "Atinary",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Atinary home page: SDLabs",
+          "url": "https://atinary.com/",
+          "publisher": "Atinary",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "AgFunder News: just over $2M of pre-seed funding from private investors before the seed",
+          "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
+          "publisher": "AgFunder News",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Seed",
@@ -3466,9 +3301,13 @@
           "date": "2022-10-31",
           "leads": [],
           "otherInvestors": [],
-          "confidence": "manual",
-          "note": "Entered manually: $2M from undisclosed investors.",
-          "source": null
+          "confidence": "minimum",
+          "note": "AgFunder News: just over $2M of pre-seed funding from small private investors, raised before the 2023 seed. Entered manually: the date, October 31, 2022.",
+          "source": {
+            "url": "https://agfundernews.com/atinary-technologies-raises-5m-seed-round-to-turbocharge-rd-process",
+            "publisher": "AgFunder News",
+            "date": "2023-09-26"
+          }
         },
         {
           "series": "SAFE",
@@ -3537,7 +3376,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "NVentures, NVIDIA’s venture arm, made an undisclosed investment in October 2024. Before it, Orbital raised a $16M Series A led by Radical Ventures, announced February 21, 2024, with Toyota Ventures among the investors. Entered manually: about $5M raised before the Series A, Mustard Seed + Partners among this round’s investors, and $71M of total funding. Valuation not disclosed.",
+        "note": "NVentures, NVIDIA’s venture arm, made an undisclosed investment in October 2024. Before it, Orbital raised a $16M Series A led by Radical Ventures, announced February 21, 2024, with Toyota Ventures among the investors. Entered manually: about $5M raised before the Series A, and Mustard Seed + Partners among this round’s investors. Total funding of $71M, first entered manually, is the figure Resilience Media reported with this round. Valuation not disclosed.",
         "source": {
           "url": "https://fortune.com/2026/05/28/exclusive-orbital-industries-raises-50-million-series-b-funding-round-ai-to-discover-exotic-new-materials/",
           "publisher": "Fortune",
@@ -3546,9 +3385,20 @@
       },
       "metrics": {
         "totalRaisedUsd": 71000000,
-        "totalRaisedConfidence": "manual"
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+          "publisher": "Resilience Media",
+          "date": "2026-05-28"
+        }
       },
       "news": [
+        {
+          "title": "OrbMol-v4: A Wet Lab On A Single GPU",
+          "url": "https://www.orbitalindustries.com/news/blog/orbmol-v4-a-wet-lab-on-a-single-gpu",
+          "publisher": "Orbital Industries",
+          "date": "2026-12-09"
+        },
         {
           "title": "Orb-v4: A World Model for Atoms",
           "url": "https://www.orbitalindustries.com/news/announcements/orb-v4-a-world-model-for-atoms",
@@ -3628,6 +3478,18 @@
           "url": "https://medium.com/toyota-ventures/foundation-models-for-materials-discovery-our-investment-in-orbital-materials-ce5d93847f61",
           "publisher": "Toyota Ventures",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Resilience Media: $71M raised in total (May 28, 2026)",
+          "url": "https://resiliencemedia.co/orbital-industries-an-alphafold-for-materials-science-raises-50m/",
+          "publisher": "Resilience Media",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Orbital news: OrbMol-v4 (December 9) and Orb-v4 beyond PBE (December 15)",
+          "url": "https://www.orbitalindustries.com/news",
+          "publisher": "Orbital Industries",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -3635,7 +3497,7 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Strategic investment",
@@ -3798,12 +3660,18 @@
           "url": "https://www.goodwinlaw.com/en/news-and-events/news/2025/11/announcements-technology-vc-alven-capital-invests-altrove-tech-seed-financing",
           "publisher": "Goodwin",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Altrove home page: partnerships, automated labs",
+          "url": "https://www.altrove.ai/",
+          "publisher": "Altrove",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "owkin",
@@ -3933,6 +3801,12 @@
           "url": "https://tech.eu/2022/06/08/french-ai-biotech-startup-owkin-gets-an-80-million-shot-to-accelerate-drug-discovery/",
           "publisher": "Tech.eu",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Owkin news: newest are Servier and Estonia K Pro deals (September 2026)",
+          "url": "https://www.owkin.com/news",
+          "publisher": "Owkin",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -3942,7 +3816,7 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Series B-1",
@@ -4068,10 +3942,16 @@
           "url": "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/",
           "publisher": "XtalPi",
           "date": "2026-12-06"
+        },
+        {
+          "title": "XtalPi: Scientists Program (December 2, 2026)",
+          "url": "https://en.xtalpi.com/xtalpi-introduces-xtalpi-scientists-program-opening-ai-and-robotic-wet-labs-to-early-career-researchers-tackling-industry-challenges/",
+          "publisher": "XtalPi",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "computational-discovery",
@@ -4154,10 +4034,16 @@
           "url": "https://labs.google/science",
           "publisher": "Google Labs",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Google Labs science page: early access",
+          "url": "https://labs.google/science",
+          "publisher": "Google",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "iktos",
@@ -4183,7 +4069,7 @@
         }
       ],
       "parent": null,
-      "traction": null,
+      "traction": "Astellas agreed in November 2026 to use its Makya and Spaya design tools.",
       "axes": {
         "autonomy": {
           "score": 20,
@@ -4230,6 +4116,12 @@
       },
       "news": [
         {
+          "title": "Iktos Announces Agreement with Astellas for the use of its Synthesis-Aware Generative AI Platform",
+          "url": "https://iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform",
+          "publisher": "Iktos",
+          "date": "2026-11-05"
+        },
+        {
           "title": "Iktos raises €15.5 million Series A round for AI drug discovery service",
           "url": "https://tech.eu/2023/03/09/iktos-raises-eur155-million-series-a-round-for-ai-drug-discovery-service/",
           "publisher": "Tech.eu",
@@ -4260,12 +4152,18 @@
           "url": "https://www.m-ventures.com/news/iktos-raises-15-5m-series-a-round",
           "publisher": "M Ventures",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Iktos: Astellas agreement for Makya and Spaya (November 5, 2026)",
+          "url": "https://iktos.ai/resources/news/iktos-announces-agreement-with-astellas-for-use-of-its-synthesis-aware-generative-ai-platform",
+          "publisher": "Iktos",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd"
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "synfini",
@@ -4315,8 +4213,13 @@
           "rationale": "Small-molecule chemistry for drug discovery: one subfield, the 25 anchor."
         },
         "access": {
-          "score": 50,
-          "rationale": "Sold to biotech and pharma customers as a chemistry service: beyond pilots by arrangement (25), but by contract rather than open sign-up, so short of 75. Fast Pass I (January 2026) gives qualified applicants free use of SynRoute and SynDB, its synthesis-planning tools, which are design tools on their own."
+          "score": 25,
+          "rationale": "Synfini’s Agile AI Foundry is sold to biotech and pharma customers as a chemistry service that Synfini runs for them by contract: partnerships by arrangement, the 25 anchor, as for ChemLex and Iktos. Fast Pass I (January 2026) gives qualified applicants free use of SynRoute and SynDB, its synthesis-planning tools, which are design tools on their own rather than accounts on the foundry, so they do not lift it.",
+          "product": "Agile AI Foundry",
+          "evidence": [
+            "https://synfini.com/press",
+            "https://synfini.com/press/synfini-opens-foundry-access/"
+          ]
         }
       },
       "lastRound": {
@@ -4417,10 +4320,22 @@
           "url": "https://synfini.com/press/transcripta-bio-synfini-collaborate-to-identify-lead-candidate-huntingtons-disease/",
           "publisher": "Synfini",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Synfini press page: newest item Transcripta",
+          "url": "https://synfini.com/press",
+          "publisher": "Synfini",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Synfini: Fast Pass I gives qualified applicants free use of SynRoute and SynDB (January 8, 2026)",
+          "url": "https://synfini.com/press/synfini-opens-foundry-access/",
+          "publisher": "Synfini",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "labgenius",
@@ -4445,7 +4360,7 @@
         }
       ],
       "parent": null,
-      "traction": "Partners include Sanofi, for Nanobody optimisation, and LG Chem, which signed a research collaboration, option and licence agreement for an oncology antibody in June 2026. Its own lead candidate, LGTX-101, came out of EVA.",
+      "traction": "In December 2026 it began a multi-year, multi-programme research collaboration with Johnson & Johnson on multispecific T-cell engagers for solid tumours. Other partners include Sanofi, for Nanobody optimisation, and LG Chem, which signed a research collaboration, option and licence agreement for an oncology antibody in June 2026. Its own lead candidate, LGTX-101, came out of EVA.",
       "axes": {
         "autonomy": {
           "score": 40,
@@ -4484,6 +4399,12 @@
         "totalRaisedConfidence": "manual"
       },
       "news": [
+        {
+          "title": "LabGenius Therapeutics Enters its next Strategic Partnership to Discover Multispecific T-Cell Engagers for Solid Tumours",
+          "url": "https://labgeniustx.com/labgenius-therapeutics-enters-its-next-strategic-partnership-to-discover-multispecific-t-cell-engagers-for-solid-tumours/",
+          "publisher": "LabGenius Therapeutics",
+          "date": "2026-12-15"
+        },
         {
           "title": "LabGenius secures £35M Series B funding for therapeutic antibody discovery",
           "url": "https://tech.eu/2024/05/22/labgenius-secures-ps35m-series-b-funding-for-therapeutic-antibody-discovery/",
@@ -4539,6 +4460,12 @@
           "url": "https://ifamagazine.com/hargreave-hale-aim-vct-invests-in-labgenius-therapeutics-to-advance-the-next-generation-of-therapeutic-antibodies/",
           "publisher": "IFA Magazine",
           "date": "2026-12-09"
+        },
+        {
+          "title": "LabGenius: multi-year collaboration with Johnson & Johnson (December 15, 2026)",
+          "url": "https://labgeniustx.com/labgenius-therapeutics-enters-its-next-strategic-partnership-to-discover-multispecific-t-cell-engagers-for-solid-tumours/",
+          "publisher": "LabGenius Therapeutics",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -4546,7 +4473,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Series B",
@@ -4627,8 +4554,13 @@
           "rationale": "Small-molecule synthesis for drug discovery: one subfield, the 25 anchor. It mentions materials projects, but none is shown."
         },
         "access": {
-          "score": 50,
-          "rationale": "Sold to pharma clients as a chemistry service by contract: beyond pilots by arrangement (25), but not open sign-up, so the 50 anchor, as for Synfini."
+          "score": 25,
+          "rationale": "ChemLex’s AI-run synthesis platform is sold to pharma clients as a chemistry service that ChemLex runs for them by contract: partnerships by arrangement, the 25 anchor, as for Synfini. Clients do not use the system themselves, and no invited accounts are offered, so nothing lifts it.",
+          "product": "ChemLex’s AI-run synthesis platform",
+          "evidence": [
+            "https://www.chemlex.com/",
+            "https://builtin.com/articles/chemlex-raises-45m-funding-20251208"
+          ]
         }
       },
       "lastRound": {
@@ -4646,7 +4578,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "undisclosed",
-        "note": "Announced December 8, 2025, with ChemLex’s new headquarters and self-driving lab in Singapore. The Star names Qiming Venture Partners, LYFE Capital and Sinovation Ventures as investors and puts total funding at about $80M, this round included. Entered manually: the round as a Series A2, closing on January 31, 2026; earlier rounds of $26M in January 2024 and $33.5M in April 2025; and total funding of $104.5M. Valuation not disclosed.",
+        "note": "Announced December 8, 2025, with ChemLex’s new headquarters and self-driving lab in Singapore. The Star names Qiming Venture Partners, LYFE Capital and Sinovation Ventures as investors and puts total funding at about $80M, this round included. Entered manually: the round as a Series A2, closing on January 31, 2026; the date of the $26M Series A, which Built In names, January 2024; a $33.5M round in April 2025; and total funding of $104.5M. Valuation not disclosed.",
         "source": {
           "url": "https://www.edb.gov.sg/en/about-edb/media-releases-publications/chemlex-raises-usd45-million-for-ai-drug-discovery-lab-in-singapore.html",
           "publisher": "Singapore Economic Development Board",
@@ -4707,6 +4639,18 @@
           "url": "https://www.thestar.com.my/business/business-news/2025/12/09/chemlex-unveils-ai-self-driving-discovery-lab",
           "publisher": "The Star (The Straits Times)",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Built In: the $45M round follows a $26M Series A",
+          "url": "https://builtin.com/articles/chemlex-raises-45m-funding-20251208",
+          "publisher": "Built In",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "ChemLex home page: self-driving lab",
+          "url": "https://www.chemlex.com/",
+          "publisher": "ChemLex",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -4714,7 +4658,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Venture round",
@@ -4732,9 +4676,13 @@
           "date": "2024-01-01",
           "leads": [],
           "otherInvestors": [],
-          "confidence": "manual",
-          "note": "Entered manually: $26M in January 2024; the day was not given, so the map uses the first of the month.",
-          "source": null
+          "confidence": "reported",
+          "note": "Built In names this $26M Series A as the round before the December 2025 one. Entered manually: its date, January 2024; the day was not given, so the map uses the first of the month.",
+          "source": {
+            "url": "https://builtin.com/articles/chemlex-raises-45m-funding-20251208",
+            "publisher": "Built In",
+            "date": "2025-12-08"
+          }
         }
       ]
     },
@@ -4805,10 +4753,16 @@
           "url": "https://insilico.com/",
           "publisher": "Insilico Medicine",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Insilico home page: automated lab operating environment among Pharma.AI products",
+          "url": "https://insilico.com/",
+          "publisher": "Insilico Medicine",
+          "date": "2026-12-15"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-06",
+      "lastVerified": "2026-12-15",
       "shortName": "LabClaw",
       "brand": "Insilico Medicine"
     },
@@ -4840,7 +4794,7 @@
         }
       ],
       "parent": null,
-      "traction": "Backed by Y Combinator (Winter 2026), Z Fellows, scout funds from Sequoia and a16z, and angel investors. Ascent opens through a waitlist; no customers or usage are disclosed.",
+      "traction": "Backed by Y Combinator (Winter 2026), Z Fellows, scout funds from Sequoia and a16z, and angel investors. Ascent opens through a waitlist; no customers or usage are disclosed. It also offers OpenScience, an open-source research workbench, and FrontierML, an evaluation of agents at machine-learning research.",
       "axes": {
         "autonomy": {
           "score": 60,
@@ -4915,6 +4869,12 @@
           "url": "https://syntheticsciences.ai/",
           "publisher": "Synthetic Sciences",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Synthetic Sciences home page: FrontierML, OpenScience, Atlas, Ascent; backers named",
+          "url": "https://syntheticsciences.ai/",
+          "publisher": "Synthetic Sciences",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -4923,7 +4883,7 @@
         "lastRound.otherInvestors",
         "metrics.totalRaisedUsd"
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "chempilot",
@@ -5015,13 +4975,25 @@
           "url": "https://www.ycombinator.com/companies/chempilotai",
           "publisher": "Y Combinator",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Fondo: ChemPilot automating its lab in stages",
+          "url": "https://fondo.com/blog/chempilot-autonomous-materials-research-lab",
+          "publisher": "Fondo",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "ChemPilot home page",
+          "url": "https://chempilot.ai/",
+          "publisher": "ChemPilot",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.series",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "autopoiesis",
@@ -5124,13 +5096,19 @@
           "url": "https://autopoiesis.science/blog/columbus-1/",
           "publisher": "Autopoiesis",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Autopoiesis blog: Columbus-1 newest",
+          "url": "https://autopoiesis.science/blog",
+          "publisher": "Autopoiesis Sciences",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Pre-seed",
@@ -5245,6 +5223,12 @@
           "url": "https://www.ycombinator.com/companies/aemon",
           "publisher": "Y Combinator",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Aemon home page",
+          "url": "https://aemon.ai/",
+          "publisher": "Aemon",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -5252,7 +5236,7 @@
         "lastRound.date",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-15"
     },
     {
       "id": "dp-technology",
@@ -5360,6 +5344,12 @@
           "url": "https://www.yicaiglobal.com/news/chinese-simulation-firm-dp-finishes-series-b-funding-led-by-source-code-qiming",
           "publisher": "Yicai Global",
           "date": "2026-12-09"
+        },
+        {
+          "title": "DP Technology home page: Bohrium",
+          "url": "https://www.dp.tech/en",
+          "publisher": "DP Technology",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
@@ -5368,7 +5358,7 @@
         "lastRound.otherInvestors",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Series B+",
@@ -5577,7 +5567,7 @@
           "title": "Pushing the limits of NVIDIA cuOpt performance with Hiverge",
           "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
           "publisher": "Hiverge",
-          "date": "2026-12-03"
+          "date": "2026-12-10"
         },
         {
           "title": "Hiverge raises $40 million to transform the algorithms the world runs on",
@@ -5658,13 +5648,19 @@
           "url": "https://sifted.eu/articles/nvidia-bet-hiverge-plural-raise/",
           "publisher": "Sifted",
           "date": "2026-12-09"
+        },
+        {
+          "title": "Hiverge: cuOpt post dated December 10, 2026",
+          "url": "https://hiverge.ai/blog/pushing-the-limits-of-nvidia-cuopt-performance-with-hiverge",
+          "publisher": "Hiverge",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-09",
+      "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
           "series": "Seed",
@@ -5742,8 +5738,12 @@
           "rationale": "Discovery Loop’s in-house system works on machine-learning research and engineering for its own models: one subfield, the 25 anchor’s own example. Science and engineering beyond it are planned, not shown."
         },
         "access": {
-          "score": 10,
-          "rationale": "Discovery Loop’s in-house system is used on its own models and infrastructure, the 0 anchor. It has begun sharing early results with a small group of companies, which lifts it by 10. None is named, and no product, pilot or partnership is offered, so short of 25."
+          "score": 0,
+          "rationale": "Discovery Loop’s in-house system is used on its own models and infrastructure: own use, the 0 anchor. Sharing early results privately with a small group of unnamed companies is neither work with outside organizations nor published results, so nothing lifts it.",
+          "product": "Discovery Loop’s in-house system",
+          "evidence": [
+            "https://www.discoveryloop.com/blog/our-seed-round/"
+          ]
         }
       },
       "lastRound": {
@@ -5840,13 +5840,407 @@
           "url": "https://www.discoveryloop.com/blog/our-seed-round/",
           "publisher": "Discovery Loop",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Discovery Loop: seed round post, no valuation",
+          "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+          "publisher": "Discovery Loop",
+          "date": "2026-12-15"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "dunia-innovations",
+      "name": "Dunia Innovations",
+      "company": "Dunia Innovations GmbH",
+      "aliases": [
+        "Dunia",
+        "Dunia.ai"
+      ],
+      "class": "independent",
+      "category": "lab",
+      "region": "Germany",
+      "hq": "Berlin, Germany",
+      "website": "https://dunia.ai/",
+      "description": "Berlin startup building an autonomous lab for materials discovery, starting with energy: physics-informed AI designs catalysts and other materials, its robotic lab makes and tests them, and each round’s results guide the next. It co-develops and licenses materials with industrial partners and sells its lab data as a service.",
+      "founded": 2022,
+      "founders": [
+        {
+          "name": "Alex Hammer",
+          "role": "Co-founder & CEO"
+        },
+        {
+          "name": "Marcus Tze-Kiat",
+          "role": "Co-founder & CTO"
+        },
+        {
+          "name": "Ahmed Ismail",
+          "role": "Co-founder & COO"
+        }
+      ],
+      "parent": null,
+      "traction": "Its second-generation IRIS lab went live in May 2025. It is a partner in ASCEND, a €30M German catalyst programme with Siemens Energy and BASF (March 2026), and plans a €280M GigaLab in Berlin (May 2026).",
+      "axes": {
+        "autonomy": {
+          "score": 40,
+          "rationale": "Dunia’s closed-loop platform (the IRIS lab, live since May 2025) uses physics-informed AI to design catalyst formulations, which its robots make and test, and each round’s results guide the next toward the target performance: a closed loop toward a set target, the 40 anchor, as for most self-driving labs. Changing its own methods or protocols is not shown.",
+          "product": "IRIS",
+          "evidence": [
+            "https://dunia.ai/platform",
+            "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/"
+          ]
+        },
+        "range": {
+          "score": 25,
+          "rationale": "Electrocatalysts for green hydrogen and CO₂ conversion, shown in its AEM-electrolysis catalyst-ink case study and the ASCEND catalyst programme: one subfield, the 25 anchor. Batteries and semiconductors are named as next targets without results, so they do not lift it.",
+          "product": "AEM-electrolysis catalyst-ink case study",
+          "evidence": [
+            "https://dunia.ai/platform",
+            "https://dunia.ai/pipeline",
+            "https://natlawreview.com/press-releases/ascend-unites-dunia-siemens-energy-basf-hzb-and-fhi-eu30m-european-catalyst"
+          ]
+        },
+        "access": {
+          "score": 25,
+          "rationale": "Dunia offers its platform through co-development and licensing partnerships and sells its lab data as a service: partnerships, the 25 anchor. No accounts on the platform itself are offered, so nothing lifts it.",
+          "product": "Dunia offers its platform",
+          "evidence": [
+            "https://dunia.ai/partnership"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 11500000,
+        "postMoneyUsd": null,
+        "date": "2024-10-23",
+        "leads": [
+          "Elaia",
+          "redalpine"
+        ],
+        "otherInvestors": [
+          "European Innovation Council",
+          "Pace Ventures",
+          "Kindred Capital",
+          "Deep Science Ventures",
+          "Anglo American"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "undisclosed",
+        "note": "redalpine calls it a seed round. In May 2026 Dunia said it was raising more to fund its Berlin GigaLab; no new round has been announced.",
+        "source": {
+          "url": "https://tech.eu/2024/10/23/dunia-ai-raises-11-5m-for-low-carbon-fuels-and-chemicals/",
+          "publisher": "Tech.eu",
+          "date": "2024-10-23"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 11500000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://thenextweb.com/news/dunia-innovations-berlin-gigalab-280m-ai-materials",
+          "publisher": "The Next Web",
+          "date": "2026-05-20"
+        }
+      },
+      "news": [
+        {
+          "title": "Dunia Innovations unveils €280M Berlin GigaLab to industrialise AI-driven materials discovery",
+          "url": "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2026-05-20"
+        },
+        {
+          "title": "ASCEND unites Dunia, Siemens Energy, BASF, HZB and FHI in €30M European catalyst initiative",
+          "url": "https://natlawreview.com/press-releases/ascend-unites-dunia-siemens-energy-basf-hzb-and-fhi-eu30m-european-catalyst",
+          "publisher": "EIN Presswire",
+          "date": "2026-03-30"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Dunia platform: closed-loop design-make-test-analyze with physics-informed AI and robotic electrochemistry",
+          "url": "https://dunia.ai/platform",
+          "publisher": "Dunia Innovations",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Dunia pipeline: catalysts first, then batteries and semiconductors",
+          "url": "https://dunia.ai/pipeline",
+          "publisher": "Dunia Innovations",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Dunia partnerships: co-development, licensing and data-as-a-service",
+          "url": "https://dunia.ai/partnership",
+          "publisher": "Dunia Innovations",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Dunia home: autonomous lab for materials discovery, starting with energy",
+          "url": "https://dunia.ai/",
+          "publisher": "Dunia Innovations",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Tech.eu: Dunia raises $11.5M, co-led by Elaia and redalpine (October 23, 2024)",
+          "url": "https://tech.eu/2024/10/23/dunia-ai-raises-11-5m-for-low-carbon-fuels-and-chemicals/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "redalpine: invests in Dunia's seed round; founders Hammer, Tze-Kiat and Ismail",
+          "url": "https://www.redalpine.com/post/redalpine-invests-in-dunia-to-catalyze-the-global-energy-transition",
+          "publisher": "redalpine",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Tech.eu: Dunia unveils €280M Berlin GigaLab (May 20, 2026)",
+          "url": "https://tech.eu/2026/05/20/dunia-innovations-unveils-eur280m-berlin-gigalab-to-industrialise-ai-driven-materials-discovery/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "The Next Web: Dunia commits €280M to a Berlin GigaLab; about $11.5M raised (May 20, 2026)",
+          "url": "https://thenextweb.com/news/dunia-innovations-berlin-gigalab-280m-ai-materials",
+          "publisher": "The Next Web",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "EIN Presswire: ASCEND, a €30M catalyst programme with Dunia, Siemens Energy and BASF (March 30, 2026)",
+          "url": "https://natlawreview.com/press-releases/ascend-unites-dunia-siemens-energy-basf-hzb-and-fhi-eu30m-european-catalyst",
+          "publisher": "EIN Presswire",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "SiliconANGLE: Dunia raises $11.5M; catalyst-ink proof of concept (October 23, 2024)",
+          "url": "https://siliconangle.com/2024/10/23/dunia-raises-11-5m-accelerate-electrochemical-materials-discovery/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "microsoft-discovery",
+      "name": "Microsoft Discovery",
+      "company": "Microsoft",
+      "aliases": [
+        "Discovery Engine",
+        "Microsoft Discovery app"
+      ],
+      "class": "platform",
+      "category": "computational",
+      "brand": "Microsoft",
+      "region": "US",
+      "hq": "Redmond, Washington",
+      "website": "https://azure.microsoft.com/en-us/solutions/discovery/",
+      "description": "Microsoft’s enterprise platform for agentic research and development on Azure. Its Discovery Engine breaks a research objective into tasks, sends specialist agents to search the literature and run simulations and models on high-performance computing, checks the results against the success criteria people set, and plans the next tasks.",
+      "founded": null,
+      "founders": [],
+      "parent": "Microsoft — public (NASDAQ: MSFT). Microsoft Discovery is an Azure service; the parent’s market capitalization is not a standalone product valuation.",
+      "traction": "Generally available since June 2, 2026. Named users include BHP (copper leaching), Pacific Northwest National Laboratory (flow-battery materials), Yale Engineering, Georgia Tech and Syensqo.",
+      "axes": {
+        "autonomy": {
+          "score": 50,
+          "rationale": "Microsoft Discovery’s Discovery Engine (generally available June 2026) breaks an objective into tasks, runs them through its agents, checks the results against success criteria people set and creates new tasks for the gaps, with people reviewing periodically rather than approving each round: a closed loop toward a set target, the 40 anchor. Microsoft states that it reconsiders its approach when a tool returns unexpected results, for the whole loop but without describing how, which lifts it by 10; changing its own methods is not shown in a described case, so held below 60.",
+          "product": "Microsoft Discovery’s Discovery Engine",
+          "evidence": [
+            "https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-engine",
+            "https://learn.microsoft.com/en-us/azure/microsoft-discovery/overview-what-is-microsoft-discovery"
+          ]
+        },
+        "range": {
+          "score": 60,
+          "rationale": "Microsoft Discovery’s named customer work is in chemistry, from Yale’s flow-battery molecules to Georgia Tech’s prebiotic chemistry and Syensqo: one science (50), lifted by 10 for sustained materials work at BHP (copper leaching) and Pacific Northwest National Laboratory (battery materials). Life sciences and semiconductors are named as uses without results, so short of several sciences (75), as for Atinary.",
+          "product": "Microsoft Discovery",
+          "evidence": [
+            "https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/"
+          ]
+        },
+        "access": {
+          "score": 75,
+          "rationale": "Microsoft Discovery has been generally available on Azure to all organizations since June 2, 2026, with pay-as-you-go pricing: a generally available paid product, the 75 anchor. No free tier open to anyone is offered, so nothing lifts it.",
+          "product": "Microsoft Discovery",
+          "evidence": [
+            "https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/",
+            "https://azure.microsoft.com/en-us/pricing/details/microsoft-discovery/"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Public company",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": "2026-06-02",
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/",
+          "publisher": "Microsoft Azure",
+          "date": "2026-06-02"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Announcing Microsoft Discovery general availability and Microsoft Discovery app preview",
+          "url": "https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/",
+          "publisher": "Microsoft Azure",
+          "date": "2026-06-02"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Microsoft Learn: the Discovery Engine plans, delegates, validates against success criteria and adapts",
+          "url": "https://learn.microsoft.com/en-us/azure/microsoft-discovery/concept-discovery-engine",
+          "publisher": "Microsoft Learn",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Microsoft Learn: what is Microsoft Discovery (agents, HPC and the Discovery Engine)",
+          "url": "https://learn.microsoft.com/en-us/azure/microsoft-discovery/overview-what-is-microsoft-discovery",
+          "publisher": "Microsoft Learn",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Azure blog: Microsoft Discovery generally available, with BHP, PNNL, Yale, Georgia Tech and Syensqo (June 2, 2026)",
+          "url": "https://azure.microsoft.com/en-us/blog/announcing-microsoft-discovery-general-availability-and-microsoft-discovery-app-preview/",
+          "publisher": "Microsoft Azure",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Azure pricing: Microsoft Discovery",
+          "url": "https://azure.microsoft.com/en-us/pricing/details/microsoft-discovery/",
+          "publisher": "Microsoft Azure",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Azure: Microsoft Discovery product page",
+          "url": "https://azure.microsoft.com/en-us/solutions/discovery/",
+          "publisher": "Microsoft Azure",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
+    },
+    {
+      "id": "claude-science",
+      "name": "Claude Science",
+      "company": "Anthropic",
+      "aliases": [],
+      "class": "platform",
+      "category": "computational",
+      "brand": "Anthropic",
+      "region": "US",
+      "hq": "San Francisco, California",
+      "website": "https://claude.com/product/claude-science",
+      "description": "Anthropic’s AI workbench for scientists, now inside Claude. A coordinating agent and specialist agents search the literature and scientific databases, run multi-step analyses in genomics, single-cell biology, proteomics and cheminformatics on the user’s or Anthropic’s computers, and return figures and manuscripts with the code that produced them.",
+      "founded": null,
+      "founders": [],
+      "parent": "Anthropic — private, and valued as a frontier-model company. Claude Science is a product within Claude, not a separately valued research business.",
+      "traction": "Released June 30, 2026, in beta on paid Claude plans; Manifold Bio, the Allen Institute and UCSF’s Brain Tumor Center are named users. It moved inside Claude in December 2026, and the standalone app closes December 16 (January 8 for Enterprise).",
+      "axes": {
+        "autonomy": {
+          "score": 0,
+          "rationale": "Claude Science (beta, inside Claude since December 2026) carries out a multi-step analysis from start to finish, a coordinating agent calling specialist agents and a background reviewer flagging errors, for people to review: one full research cycle for people to review, the 0 anchor, as for Drylab. Proposing each next round from the last results is not shown; Anthropic’s lab-device standard, given to a few partners in September 2026, describes no experiment loop.",
+          "product": "Claude Science (beta, inside Claude since December 2026)",
+          "evidence": [
+            "https://www.anthropic.com/news/claude-science-ai-workbench",
+            "https://claude.com/product/claude-science"
+          ]
+        },
+        "range": {
+          "score": 50,
+          "rationale": "Claude Science’s named users work in biology and medicine: Manifold Bio’s tissue-targeting binders, an Allen Institute neuroscience review and UCSF’s glioma epidemiology: one science, the 50 anchor, as for Drylab. Cheminformatics is offered without a named result, so it does not lift it.",
+          "product": "Claude Science",
+          "evidence": [
+            "https://www.anthropic.com/news/claude-science-ai-workbench"
+          ]
+        },
+        "access": {
+          "score": 75,
+          "rationale": "Claude Science is included in Claude’s paid Pro, Max, Ultra, Team and Enterprise plans without an application: a generally available paid product, the 75 anchor, despite its beta label. Free access goes only to academic and nonprofit labs, not to anyone, so nothing lifts it.",
+          "product": "Claude Science",
+          "evidence": [
+            "https://www.anthropic.com/news/claude-science-ai-workbench",
+            "https://claude.com/changelog/claude-science-moving-into-claude"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Private — not comparable",
+        "amountUsd": null,
+        "postMoneyUsd": null,
+        "date": null,
+        "leads": [],
+        "otherInvestors": [],
+        "confidence": "undisclosed",
+        "postMoneyConfidence": "undisclosed",
+        "note": null,
+        "source": {
+          "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+          "publisher": "Anthropic",
+          "date": "2026-06-30"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": null
+      },
+      "news": [
+        {
+          "title": "Access to Claude Science is moving into Claude",
+          "url": "https://claude.com/changelog/claude-science-moving-into-claude",
+          "publisher": "Claude",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Claude Science, an AI workbench for scientists, is now available",
+          "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+          "publisher": "Anthropic",
+          "date": "2026-06-30"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Anthropic: Claude Science, an AI workbench for scientists (June 30, 2026; edited December 3)",
+          "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+          "publisher": "Anthropic",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Claude Science product page: reproducible artifacts and a background reviewer; standalone app ends December 16",
+          "url": "https://claude.com/product/claude-science",
+          "publisher": "Claude",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Claude changelog: Claude Science moves into Claude; Team and Enterprise from December 15",
+          "url": "https://claude.com/changelog/claude-science-moving-into-claude",
+          "publisher": "Claude",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "SingularityHub: Claude controls lab equipment through a standard for a few partners (September 4, 2026)",
+          "url": "https://singularityhub.com/2026/09/04/anthropics-claude-can-now-autonomously-run-science-experiments-with-lab-equipment/",
+          "publisher": "SingularityHub",
+          "date": "2026-12-15"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-15"
     }
   ]
 }

@@ -59,6 +59,12 @@
     "file": "chempilot.png",
     "fetched": "2026-11-08"
   },
+  "claude-science": {
+    "page": "https://assets-proxy.anthropic.com",
+    "light": "https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/c129d018a-0ZbJsTbu.png",
+    "file": "claude-science.png",
+    "fetched": "2026-12-15"
+  },
   "computational-discovery": {
     "page": "https://labs.google/science",
     "light": "https://labs.google/assets/icons/apple-touch-icon.png",
@@ -82,6 +88,14 @@
     "light": "https://framerusercontent.com/images/uK7xiSRuBTr1Y7qeGfAIJ7tDtZk.png",
     "file": "drylab.png",
     "fetched": "2026-11-05"
+  },
+  "dunia-innovations": {
+    "page": "https://dunia.ai/",
+    "light": "https://framerusercontent.com/images/UCBgDIDF63YXt954j6O2szCBgw.png",
+    "file": "dunia-innovations.png",
+    "fetched": "2026-12-15",
+    "dark": "https://framerusercontent.com/images/4fkuA2XXkes6XxYv1qFAMuQWlwQ.png",
+    "darkFile": "dunia-innovations-dark.png"
   },
   "edison-scientific": {
     "page": "https://edisonscientific.com",
@@ -136,6 +150,12 @@
     "light": "https://cdn.prod.website-files.com/68bf1d91684fd08a07b0d8e3/68bf1d91684fd08a07b0d94d_webclip.png",
     "file": "medra.png",
     "fetched": "2026-11-05"
+  },
+  "microsoft-discovery": {
+    "page": "https://www.microsoft.com",
+    "light": "https://www.microsoft.com/apple-touch-icon.png",
+    "file": "microsoft-discovery.png",
+    "fetched": "2026-12-15"
   },
   "orbital-industries": {
     "page": "https://www.orbitalindustries.com",
