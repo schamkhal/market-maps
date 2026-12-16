@@ -68,9 +68,14 @@ export const hitRadius = node => Math.max(node.r, HIT_MIN);
 const inMark = (node, x, y) => node.square
   ? Math.abs(x - node.x) <= node.dot && Math.abs(y - node.y) <= node.dot
   : Math.hypot(x - node.x, y - node.y) <= node.dot;
-// The mark a pointer at (x, y) opens, or null. Later marks are drawn over earlier ones.
+// The order of the invisible mark copies that take pointers, bottom to top:
+// bigger marks first, so a small mark inside a bigger company's bubble keeps
+// its own centre; marks of one size keep their order, later over earlier.
+export const pointerOrder = nodes => [...nodes].sort((a, b) => b.dot - a.dot);
+// The mark a pointer at (x, y) opens, or null.
 export function markAt(nodes, x, y) {
-  for (let i = nodes.length - 1; i >= 0; i--) if (inMark(nodes[i], x, y)) return nodes[i];
+  const stack = pointerOrder(nodes);
+  for (let i = stack.length - 1; i >= 0; i--) if (inMark(stack[i], x, y)) return stack[i];
   let best = null, nearest = Infinity;
   for (const node of nodes) {
     const distance = Math.hypot(node.x - x, node.y - y);

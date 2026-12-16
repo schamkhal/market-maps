@@ -2,7 +2,7 @@ import { CATEGORIES, configureCategories, OWNERSHIP, CONFIDENCE, AXIS_NAMES, AXE
   esc, date, money, totalMoney, labelFor, valueConfidence, raisedConfidence, figure, isDealPrice, isCaveat, rubricSteps,
   spokenFigure, tooltipLines, bubbleRadius, RING_GAP, legendReferences, legendCaption, heroStats, readState, stateQuery, filterCompanies,
   sortCompanies, sortLabel, researchFeed } from './map-model.mjs';
-import { leaderEnd, leaderShown, hitRadius, markAt, DESIGN_WIDTH, labelSize, labelForm, labelInk, pinFor, pinBox, OFF_MAP, pinProblems,
+import { leaderEnd, leaderShown, hitRadius, markAt, pointerOrder, DESIGN_WIDTH, labelSize, labelForm, labelInk, pinFor, pinBox, OFF_MAP, pinProblems,
   pinWarnings, pinnedLabels, placeLabels, viewFrame, sizeMaximum, viewNodes, viewQuadrants } from './label-layout.mjs';
 import { categoryColor, avatar, externalLink, confidenceChip, renderProfile } from './profile.mjs';
 
@@ -547,13 +547,14 @@ function renderMap(rows) {
         + (c.cls === 'acquired' ? `<circle class="ring" cx="${node.x}" cy="${node.y}" r="${node.dot + RING_GAP}" ${hue}/>` : '');
     hits += `<circle class="hit" cx="${node.x}" cy="${node.y}" r="${hitRadius(node)}"/>`;
     markup += `<g class="map-node" data-company="${esc(c.id)}" role="button" tabindex="0" aria-label="${esc(c.name)}. ${esc(AXIS_NAMES[xKey])} ${c[xKey]}, ${esc(AXIS_NAMES[yKey])} ${c[yKey]}. ${esc(spokenFigure(c, state.size) || `${SIZE_NAMES[state.size]} not disclosed`)}. Open profile.">${point}</g>`;
-    tops += c.cls === 'platform'
-      ? `<rect class="mark-top" data-company="${esc(c.id)}" x="${node.x - node.dot}" y="${node.y - node.dot}" width="${2 * node.dot}" height="${2 * node.dot}"/>`
-      : `<circle class="mark-top" data-company="${esc(c.id)}" cx="${node.x}" cy="${node.y}" r="${node.dot}"/>`;
     if (!label) continue;
     const box = label.box, end = leaderEnd(node, box);
     labelNodes += `${leaderShown(node, box, compact) ? `<line class="leader-line" data-company="${esc(c.id)}" x1="${node.x}" y1="${node.y}" x2="${end.x}" y2="${end.y}" pointer-events="none"/>` : ''}<g class="map-node map-label-group" data-company="${esc(c.id)}" aria-hidden="true"><rect class="label-bg" x="${box.x}" y="${box.y}" width="${box.w}" height="${box.h}" rx="4"/><text class="map-label" x="${box.x + (label.full ? 3 : compact ? 4 : 2)}" y="${box.y + (label.full && !label.inline ? 15 : box.h / 2 + 4)}">${esc(label.name)}</text>${label.full ? `<text class="value-label" x="${box.x + (label.inline ? label.valueDx : 3)}" y="${box.y + (label.inline ? box.h / 2 + 4 : 30)}">${esc(label.value)}</text>` : ''}</g>`;
   }
+  // Smaller marks' copies go on top, so a mark inside a bigger bubble keeps its click.
+  for (const node of pointerOrder(nodes)) tops += node.company.cls === 'platform'
+    ? `<rect class="mark-top" data-company="${esc(node.company.id)}" x="${node.x - node.dot}" y="${node.y - node.dot}" width="${2 * node.dot}" height="${2 * node.dot}"/>`
+    : `<circle class="mark-top" data-company="${esc(node.company.id)}" cx="${node.x}" cy="${node.y}" r="${node.dot}"/>`;
   plot.setAttribute('aria-label', `Companies by ${AXIS_NAMES[xKey].toLowerCase()} and ${AXIS_NAMES[yKey].toLowerCase()}. Use Tab to focus a company and Enter to open it.`);
   plot.insertAdjacentHTML('beforeend', tickText + yAxisText + quadrants + `<g class="hit-layer">${hits}</g>` + markup + labelNodes + `<g class="mark-tops" aria-hidden="true">${tops}</g>`);
   lastLegend = { max, maxRadius, compact, hiddenLabels: hidden, nameOnly, scale };

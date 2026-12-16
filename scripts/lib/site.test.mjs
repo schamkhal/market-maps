@@ -410,10 +410,14 @@ test('where only hit areas reach, the nearest mark wins', () => {
   assert.equal(markAt([a, b], 106, 100).id, 'a', 'inside both hit areas, nearer a');
   assert.equal(markAt([a, b], 110, 100).id, 'b', 'inside both hit areas, nearer b');
   assert.equal(markAt([a, b], 100, 113), null, 'outside every hit area');
-  // A drawn mark wins over a nearer hit area.
+  // A drawn mark wins over a nearer hit area, and a small mark inside a
+  // bigger bubble keeps its own centre, whichever comes first in the list.
   const big = { id: 'big', x: 100, y: 100, r: 30, dot: 30 }, small = { id: 'small', x: 125, y: 100, r: 2, dot: 2 };
-  assert.equal(markAt([small, big], 124, 100).id, 'big', 'big is drawn later, over small');
+  assert.equal(markAt([small, big], 124, 100).id, 'small', 'small sits above big though big comes later');
   assert.equal(markAt([big, small], 124, 100).id, 'small');
+  assert.equal(markAt([small, big], 110, 100).id, 'big', 'elsewhere in the bubble, big');
+  const twin = { id: 'twin', x: 101, y: 100, r: 30, dot: 30 };
+  assert.equal(markAt([big, twin], 100, 100).id, 'twin', 'marks of one size: later over earlier');
   const square = { id: 'sq', x: 50, y: 50, r: 6, dot: 6, square: true };
   assert.equal(markAt([square], 55.5, 55.5).id, 'sq', 'a platform square counts to its corners');
 });
