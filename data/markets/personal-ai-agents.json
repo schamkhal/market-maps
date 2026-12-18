@@ -1224,6 +1224,11 @@
         "name": "Maverick",
         "fails": "funding",
         "why": "Outside funding not yet shown; small products without it are left off. iMessage assistant in beta, with a €27-a-month Pro plan."
+      },
+      {
+        "name": "Inkling Interaction (Thinking Machines Lab)",
+        "fails": "scope",
+        "why": "A real-time model that listens, watches and talks at once and hands tasks to background agents, released as a limited public preview on December 17, 2026: anyone can try it in a playground, and developers can join a waitlist for its API. A model for others to build on, agent infrastructure, not a personal agent."
       }
     ],
     "axes": {
@@ -1488,7 +1493,7 @@
         }
       }
     },
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-18",
     "scoreLog": [
       {
         "date": "2026-11-06",
@@ -4814,6 +4819,12 @@
       },
       "news": [
         {
+          "title": "Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "publisher": "Google",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Google rolling out free access to Gemini Tasks around the world",
           "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
           "publisher": "9to5Google",
@@ -4851,7 +4862,7 @@
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-18",
       "checks": [
         {
           "title": "Google: Gemini Spark works in Chrome",
@@ -4894,6 +4905,12 @@
           "url": "https://support.google.com/gemini/answer/14554984?hl=en&co=GENIE.Platform%3DAndroid",
           "publisher": "Google",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Gemini Live 1 in the Gemini app; Live Duplex 1 for developers",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "publisher": "Google",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -7556,7 +7573,7 @@
       "lastRound": {
         "series": "Pre-seed",
         "amountUsd": 3500000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 18000000,
         "date": "2026-09-01",
         "leads": [
           "NextView Ventures",
@@ -7568,8 +7585,8 @@
           "Founders Network"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Announced with the launch on September 1, 2026. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Announced with the launch on September 1, 2026. Entered manually: the $18M post-money valuation.",
         "source": {
           "url": "https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff-for-families/",
           "publisher": "TechCrunch",
@@ -7619,7 +7636,9 @@
           "date": "2026-12-14"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
       "lastVerified": "2026-12-14"
     },
     {

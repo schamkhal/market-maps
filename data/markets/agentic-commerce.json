@@ -901,11 +901,6 @@
             "x": "middle 84",
             "y": "above 4"
           },
-          "natural": {
-            "form": "name",
-            "x": "middle 4",
-            "y": "above 6"
-          },
           "paypal": {
             "form": "inline",
             "x": "right 2",
@@ -1043,11 +1038,6 @@
             "x": "left 2",
             "y": "middle 0"
           },
-          "catena-labs": {
-            "form": "name",
-            "x": "middle -26",
-            "y": "above 5"
-          },
           "cloudflare-pay-per-use": {
             "form": "stacked",
             "x": "middle 23",
@@ -1088,11 +1078,6 @@
             "x": "left 9",
             "y": "above 15"
           },
-          "natural": {
-            "form": "name",
-            "x": "right 4",
-            "y": "middle 7"
-          },
           "nevermined": {
             "form": "stacked",
             "x": "middle 0",
@@ -1101,11 +1086,6 @@
           "paypal": {
             "form": "stacked",
             "x": "right 2",
-            "y": "middle 0"
-          },
-          "ralio": {
-            "form": "name",
-            "x": "right 4",
             "y": "middle 0"
           },
           "razorpay-agentic": {
@@ -1157,11 +1137,6 @@
             "form": "name",
             "x": "right 4",
             "y": "middle 0"
-          },
-          "tollbit": {
-            "form": "name",
-            "x": "middle 12",
-            "y": "below 1"
           },
           "visa": {
             "form": "stacked",
@@ -2138,7 +2113,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 30000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 158000000,
         "date": "2026-07-20",
         "leads": [
           "Forerunner Ventures"
@@ -2150,8 +2125,8 @@
           "Brex"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Kirsten Green of Forerunner led the round, which closed 193 days after the company was founded. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Kirsten Green of Forerunner led the round, which closed 193 days after the company was founded. Entered manually: the $158M post-money valuation.",
         "source": {
           "url": "https://thenextweb.com/news/natural-series-a-agentic-payments-ai-agents",
           "publisher": "The Next Web",
@@ -2267,7 +2242,9 @@
           "date": "2026-12-15"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
       "lastVerified": "2026-12-15",
       "earlierRounds": [
         {
@@ -2334,7 +2311,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 30000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 235000000,
         "date": "2026-05-20",
         "leads": [
           "Acrew Capital",
@@ -2350,8 +2327,8 @@
           "IDG Capital"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Total funding of $48M counts the $18M seed led by a16z crypto (May 2025) and this round. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Total funding of $48M counts the $18M seed led by a16z crypto (May 2025) and this round. Entered manually: the $235M post-money valuation.",
         "source": {
           "url": "https://www.finsmes.com/2026/05/catena-labs-raises-30m-in-series-a-funding.html",
           "publisher": "FinSMEs",
@@ -2479,7 +2456,9 @@
           "date": "2026-12-15"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
       "lastVerified": "2026-12-15"
     },
     {
@@ -6106,7 +6085,7 @@
       "lastRound": {
         "series": "Pre-seed",
         "amountUsd": 2500000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 11000000,
         "date": "2026-04-14",
         "leads": [
           "Sure Valley Ventures"
@@ -6123,8 +6102,8 @@
           "Antler"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "Ralio announced the $2.5M pre-seed on April 14, 2026; UKTN reported it as £1.8m. Antler, which backed Ralio from the start, invested again; its first investment was not disclosed, so total funding shows this round as a lower bound. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "Ralio announced the $2.5M pre-seed on April 14, 2026; UKTN reported it as £1.8m. Antler, which backed Ralio from the start, invested again; its first investment was not disclosed, so total funding shows this round as a lower bound. Entered manually: the $11M post-money valuation.",
         "source": {
           "url": "https://ralio.substack.com/p/ralio-raises-25m-in-europes-largest",
           "publisher": "Ralio",
@@ -6216,7 +6195,9 @@
           "date": "2026-12-15"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
       "lastVerified": "2026-12-15"
     },
     {
@@ -6280,7 +6261,7 @@
       "lastRound": {
         "series": "Series A",
         "amountUsd": 24000000,
-        "postMoneyUsd": null,
+        "postMoneyUsd": 94000000,
         "date": "2024-10-22",
         "leads": [
           "Lightspeed"
@@ -6289,8 +6270,8 @@
           "Section 32"
         ],
         "confidence": "reported",
-        "postMoneyConfidence": "undisclosed",
-        "note": "TollBit’s founders announced the round, led by Lightspeed with Section 32 as the other new investor and industry figures among the angels. Valuation not disclosed.",
+        "postMoneyConfidence": "manual",
+        "note": "TollBit’s founders announced the round, led by Lightspeed with Section 32 as the other new investor and industry figures among the angels. Entered manually: the $94M post-money valuation.",
         "source": {
           "url": "https://tollbit.com/blog/series-a/",
           "publisher": "TollBit",
@@ -6352,7 +6333,9 @@
           "date": "2026-12-15"
         }
       ],
-      "locked": [],
+      "locked": [
+        "lastRound.postMoneyUsd"
+      ],
       "lastVerified": "2026-12-15"
     },
     {

@@ -143,11 +143,6 @@
             "x": "right 2",
             "y": "middle -2"
           },
-          "generalist-ai": {
-            "form": "inline",
-            "x": "right 6",
-            "y": "middle -3"
-          },
           "genesis-ai": {
             "form": "stacked",
             "x": "middle 45",
@@ -240,11 +235,6 @@
             "x": "right 2",
             "y": "middle 8"
           },
-          "generalist-ai": {
-            "form": "inline",
-            "x": "right 1",
-            "y": "middle -4"
-          },
           "genesis-ai": {
             "form": "stacked",
             "x": "right 3",
@@ -259,11 +249,6 @@
             "form": "stacked",
             "x": "middle 0",
             "y": "below 2"
-          },
-          "physical-intelligence": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
           },
           "rhoda-ai": {
             "form": "stacked",
@@ -333,11 +318,6 @@
             "form": "stacked",
             "x": "middle -47",
             "y": "middle 10"
-          },
-          "generalist-ai": {
-            "form": "stacked",
-            "x": "right 0",
-            "y": "middle -21"
           },
           "lingbot-vla": {
             "form": "stacked",
@@ -434,7 +414,7 @@
         }
       }
     },
-    "asOf": "2026-12-14",
+    "asOf": "2026-12-18",
     "scoreLog": [
       {
         "date": "2026-12-14",
@@ -671,42 +651,46 @@
         }
       },
       "lastRound": {
-        "series": "Series B",
-        "amountUsd": 600000000,
-        "postMoneyUsd": 5600000000,
-        "date": "2025-11-20",
+        "series": "Venture round",
+        "amountUsd": 1500000000,
+        "postMoneyUsd": 20600000000,
+        "date": "2026-12-16",
         "leads": [
-          "CapitalG",
+          "Avenir",
           "Lux Capital"
         ],
-        "otherInvestors": [
-          "Bond",
-          "Redpoint Ventures",
-          "Sequoia Capital",
-          "Bezos Expeditions",
-          "OpenAI",
-          "T. Rowe Price",
-          "Thrive Capital"
-        ],
+        "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "reported",
-        "note": "Bloomberg reported the round on November 20, 2025; The Robot Report, citing Bloomberg, gave the $5.6B valuation and $1.1B raised to date. Bloomberg reported talks to raise about $1B at more than $11B in March 2026 and at about $20B in October 2026; no new round has been announced.",
+        "note": "Forbes reported the round on December 16, 2026, citing a person familiar with the matter, and SiliconANGLE gave the $20.6B valuation as the startup’s own figure; Physical Intelligence has not announced the round on its site. Existing investors Avenir and Lux Capital led it. Forbes says the company had raised about $2B before it and was valued at $11.5B earlier in 2026, after Bloomberg reported talks in March to raise about $1B at more than $11B; that round was never announced, so it counts only in total funding.",
         "source": {
-          "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/",
-          "publisher": "The Robot Report",
-          "date": "2025-11-25"
+          "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-16"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 1100000000,
+        "totalRaisedUsd": 3500000000,
         "totalRaisedConfidence": "reported",
         "totalRaisedSource": {
-          "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/",
-          "publisher": "The Robot Report",
-          "date": "2025-11-25"
+          "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-16"
         }
       },
       "news": [
+        {
+          "title": "π1: Expanding the Horizon of Physical Autonomy",
+          "url": "https://www.pi.website/blog/pi1",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Physical Intelligence raises $1.5B at a $20.6B valuation",
+          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+          "publisher": "Forbes",
+          "date": "2026-12-16"
+        },
         {
           "title": "Frontier models for every robot: the Pi API beta",
           "url": "https://www.pi.website/blog/api-beta",
@@ -774,10 +758,57 @@
           "url": "https://en.wikipedia.org/wiki/Physical_Intelligence_Inc.",
           "publisher": "Wikipedia",
           "date": "2026-12-10"
+        },
+        {
+          "title": "π1: a physical task horizon of just under 7 minutes; zero-shot on new robots; models for partners through the API",
+          "url": "https://www.pi.website/blog/pi1",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "$1.5B round at $20.6B, about $3.5B raised in total",
+          "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "$1.5B round led by Avenir and Lux Capital; valued at $11.5B earlier in 2026",
+          "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+          "publisher": "Forbes",
+          "date": "2026-12-18"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-18",
+      "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 600000000,
+          "postMoneyUsd": 5600000000,
+          "date": "2025-11-20",
+          "leads": [
+            "CapitalG",
+            "Lux Capital"
+          ],
+          "otherInvestors": [
+            "Bond",
+            "Redpoint Ventures",
+            "Sequoia Capital",
+            "Bezos Expeditions",
+            "OpenAI",
+            "T. Rowe Price",
+            "Thrive Capital"
+          ],
+          "confidence": "reported",
+          "postMoneyConfidence": "reported",
+          "note": "Bloomberg reported the round on November 20, 2025; The Robot Report, citing Bloomberg, gave the $5.6B valuation and $1.1B raised to date.",
+          "source": {
+            "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/",
+            "publisher": "The Robot Report",
+            "date": "2025-11-25"
+          }
+        }
+      ]
     },
     {
       "id": "fieldai",
@@ -960,46 +991,60 @@
         }
       },
       "lastRound": {
-        "series": "Venture round",
-        "amountUsd": 400000000,
-        "postMoneyUsd": 2000000000,
+        "series": "Series B",
+        "amountUsd": 600000000,
+        "postMoneyUsd": 3000000000,
         "date": "2026-06-04",
+        "closedOn": "2026-08-25",
         "leads": [
-          "Radical Ventures"
+          "Radical Ventures",
+          "8VC"
         ],
         "otherInvestors": [
-          "8VC",
-          "Union Square Ventures",
-          "Hanabi Capital",
-          "Norwest",
           "NVentures",
-          "Boldstart Ventures",
           "Spark Capital",
-          "Bezos Expeditions",
-          "NFDG"
+          "Boldstart Ventures",
+          "NFDG",
+          "Union Square Ventures",
+          "Hanabi Capital Management",
+          "Scale Venture Partners",
+          "Inspired Capital",
+          "Black Box Ventures",
+          "Paperclip Partners",
+          "Fellows Fund",
+          "HOF Capital",
+          "LMNT Ventures",
+          "Catena Partners",
+          "NZVC",
+          "Elora Capital",
+          "Agi House",
+          "Norwest",
+          "Alpha Partners",
+          "The Westly Group",
+          "Interval Capital Management",
+          "Parable Partners Management",
+          "NVIDIA",
+          "Lin Bin",
+          "Fei-Fei Li",
+          "Eric Yuan",
+          "Naval Ravikant",
+          "Transpose Platform Management",
+          "Working Capital",
+          "Notable",
+          "Bezos Expeditions"
         ],
-        "confidence": "reported",
-        "postMoneyConfidence": "reported",
-        "note": "Generalist says the round brings its total raised to more than half a billion dollars. SiliconANGLE and Bloomberg reported the $2B valuation.",
+        "confidence": "manual",
+        "postMoneyConfidence": "manual",
+        "note": "Entered manually: a $600M Series B1 in SAFE notes led by Radical Ventures and 8VC, closing on August 25, 2026, at a $2.4B pre-money valuation, so $3B post-money, with its investor list (Bezos Expeditions is from Generalist’s announcement). Generalist announced the round on June 4, 2026 at $400M, bringing its total raised to more than half a billion dollars; SiliconANGLE and Bloomberg then reported a $2B valuation.",
         "source": {
           "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
           "publisher": "Generalist AI",
           "date": "2026-06-04"
-        },
-        "postMoneySource": {
-          "url": "https://siliconangle.com/2026/06/04/generalist-ai-raises-400m-2b-valuation-build-general-intelligence-real-world/",
-          "publisher": "SiliconANGLE",
-          "date": "2026-06-04"
         }
       },
       "metrics": {
-        "totalRaisedUsd": 500000000,
-        "totalRaisedConfidence": "minimum",
-        "totalRaisedSource": {
-          "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
-          "publisher": "Generalist AI",
-          "date": "2026-06-04"
-        }
+        "totalRaisedUsd": 740500000,
+        "totalRaisedConfidence": "manual"
       },
       "news": [
         {
@@ -1077,8 +1122,53 @@
           "date": "2026-12-10"
         }
       ],
-      "locked": [],
-      "lastVerified": "2026-12-10"
+      "locked": [
+        "lastRound.series",
+        "lastRound.amountUsd",
+        "lastRound.postMoneyUsd",
+        "lastRound.closedOn",
+        "lastRound.leads",
+        "lastRound.otherInvestors",
+        "metrics.totalRaisedUsd",
+        "earlierRounds"
+      ],
+      "lastVerified": "2026-12-10",
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 128000000,
+          "date": "2025-01-27",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "postMoneyUsd": 400000000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually: a $128M Series A on January 27, 2025, at a $272M pre-money valuation, so $400M post-money.",
+          "source": null
+        },
+        {
+          "series": "Accelerator",
+          "amountUsd": null,
+          "date": "2025-01-01",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "undisclosed",
+          "note": "Entered manually: an accelerator or incubator round of undisclosed size in 2025; only the year was given, so it is dated January 1.",
+          "source": null
+        },
+        {
+          "series": "Seed",
+          "amountUsd": 12500000,
+          "date": "2024-01-01",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "manual",
+          "postMoneyUsd": 49000000,
+          "postMoneyConfidence": "manual",
+          "note": "Entered manually, as estimates: a $12.5M seed at a $36.5M pre-money valuation, so $49M post-money. No date was given; it is dated January 1, 2024, the year Generalist was founded, so that it comes before the 2025 rounds.",
+          "source": null
+        }
+      ]
     },
     {
       "id": "dream-labs",
