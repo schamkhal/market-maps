@@ -1529,7 +1529,9 @@ met and plans do not lift.
   kind the company names but does not show (LeKiwi for SmolVLA, mobile manipulators for
   Sereact) lifts by 5, and a kind shown only in simulation (GR00T N1.7's mobile
   manipulator) lifts by 10. Toward 100, control of robots never seen in training without
-  new data, shown only in simulation, lifts by 10 (Skild AI). Zero-shot control of new
+  new data, shown only in simulation, lifts by 10 (Skild AI), as does such control shown
+  in the real world on a few robots that the maker says is not yet consistent on complex
+  tasks (π1). Zero-shot control of new
   robots of a kind already counted (Dream-1) is evidence of the 100 anchor and does not
   lift a company below 80.
 - *Task autonomy* (steps of 25). Toward 75, three pieces each lift by 5: long multi-step

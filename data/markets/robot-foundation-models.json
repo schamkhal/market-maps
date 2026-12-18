@@ -428,6 +428,19 @@
             "why": "Dream-1 now runs single SO-101 and Franka arms as well as two-armed stations, but Dream Labs shows the single arms only in simulation: a second kind of robot body in full but for that limit, a lift of 10 from the 20 anchor, as for GR00T N1.7’s mobile manipulator."
           }
         ]
+      },
+      {
+        "date": "2026-12-18",
+        "note": "π1, released on December 16, controlled two robots it was never trained on, zero-shot and in the real world. No other score changed.",
+        "changes": [
+          {
+            "id": "physical-intelligence",
+            "axis": "embodiment",
+            "from": 80,
+            "to": 90,
+            "why": "π1 ran a Dexmate Vega-1P mobile manipulator and a FANUC CRX-30iA industrial arm zero-shot in the real world, robots unlike any in its training set, but PI says consistent zero-shot performance on complex tasks remains a difficult problem: the 100 anchor in full but for that one stated limit, a lift of 10 from the 80 anchor, as for Skild Brain."
+          }
+        ]
       }
     ]
   },
@@ -638,8 +651,14 @@
       "traction": "Pi API beta partners include Actor, whose wheel loader ran π models in a real commercial deployment with no operator inside the machine, and Almond, CloudChef, Chef Robotics, Formic and others, with deployments from Japan to Switzerland and across the US (October 13, 2026).",
       "axes": {
         "embodiment": {
-          "score": 80,
-          "rationale": "π models run single arms (UR5e, Franka), two-armed robots (ALOHA-style, ARX, bimanual UR5e) and mobile manipulators, and through the Pi API Actor ran them on a wheel loader in a commercial deployment: four kinds of robot body, the 80 anchor. PI does not show π0.7 controlling a body it never saw in training without new data."
+          "score": 90,
+          "rationale": "π models run single arms (UR5e, Franka), two-armed robots (ALOHA-style, ARX, bimanual UR5e) and mobile manipulators, and through the Pi API Actor ran them on a wheel loader in a commercial deployment: four kinds of robot body, the 80 anchor. π1 (December 16, 2026) controlled two robots unlike any it was trained on, zero-shot and in the real world: a Dexmate Vega-1P mobile manipulator and a large FANUC CRX-30iA industrial arm, besides eight new robot types in simulation. PI says consistent zero-shot performance on complex tasks remains a difficult problem: the 100 anchor in full but for that one stated limit, a lift of 10, as for Skild Brain.",
+          "product": "π1",
+          "evidence": [
+            "https://www.pi.website/blog/pi1",
+            "https://www.pi.website/blog/api-beta",
+            "https://www.pi.website/blog/pi07"
+          ]
         },
         "autonomy": {
           "score": 90,
