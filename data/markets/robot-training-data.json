@@ -1910,12 +1910,13 @@
         {
           "name": "Fred Shentu",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Nemo Jin",
           "role": "Co-founder & COO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/nemojin/"
         }
       ],
       "parent": null,
@@ -2086,14 +2087,15 @@
           "role": "Co-founder & CTO"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/kimin-lee-849826136/",
           "name": "Kimin Lee",
           "role": "Co-founder & Chief Scientist"
         },
         {
           "linkedin": null,
           "name": "Jack Bang",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -2286,7 +2288,7 @@
           "role": "Co-founder & CEO"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/chyna-qu/",
           "name": "Chyna Qu",
           "role": "Co-founder"
         }
@@ -2421,17 +2423,18 @@
           "role": "Co-founder & CEO"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/jasonchongg/",
           "name": "Jason Chong",
           "role": "Co-founder & CTO"
         },
         {
           "linkedin": null,
           "name": "Mogen Cheng",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/duynguyxn/",
           "name": "Duy Nguyen",
           "role": "Co-founder"
         }
@@ -2664,20 +2667,22 @@
         {
           "linkedin": null,
           "name": "Nico Nussbaum",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "linkedin": null,
           "name": "Yoan Iliev",
-          "role": "Co-founder; former Mercedes F1 engineer"
+          "role": "Co-founder; former Mercedes F1 engineer",
+          "linkedinSearched": "2026-12-23"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/anton2049/",
           "name": "Anton Poletaev",
           "role": "Co-founder"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/addy/",
           "name": "Artjem Weissbeck",
           "role": "Co-founder"
         }
@@ -2832,14 +2837,15 @@
           "linkedin": "https://www.linkedin.com/in/zhaoxi-chen-a441ab2ab"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/fangzhou-hong-69b15b136/",
           "name": "Fangzhou Hong",
           "role": "Co-founder"
         },
         {
           "linkedin": null,
           "name": "Ziwei Liu",
-          "role": "Co-founder; associate professor at NTU"
+          "role": "Co-founder; associate professor at NTU",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3272,14 +3278,15 @@
       "founded": 2023,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/stevexiecbs/",
           "name": "Steve Xie (Xie Chen)",
           "role": "Founder & CEO; formerly led simulation at NVIDIA"
         },
         {
           "linkedin": null,
           "name": "Haibo Yang",
-          "role": "Co-founder & President"
+          "role": "Co-founder & President",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3959,12 +3966,14 @@
         {
           "name": "Jianxing Chen",
           "role": "Founder & CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Yanming Zhu",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4490,7 +4499,8 @@
         {
           "name": "Kun Wang",
           "role": "Co-founder & CTO; co-founded QCraft",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -5356,7 +5366,7 @@
         {
           "name": "Chetan Kulhari",
           "role": "CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/chetankulhari/"
         }
       ],
       "parent": null,
@@ -5531,17 +5541,17 @@
         {
           "name": "Shawn Shen",
           "role": "Founder & CEO; formerly Meta Reality Labs",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/shawn-shen-jx/"
         },
         {
           "name": "Ben Zhou",
           "role": "Co-founder & CTO; formerly Meta Reality Labs",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/enmin-zhou/"
         },
         {
           "name": "Ryan Gaertner",
           "role": "Co-founder & COO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ryan-gaertner/"
         }
       ],
       "parent": null,
@@ -5804,12 +5814,12 @@
         {
           "name": "Manish Agarwal",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/manish-agarwal-6586482/"
         },
         {
           "name": "Ishank Gupta",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ishankgupta/"
         }
       ],
       "parent": null,
@@ -5975,7 +5985,7 @@
         {
           "name": "Chris Feng",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/chris-feng-5770865b/"
         }
       ],
       "parent": null,
@@ -6426,7 +6436,7 @@
         {
           "name": "Alex de Vigan",
           "role": "Founder & CEO; formerly founder of nfinite",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/alex-de-vigan-26388015/"
         }
       ],
       "parent": null,

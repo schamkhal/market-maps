@@ -1413,7 +1413,8 @@
         },
         {
           "name": "Jeff Hawke",
-          "role": "Co-founder & CTO; formerly at Wayve"
+          "role": "Co-founder & CTO; formerly at Wayve",
+          "linkedin": "https://www.linkedin.com/in/jeffrey-hawke/"
         }
       ],
       "parent": null,
@@ -2953,7 +2954,8 @@
       "founders": [
         {
           "name": "Huang Guan",
-          "role": "Founder & CEO; formerly led visual perception at Horizon Robotics"
+          "role": "Founder & CEO; formerly led visual perception at Horizon Robotics",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3140,15 +3142,18 @@
       "founders": [
         {
           "name": "Robin Rombach",
-          "role": "Co-founder & CEO; co-creator of Stable Diffusion"
+          "role": "Co-founder & CEO; co-creator of Stable Diffusion",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Andreas Blattmann",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Patrick Esser",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3599,7 +3604,8 @@
         {
           "name": "Changhu Wang",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Jaden Xie",
@@ -4007,7 +4013,8 @@
         {
           "name": "Wu Wei",
           "role": "Founder & CEO; formerly an executive at SenseTime",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4342,11 +4349,13 @@
       "founders": [
         {
           "name": "Chen Weijia",
-          "role": "Founder; formerly at Meta and TikTok, author of the open-source voice-cloning project MockingBird"
+          "role": "Founder; formerly at Meta and TikTok, author of the open-source voice-cloning project MockingBird",
+          "linkedin": "https://www.linkedin.com/in/weijia-chen-463a7a84/"
         },
         {
           "name": "Chen Qian",
-          "role": "Co-founder; formerly led user growth at Baichuan AI"
+          "role": "Co-founder; formerly led user growth at Baichuan AI",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,

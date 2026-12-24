@@ -383,7 +383,7 @@ round, tick "Record a new round": the current round moves into `earlierRounds`
 first, its locks becoming a lock on the history, and the form starts empty. Without
 the box, a save that moves the round's date later and also changes its series or
 amount is refused, since that would overwrite a round rather than correct it. A save
-no longer moves `market.asOf`: that stays with the refresh (step 9 below).
+no longer moves `market.asOf`: that stays with the refresh (step 10 below).
 
 `confidence` is one of `reported | minimum | estimated | rumored | manual | undisclosed`. `minimum` is a lower bound: the source shows at least this much and the full figure is higher or not itemised, such as a total that counts only the one round made public. It is drawn with a plus ("$50M+") on the map, in the list and on the profile, and the profile labels it "At least". In the admin editor, a round size, valuation or funding total you type without attaching a new source is marked `manual` and locked automatically, so the UI never implies a citation that doesn't exist; a manual figure stays manual until a new source comes with it. The editor runs the same rules as `npm run validate` and refuses to save a change that breaks one (a manual valuation still needs its note, for example).
 
@@ -484,6 +484,7 @@ where those differ (rule 21; see Round dates under Editorial policy).
 | — | Against the published site (`origin/main`, or `VALIDATE_BASE`): a locked value may not change unless the run says the owner approved it (`npm run validate -- --owner-approved`, or `OWNER_APPROVED=1`), and a changed score needs a new `scoreLog` entry that starts from the published score. *(warning)* A company whose recorded rounds add up to less than before |
 | — | *(warning)* Never verified, not verified in 60 days, or verified more than 7 days before the `asOf` snapshot the site displays (30 days when the watch saw every listed page of the company unchanged near the snapshot; past 30 days a full read is due either way) |
 | — | *(warning)* Total-funding figures with no recorded source, listed in one line |
+| — | *(warning)* Founders with neither a LinkedIn link nor a `linkedinSearched` date, listed in one line |
 | — | Research files (see Research tooling): each ledger entry has a date read, a page without tracking parameters, a result and, unless the page was blocked, a quote of at most 200 characters; source lists name a real map and a known `kind` for each page, with no page listed twice; the blocked list is well formed. *(warning)* A ledger company on neither the map nor its judged-and-excluded list, or a listed page on a blocked site |
 
 Rule 4 caught a real gap on its first run: Superhuman's $825M was marked estimated with nothing saying it was a pre-acquisition primary round rather than an exit price.
@@ -528,7 +529,12 @@ A refresh, for each map:
    and leaves the map, its rounds go with it to its `judgedExcluded` entry. Any company
    that leaves keeps its full row there too (`record`, with `removedOn` and `outcome`). Rounds
    older than a year can be dropped from `earlierRounds`, except a locked history the owner supplied.
-9. Moves `market.asOf` to the refresh date and runs `npm run validate` and
+9. Looks for the LinkedIn profile of every founder it added, and of any founder
+   `npm run validate` names as having no link. The company's own site, its accelerator
+   page and the founder's homepage come first, then a search. A link is added only
+   where the profile names the same person, company and role. When none can be matched, the
+   founder gets `linkedinSearched` with the day of the search, and the warning stops.
+10. Moves `market.asOf` to the refresh date and runs `npm run validate` and
    `npm test`. The 12-month figure is recalculated by the build.
 
 A **score reassessment** (to check scores against the anchors, or when marks clump
@@ -1503,8 +1509,8 @@ bases; drones; and vehicles and heavy machines. Hands and grippers are end effec
 not kinds. A model *runs* a kind when its maker shows it controlling one; training data
 from a robot does not count.
 
-30 entries, 16 US-based; the edition also covers AgiBot, Galbot, Galaxea, X Square Robot,
-Spirit AI, Astribot, Delta Intelligence, Ant Group's LingBot-VLA and Xiaomi-Robotics-1
+31 entries, 16 US-based; the edition also covers AgiBot, Galbot, Galaxea, X Square Robot,
+Spirit AI, Astribot, Sharpa, Delta Intelligence, Ant Group's LingBot-VLA and Xiaomi-Robotics-1
 (China), Sereact and Black Forest Labs' FLUX 3 Action (Germany), Genesis AI (France),
 RLWRLD (South Korea) and Machenta (UK). Eight are platform products: Google DeepMind's Gemini Robotics, NVIDIA's
 Isaac GR00T, LingBot-VLA, Hugging Face's SmolVLA, Xiaomi-Robotics-1, FLUX 3 Action, the
@@ -1520,7 +1526,7 @@ model yet), Agile Robots (builds a robot foundation model: its humanoid runs NVI
 GR00T) and Covariant (a company building it: Amazon hired its co-founders and licensed its
 models in August 2024, and nothing has been shown since). The map was built on December 10,
 2026, with every row read that day, and had its first full refresh on December 23, 2026,
-when Eka Robotics, Astribot, Tutor Intelligence and Machenta joined.
+when Eka Robotics, Astribot, Tutor Intelligence, Machenta and Sharpa joined.
 
 **Between anchors.** As on the other maps, a company sits on the highest anchor one of
 its shipped models fully meets and is lifted toward the next only by evidence of that
@@ -1621,11 +1627,14 @@ it was last read, and `npm run validate` warns where that is more than a week ol
   Seed+. Insilico Medicine names no headquarters: its site lists offices in
   Cambridge (Massachusetts), Hong Kong, Abu Dhabi and Shanghai, and LabClaw is filed
   under China, where Insilico is listed in Hong Kong.
-- **Founders and LinkedIn links are incomplete.** Four independent companies
-  (Autolab, Halliday, GenRobot, Axis Robotics) list no founders, because
-  their own pages and funding releases name none. 68 of 189 founders have no
-  LinkedIn link: a link is added only where the profile names the same person,
-  company and role.
+- **Founders and LinkedIn links are incomplete.** Two independent companies
+  (AgentCash and Autolab) list no founders. On December 23, 2026, 64 of the
+  276 founders had no LinkedIn link: each was searched for that day
+  (`linkedinSearched`) and no profile could be confirmed. A link is added only where the
+  profile names the same person, company and role. Of the 93 links added that day, 33
+  were read on the profile itself while signed in, 37 came from the company's own site
+  or the founder's homepage, and 23 rest on LinkedIn's search results without the
+  profile being opened; the ledger says which.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.

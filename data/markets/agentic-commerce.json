@@ -2289,7 +2289,8 @@
         {
           "linkedin": null,
           "name": "Sean Neville",
-          "role": "Co-founder & CEO; co-founded Circle"
+          "role": "Co-founder & CEO; co-founded Circle",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -2475,7 +2476,7 @@
       "founded": 2025,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/izerbib/",
           "name": "Ilan Zerbib",
           "role": "Founder & CEO; led payments engineering at Shopify"
         }
@@ -2806,7 +2807,7 @@
         {
           "name": "Alfonso Gómez-Jordana",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/alfongj/"
         }
       ],
       "parent": null,
@@ -2994,7 +2995,7 @@
       "founded": null,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/asarhangi/",
           "name": "Amir Sarhangi",
           "role": "Co-founder & CEO; sold Jibe to Google"
         },
@@ -3347,7 +3348,8 @@
         {
           "name": "Murali Krishnamurthy",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3630,7 +3632,7 @@
         {
           "name": "Viggo Stenseth",
           "role": "Co-founder and CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/viggos/"
         },
         {
           "name": "Ingemar Svensson",
@@ -5443,7 +5445,7 @@
         {
           "name": "Chandler Fang",
           "role": "Founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/znfang/"
         }
       ],
       "parent": null,
@@ -5667,12 +5669,12 @@
         {
           "name": "Karen Serfaty",
           "role": "Co-founder & CEO; previously CEO of Atlas, acquired by Remote",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/keyserfaty/"
         },
         {
           "name": "Felipe Abello",
           "role": "Co-founder & CTO; employee #1 at Rappi",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/pipeabello/"
         }
       ],
       "parent": null,
@@ -6054,12 +6056,12 @@
         {
           "name": "Ghali Bennani Laafiret",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ghalibennanilaafiret/"
         },
         {
           "name": "Leonardo Rosales",
           "role": "Co-founder; built payment infrastructure with major banks",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/lgrosales/"
         }
       ],
       "parent": null,
@@ -6219,12 +6221,12 @@
         {
           "name": "Toshit Panigrahi",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/toshit-panigrahi-a6496076/"
         },
         {
           "name": "Olivia Joslin",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/olivia-joslin-13a9a4a2/"
         }
       ],
       "parent": null,

@@ -416,6 +416,14 @@ export function validateMarket(doc, { watchConfirmed = {}, now = new Date().toLo
   if (unsourcedTotals.length) {
     warn('', `${unsourcedTotals.length} total-funding figures have no recorded source (${unsourcedTotals.join(', ')}); the site labels them "source not recorded"`);
   }
+  // Links were forgotten for two weeks in December 2026, because nothing asked for
+  // them. A founder someone has looked for (`linkedinSearched`) is left out, so this
+  // names only the ones still to do.
+  const unlinked = doc.companies.map(c => [c.name, (c.founders ?? []).filter(p => !p.linkedin && !p.linkedinSearched).map(p => p.name)]).filter(([, names]) => names.length);
+  if (unlinked.length) {
+    const count = unlinked.flatMap(([, names]) => names).length;
+    warn('', `${count} founder${count === 1 ? ' has' : 's have'} no LinkedIn link and no search recorded: ${unlinked.map(([name, names]) => `${name} (${names.join(', ')})`).join('; ')}. Add the link, or \`linkedinSearched\` with the day no profile could be matched`);
+  }
   return { errors, warnings };
 }
 

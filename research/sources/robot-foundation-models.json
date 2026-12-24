@@ -660,6 +660,30 @@
           "kind": "blog"
         }
       ]
+    },
+    "sharpa": {
+      "pages": [
+        {
+          "url": "https://www.sharpa.com/",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.sharpa.com/blogs/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.sharpa.com/blogs/research",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.sharpa.com/blogs/news/sharpa-announces-craftnet-a-hierarchical-vtla-model-for-fine-manipulation",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.sharpa.com/blogs/all-deployment",
+          "kind": "article"
+        }
+      ]
     }
   }
 }

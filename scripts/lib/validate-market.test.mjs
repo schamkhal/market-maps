@@ -150,6 +150,14 @@ test('"last verified" is the date of the newest recorded check, never a bare cla
   assert.ok(none.warnings.some(w => /never verified/.test(w.msg)));
 });
 
+test('a founder with no LinkedIn link is named until someone looks for one', () => {
+  const said = founders => validateMarket(doc([company({ founders })])).warnings.map(w => w.msg).filter(msg => /LinkedIn/.test(msg)).join();
+  assert.match(said([{ name: 'Ada Forgotten', linkedin: null }, { name: 'Bo Linked', linkedin: 'https://www.linkedin.com/in/bo/' }]), /^1 founder has .*Acme \(Ada Forgotten\)/);
+  assert.match(said([{ name: 'Ada Forgotten' }]), /Ada Forgotten/);
+  assert.equal(said([{ name: 'Ada Sought', linkedin: null, linkedinSearched: '2026-12-23' }, { name: 'Bo Linked', linkedin: 'https://www.linkedin.com/in/bo/' }]), '');
+  assert.equal(said([]), '');
+});
+
 test('a watch run that saw every page unchanged relaxes the 7-day warning to 30, never more', () => {
   const at = verified => company({ checks: [{ title: 'Acme site', url: 'https://acme.test/', publisher: 'Acme', date: verified }], lastVerified: verified });
   const stale = (verified, watch) => validateMarket(doc([at(verified)]), { watchConfirmed: watch }).warnings.map(w => w.msg).filter(msg => /verif|full read/.test(msg)).join(' | ');

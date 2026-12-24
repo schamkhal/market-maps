@@ -1819,7 +1819,8 @@
         {
           "linkedin": null,
           "name": "Ekin Dogus Cubuk",
-          "role": "Co-founder; led Google DeepMind's GNoME materials project"
+          "role": "Co-founder; led Google DeepMind's GNoME materials project",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3017,14 +3018,15 @@
       "founded": null,
       "founders": [
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/kexinhuang/",
           "name": "Kexin Huang",
           "role": "Co-founder & CEO; first author of the original Biomni paper"
         },
         {
           "linkedin": null,
           "name": "Yuanhao (Jerry) Qu",
-          "role": "Co-founder & President"
+          "role": "Co-founder & President",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3575,7 +3577,7 @@
         {
           "name": "Hermann Tribukait",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/htribukait/"
         },
         {
           "name": "Loïc Roch",
@@ -4602,7 +4604,8 @@
         {
           "name": "Elizabeth Miyagi",
           "role": "Co-founder; VP Finance",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Peter Madrid",
@@ -5428,7 +5431,7 @@
         {
           "name": "Joseph Reth",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/josephreth/"
         },
         {
           "name": "Eike Gerhardt",
@@ -5438,7 +5441,8 @@
         {
           "name": "Lawrence Callahan",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -5911,17 +5915,17 @@
         {
           "name": "Alhussein Fawzi",
           "role": "Co-founder & CEO; co-inventor of AlphaTensor and FunSearch at Google DeepMind",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/alhussein-fawzi-b685242b/"
         },
         {
           "name": "Bernardino Romera-Paredes",
           "role": "Co-founder & CTO; formerly Google DeepMind",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/romeraparedes/"
         },
         {
           "name": "Hamza Fawzi",
           "role": "Co-founder & Chief Scientist; professor of applied mathematics, University of Cambridge",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/hamzafawzi/"
         }
       ],
       "parent": null,
@@ -6122,22 +6126,25 @@
         {
           "name": "Jeff Dean",
           "role": "Co-founder & CEO; formerly Google’s chief scientist",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/jeff-dean-8b212555/"
         },
         {
           "name": "Sanjay Ghemawat",
           "role": "Co-founder; formerly a Google senior fellow",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Quoc Le",
           "role": "Co-founder; founding member of Google Brain",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Oriol Vinyals",
           "role": "Co-founder; formerly Google DeepMind",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -6286,15 +6293,18 @@
       "founders": [
         {
           "name": "Alex Hammer",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/alexjshammer/"
         },
         {
           "name": "Marcus Tze-Kiat",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/marcustkng/"
         },
         {
           "name": "Ahmed Ismail",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedin": "https://www.linkedin.com/in/asmismail/"
         }
       ],
       "parent": null,

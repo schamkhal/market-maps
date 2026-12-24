@@ -1398,7 +1398,7 @@
         {
           "name": "Charles Liu",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/charles-liuye/"
         }
       ],
       "parent": null,
@@ -1772,12 +1772,14 @@
         {
           "linkedin": null,
           "name": "Cinnamon Sipper",
-          "role": "Co-founder; formerly at Apple; has since left the company"
+          "role": "Co-founder; formerly at Apple; has since left the company",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "linkedin": null,
           "name": "Amy Zhou",
-          "role": "Co-founder; formerly at Apple; has since left the company"
+          "role": "Co-founder; formerly at Apple; has since left the company",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -2336,7 +2338,8 @@
         {
           "name": "Misa Zhu",
           "role": "Founder & CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -2524,7 +2527,7 @@
           "linkedin": "https://www.linkedin.com/in/mariadelourdeszollo/"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/ethan-sutin-ba598b6/",
           "name": "Ethan Sutin",
           "role": "Co-founder & CTO; worked with Zollo at Squad"
         }
@@ -3071,12 +3074,14 @@
         {
           "name": "Raj Nakarja",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Benjamin Heald",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3268,22 +3273,25 @@
         {
           "linkedin": null,
           "name": "Jia Jieyang",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "linkedin": null,
           "name": "Deng Xudong",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedinSearched": "2026-12-23"
         },
         {
-          "linkedin": null,
+          "linkedin": "https://www.linkedin.com/in/zheng-felix-lyu/",
           "name": "Lü Zheng",
           "role": "Co-founder & CTO; worked on Apple Vision Pro"
         },
         {
           "linkedin": null,
           "name": "Qi Siyuan",
-          "role": "Co-founder & Chief AI Scientist; formerly at Google"
+          "role": "Co-founder & Chief AI Scientist; formerly at Google",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3565,7 +3573,8 @@
         {
           "name": "Howie Li",
           "role": "Founder & CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3909,7 +3918,8 @@
         {
           "linkedin": null,
           "name": "Huilong",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4062,12 +4072,12 @@
         {
           "name": "Dhananjay Yadav",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/dhananjay-yadav-370ab247/"
         },
         {
           "name": "Aryan Yadav",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/aryan-yadav/"
         }
       ],
       "parent": null,
@@ -4206,12 +4216,13 @@
         {
           "name": "Sun Yang",
           "role": "CEO; formerly head of smart hardware at Meituan and a founding member of Google Assistant",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/yang-looki/"
         },
         {
           "name": "Liu Bocong",
           "role": "CTO; formerly autonomous-driving algorithm lead at Meituan and a founding member of Pony.ai",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4355,7 +4366,8 @@
         {
           "name": "Yang Longsheng",
           "role": "Founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,

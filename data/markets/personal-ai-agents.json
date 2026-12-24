@@ -3910,7 +3910,7 @@
         {
           "name": "Alap Shah",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/alapashah/"
         }
       ],
       "parent": null,
@@ -5663,7 +5663,7 @@
         {
           "name": "Marvin von Hagen",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/marvinvonhagen/"
         }
       ],
       "parent": null,
@@ -6139,7 +6139,8 @@
       "founders": [
         {
           "name": "Eric Jing",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Kay Zhu",
@@ -6291,17 +6292,20 @@
         {
           "name": "Brennan Erbz",
           "role": "Co-founder; early machine-learning engineer at Snap",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Stafford Schlitt",
           "role": "Co-founder",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Ammar Amdani",
           "role": "Co-founder; co-founded Adapt Ventures",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -6575,12 +6579,13 @@
         {
           "name": "Justin Quan",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/justquan/"
         },
         {
           "name": "Raymond Chen",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -6749,12 +6754,13 @@
         {
           "name": "Ang Li",
           "role": "Co-founder & CEO; former Google DeepMind",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/angli-ai/"
         },
         {
           "name": "Jiachen Yang",
           "role": "Co-founder & CTO; former Google DeepMind",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -7031,7 +7037,7 @@
         {
           "name": "Eugenia Kuyda",
           "role": "Founder",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/eugenia-kuyda-638a8a1b/"
         }
       ],
       "parent": null,
@@ -7159,12 +7165,12 @@
         {
           "name": "Frank Addante",
           "role": "Founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/frankaddante/"
         },
         {
           "name": "Duc Chau",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/ducky/"
         }
       ],
       "parent": null,
@@ -7269,12 +7275,12 @@
         {
           "name": "Mark Suman",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/marksuman/"
         },
         {
           "name": "Anthony Ronning",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/anthonyronning/"
         }
       ],
       "parent": null,
@@ -7397,7 +7403,8 @@
         {
           "name": "Peter Mo",
           "role": "Co-founder & CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -7527,17 +7534,17 @@
         {
           "name": "David Reich",
           "role": "Co-founder & CEO; former president of UnitedMasters and head of Uber Transit",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/davidreich1/"
         },
         {
           "name": "Greg Karlin",
           "role": "Co-founder & CTO; former Instagram engineer",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/greg-karlin-38857278/"
         },
         {
           "name": "Jason Morrow",
           "role": "Co-founder; formerly of Google and LinkedIn",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/jmmorrow/"
         }
       ],
       "parent": null,
@@ -7657,17 +7664,17 @@
         {
           "name": "Jun Kim",
           "role": "Co-founder & CEO; founding member of Airbridge",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/therne/"
         },
         {
           "name": "Chanhee Lee",
           "role": "Co-founder & CPO; founding engineer at Airbridge",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/hiddenest/"
         },
         {
           "name": "Sanghun Lee",
           "role": "Co-founder & CTO",
-          "linkedin": null
+          "linkedin": "https://www.linkedin.com/in/dsa28s/"
         }
       ],
       "parent": null,
@@ -7781,7 +7788,8 @@
         {
           "name": "Kevin Jiang",
           "role": "CEO",
-          "linkedin": null
+          "linkedin": null,
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,

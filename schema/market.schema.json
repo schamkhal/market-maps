@@ -311,7 +311,8 @@
             "properties": {
               "name": { "type": "string", "minLength": 1 },
               "role": { "type": ["string", "null"] },
-              "linkedin": { "type": ["string", "null"], "pattern": "^https://(www\\.)?linkedin\\.com/in/[^\\s]+$" }
+              "linkedin": { "type": ["string", "null"], "pattern": "^https://(www\\.)?linkedin\\.com/in/[^\\s]+$" },
+              "linkedinSearched": { "type": "string", "format": "date", "description": "The day a search found no LinkedIn profile that could be matched to this founder. Not shown on the site." }
             }
           }
         },

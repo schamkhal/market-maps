@@ -184,11 +184,6 @@
             "x": "right 2",
             "y": "middle 0"
           },
-          "genesis-ai": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
-          },
           "lingbot-vla": {
             "form": "stacked",
             "x": "right 2",
@@ -335,11 +330,6 @@
             "form": "inline",
             "x": "right 5",
             "y": "middle -6"
-          },
-          "genesis-ai": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle 0"
           },
           "lingbot-vla": {
             "form": "inline",
@@ -617,7 +607,7 @@
       },
       {
         "date": "2026-12-23",
-        "note": "December 23 refresh, the map’s first full one, approved by the owner. Ten scores moved on pages read that day. Four companies were added (Eka Robotics, Astribot, Tutor Intelligence and Machenta), scored against the same anchors and lift criteria, and Mind Robotics, Archon Robotics and Agile Robots were judged and excluded.",
+        "note": "December 23 refresh, the map’s first full one, approved by the owner. Ten scores moved on pages read that day. Four companies were added (Eka Robotics, Astribot, Tutor Intelligence and Machenta), scored against the same anchors and lift criteria, and Mind Robotics, Archon Robotics and Agile Robots were judged and excluded. Sharpa, which the refresh had missed, was added later the same day at the owner’s request.",
         "changes": [
           {
             "id": "rhoda-ai",
@@ -712,11 +702,13 @@
       "founders": [
         {
           "name": "Deepak Pathak",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/pathak22/"
         },
         {
           "name": "Abhinav Gupta",
-          "role": "Co-founder & President"
+          "role": "Co-founder & President",
+          "linkedin": "https://www.linkedin.com/in/abhinav-gupta-319193164/"
         }
       ],
       "parent": null,
@@ -929,31 +921,38 @@
       "founders": [
         {
           "name": "Karol Hausman",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/karolhausman/"
         },
         {
           "name": "Sergey Levine",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Chelsea Finn",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/cbfinn/"
         },
         {
           "name": "Brian Ichter",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/brian-ichter-26875978/"
         },
         {
           "name": "Quan Vuong",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/quan-vuong-0a4a6460/"
         },
         {
           "name": "Lachy Groom",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/lachy-groom-b218895/"
         },
         {
           "name": "Adnan Esmail",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/adnanesmail/"
         }
       ],
       "parent": null,
@@ -1198,7 +1197,8 @@
       "founders": [
         {
           "name": "Ali Agha",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ali-agha-7aa5212a/"
         }
       ],
       "parent": null,
@@ -1369,15 +1369,18 @@
       "founders": [
         {
           "name": "Pete Florence",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/peteflorence/"
         },
         {
           "name": "Andy Zeng",
-          "role": "Co-founder & Chief Scientist"
+          "role": "Co-founder & Chief Scientist",
+          "linkedin": "https://www.linkedin.com/in/andyzengineer/"
         },
         {
           "name": "Andrew Barry",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/andy-barry/"
         }
       ],
       "parent": null,
@@ -1658,7 +1661,8 @@
       "founders": [
         {
           "name": "Joel Jang",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/joel-jang-1289331a5/"
         }
       ],
       "parent": null,
@@ -1833,11 +1837,13 @@
       "founders": [
         {
           "name": "Ralf Gulde",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ralf-gulde/"
         },
         {
           "name": "Marc Tuscher",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/marc-tuscher-3b4048149/"
         }
       ],
       "parent": null,
@@ -2030,11 +2036,13 @@
       "founders": [
         {
           "name": "Zhou Xian",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/zhou-xian-588128150/"
         },
         {
           "name": "Théophile Gervet",
-          "role": "Co-founder & President"
+          "role": "Co-founder & President",
+          "linkedin": "https://www.linkedin.com/in/theophile-gervet/"
         }
       ],
       "parent": null,
@@ -2211,7 +2219,8 @@
       "founders": [
         {
           "name": "Lindon Gao",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/lindon-gao/"
         }
       ],
       "parent": null,
@@ -2462,7 +2471,8 @@
       "founders": [
         {
           "name": "Brett Adcock",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/brettadcock/"
         }
       ],
       "parent": null,
@@ -2727,7 +2737,8 @@
       "founders": [
         {
           "name": "Bernt Børnich",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/bernt-%C3%B8ivind-b%C3%B8rnich-032ba38/"
         }
       ],
       "parent": null,
@@ -2944,11 +2955,13 @@
       "founders": [
         {
           "name": "Deng Taihua",
-          "role": "Founder, Chairman & CEO"
+          "role": "Founder, Chairman & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Peng Zhihui",
-          "role": "Co-founder, President & CTO"
+          "role": "Co-founder, President & CTO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3152,7 +3165,8 @@
       "founders": [
         {
           "name": "Wang He",
-          "role": "Founder"
+          "role": "Founder",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3307,15 +3321,18 @@
       "founders": [
         {
           "name": "Gao Jiyang",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Zhao Xing",
-          "role": "Co-founder & Chief Scientist"
+          "role": "Co-founder & Chief Scientist",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Li Tianwei",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3522,11 +3539,13 @@
       "founders": [
         {
           "name": "Wang Qian",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Yang Qian",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -3727,15 +3746,18 @@
       "founders": [
         {
           "name": "Han Fengtao",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Gao Yang",
-          "role": "Co-founder & Chief Scientist"
+          "role": "Co-founder & Chief Scientist",
+          "linkedin": "https://www.linkedin.com/in/yang-gao-45245348/"
         },
         {
           "name": "Zheng Lingyin",
-          "role": "Co-founder & COO"
+          "role": "Co-founder & COO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4006,23 +4028,28 @@
       "founders": [
         {
           "name": "Jagdeep Singh",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/jagdeep-singh-3b2a9222/"
         },
         {
           "name": "Eric Chan",
-          "role": "Co-founder & Chief Scientist"
+          "role": "Co-founder & Chief Scientist",
+          "linkedin": "https://www.linkedin.com/in/eric-chan-28353322a/"
         },
         {
           "name": "Gordon Wetzstein",
-          "role": "Co-founder & Scientific Advisor"
+          "role": "Co-founder & Scientific Advisor",
+          "linkedin": "https://www.linkedin.com/in/gordon-wetzstein-2406723/"
         },
         {
           "name": "Andrew Wooten",
-          "role": "Co-founder & Chief Product Officer"
+          "role": "Co-founder & Chief Product Officer",
+          "linkedin": "https://www.linkedin.com/in/andrewcwooten/"
         },
         {
           "name": "Changan Chen",
-          "role": "Co-founder & Chief Research Officer"
+          "role": "Co-founder & Chief Research Officer",
+          "linkedin": "https://www.linkedin.com/in/changanvr/"
         }
       ],
       "parent": null,
@@ -4644,7 +4671,8 @@
       "founders": [
         {
           "name": "Junghee Ryu",
-          "role": "CEO"
+          "role": "CEO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4800,11 +4828,13 @@
       "founders": [
         {
           "name": "Ma Xiaojian",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedinSearched": "2026-12-23"
         },
         {
           "name": "Huang Siyuan",
-          "role": "Co-founder & Chief Scientist"
+          "role": "Co-founder & Chief Scientist",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -4944,11 +4974,13 @@
       "founders": [
         {
           "name": "Pulkit Agrawal",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/pulkit-agrawal-967a4218/"
         },
         {
           "name": "Tuomas Haarnoja",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/tuomas-haarnoja/"
         }
       ],
       "parent": null,
@@ -5087,7 +5119,8 @@
       "founders": [
         {
           "name": "Lai Jie",
-          "role": "Founder & CEO"
+          "role": "Founder & CEO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -5277,11 +5310,13 @@
       "founders": [
         {
           "name": "Josh Gruenstein",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/josh-gruenstein-aa6a8413a/"
         },
         {
           "name": "Alon Kosowsky-Sachs",
-          "role": "Co-founder"
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/alon-kosowsky-sachs/"
         }
       ],
       "parent": null,
@@ -5466,11 +5501,13 @@
       "founders": [
         {
           "name": "Edward Johns",
-          "role": "Co-founder & CEO"
+          "role": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/edward-johns-1b24845a/"
         },
         {
           "name": "Vitalis Vosylius",
-          "role": "Co-founder & CTO"
+          "role": "Co-founder & CTO",
+          "linkedinSearched": "2026-12-23"
         }
       ],
       "parent": null,
@@ -5579,6 +5616,217 @@
           "title": "Valuation not disclosed; no near-term plans to sell",
           "url": "https://thenextweb.com/news/machenta-40m-seed-robot-learning-simulation",
           "publisher": "The Next Web",
+          "date": "2026-12-23"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "sharpa",
+      "name": "Sharpa",
+      "company": "Sharpa",
+      "aliases": [
+        "CraftNet",
+        "North",
+        "D01",
+        "SharpaWave",
+        "Sharpa Robotics"
+      ],
+      "class": "independent",
+      "category": "own-robots",
+      "region": "China",
+      "hq": "Shanghai, China",
+      "website": "https://www.sharpa.com",
+      "description": "Makes human-sized robot hands with a sense of touch, the two-armed robots that carry them, and CraftNet (January 2026), the model that runs them on vision, touch and language. Its North robot makes Blizzards for customers at a Dairy Queen in Shanghai, a 55-step job, with the store’s own equipment.",
+      "founded": 2024,
+      "founders": [
+        {
+          "name": "David Li",
+          "role": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/yifandavidli/"
+        },
+        {
+          "name": "Shaoqing Xiang",
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
+        },
+        {
+          "name": "Kai Sun",
+          "role": "Co-founder",
+          "linkedinSearched": "2026-12-23"
+        }
+      ],
+      "parent": null,
+      "traction": "One robot has served paying customers at a Dairy Queen in Shanghai since August 29, 2026; a Blizzard takes it about six minutes, two to three times as long as a skilled worker. Sharpa also sells its hands and robots, with Google and NVIDIA among the buyers (September 29, 2026).",
+      "axes": {
+        "embodiment": {
+          "score": 0,
+          "rationale": "Sharpa shows CraftNet running one robot, North, a two-armed robot on a wheeled base: the 0 anchor. D01, on sale since September 2026, is that robot’s commercial version: its software kit is still called NorthSDK. Sharpa’s hands also go on other makers’ robots, but hands are end effectors, not kinds of robot body.",
+          "product": "CraftNet",
+          "evidence": [
+            "https://www.sharpa.com/blogs/news/sharpa-aims-to-manufacture-time-via-its-craftnet-vtla-model-and-stuns-ces-2026-with-live-autonomous-demos-for-fine-manipulation",
+            "https://github.com/sharpa-robotics/sharpa-droid-sdk"
+          ]
+        },
+        "autonomy": {
+          "score": 25,
+          "rationale": "North, run by CraftNet, takes photos, deals cards, builds paper windmills and makes ice cream on its own: many skills in set-ups like its training, the 25 anchor. The ice cream took almost five months of training, and co-founder David Li said in August 2026 that Sharpa did not yet dare say the robot could work in other stores, so the 50 anchor is not shown. Its 55-step orders and full days at a customer’s store are evidence of the 75 and 100 anchors, which do not lift it.",
+          "product": "CraftNet",
+          "evidence": [
+            "https://www.sharpa.com/blogs/news/sharpa-aims-to-manufacture-time-via-its-craftnet-vtla-model-and-stuns-ces-2026-with-live-autonomous-demos-for-fine-manipulation",
+            "https://www.sharpa.com/pages/sharpa-dq",
+            "https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101veeq"
+          ]
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Sharpa sells its robots: D01 is ordered by quote, and Sharpa says CraftNet powers every action its robots take: sold, the 50 anchor. CraftNet has no API or weights; the open weights of WM-Craftnet are for a controller that turns objects in the hand, one skill, not the general model.",
+          "product": "CraftNet",
+          "evidence": [
+            "https://www.sharpa.com/",
+            "https://www.sharpa.com/pages/d01",
+            "https://www.sharpa.com/blogs/research/wm-craftnet-world-synesthesia-model-for-robust-and-generalizable-dexterous-in-hand-manipulation"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Venture round",
+        "amountUsd": null,
+        "postMoneyUsd": 3300000000,
+        "date": "2026-08-28",
+        "leads": [],
+        "otherInvestors": [
+          "Alibaba",
+          "Meituan",
+          "Tencent",
+          "JD.com",
+          "Transsion",
+          "HongShan",
+          "Qiming Venture Partners",
+          "Long-Z Investments",
+          "Luminous Ventures"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "reported",
+        "note": "Sharpa disclosed its funding for the first time on August 28, 2026: more than RMB 4.5 billion in total at a post-money valuation of RMB 22 billion, which KrASIA gives as $668M and $3.3B. LatePost, which broke the news, and other Chinese reports give the RMB 4.5 billion as the total since Sharpa was founded in late 2024; KrASIA calls it one round. The size and date of each round are not public, so no round amount is shown, and the investors listed are from all rounds.",
+        "source": {
+          "url": "https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101veeq",
+          "publisher": "LatePost via Sina Finance",
+          "date": "2026-08-28"
+        },
+        "postMoneySource": {
+          "url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+          "publisher": "KrASIA",
+          "date": "2026-09-03"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 668000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+          "publisher": "KrASIA",
+          "date": "2026-09-03"
+        }
+      },
+      "news": [
+        {
+          "title": "Sharpa plans to deploy 30,000 robots in restaurants, shops and hotels",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34235490",
+          "publisher": "The Paper",
+          "date": "2026-10-12"
+        },
+        {
+          "title": "Sharpa Launches Three Flagship Products at IROS 2026",
+          "url": "https://www.sharpa.com/blogs/news/sharpa-launches-three-flagship-products-at-iros-pushing-the-boundaries-of-dexterous-manipulation",
+          "publisher": "Sharpa",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "Sharpa raises over RMB 4.5 billion as it puts robots to work at Dairy Queen",
+          "url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+          "publisher": "KrASIA",
+          "date": "2026-09-03"
+        }
+      ],
+      "checks": [
+        {
+          "title": "CraftNet powers every action its robots take; headquarters in Shanghai",
+          "url": "https://www.sharpa.com/",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "CraftNet: a vision-tactile-language-action model",
+          "url": "https://www.sharpa.com/blogs/news/sharpa-announces-craftnet-a-hierarchical-vtla-model-for-fine-manipulation",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Four autonomous demonstrations at CES; the three co-founders; founded in 2024",
+          "url": "https://www.sharpa.com/blogs/news/sharpa-aims-to-manufacture-time-via-its-craftnet-vtla-model-and-stuns-ces-2026-with-live-autonomous-demos-for-fine-manipulation",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "A full shift at a Dairy Queen; 55 steps an order",
+          "url": "https://www.sharpa.com/pages/sharpa-dq",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "D01 is ordered by quote",
+          "url": "https://www.sharpa.com/pages/d01",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "D01, the W02 hand and the AE01 glove launched at IROS",
+          "url": "https://www.sharpa.com/blogs/news/sharpa-launches-three-flagship-products-at-iros-pushing-the-boundaries-of-dexterous-manipulation",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "WM-Craftnet turns objects in the hand, unseen shapes included",
+          "url": "https://www.sharpa.com/blogs/research/wm-craftnet-world-synesthesia-model-for-robust-and-generalizable-dexterous-in-hand-manipulation",
+          "publisher": "Sharpa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "NorthSDK is the software kit for the D01 robot",
+          "url": "https://github.com/sharpa-robotics/sharpa-droid-sdk",
+          "publisher": "GitHub",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Over RMB 4.5 billion in total at RMB 22 billion; almost five months of training for the store",
+          "url": "https://cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101veeq",
+          "publisher": "LatePost via Sina Finance",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$668M and a $3.3B post-money valuation; the investors",
+          "url": "https://kr-asia.com/sharpa-raises-over-rmb-4-5-billion-as-it-puts-robots-to-work-at-dairy-queen",
+          "publisher": "KrASIA",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "30,000 robots planned; one setting tested so far",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34235490",
+          "publisher": "The Paper",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About six minutes a Blizzard, against two to three for a skilled worker",
+          "url": "https://m.thepaper.cn/newsDetail_forward_33974700",
+          "publisher": "The Paper",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Sells hands, robots and data systems; Google and NVIDIA are customers",
+          "url": "https://www.163.com/dy/article/L806ILPT05118DFD.html",
+          "publisher": "36Kr via NetEase",
           "date": "2026-12-23"
         }
       ],

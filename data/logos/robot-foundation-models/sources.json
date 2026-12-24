@@ -134,6 +134,12 @@
     "file": "sereact.ico",
     "fetched": "2026-12-10"
   },
+  "sharpa": {
+    "page": "https://www.sharpa.com",
+    "light": "https://www.sharpa.com/cdn/shop/files/favicon.jpg",
+    "file": "sharpa.jpg",
+    "fetched": "2026-12-23"
+  },
   "skild-ai": {
     "page": "https://www.skild.ai",
     "light": "https://www.skild.ai/icon.svg?icon.18z63_83txp8r.svg",
