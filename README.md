@@ -1631,10 +1631,10 @@ it was last read, and `npm run validate` warns where that is more than a week ol
   (AgentCash and Autolab) list no founders. On December 23, 2026, 64 of the
   276 founders had no LinkedIn link: each was searched for that day
   (`linkedinSearched`) and no profile could be confirmed. A link is added only where the
-  profile names the same person, company and role. Of the 93 links added that day, 33
-  were read on the profile itself while signed in, 37 came from the company's own site
-  or the founder's homepage, and 23 rest on LinkedIn's search results without the
-  profile being opened; the ledger says which.
+  profile names the same person, company and role. Of the 93 links added that day, 45
+  were read on the profile itself while signed in (the last 12 on December 24), 37 came
+  from the company's own site or the founder's homepage, and 11 rest on LinkedIn's search
+  listing, which itself names the company and the founding role; the ledger says which.
 - Map 02's platform research models (Cosmos, Muse, V-JEPA 2) are updated less
   often than the startups. Microsoft has published nothing new on Muse since
   April 2025.
