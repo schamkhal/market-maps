@@ -11,6 +11,12 @@
     "file": "agibot.ico",
     "fetched": "2026-12-10"
   },
+  "astribot": {
+    "page": "https://www.astribot.com/en",
+    "light": "https://www.astribot.com/favicon-256.png",
+    "file": "astribot.png",
+    "fetched": "2026-12-23"
+  },
   "delta-intelligence": {
     "page": "https://pbs.twimg.com",
     "light": "https://pbs.twimg.com/profile_images/2103739232338706432/w6XLA0Ny_400x400.jpg",
@@ -28,6 +34,12 @@
     "light": "https://www.dyna.co/apple-icon.png?apple-icon.0nfw9_f0t9tz-.png?dpl=dpl_HQp3fLFsBshyQ9eEE27PLS7x7m51",
     "file": "dyna-robotics.png",
     "fetched": "2026-12-10"
+  },
+  "eka-robotics": {
+    "page": "https://ekarobotics.com",
+    "light": "https://framerusercontent.com/images/3Op5HL5Xf5xj6wqz5uuGRiqOyAE.png",
+    "file": "eka-robotics.png",
+    "fetched": "2026-12-23"
   },
   "fieldai": {
     "page": "https://www.fieldai.com",
@@ -84,6 +96,12 @@
     "light": "https://mdn.alipayobjects.com/huamei_u94ywh/afts/img/xEyrTpmj4LUAAAAAQEAAAAgADkxfAQFr/original",
     "file": "lingbot-vla.ico",
     "fetched": "2026-12-10"
+  },
+  "machenta": {
+    "page": "https://machenta.com",
+    "light": "https://machenta.com/apple-touch-icon.png",
+    "file": "machenta.png",
+    "fetched": "2026-12-23"
   },
   "nvidia-gr00t": {
     "page": "https://www.nvidia.com/en-us/industries/robotics/isaac-groot/",
@@ -145,6 +163,12 @@
     "light": "https://www.tri.global/sites/default/files/favicon-32x32.png",
     "file": "tri-lbm.png",
     "fetched": "2026-12-10"
+  },
+  "tutor-intelligence": {
+    "page": "https://tutorintelligence.com",
+    "light": "https://cdn.prod.website-files.com/68fa203de60162c631624d70/690be9731d2cafe911366204_Webclip.png",
+    "file": "tutor-intelligence.png",
+    "fetched": "2026-12-23"
   },
   "x-square-robot": {
     "page": "https://x2robot.com",

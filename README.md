@@ -652,7 +652,8 @@ Where a tie still lands on another company's mark, the tied marks step a little
 further apart, and marks of two different ties keep a gap wide enough for a leader
 line to pass between them; on compact charts (under 700px wide) two ties one score
 step apart share one circle, so every mark keeps a way out for its label's leader
-line. A score
+line. On wider charts, where a small mark still ends up sealed in by its neighbours,
+its circle turns just far enough to open a way out (December 23, 2026). A score
 between two anchors says which anchor the company meets and what lifts it above, or
 holds it below, the next. Since December 7, 2026, written lift criteria set how far
 on every map (see each map's scope section): a company sits on the highest anchor one
@@ -1502,10 +1503,10 @@ bases; drones; and vehicles and heavy machines. Hands and grippers are end effec
 not kinds. A model *runs* a kind when its maker shows it controlling one; training data
 from a robot does not count.
 
-26 entries, 14 US-based; the edition also covers AgiBot, Galbot, Galaxea, X Square Robot,
-Spirit AI, Delta Intelligence, Ant Group's LingBot-VLA and Xiaomi-Robotics-1 (China),
-Sereact and Black Forest Labs' FLUX 3 Action (Germany), Genesis AI (France) and RLWRLD
-(South Korea). Eight are platform products: Google DeepMind's Gemini Robotics, NVIDIA's
+30 entries, 16 US-based; the edition also covers AgiBot, Galbot, Galaxea, X Square Robot,
+Spirit AI, Astribot, Delta Intelligence, Ant Group's LingBot-VLA and Xiaomi-Robotics-1
+(China), Sereact and Black Forest Labs' FLUX 3 Action (Germany), Genesis AI (France),
+RLWRLD (South Korea) and Machenta (UK). Eight are platform products: Google DeepMind's Gemini Robotics, NVIDIA's
 Isaac GR00T, LingBot-VLA, Hugging Face's SmolVLA, Xiaomi-Robotics-1, FLUX 3 Action, the
 Toyota Research Institute's Large Behavior Models and Tesla's Optimus. Black Forest Labs is
 a private company whose main business is image and video models, so its robotics model is
@@ -1513,10 +1514,13 @@ drawn as a product line, as Toloka is on Robot Training Data. Judged and exclude
 and Boston Dynamics (builds a robot foundation model: their robots run Gemini Robotics,
 FieldAI's models and TRI's Large Behavior Models), CarbonSix (general-purpose: SigmaKit
 trains a separate model for each factory task), Huawei CloudRobo-WM1.2 (shown on real
-robots: its open-weight model, released November 30, has only simulator results so far)
-and Covariant (a company building it: Amazon hired its
-co-founders and licensed its models in August 2024, and nothing has been shown since). The
-map was built on December 10, 2026, with every row read that day.
+robots: its open-weight model, released November 30, has only simulator results so far),
+Mind Robotics and Archon Robotics (shown on real robots: no demonstration of either one's
+model yet), Agile Robots (builds a robot foundation model: its humanoid runs NVIDIA's
+GR00T) and Covariant (a company building it: Amazon hired its co-founders and licensed its
+models in August 2024, and nothing has been shown since). The map was built on December 10,
+2026, with every row read that day, and had its first full refresh on December 23, 2026,
+when Eka Robotics, Astribot, Tutor Intelligence and Machenta joined.
 
 **Between anchors.** As on the other maps, a company sits on the highest anchor one of
 its shipped models fully meets and is lifted toward the next only by evidence of that
@@ -1536,16 +1540,19 @@ met and plans do not lift.
   lift a company below 80.
 - *Task autonomy* (steps of 25). Toward 75, three pieces each lift by 5: long multi-step
   jobs of several minutes or more; doing them end to end in settings never seen; and
-  recovering from its own mistakes. Toward 100, three pieces each lift by 5: whole shifts
+  recovering from its own mistakes. A long job counts when its maker publishes its length,
+  in words or as a full video (Spirit v1.8's salad), so long tasks named without one do not
+  lift (WALL-OSS-1.0, Gemini Robotics 2.5, Lumo-2). Toward 100, three pieces each lift by 5: whole shifts
   unattended; at customer sites; doing paid work. A company that has not met 75 is not
   lifted by shifts of paid work (Dyna-1's 24-hour runs, Figure's BMW shifts, Sereact's
   24/7 cells), and tests in settings a company calls new without saying what was new
   show the 50 anchor in part (LingBot-VLA, Galaxea's G0.7), as do new tasks shown only in
-  simulation (RLWRLD's RLDX-1.1).
+  simulation (RLWRLD's RLDX-1.1) and new tasks done with help from remote staff (Tutor
+  Intelligence).
 - *Access* (steps of 25). An API described on a company's site but not offered
   self-serve shows the 75 anchor in part, +5 (Skild AI); downloadable weights whose
   licence is not stated, beside code under a licence that allows commercial use, are the
-  100 anchor in full but for that limit, +10 (X Square Robot). Weights under a company's
+  100 anchor in full but for that limit, +10 (AgiBot's EgoCraft). Weights under a company's
   own licence whose terms sit behind a sign-up gate are self-serve but not shown to allow
   commercial use, so they stay at 75 (FLUX 3 Action). Waitlists, promised open releases
   and plans to license do not lift.

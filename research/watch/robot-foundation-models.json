@@ -1,0 +1,1584 @@
+{
+ "market": "robot-foundation-models",
+ "runs": [
+  {
+   "date": "2026-12-23",
+   "pages": 104,
+   "counts": {
+    "blocked": 16,
+    "unanchored": 56,
+    "new": 25,
+    "fact-missing": 5,
+    "thin": 2
+   }
+  }
+ ],
+ "pages": {
+  "pi.website": {
+   "url": "https://www.pi.website/",
+   "company": "physical-intelligence",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/blog": {
+   "url": "https://www.pi.website/blog",
+   "company": "physical-intelligence",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/research": {
+   "url": "https://www.pi.website/research",
+   "company": "physical-intelligence",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/blog/api-beta": {
+   "url": "https://www.pi.website/blog/api-beta",
+   "company": "physical-intelligence",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/blog/pi07": {
+   "url": "https://www.pi.website/blog/pi07",
+   "company": "physical-intelligence",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/blog/pistar06": {
+   "url": "https://www.pi.website/blog/pistar06",
+   "company": "physical-intelligence",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "pi.website/research/memory": {
+   "url": "https://www.pi.website/research/memory",
+   "company": "physical-intelligence",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 429"
+  },
+  "generalistai.com": {
+   "url": "https://generalistai.com/",
+   "company": "generalist-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "31670a39cde9c665",
+   "length": 1734,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sereact.ai": {
+   "url": "https://sereact.ai/",
+   "company": "sereact",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "274659c6eeaed06b",
+   "length": 7607,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "fieldai.com": {
+   "url": "https://www.fieldai.com/",
+   "company": "fieldai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "abce638ce2c7b4c8",
+   "length": 3512,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "skild.ai": {
+   "url": "https://www.skild.ai/",
+   "company": "skild-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "787ab2f0eb80a80a",
+   "length": 1868,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "genesis.ai": {
+   "url": "https://www.genesis.ai/",
+   "company": "genesis-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f4205800ea230d0b",
+   "length": 418,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dyna.co": {
+   "url": "https://www.dyna.co/",
+   "company": "dyna-robotics",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "53ed64f81d647dfa",
+   "length": 4524,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog": {
+   "url": "https://generalistai.com/blog",
+   "company": "generalist-ai",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "36624ac8fce0ba08",
+   "length": 3392,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sereact.ai/company": {
+   "url": "https://sereact.ai/company",
+   "company": "sereact",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "b0c9f8f8ccc3915c",
+   "length": 2533,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dreamlabs.ai": {
+   "url": "https://www.dreamlabs.ai/",
+   "company": "dream-labs",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "32d137ac0f102629",
+   "length": 1823,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "fieldai.com/news": {
+   "url": "https://www.fieldai.com/news",
+   "company": "fieldai",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "198077c5807e7d65",
+   "length": 18311,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "skild.ai/blogs/omni-bodied": {
+   "url": "https://www.skild.ai/blogs/omni-bodied",
+   "company": "skild-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "0256596a16c8ae1a",
+   "length": 6403,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "dyna.co/news": {
+   "url": "https://www.dyna.co/news",
+   "company": "dyna-robotics",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "ed91a2c0a9e4528e",
+   "length": 1762,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "generalistai.com/about": {
+   "url": "https://generalistai.com/about",
+   "company": "generalist-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "bfee53303b052b55",
+   "length": 1697,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "sereact.ai/cortex": {
+   "url": "https://sereact.ai/cortex",
+   "company": "sereact",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "124cd3777e1269b5",
+   "length": 3163,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "fieldai.com/journey": {
+   "url": "https://www.fieldai.com/journey",
+   "company": "fieldai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "efeb4c817852d90b",
+   "length": 5654,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "skild.ai/blogs/reindustrial-revolution": {
+   "url": "https://www.skild.ai/blogs/reindustrial-revolution",
+   "company": "skild-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "d100d21c86ebd9b1",
+   "length": 6914,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dreamlabs.ai/research": {
+   "url": "https://www.dreamlabs.ai/research",
+   "company": "dream-labs",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "eff97fb1f6dd4689",
+   "length": 682,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "figure.ai": {
+   "url": "https://www.figure.ai/",
+   "company": "figure-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "c07d34f4a53826d1",
+   "length": 1031,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dyna.co/research": {
+   "url": "https://www.dyna.co/research",
+   "company": "dyna-robotics",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "4fed8632a3f6ba5b",
+   "length": 2694,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog/accelerating-the-next-phase-of-physical-ai": {
+   "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
+   "company": "generalist-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "10fa822e5a913c60",
+   "length": 4415,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "sereact.ai/posts/series-b": {
+   "url": "https://sereact.ai/posts/series-b",
+   "company": "sereact",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "5f1e43689710028c",
+   "length": 17327,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    2
+   ],
+   "status": "fact-missing"
+  },
+  "1x.tech": {
+   "url": "https://www.1x.tech/",
+   "company": "1x",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "d52f1338de93ebf3",
+   "length": 368,
+   "changed": "2026-12-23",
+   "status": "thin"
+  },
+  "skild.ai/blogs/s1": {
+   "url": "https://www.skild.ai/blogs/s1",
+   "company": "skild-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "0b82e159bfef834f",
+   "length": 24442,
+   "changed": "2026-12-23",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new"
+  },
+  "figure.ai/news": {
+   "url": "https://www.figure.ai/news",
+   "company": "figure-ai",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "de6b005f083f527c",
+   "length": 1877,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dreamlabs.ai/research/dream-1": {
+   "url": "https://www.dreamlabs.ai/research/dream-1",
+   "company": "dream-labs",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f0e2e079996d125e",
+   "length": 21533,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "dyna.co/dyna-2": {
+   "url": "https://www.dyna.co/dyna-2",
+   "company": "dyna-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "ad65d43ad224919a",
+   "length": 111514,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog/gen-0": {
+   "url": "https://generalistai.com/blog/gen-0",
+   "company": "generalist-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "be6c93ac4307fc42",
+   "length": 18650,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "1x.tech/about": {
+   "url": "https://www.1x.tech/about",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "46573e5d1f777f55",
+   "length": 2428,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "skild.ai/blogs/series-c": {
+   "url": "https://www.skild.ai/blogs/series-c",
+   "company": "skild-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "c030b57bdd6dbb28",
+   "length": 3535,
+   "changed": "2026-12-23",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new"
+  },
+  "figure.ai/news/f-03-at-bmw": {
+   "url": "https://www.figure.ai/news/f-03-at-bmw",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "3d35013d7c617b64",
+   "length": 3375,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dyna.co/dyna-2.1": {
+   "url": "https://www.dyna.co/dyna-2.1",
+   "company": "dyna-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "7fe749d74e4505f0",
+   "length": 57300,
+   "changed": "2026-12-23",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new"
+  },
+  "agibot.com": {
+   "url": "https://www.agibot.com/",
+   "company": "agibot",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "d9ae1eb05f2b4342",
+   "length": 2492,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog/gen-1": {
+   "url": "https://generalistai.com/blog/gen-1",
+   "company": "generalist-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "5c6e8b9a2228ada4",
+   "length": 19929,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "1x.tech/ai": {
+   "url": "https://www.1x.tech/ai",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "15d77b383f7d409e",
+   "length": 2443,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "skild.ai/blogs/skild-crosses-100m-arr": {
+   "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
+   "company": "skild-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "7162bac19516d311",
+   "length": 8642,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "figure.ai/news/figure-signs-agreement-with-catalyst-brands": {
+   "url": "https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "665f39dcc6f8fc4e",
+   "length": 2014,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "dyna.co/news/robotics-bubble": {
+   "url": "https://www.dyna.co/news/robotics-bubble",
+   "company": "dyna-robotics",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f80663385e241c78",
+   "length": 23980,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog/gen-1.5": {
+   "url": "https://generalistai.com/blog/gen-1.5",
+   "company": "generalist-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "b665500f149ced1d",
+   "length": 26260,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "agibot.com/news": {
+   "url": "https://www.agibot.com/news",
+   "company": "agibot",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "ed7c8cd3e335ee92",
+   "length": 2429,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "1x.tech/discover/1x-secures-100m-in-series-b-funding": {
+   "url": "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "18ea48ae5b016442",
+   "length": 3312,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "figure.ai/news/helix-02": {
+   "url": "https://www.figure.ai/news/helix-02",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "aa90cc3d3b8c3025",
+   "length": 11567,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "dyna.co/news/series-a": {
+   "url": "https://www.dyna.co/news/series-a",
+   "company": "dyna-robotics",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "9ec28baed864f200",
+   "length": 16640,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "galbot.com": {
+   "url": "https://www.galbot.com/",
+   "company": "galbot",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "72e5f35c09bdaa70",
+   "length": 903,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "generalistai.com/blog/gen-1.6": {
+   "url": "https://generalistai.com/blog/gen-1.6",
+   "company": "generalist-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "0a2d1ae3fda95433",
+   "length": 3495,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "1x.tech/discover/1x-world-model-lab": {
+   "url": "https://www.1x.tech/discover/1x-world-model-lab",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "98f2496042300270",
+   "length": 5441,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "figure.ai/news/helix-2-5-zero-shot-30-home-generalization": {
+   "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "78cf11fa3d4d7246",
+   "length": 14423,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "dyna.co/research/dyna-1": {
+   "url": "https://www.dyna.co/research/dyna-1",
+   "company": "dyna-robotics",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f611e34c51ee4384",
+   "length": 20319,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agibot.com/about": {
+   "url": "https://www.agibot.com/about",
+   "company": "agibot",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "160a5f7b8b5dd895",
+   "length": 8342,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "1x.tech/discover/neo-factory": {
+   "url": "https://www.1x.tech/discover/neo-factory",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "c156288aae51f341",
+   "length": 17482,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "galaxea-ai.com": {
+   "url": "https://www.galaxea-ai.com/",
+   "company": "galaxea",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "e3b0c44298fc1c14",
+   "length": 0,
+   "changed": "2026-12-23",
+   "status": "thin"
+  },
+  "figure.ai/news/production-at-bmw": {
+   "url": "https://www.figure.ai/news/production-at-bmw",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "81211ed2fe8a41af",
+   "length": 4161,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "dyna.co/research/scaling-customer-deployments": {
+   "url": "https://www.dyna.co/research/scaling-customer-deployments",
+   "company": "dyna-robotics",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "125db2d47ec8fd05",
+   "length": 44661,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "galbot.com/about": {
+   "url": "https://www.galbot.com/about/",
+   "company": "galbot",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "db37f5b97c4933ca",
+   "length": 2041,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    2
+   ],
+   "status": "fact-missing"
+  },
+  "1x.tech/neo": {
+   "url": "https://www.1x.tech/neo",
+   "company": "1x",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "5b31f7258938e2de",
+   "length": 5981,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "agibot.com/news/newsroom/post-133": {
+   "url": "https://www.agibot.com/news/newsroom/post-133",
+   "company": "agibot",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "905b1881539e65ea",
+   "length": 18777,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "figure.ai/news/series-c": {
+   "url": "https://www.figure.ai/news/series-c",
+   "company": "figure-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f1c50bc56d6bc390",
+   "length": 2467,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "x2robot.com": {
+   "url": "https://x2robot.com/",
+   "company": "x-square-robot",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "d21b5189a808291e",
+   "length": 6095,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "rhoda.ai": {
+   "url": "https://www.rhoda.ai/",
+   "company": "rhoda-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "15137a56e09d9588",
+   "length": 3668,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "galaxea-ai.com/leadership.html": {
+   "url": "https://galaxea-ai.com/leadership.html",
+   "company": "galaxea",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "a55776015614e5c7",
+   "length": 549,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "galaxea-ai.com/news": {
+   "url": "https://www.galaxea-ai.com/news",
+   "company": "galaxea",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "08645e4fd87262fa",
+   "length": 634,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "agibot.com/news/newsroom/post-134": {
+   "url": "https://www.agibot.com/news/newsroom/post-134",
+   "company": "agibot",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "fe0ac0d5d2ecf634",
+   "length": 10073,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x2robot.com/en": {
+   "url": "https://x2robot.com/en",
+   "company": "x-square-robot",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "894190af4854a944",
+   "length": 9279,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rhoda.ai/news": {
+   "url": "https://www.rhoda.ai/news",
+   "company": "rhoda-ai",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "47b97b629ee5e73b",
+   "length": 3747,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "nvidia.com/en-us/industries/robotics/isaac-groot": {
+   "url": "https://www.nvidia.com/en-us/industries/robotics/isaac-groot/",
+   "company": "nvidia-gr00t",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f8133c32329b96c5",
+   "length": 12153,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "spirit-ai.com": {
+   "url": "https://www.spirit-ai.com/",
+   "company": "spirit-ai",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "fb931310836bf8fa",
+   "length": 2849,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "deepmind.google/blog": {
+   "url": "https://deepmind.google/blog",
+   "company": "gemini-robotics",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "77198a7b95482ca9",
+   "length": 6917,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "huggingface.co/blog": {
+   "url": "https://huggingface.co/blog",
+   "company": "smolvla",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "7431c5fa54c85f87",
+   "length": 6320,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored",
+   "feeds": [
+    "https://huggingface.co/blog/feed.xml"
+   ]
+  },
+  "galaxea-ai.com/news/galaxea-g07.html": {
+   "url": "https://www.galaxea-ai.com/news/galaxea-g07.html",
+   "company": "galaxea",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "ba53f021f9c68204",
+   "length": 3058,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rhoda.ai/research": {
+   "url": "https://www.rhoda.ai/research",
+   "company": "rhoda-ai",
+   "kind": "blog",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "419e1a413c5e07e7",
+   "length": 1497,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "galaxea-ai.com/news/galaxea-jd-three-year-partnership.html": {
+   "url": "https://galaxea-ai.com/news/galaxea-jd-three-year-partnership.html",
+   "company": "galaxea",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "fee55ef4a69c8ded",
+   "length": 1637,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "x.com/delta_intelli": {
+   "url": "https://x.com/delta_intelli",
+   "company": "delta-intelligence",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt disallows https://x.com/delta_intelli"
+  },
+  "x.com/delta_intelli/status/2104500691838673242": {
+   "url": "https://x.com/delta_intelli/status/2104500691838673242",
+   "company": "delta-intelligence",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt disallows https://x.com/delta_intelli/status/2104500691838673242"
+  },
+  "deepmind.google/models/gemini-robotics": {
+   "url": "https://deepmind.google/models/gemini-robotics/",
+   "company": "gemini-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "51faa3c3414a7f4e",
+   "length": 10276,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    1
+   ],
+   "status": "fact-missing"
+  },
+  "rlwrld.ai": {
+   "url": "https://www.rlwrld.ai/",
+   "company": "rlwrld",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "huggingface.co/lerobot": {
+   "url": "https://huggingface.co/lerobot",
+   "company": "smolvla",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "a84e9fe2e1989128",
+   "length": 122827,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rhoda.ai/team": {
+   "url": "https://www.rhoda.ai/team",
+   "company": "rhoda-ai",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "b2052e56e3ca9520",
+   "length": 1518,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "robotics.xiaomi.com": {
+   "url": "https://robotics.xiaomi.com/",
+   "company": "xiaomi-robotics",
+   "kind": "home",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "bf5ace789208d429",
+   "length": 2466,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "technology.robbyant.com/lingbot-vla-v2": {
+   "url": "https://technology.robbyant.com/lingbot-vla-v2",
+   "company": "lingbot-vla",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "d5fd7ae7f3b71032",
+   "length": 5571,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "bfl.ai/models/flux-3-action": {
+   "url": "https://bfl.ai/models/flux-3-action",
+   "company": "flux-3-action",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f1307c682016fa74",
+   "length": 58033,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "rlwrld.ai/en": {
+   "url": "https://www.rlwrld.ai/en",
+   "company": "rlwrld",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "tri.global/news": {
+   "url": "https://www.tri.global/news",
+   "company": "tri-lbm",
+   "kind": "newsroom",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "36f89dfa29d0d1a7",
+   "length": 2098,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "deepmind.google/models/gemini-robotics/on-device": {
+   "url": "https://deepmind.google/models/gemini-robotics/on-device/",
+   "company": "gemini-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "32661a21e997d8bb",
+   "length": 5845,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "huggingface.co/lerobot/smolvla_base": {
+   "url": "https://huggingface.co/lerobot/smolvla_base",
+   "company": "smolvla",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "901b068850a5efd8",
+   "length": 8111,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rhoda.ai/news/press-release": {
+   "url": "https://www.rhoda.ai/news/press-release",
+   "company": "rhoda-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "8dd979acdc3b62dd",
+   "length": 6360,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "robotics.xiaomi.com/xiaomi-robotics-0.html": {
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+   "company": "xiaomi-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "3eab0fbd81c7d965",
+   "length": 6967,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "rlwrld.ai/en/insight/blog/14": {
+   "url": "https://www.rlwrld.ai/en/insight/blog/14",
+   "company": "rlwrld",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "tri.global/our-work/robotics": {
+   "url": "https://www.tri.global/our-work/robotics",
+   "company": "tri-lbm",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "26def156d135330d",
+   "length": 3084,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "huggingface.co/blog/smolvla": {
+   "url": "https://huggingface.co/blog/smolvla",
+   "company": "smolvla",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "8ed222f673b8cdcc",
+   "length": 67786,
+   "changed": "2026-12-23",
+   "facts": [
+    2,
+    2
+   ],
+   "status": "new",
+   "feeds": [
+    "https://huggingface.co/blog/feed.xml"
+   ]
+  },
+  "deepmind.google/models/gemini-robotics/vla": {
+   "url": "https://deepmind.google/models/gemini-robotics/vla/",
+   "company": "gemini-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "e750793eca07ca95",
+   "length": 6005,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "tesla.com/SI": {
+   "url": "https://www.tesla.com/SI",
+   "company": "tesla-optimus",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt answered HTTP 403"
+  },
+  "rhoda.ai/research/direct-video-action": {
+   "url": "https://www.rhoda.ai/research/direct-video-action",
+   "company": "rhoda-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "51aac31e36f5c0f5",
+   "length": 24735,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "robotics.xiaomi.com/xiaomi-robotics-1.html": {
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+   "company": "xiaomi-robotics",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "f46ca793fa967d54",
+   "length": 7762,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "rlwrld.ai/en/news/117": {
+   "url": "https://www.rlwrld.ai/en/news/117",
+   "company": "rlwrld",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  },
+  "deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence": {
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "company": "gemini-robotics",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "5e0b5d391127f3a3",
+   "length": 13356,
+   "changed": "2026-12-23",
+   "facts": [
+    1,
+    1
+   ],
+   "status": "new"
+  },
+  "rhoda.ai/research/mobile-dva": {
+   "url": "https://www.rhoda.ai/research/mobile-dva",
+   "company": "rhoda-ai",
+   "kind": "article",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 200,
+   "hash": "da18573d06fa1365",
+   "length": 17025,
+   "changed": "2026-12-23",
+   "facts": [
+    0,
+    0
+   ],
+   "status": "unanchored"
+  },
+  "assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf": {
+   "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+   "company": "tesla-optimus",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": null,
+   "status": "blocked",
+   "reason": "robots.txt unreachable (Error)"
+  },
+  "rlwrld.ai/en/news/62": {
+   "url": "https://www.rlwrld.ai/en/news/62",
+   "company": "rlwrld",
+   "kind": "product",
+   "checked": "2026-12-23",
+   "firstSeen": "2026-12-23",
+   "http": 403,
+   "status": "blocked",
+   "reason": "HTTP 403"
+  }
+ }
+}

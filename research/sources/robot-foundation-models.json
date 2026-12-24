@@ -26,6 +26,10 @@
         {
           "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
           "kind": "product"
+        },
+        {
+          "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+          "kind": "article"
         }
       ]
     },
@@ -57,6 +61,10 @@
         },
         {
           "url": "https://www.pi.website/research/memory",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.pi.website/blog/pi1",
           "kind": "article"
         }
       ]
@@ -146,6 +154,14 @@
         {
           "url": "https://sereact.ai/posts/series-b",
           "kind": "product"
+        },
+        {
+          "url": "https://sereact.ai/posts/cortex-2-learns-from-practice",
+          "kind": "article"
+        },
+        {
+          "url": "https://sereact.ai/posts/closed-training-loop-returns-handling",
+          "kind": "article"
         }
       ]
     },
@@ -154,6 +170,22 @@
         {
           "url": "https://www.genesis.ai/",
           "kind": "home"
+        },
+        {
+          "url": "https://www.genesis.ai/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://www.genesis.ai/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.genesis.ai/blog/meet-eno",
+          "kind": "article"
         }
       ]
     },
@@ -230,6 +262,10 @@
         {
           "url": "https://www.figure.ai/news/series-c",
           "kind": "article"
+        },
+        {
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "kind": "article"
         }
       ]
     },
@@ -286,6 +322,14 @@
         {
           "url": "https://www.agibot.com/news/newsroom/post-134",
           "kind": "article"
+        },
+        {
+          "url": "https://egocraft-research.github.io/",
+          "kind": "product"
+        },
+        {
+          "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Base",
+          "kind": "product"
         }
       ]
     },
@@ -334,6 +378,14 @@
         {
           "url": "https://x2robot.com/en",
           "kind": "product"
+        },
+        {
+          "url": "https://x2robot.com/en/blog/wall-oss-1",
+          "kind": "article"
+        },
+        {
+          "url": "https://x2robot.com/en/news/6b22525b6334a0c0c0f9cd34",
+          "kind": "article"
         }
       ]
     },
@@ -342,6 +394,18 @@
         {
           "url": "https://www.spirit-ai.com/",
           "kind": "home"
+        },
+        {
+          "url": "https://www.spirit-ai.com/en/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.spirit-ai.com/en/about",
+          "kind": "product"
+        },
+        {
+          "url": "https://www.spirit-ai.com/en/research/spirit-v1-8",
+          "kind": "article"
         }
       ]
     },
@@ -373,6 +437,10 @@
         },
         {
           "url": "https://www.rhoda.ai/research/mobile-dva",
+          "kind": "article"
+        },
+        {
+          "url": "https://www.rhoda.ai/news/rhoda-model-live-on-factory-floor",
           "kind": "article"
         }
       ]
@@ -470,6 +538,10 @@
         {
           "url": "https://x.com/delta_intelli/status/2104500691838673242",
           "kind": "product"
+        },
+        {
+          "url": "https://www.deltai.com/en",
+          "kind": "home"
         }
       ]
     },
@@ -494,6 +566,14 @@
         {
           "url": "https://bfl.ai/models/flux-3-action",
           "kind": "product"
+        },
+        {
+          "url": "https://bfl.ai/robotics",
+          "kind": "product"
+        },
+        {
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "kind": "article"
         }
       ]
     },
@@ -518,6 +598,66 @@
         {
           "url": "https://www.tesla.com/SI",
           "kind": "product"
+        }
+      ]
+    },
+    "eka-robotics": {
+      "pages": [
+        {
+          "url": "https://ekarobotics.com",
+          "kind": "home"
+        },
+        {
+          "url": "https://ekarobotics.com/blog",
+          "kind": "blog"
+        }
+      ]
+    },
+    "astribot": {
+      "pages": [
+        {
+          "url": "https://www.astribot.com/en",
+          "kind": "home"
+        },
+        {
+          "url": "https://www.astribot.com/en/news",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://www.astribot.com/en/AI/Lumo2",
+          "kind": "product"
+        }
+      ]
+    },
+    "tutor-intelligence": {
+      "pages": [
+        {
+          "url": "https://tutorintelligence.com",
+          "kind": "home"
+        },
+        {
+          "url": "https://tutorintelligence.com/blog",
+          "kind": "blog"
+        },
+        {
+          "url": "https://tutorintelligence.com/newsroom",
+          "kind": "newsroom"
+        },
+        {
+          "url": "https://tutorintelligence.com/pricing",
+          "kind": "product"
+        }
+      ]
+    },
+    "machenta": {
+      "pages": [
+        {
+          "url": "https://machenta.com",
+          "kind": "home"
+        },
+        {
+          "url": "https://machenta.com/blog",
+          "kind": "blog"
         }
       ]
     }

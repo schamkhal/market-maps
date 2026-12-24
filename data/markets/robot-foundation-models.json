@@ -14,7 +14,8 @@
       "China",
       "Germany",
       "France",
-      "South Korea"
+      "South Korea",
+      "UK"
     ],
     "scope": "Companies worldwide, judged on the same criteria; each profile gives the headquarters.",
     "inclusion": [
@@ -54,6 +55,21 @@
         "name": "Huawei CloudRobo-WM1.2",
         "fails": "Shown on real robots",
         "why": "Huawei Cloud released this world action model for one-armed, two-armed and wheeled robots with open weights on November 30, 2026; its published results come from simulator benchmarks, and no real-robot demonstration has been shown yet"
+      },
+      {
+        "name": "Mind Robotics",
+        "fails": "Shown on real robots",
+        "why": "Rivian spinout with more than $1 billion raised by May 2026, building a model and robots for factory work; it says it trains and tests on Rivian’s lines, but no demonstration or result of its model on a robot has been shown yet"
+      },
+      {
+        "name": "Archon Robotics",
+        "fails": "Shown on real robots",
+        "why": "Shanghai startup that raised a seed round of hundreds of millions of yuan (reported December 22, 2026) for a humanoid foundation model; only plans have been published so far"
+      },
+      {
+        "name": "Agile Robots",
+        "fails": "Builds a robot foundation model",
+        "why": "Munich robot maker ($500M Series F at an $8.5 billion valuation) whose Agile ONE SN humanoid is built on NVIDIA’s Isaac GR00T and which works with Google DeepMind: a robot maker whose robots run other companies’ models"
       }
     ],
     "axes": {
@@ -100,110 +116,38 @@
         "valuation": {
           "1x": {
             "form": "name",
-            "x": "right 7",
-            "y": "middle -1"
+            "x": "right 4",
+            "y": "middle 0"
           },
           "agibot": {
             "form": "stacked",
-            "x": "middle -38",
-            "y": "middle -15"
+            "x": "middle 0",
+            "y": "below 2"
+          },
+          "astribot": {
+            "form": "inline",
+            "x": "left 11",
+            "y": "middle -6"
           },
           "delta-intelligence": {
             "form": "name",
-            "x": "middle -6",
-            "y": "middle 13"
+            "x": "middle -37",
+            "y": "below 3"
           },
           "dream-labs": {
             "form": "name",
-            "x": "middle -3",
-            "y": "below 6"
+            "x": "middle -22",
+            "y": "below 3"
           },
           "dyna-robotics": {
             "form": "name",
             "x": "middle -48",
             "y": "middle -13"
           },
-          "figure-ai": {
+          "eka-robotics": {
             "form": "stacked",
-            "x": "middle 2",
+            "x": "middle 41",
             "y": "above 3"
-          },
-          "flux-3-action": {
-            "form": "stacked",
-            "x": "middle -45",
-            "y": "middle 9"
-          },
-          "galaxea": {
-            "form": "stacked",
-            "x": "middle -32",
-            "y": "middle -10"
-          },
-          "gemini-robotics": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle -2"
-          },
-          "genesis-ai": {
-            "form": "stacked",
-            "x": "middle 45",
-            "y": "middle -20"
-          },
-          "lingbot-vla": {
-            "form": "stacked",
-            "x": "right 2",
-            "y": "middle -10"
-          },
-          "rhoda-ai": {
-            "form": "stacked",
-            "x": "middle -6",
-            "y": "middle 27"
-          },
-          "smolvla": {
-            "form": "stacked",
-            "x": "middle 44",
-            "y": "middle 24"
-          },
-          "spirit-ai": {
-            "form": "inline",
-            "x": "right 5",
-            "y": "middle 2"
-          },
-          "tri-lbm": {
-            "form": "stacked",
-            "x": "middle -10",
-            "y": "below 4"
-          },
-          "xiaomi-robotics": {
-            "form": "stacked",
-            "x": "middle -61",
-            "y": "middle -11"
-          }
-        },
-        "raised": {
-          "1x": {
-            "form": "inline",
-            "x": "right 2",
-            "y": "middle -1"
-          },
-          "agibot": {
-            "form": "name",
-            "x": "left 4",
-            "y": "middle 0"
-          },
-          "delta-intelligence": {
-            "form": "stacked",
-            "x": "middle -43",
-            "y": "below 2"
-          },
-          "dream-labs": {
-            "form": "stacked",
-            "x": "middle -12",
-            "y": "middle 26"
-          },
-          "dyna-robotics": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -8"
           },
           "fieldai": {
             "form": "stacked",
@@ -212,18 +156,18 @@
           },
           "figure-ai": {
             "form": "stacked",
-            "x": "middle -16",
-            "y": "middle -26"
+            "x": "middle 2",
+            "y": "above 3"
           },
           "flux-3-action": {
             "form": "stacked",
-            "x": "middle -44",
-            "y": "middle 14"
+            "x": "middle -60",
+            "y": "middle 7"
           },
           "galaxea": {
-            "form": "stacked",
-            "x": "right 1",
-            "y": "middle -7"
+            "form": "inline",
+            "x": "left 0",
+            "y": "middle 1"
           },
           "galbot": {
             "form": "stacked",
@@ -232,33 +176,200 @@
           },
           "gemini-robotics": {
             "form": "stacked",
-            "x": "right 2",
-            "y": "middle 8"
+            "x": "middle -18",
+            "y": "below 0"
           },
-          "genesis-ai": {
-            "form": "stacked",
-            "x": "right 3",
-            "y": "middle -13"
-          },
-          "lingbot-vla": {
+          "generalist-ai": {
             "form": "inline",
             "x": "right 2",
             "y": "middle 0"
           },
+          "genesis-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "lingbot-vla": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle -2"
+          },
+          "machenta": {
+            "form": "name",
+            "x": "right 8",
+            "y": "below 5"
+          },
           "nvidia-gr00t": {
             "form": "stacked",
-            "x": "middle 0",
-            "y": "below 2"
+            "x": "middle 7",
+            "y": "below 3"
+          },
+          "physical-intelligence": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
           },
           "rhoda-ai": {
             "form": "stacked",
-            "x": "middle -10",
-            "y": "middle 31"
+            "x": "left 2",
+            "y": "middle 1"
           },
           "rlwrld": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 9"
+          },
+          "sereact": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "skild-ai": {
             "form": "stacked",
-            "x": "middle -28",
-            "y": "middle -8"
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "smolvla": {
+            "form": "stacked",
+            "x": "middle 13",
+            "y": "below 1"
+          },
+          "spirit-ai": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "tesla-optimus": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 14"
+          },
+          "tri-lbm": {
+            "form": "stacked",
+            "x": "middle 22",
+            "y": "below 4"
+          },
+          "tutor-intelligence": {
+            "form": "name",
+            "x": "left 0",
+            "y": "middle 2"
+          },
+          "x-square-robot": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "above 16"
+          },
+          "xiaomi-robotics": {
+            "form": "inline",
+            "x": "right 2",
+            "y": "middle -3"
+          }
+        },
+        "raised": {
+          "1x": {
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "agibot": {
+            "form": "name",
+            "x": "right 4",
+            "y": "middle 0"
+          },
+          "astribot": {
+            "form": "inline",
+            "x": "left 98",
+            "y": "middle 0"
+          },
+          "delta-intelligence": {
+            "form": "stacked",
+            "x": "middle -35",
+            "y": "below 3"
+          },
+          "dream-labs": {
+            "form": "stacked",
+            "x": "middle -12",
+            "y": "middle 26"
+          },
+          "dyna-robotics": {
+            "form": "stacked",
+            "x": "middle 42",
+            "y": "above 3"
+          },
+          "eka-robotics": {
+            "form": "stacked",
+            "x": "middle 35",
+            "y": "above 5"
+          },
+          "fieldai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "figure-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "flux-3-action": {
+            "form": "stacked",
+            "x": "middle -44",
+            "y": "middle 14"
+          },
+          "galaxea": {
+            "form": "inline",
+            "x": "left 4",
+            "y": "middle -1"
+          },
+          "galbot": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "gemini-robotics": {
+            "form": "stacked",
+            "x": "middle 5",
+            "y": "below 5"
+          },
+          "generalist-ai": {
+            "form": "inline",
+            "x": "right 5",
+            "y": "middle -6"
+          },
+          "genesis-ai": {
+            "form": "stacked",
+            "x": "right 2",
+            "y": "middle 0"
+          },
+          "lingbot-vla": {
+            "form": "inline",
+            "x": "right 7",
+            "y": "middle 0"
+          },
+          "machenta": {
+            "form": "stacked",
+            "x": "left 3",
+            "y": "middle 12"
+          },
+          "nvidia-gr00t": {
+            "form": "stacked",
+            "x": "middle 15",
+            "y": "below 3"
+          },
+          "physical-intelligence": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
+          },
+          "rhoda-ai": {
+            "form": "stacked",
+            "x": "left 4",
+            "y": "above 6"
+          },
+          "rlwrld": {
+            "form": "inline",
+            "x": "right 3",
+            "y": "middle 8"
           },
           "sereact": {
             "form": "stacked",
@@ -271,34 +382,41 @@
             "y": "middle 0"
           },
           "smolvla": {
-            "form": "stacked",
-            "x": "middle 22",
-            "y": "below 1"
+            "form": "inline",
+            "x": "left 2",
+            "y": "middle -3"
           },
           "spirit-ai": {
-            "form": "name",
-            "x": "left 6",
-            "y": "middle 8"
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 0"
           },
           "tesla-optimus": {
             "form": "stacked",
-            "x": "middle 23",
-            "y": "below 2"
+            "x": "middle 24",
+            "y": "below 3"
           },
           "tri-lbm": {
             "form": "stacked",
-            "x": "middle 54",
-            "y": "below 3"
+            "x": "middle 24",
+            "y": "below 8"
+          },
+          "tutor-intelligence": {
+            "form": "stacked",
+            "x": "left 2",
+            "y": "middle 8"
           },
           "x-square-robot": {
             "form": "name",
-            "x": "left 4",
-            "y": "middle 0"
+            "x": "right 4",
+            "y": "middle 0",
+            "keep": true
           },
           "xiaomi-robotics": {
-            "form": "stacked",
-            "x": "middle -53",
-            "y": "middle -13"
+            "form": "inline",
+            "x": "right 23",
+            "y": "above 30",
+            "keep": true
           }
         }
       },
@@ -309,20 +427,45 @@
             "x": "left 3",
             "y": "middle -10"
           },
+          "astribot": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle -6"
+          },
           "dream-labs": {
             "form": "stacked",
             "x": "middle 3",
             "y": "below 2"
+          },
+          "eka-robotics": {
+            "form": "stacked",
+            "x": "right 5",
+            "y": "middle -7"
           },
           "flux-3-action": {
             "form": "stacked",
             "x": "middle -47",
             "y": "middle 10"
           },
+          "gemini-robotics": {
+            "form": "stacked",
+            "x": "left 8",
+            "y": "middle -3"
+          },
           "lingbot-vla": {
             "form": "stacked",
             "x": "left 2",
-            "y": "middle 11"
+            "y": "middle 1"
+          },
+          "machenta": {
+            "form": "name",
+            "x": "left 3",
+            "y": "above 0"
+          },
+          "nvidia-gr00t": {
+            "form": "stacked",
+            "x": "right 4",
+            "y": "middle 4"
           },
           "smolvla": {
             "form": "stacked",
@@ -331,8 +474,8 @@
           },
           "spirit-ai": {
             "form": "stacked",
-            "x": "middle -23",
-            "y": "below 3"
+            "x": "middle -35",
+            "y": "middle 26"
           },
           "tesla-optimus": {
             "form": "stacked",
@@ -341,25 +484,35 @@
           },
           "tri-lbm": {
             "form": "stacked",
-            "x": "middle -7",
+            "x": "right 6",
             "y": "middle -12"
+          },
+          "tutor-intelligence": {
+            "form": "name",
+            "x": "middle 9",
+            "y": "below 2"
+          },
+          "x-square-robot": {
+            "form": "stacked",
+            "x": "middle 41",
+            "y": "middle 29"
           },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "middle 62",
-            "y": "middle 25"
+            "x": "middle 24",
+            "y": "middle -24"
           }
         },
         "raised": {
           "1x": {
             "form": "stacked",
-            "x": "left 4",
-            "y": "middle -11"
+            "x": "middle -26",
+            "y": "middle 7"
           },
-          "agibot": {
-            "form": "name",
-            "x": "left 3",
-            "y": "middle -3"
+          "astribot": {
+            "form": "inline",
+            "x": "middle -2",
+            "y": "middle -20"
           },
           "delta-intelligence": {
             "form": "stacked",
@@ -368,22 +521,42 @@
           },
           "dream-labs": {
             "form": "stacked",
-            "x": "right 2",
-            "y": "middle -1"
+            "x": "middle -2",
+            "y": "middle -16"
+          },
+          "eka-robotics": {
+            "form": "stacked",
+            "x": "right 3",
+            "y": "middle -14"
           },
           "flux-3-action": {
             "form": "stacked",
             "x": "middle 42",
             "y": "below 1"
           },
+          "gemini-robotics": {
+            "form": "inline",
+            "x": "right 6",
+            "y": "middle -4"
+          },
+          "generalist-ai": {
+            "form": "stacked",
+            "x": "left 5",
+            "y": "middle 9"
+          },
           "lingbot-vla": {
             "form": "stacked",
             "x": "left 5",
             "y": "middle 6"
           },
-          "rhoda-ai": {
+          "machenta": {
             "form": "stacked",
-            "x": "right 5",
+            "x": "middle -35",
+            "y": "middle -12"
+          },
+          "nvidia-gr00t": {
+            "form": "inline",
+            "x": "right 10",
             "y": "middle 6"
           },
           "spirit-ai": {
@@ -393,28 +566,28 @@
           },
           "tesla-optimus": {
             "form": "stacked",
-            "x": "middle 30",
-            "y": "above 5"
+            "x": "right 1",
+            "y": "middle -16"
           },
           "tri-lbm": {
             "form": "stacked",
-            "x": "middle -54",
-            "y": "middle -18"
+            "x": "right 2",
+            "y": "middle -12"
           },
           "x-square-robot": {
             "form": "name",
-            "x": "middle -45",
-            "y": "above 1"
+            "x": "middle 51",
+            "y": "middle 12"
           },
           "xiaomi-robotics": {
             "form": "stacked",
-            "x": "middle 66",
-            "y": "middle 25"
+            "x": "middle 21",
+            "y": "middle -20"
           }
         }
       }
     },
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-23",
     "scoreLog": [
       {
         "date": "2026-12-14",
@@ -439,6 +612,82 @@
             "from": 80,
             "to": 90,
             "why": "π1 ran a Dexmate Vega-1P mobile manipulator and a FANUC CRX-30iA industrial arm zero-shot in the real world, robots unlike any in its training set, but PI says consistent zero-shot performance on complex tasks remains a difficult problem: the 100 anchor in full but for that one stated limit, a lift of 10 from the 80 anchor, as for Skild Brain."
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "note": "December 23 refresh, the map’s first full one, approved by the owner. Ten scores moved on pages read that day. Four companies were added (Eka Robotics, Astribot, Tutor Intelligence and Machenta), scored against the same anchors and lift criteria, and Mind Robotics, Archon Robotics and Agile Robots were judged and excluded.",
+        "changes": [
+          {
+            "id": "rhoda-ai",
+            "axis": "access",
+            "from": 25,
+            "to": 50,
+            "why": "DVA went live in production at a German car maker, which Rhoda says is not a pilot: sold, the 50 anchor."
+          },
+          {
+            "id": "sereact",
+            "axis": "autonomy",
+            "from": 50,
+            "to": 55,
+            "why": "Cortex 2.6 recovers from its own mistakes on real robots, one piece of the 75 anchor: a lift of 5."
+          },
+          {
+            "id": "genesis-ai",
+            "axis": "autonomy",
+            "from": 0,
+            "to": 25,
+            "why": "GENE-26.5 runs many household, laboratory and factory tasks with one model, the 25 anchor; the 0 rested on TechCrunch’s box-packing demonstration alone."
+          },
+          {
+            "id": "spirit-ai",
+            "axis": "autonomy",
+            "from": 25,
+            "to": 60,
+            "why": "Spirit v1.8 was tested on 66 unseen task scenarios (the 50 anchor), does household jobs of several minutes in real homes and retries failed actions: two pieces of the 75 anchor, each a lift of 5."
+          },
+          {
+            "id": "agibot",
+            "axis": "autonomy",
+            "from": 30,
+            "to": 50,
+            "why": "EgoCraft was tested zero-shot on 100 tasks, 20 with novel objects: the 50 anchor."
+          },
+          {
+            "id": "agibot",
+            "axis": "access",
+            "from": 75,
+            "to": 85,
+            "why": "EgoCraft’s weights are downloadable with no licence stated, beside Apache-2.0 code: the 100 anchor in full but for that limit, a lift of 10 above the 75 anchor."
+          },
+          {
+            "id": "x-square-robot",
+            "axis": "embodiment",
+            "from": 20,
+            "to": 40,
+            "why": "WALL-B also runs six-axis arms at fixed workstations, a second kind of robot body: the 40 anchor."
+          },
+          {
+            "id": "x-square-robot",
+            "axis": "autonomy",
+            "from": 60,
+            "to": 55,
+            "why": "X Square names long-horizon tasks but publishes no lengths, so the lift of 5 for long jobs is withdrawn; the 75 anchor asks for jobs of several minutes or more."
+          },
+          {
+            "id": "x-square-robot",
+            "axis": "access",
+            "from": 85,
+            "to": 100,
+            "why": "Pretrained WALL-OSS-1.0-lite weights are out under Apache-2.0, as a preview: the 100 anchor."
+          },
+          {
+            "id": "gemini-robotics",
+            "axis": "autonomy",
+            "from": 55,
+            "to": 50,
+            "why": "The Mercedes-Benz kitting job has no stated length, so the lift of 5 for long jobs is withdrawn, as for X Square Robot."
           }
         ]
       }
@@ -509,7 +758,7 @@
         ],
         "confidence": "reported",
         "postMoneyConfidence": "minimum",
-        "note": "Skild says the round values it at over $14 billion. Its Series A (July 9, 2024) raised $300M at a $1.5B valuation; The Real Deal cited a $4.5B valuation in July 2025. Total funding shown is the two rounds Skild announced, a lower bound.",
+        "note": "Skild says the round values it at over $14 billion. Its Series A (July 9, 2024) raised $300M at a $1.5B valuation; The Real Deal cited a $4.5B valuation in July 2025. TechCrunch says its CEO told Bloomberg that Skild has raised more than $2 billion to date, the total shown; that includes a mid-2025 round whose size was never disclosed.",
         "source": {
           "url": "https://www.skild.ai/blogs/series-c",
           "publisher": "Skild AI",
@@ -517,15 +766,21 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 1700000000,
+        "totalRaisedUsd": 2000000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
-          "url": "https://www.skild.ai/blogs/series-c",
-          "publisher": "Skild AI",
+          "url": "https://techcrunch.com/2026/01/14/robotic-software-maker-skild-ai-hits-14b-valuation/",
+          "publisher": "TechCrunch",
           "date": "2026-01-14"
         }
       },
       "news": [
+        {
+          "title": "Self-improvement in the physical world",
+          "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+          "publisher": "Skild AI",
+          "date": "2026-12-09"
+        },
         {
           "title": "Skild AI crosses $100M in annual recurring revenue",
           "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
@@ -593,10 +848,64 @@
           "url": "https://therealdeal.com/san-francisco/2025/07/17/skild-leases-former-roblox-offices-in-san-mateo/",
           "publisher": "The Real Deal",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Skild AI site: one omni-bodied brain for any robot",
+          "url": "https://www.skild.ai/",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "S1: one video prompt, unseen tasks, ten-minute horizons",
+          "url": "https://www.skild.ai/blogs/s1",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Omni-bodied: robots excluded from training, tested zero-shot",
+          "url": "https://www.skild.ai/blogs/omni-bodied",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series C: valuation over $14B; four kinds of robot",
+          "url": "https://www.skild.ai/blogs/series-c",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$100M ARR and 60+ paying customers",
+          "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "ABB Robotics and Universal Robots partnerships",
+          "url": "https://www.skild.ai/blogs/reindustrial-revolution",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Self-improvement: one-hour uncut AirPods run",
+          "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenShell: S1 on a Dexmate office concierge",
+          "url": "https://www.skild.ai/blogs/openshell",
+          "publisher": "Skild AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "CEO: more than $2 billion raised to date",
+          "url": "https://techcrunch.com/2026/01/14/robotic-software-maker-skild-ai-hits-14b-valuation/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "physical-intelligence",
@@ -795,10 +1104,52 @@
           "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
           "publisher": "Forbes",
           "date": "2026-12-18"
+        },
+        {
+          "title": "PI site: Pi API waitlist, π1 newest",
+          "url": "https://www.pi.website/",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "π0.7: new tasks from language commands",
+          "url": "https://www.pi.website/blog/pi07",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Pi API beta: partner deployments",
+          "url": "https://www.pi.website/blog/api-beta",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "π*0.6: all-day and hours-long runs in a new home",
+          "url": "https://www.pi.website/blog/pistar06",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "MEM: tasks up to fifteen minutes",
+          "url": "https://www.pi.website/research/memory",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "PI research papers: no newer model",
+          "url": "https://www.pi.website/research",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "PI blog: π1 is the newest post",
+          "url": "https://www.pi.website/blog",
+          "publisher": "Physical Intelligence",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-23",
       "earlierRounds": [
         {
           "series": "Series B",
@@ -908,6 +1259,12 @@
       },
       "news": [
         {
+          "title": "Kajima: full-scale deployment of robots with general-purpose autonomy software on construction sites",
+          "url": "https://www.fieldai.com/news",
+          "publisher": "FieldAI",
+          "date": "2026-11-05"
+        },
+        {
           "title": "Robotics AI developer FieldAI reportedly raising $700M in funding",
           "url": "https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/",
           "publisher": "SiliconANGLE",
@@ -956,10 +1313,40 @@
           "url": "https://siliconangle.com/2026/10/02/robotics-ai-developer-fieldai-reportedly-raising-700m-in-funding/",
           "publisher": "SiliconANGLE",
           "date": "2026-12-10"
+        },
+        {
+          "title": "FieldAI site: one model, unseen environments, three continents",
+          "url": "https://www.fieldai.com/",
+          "publisher": "FieldAI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "FieldAI news: Kajima full-scale deployment, HTX, Bechtel",
+          "url": "https://www.fieldai.com/news",
+          "publisher": "FieldAI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "FieldAI journey: founded 2023",
+          "url": "https://www.fieldai.com/journey",
+          "publisher": "FieldAI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "FieldAI solutions: autonomy software for many mobile robots",
+          "url": "https://www.fieldai.com/solutions",
+          "publisher": "FieldAI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$700M at $10B still being raised",
+          "url": "https://thenextweb.com/news/fieldai-10b-europe-robot-brains",
+          "publisher": "The Next Web",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "generalist-ai",
@@ -1052,13 +1439,18 @@
           "Notable",
           "Bezos Expeditions"
         ],
-        "confidence": "manual",
-        "postMoneyConfidence": "manual",
-        "note": "Entered manually: a $600M Series B1 in SAFE notes led by Radical Ventures and 8VC, closing on August 25, 2026, at a $2.4B pre-money valuation, so $3B post-money, with its investor list (Bezos Expeditions is from Generalist’s announcement). Generalist announced the round on June 4, 2026 at $400M, bringing its total raised to more than half a billion dollars; SiliconANGLE and Bloomberg then reported a $2B valuation.",
+        "confidence": "reported",
+        "postMoneyConfidence": "reported",
+        "note": "TechCrunch reported on August 25, 2026, citing two people with knowledge of the funding, that an extension of nearly $200M led by 8VC brought the round to $600M and the valuation to $3B. Generalist had announced it on June 4, 2026 at $400M, led by Radical Ventures, bringing its total raised to more than half a billion dollars; SiliconANGLE and Bloomberg then reported a $2B valuation. Entered manually: the Series B1 name, SAFE notes, the August 25 closing day, the $2.4B pre-money valuation, the investor list (Bezos Expeditions is from Generalist’s announcement) and total funding.",
         "source": {
-          "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
-          "publisher": "Generalist AI",
-          "date": "2026-06-04"
+          "url": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+          "publisher": "TechCrunch",
+          "date": "2026-08-25"
+        },
+        "postMoneySource": {
+          "url": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+          "publisher": "TechCrunch",
+          "date": "2026-08-25"
         }
       },
       "metrics": {
@@ -1071,6 +1463,12 @@
           "url": "https://generalistai.com/blog/gen-1.6",
           "publisher": "Generalist AI",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Robotics startup Generalist reaches $3B valuation, sources say",
+          "url": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+          "publisher": "TechCrunch",
+          "date": "2026-08-25"
         },
         {
           "title": "GEN-1.5",
@@ -1139,6 +1537,60 @@
           "url": "https://www.therobotreport.com/generalist-raises-400m-to-scale-its-general-purpose-ai-models/",
           "publisher": "The Robot Report",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Generalist site: GEN-1.6 waitlist",
+          "url": "https://generalistai.com/",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About: embodied foundation models",
+          "url": "https://generalistai.com/about",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Generalist blog: GEN-1.6 is the newest post",
+          "url": "https://generalistai.com/blog",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GEN-1.6: early access partners",
+          "url": "https://generalistai.com/blog/gen-1.6",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GEN-1.5: recovery and generalization",
+          "url": "https://generalistai.com/blog/gen-1.5",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GEN-1: more than an hour of kitting auto parts",
+          "url": "https://generalistai.com/blog/gen-1",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GEN-0: single arms and a semi-humanoid",
+          "url": "https://generalistai.com/blog/gen-0",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$400M round; more than $500M in total",
+          "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
+          "publisher": "Generalist AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series B extension: $600M in all, $3B valuation",
+          "url": "https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b-valuation-sources-say/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-23"
         }
       ],
       "locked": [
@@ -1151,7 +1603,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-23",
       "earlierRounds": [
         {
           "series": "Series A",
@@ -1330,13 +1782,37 @@
           "url": "https://docs.dreamlabs.ai/one-arm-so101/",
           "publisher": "Dream Labs",
           "date": "2026-12-14"
+        },
+        {
+          "title": "Dream Labs site: Dream API, Robot Playground, fine-tuning",
+          "url": "https://www.dreamlabs.ai/",
+          "publisher": "Dream Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dream Labs research: no post after Dream-1",
+          "url": "https://www.dreamlabs.ai/research",
+          "publisher": "Dream Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dream-1: Microduck clip is a rendered animation",
+          "url": "https://www.dreamlabs.ai/research/dream-1",
+          "publisher": "Dream Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "One-arm SO-101 docs: limited support",
+          "url": "https://docs.dreamlabs.ai/one-arm-so101",
+          "publisher": "Dream Labs",
+          "date": "2026-12-23"
         }
       ],
       "locked": [
         "lastRound.postMoneyUsd",
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "sereact",
@@ -1365,15 +1841,19 @@
         }
       ],
       "parent": null,
-      "traction": "More than 200 systems live across Europe and over 1 billion production picks, with one pick in about 53,000 needing remote help (April 27, 2026); customers include BMW, Mercedes-Benz, Daimler Truck, PepsiCo, Austrian Post, bol. and Rohlik Group. Its site now cites 300+ deployments in Europe and the US.",
+      "traction": "More than 300 live systems across Europe and the US and over 2 billion production picks, with about one pick in 53,000 needing remote help (its site, December 2026); customers include BMW, Mercedes-Benz, Daimler Truck, PepsiCo, Austrian Post, bol. and Rohlik Group. In October 2026 it put returns handling live for Zalando at CEVA Logistics and partnered with Teradyne Robotics.",
       "axes": {
         "embodiment": {
           "score": 65,
           "rationale": "Cortex runs single-arm picking cells, two-armed returns stations and humanoid robots: three kinds of robot body, the 60 anchor. SiliconANGLE adds mobile manipulators, which Sereact’s own pages do not show: a fourth kind in part, a lift of 5."
         },
         "autonomy": {
-          "score": 50,
-          "rationale": "Cortex picks and handles goods at hundreds of customer sites without being programmed for each task: short tasks in places and with goods it was not trained on, the 50 anchor. Sereact does not describe long multi-step jobs or recovery; its 24/7 operation for paying customers is evidence of the 100 anchor, which does not lift it."
+          "score": 55,
+          "rationale": "Cortex picks and handles goods at hundreds of customer sites without being programmed for each task: short tasks in places and with goods it was not trained on, the 50 anchor. By practising on real robots, Cortex 2.6 learned to recover from its own mistakes, re-grasping after a failed grasp: one piece of the 75 anchor, a lift of 5. Sereact does not describe long multi-step jobs; its 24/7 operation for paying customers is evidence of the 100 anchor, which does not lift it.",
+          "product": "Cortex 2.6",
+          "evidence": [
+            "https://sereact.ai/posts/cortex-2-learns-from-practice"
+          ]
         },
         "access": {
           "score": 50,
@@ -1415,6 +1895,24 @@
         }
       },
       "news": [
+        {
+          "title": "Nebius, Sereact, CEVA and Zalando close the training loop for robotic returns handling",
+          "url": "https://sereact.ai/posts/closed-training-loop-returns-handling",
+          "publisher": "Sereact",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "Teradyne Robotics and Sereact partner on physical AI for retail and logistics",
+          "url": "https://universal-robots.com/news-and-media/news-center/teradyne-robotics-and-sereact-partner-to-scale-physical-ai-solutions-for-retail-and-logistics/",
+          "publisher": "Universal Robots",
+          "date": "2026-10-21"
+        },
+        {
+          "title": "Cortex 2.6 learns from practice",
+          "url": "https://sereact.ai/posts/cortex-2-learns-from-practice",
+          "publisher": "Sereact",
+          "date": "2026-10-15"
+        },
         {
           "title": "Sereact raises $110M to scale its AI robotic brain and expand in the US",
           "url": "https://siliconangle.com/2026/04/27/sereact-raises-110m-scale-ai-robotic-brain-expand-us/",
@@ -1464,10 +1962,52 @@
           "url": "https://sereact.ai/posts/cortex-2-learns-from-practice",
           "publisher": "Sereact",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Sereact site: 300+ live systems, 2B+ picks",
+          "url": "https://sereact.ai/",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Cortex: runs every Sereact robot in production",
+          "url": "https://sereact.ai/cortex",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Sereact company: Stuttgart, Schlieren and Boston",
+          "url": "https://sereact.ai/company",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series B: $110M; over $140M to date",
+          "url": "https://sereact.ai/posts/series-b",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Cortex 2.6: recovers from its own mistakes",
+          "url": "https://sereact.ai/posts/cortex-2-learns-from-practice",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Returns handling for Zalando at CEVA",
+          "url": "https://sereact.ai/posts/closed-training-loop-returns-handling",
+          "publisher": "Sereact",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Teradyne Robotics partnership",
+          "url": "https://universal-robots.com/news-and-media/news-center/teradyne-robotics-and-sereact-partner-to-scale-physical-ai-solutions-for-retail-and-logistics/",
+          "publisher": "Universal Robots",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "genesis-ai",
@@ -1477,14 +2017,15 @@
         "GENE",
         "Eno",
         "Genesis World",
-        "Genesis AI SAS"
+        "Genesis AI SAS",
+        "GENE-26.5"
       ],
       "class": "independent",
       "category": "own-robots",
       "region": "France",
       "hq": "Paris, France",
       "website": "https://www.genesis.ai",
-      "description": "Builds general-purpose robots end to end: GENE, a robot foundation model trained on data from sensor-equipped gloves worn by people at work, and Eno, a two-armed mobile robot. It has built 30 to 40 Enos and is piloting them with a handful of customers (November 2026).",
+      "description": "Builds general-purpose robots end to end: GENE, a robot foundation model trained on data from sensor-equipped gloves worn by people at work, and Eno, a two-armed mobile robot. GENE-26.5 (May 2026) runs a set of household, laboratory and factory tasks with one model. It has built 30 to 40 Enos and is piloting them with a handful of customers (November 2026).",
       "founded": 2024,
       "founders": [
         {
@@ -1504,8 +2045,12 @@
           "rationale": "TechCrunch saw the model run one set-up, a pair of off-the-shelf robot arms; Eno was not ready to demonstrate its abilities: one robot, the 0 anchor."
         },
         "autonomy": {
-          "score": 0,
-          "rationale": "The model packed and labelled boxes in a demonstration for TechCrunch and fumbled a box on the reporter’s rerun: a single task in the set-up it was trained in, the 0 anchor. Genesis says GENE approaches human-level dexterity on some complex tasks, which is not shown."
+          "score": 25,
+          "rationale": "GENE-26.5 runs a set of household, laboratory and factory tasks, from cooking to pipetting and wire harnessing, as one model with shared weights: many skills in set-ups like its training, the 25 anchor. Most of the harder skills first need up to an hour of robot data for that task, and no tests in unseen places or with unseen objects are described, so the 50 anchor is not shown.",
+          "product": "GENE-26.5",
+          "evidence": [
+            "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level"
+          ]
         },
         "access": {
           "score": 25,
@@ -1579,6 +2124,12 @@
           "url": "https://theaiinsider.tech/2026/11/17/genesis-ai-raises-500m-series-a-funding-to-develop-general-purpose-robots/",
           "publisher": "The AI Insider",
           "date": "2026-11-17"
+        },
+        {
+          "title": "GENE-26.5: advancing robotic manipulation to human level",
+          "url": "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level",
+          "publisher": "Genesis AI",
+          "date": "2026-05-07"
         }
       ],
       "checks": [
@@ -1617,10 +2168,28 @@
           "url": "https://news.crunchbase.com/venture/robot-factory-workers-genesis-ai-fundraise/",
           "publisher": "Crunchbase News",
           "date": "2026-12-13"
+        },
+        {
+          "title": "Genesis site: Eno waitlist, deployments by the end of 2026",
+          "url": "https://www.genesis.ai/",
+          "publisher": "Genesis AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GENE-26.5: many tasks with one model",
+          "url": "https://www.genesis.ai/blog/gene-26-5-advancing-robotic-manipulation-to-human-level",
+          "publisher": "Genesis AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Meet Eno: production planned by the end of 2026",
+          "url": "https://www.genesis.ai/blog/meet-eno",
+          "publisher": "Genesis AI",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-13"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "dyna-robotics",
@@ -1784,6 +2353,60 @@
           "url": "https://www.dyna.co/news",
           "publisher": "Dyna Robotics",
           "date": "2026-12-11"
+        },
+        {
+          "title": "Dyna site: hospitality, logistics and factory work",
+          "url": "https://www.dyna.co/",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dyna-2.1: one hour, uncut",
+          "url": "https://www.dyna.co/dyna-2.1",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dyna-2: zero-shot production-grade performance",
+          "url": "https://www.dyna.co/dyna-2",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dyna newsroom: no new round",
+          "url": "https://www.dyna.co/news",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series A: $120M",
+          "url": "https://www.dyna.co/news/series-a",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Ten months in production",
+          "url": "https://www.dyna.co/news/robotics-bubble",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dyna research: Dyna-2.1 is the newest model",
+          "url": "https://www.dyna.co/research",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Dyna-1: 850+ napkins in 24 hours",
+          "url": "https://www.dyna.co/research/dyna-1",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Scaling deployments: hundreds of robots planned by mid-2027",
+          "url": "https://www.dyna.co/research/scaling-customer-deployments",
+          "publisher": "Dyna Robotics",
+          "date": "2026-12-23"
         }
       ],
       "locked": [
@@ -1792,7 +2415,7 @@
         "metrics.totalRaisedUsd",
         "earlierRounds"
       ],
-      "lastVerified": "2026-12-11",
+      "lastVerified": "2026-12-23",
       "earlierRounds": [
         {
           "series": "Seed",
@@ -1832,11 +2455,16 @@
       "class": "independent",
       "category": "own-robots",
       "region": "US",
-      "hq": null,
+      "hq": "San Jose, CA",
       "website": "https://www.figure.ai",
       "description": "Builds Figure 03, a general-purpose humanoid robot, and Helix, the vision-language-action model that runs it. Helix 2.5 (September 2026) works zero-shot in homes it has never seen; Figure 02 robots worked ten-hour shifts on BMW’s Spartanburg assembly line for eleven months.",
-      "founded": null,
-      "founders": [],
+      "founded": 2022,
+      "founders": [
+        {
+          "name": "Brett Adcock",
+          "role": "Founder & CEO"
+        }
+      ],
       "parent": null,
       "traction": "An 11-month Figure 02 deployment at BMW Group Plant Spartanburg, on 10-hour shifts Monday to Friday, with 90,000+ parts loaded (November 2025); a commercial agreement with Catalyst Brands to deploy humanoids in its distribution network, starting in Reno (May 26, 2026).",
       "axes": {
@@ -1875,7 +2503,7 @@
         ],
         "confidence": "minimum",
         "postMoneyConfidence": "reported",
-        "note": "Figure says the round exceeded $1 billion in committed capital, at a $39 billion post-money valuation. No later round has been announced. Total funding shown is this round, a lower bound.",
+        "note": "Figure says the round exceeded $1 billion in committed capital, at a $39 billion post-money valuation. No later round has been announced. Total funding shown is this round plus the $675M Series B and $70M Series A that TechCrunch reported, a lower bound; the $100M its founder put in at the start is not counted.",
         "source": {
           "url": "https://www.figure.ai/news/series-c",
           "publisher": "Figure AI",
@@ -1883,7 +2511,7 @@
         }
       },
       "metrics": {
-        "totalRaisedUsd": 1000000000,
+        "totalRaisedUsd": 1745000000,
         "totalRaisedConfidence": "minimum",
         "totalRaisedSource": {
           "url": "https://www.figure.ai/news/series-c",
@@ -1892,6 +2520,12 @@
         }
       },
       "news": [
+        {
+          "title": "The Loop: 400 robots learning to wash dishes around the clock",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "publisher": "Figure AI",
+          "date": "2026-12-22"
+        },
         {
           "title": "Helix 2.5: zero-shot generalization to 30 homes",
           "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
@@ -1959,10 +2593,118 @@
           "url": "https://www.figure.ai/news/series-c",
           "publisher": "Figure AI",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Figure site: Figure 03 and Helix",
+          "url": "https://www.figure.ai/",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Figure news: The Loop is the newest post",
+          "url": "https://www.figure.ai/news",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "The Loop: 400 robots learning dishwashing",
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Helix 2.5: 30 unseen homes",
+          "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Helix 02: four-minute dishwasher task",
+          "url": "https://www.figure.ai/news/helix-02",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "BMW: 90,000+ parts, 30,000+ vehicles",
+          "url": "https://www.figure.ai/news/production-at-bmw",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Figure 03 at BMW Spartanburg",
+          "url": "https://www.figure.ai/news/f-03-at-bmw",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Catalyst Brands commercial agreement",
+          "url": "https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series C: over $1B at $39B",
+          "url": "https://www.figure.ai/news/series-c",
+          "publisher": "Figure AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$675M Series B at $2.6B; $70M Series A; founder Brett Adcock",
+          "url": "https://techcrunch.com/2024/02/29/figure-rides-the-humanoid-robot-hype-wave-to-2-6b-valuation-and-openai-collab/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Founded 2022 by Brett Adcock; San Jose",
+          "url": "https://en.wikipedia.org/wiki/Figure_AI",
+          "publisher": "Wikipedia",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23",
+      "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 675000000,
+          "date": "2024-02-29",
+          "leads": [],
+          "otherInvestors": [
+            "Microsoft",
+            "OpenAI Startup Fund",
+            "NVIDIA",
+            "Amazon Industrial Innovation Fund",
+            "Bezos Expeditions",
+            "Parkway Venture Capital",
+            "Intel Capital",
+            "Align Ventures",
+            "ARK Invest"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 2600000000,
+          "postMoneyConfidence": "reported",
+          "note": "TechCrunch: a $675 million Series B that values Figure at $2.6 billion.",
+          "source": {
+            "url": "https://techcrunch.com/2024/02/29/figure-rides-the-humanoid-robot-hype-wave-to-2-6b-valuation-and-openai-collab/",
+            "publisher": "TechCrunch",
+            "date": "2024-02-29"
+          }
+        },
+        {
+          "series": "Series A",
+          "amountUsd": 70000000,
+          "date": "2023-05-01",
+          "leads": [],
+          "otherInvestors": [],
+          "confidence": "reported",
+          "note": "TechCrunch, February 2024: Figure added $70 million as a Series A the May before; only the month is given, so it is dated May 1, 2023.",
+          "source": {
+            "url": "https://techcrunch.com/2024/02/29/figure-rides-the-humanoid-robot-hype-wave-to-2-6b-valuation-and-openai-collab/",
+            "publisher": "TechCrunch",
+            "date": "2024-02-29"
+          }
+        }
+      ]
     },
     {
       "id": "1x",
@@ -2125,12 +2867,60 @@
           "url": "https://live.euronext.com/en/financial-news/softbank-talks-buy-stake-1x-6-billion-valuation-information-reports",
           "publisher": "Reuters via Euronext",
           "date": "2026-12-14"
+        },
+        {
+          "title": "1X site: NEO on order, $200 deposit",
+          "url": "https://www.1x.tech/",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About: San Carlos",
+          "url": "https://www.1x.tech/about",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "AI: 1X World Model and Redwood",
+          "url": "https://www.1x.tech/ai",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "NEO: autonomous by default, 1X Expert",
+          "url": "https://www.1x.tech/neo",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series B: $100M",
+          "url": "https://www.1x.tech/discover/1x-secures-100m-in-series-b-funding",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "1X World Model Lab",
+          "url": "https://www.1x.tech/discover/1x-world-model-lab",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "NEO factory in Hayward",
+          "url": "https://www.1x.tech/discover/neo-factory",
+          "publisher": "1X",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "1X newsroom: no funding or SoftBank post",
+          "url": "https://www.1x.tech/discover",
+          "publisher": "1X",
+          "date": "2026-12-23"
         }
       ],
       "locked": [
         "lastRound.otherInvestors"
       ],
-      "lastVerified": "2026-12-14"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "agibot",
@@ -2141,14 +2931,15 @@
         "智元机器人",
         "GO-1",
         "GO-3",
-        "Genie Operator-1"
+        "Genie Operator-1",
+        "EgoCraft"
       ],
       "class": "independent",
       "category": "own-robots",
       "region": "China",
       "hq": "Shanghai, China",
       "website": "https://www.agibot.com",
-      "description": "Builds general-purpose humanoid and wheeled robots, more than 20,000 so far, and the foundation models that run them. GO-1 (2025) is released as open weights for non-commercial use; GO-3 Preview (October 2026), a world reasoning action model, is to be open-sourced by the end of 2026.",
+      "description": "Builds general-purpose humanoid and wheeled robots, more than 20,000 so far, and the foundation models that run them. EgoCraft (December 2026), trained first on over 100,000 hours of first-person video of people, and GO-1 (2025) are downloadable; GO-3 Preview (October 2026), a world reasoning action model, is to be open-sourced by the end of 2026.",
       "founded": 2023,
       "founders": [
         {
@@ -2161,19 +2952,28 @@
         }
       ],
       "parent": null,
-      "traction": "Ranked No. 1 in humanoid robot shipments in 2025, by its own account; its 20,000th robot came off the line in September 2026. Six G2 robots ran 24 hours in an operating Shanghai convenience store, completing 1,730 tasks (November 6, 2026). TechNode, citing Caijing, reported revenue of RMB 1.05 billion for 2025.",
+      "traction": "Ranked No. 1 in humanoid robot shipments in 2025, by its own account; its 20,000th robot came off the line in September 2026. Six G2 robots ran 24 hours in an operating Shanghai convenience store, completing 1,730 tasks (November 6, 2026). Revenue was about RMB 1.05 billion in 2025 and about RMB 2 billion in the first half of 2026, AgiBot’s own figures as reported by Caijing.",
       "axes": {
         "embodiment": {
           "score": 20,
           "rationale": "GO-1 was trained on AgiBot’s G1 and evaluated on AgileX’s Cobot Magic, both two-armed robots on wheeled bases: several robots of one kind, the 20 anchor. It adapts to a new robot with under 200 demonstrations, which does not show another kind running."
         },
         "autonomy": {
-          "score": 30,
-          "rationale": "GO-1 performs many short manipulation skills on instruction in set-ups like its training: the 25 anchor. Six G2 robots completed 1,730 tasks over 24 hours in an operating convenience store, outside AgiBot’s lab, but AgiBot does not say the store or its goods were new to the model: the 50 anchor in part, a lift of 5."
+          "score": 50,
+          "rationale": "EgoCraft, on AgiBot’s G02 robot, succeeded in 41.0% of trials on 100 tasks it was given with no training on them, 20 of them grasping and placing novel shapes and items: short tasks with objects it has never seen, the 50 anchor. It does long-horizon manipulation only after training for the task, which does not lift it. Six G2 robots’ 24 hours in an operating convenience store are evidence of the 100 anchor, which does not lift it.",
+          "product": "EgoCraft",
+          "evidence": [
+            "https://egocraft-research.github.io/"
+          ]
         },
         "access": {
-          "score": 75,
-          "rationale": "GO-1’s weights are on Hugging Face under CC BY-NC-SA 4.0, which bars commercial use: the 75 anchor. GO-3 is promised as open source by the end of 2026, a plan that does not lift it."
+          "score": 85,
+          "rationale": "The weights of EgoCraft-4B-Base download from Hugging Face and its code is under Apache-2.0, which allows commercial use, but the model card states no licence for the weights: the 100 anchor in full but for that one stated limit, a lift of 10 above the 75 anchor. GO-1’s weights are under CC BY-NC-SA 4.0, which bars commercial use, and GO-3’s open release by the end of 2026 is a plan that does not lift it.",
+          "product": "EgoCraft-4B-Base",
+          "evidence": [
+            "https://huggingface.co/agibot-world/EgoCraft-4B-Base",
+            "https://github.com/AgibotTech/EgoCraft"
+          ]
         }
       },
       "lastRound": {
@@ -2182,10 +2982,25 @@
         "postMoneyUsd": 8700000000,
         "date": "2026-12-02",
         "leads": [],
-        "otherInvestors": [],
+        "otherInvestors": [
+          "National AI Industry Investment Fund",
+          "Guotai Haitong",
+          "Huangpu River Capital",
+          "Tianyi Capital",
+          "Optimas",
+          "NH Capital",
+          "Houwei Capital",
+          "CP Robotics",
+          "Fosun",
+          "Yuwell Medical",
+          "Xiamen Haiyi",
+          "Shandong Development",
+          "Hongxin Electronics",
+          "Eddie Precision"
+        ],
         "confidence": "reported",
         "postMoneyConfidence": "minimum",
-        "note": "TechNode reported, citing Caijing, that AgiBot completed a round of several billion yuan at a valuation above RMB 60 billion (roughly $9 billion; $8.7B at 6.9 yuan to the dollar). The amount and the new state-backed and industrial investors were not named. Earlier backers include Tencent, BYD, JD.com, Hillhouse and HongShan.",
+        "note": "TechNode reported, citing Caijing, that AgiBot completed a round of several billion yuan at a valuation above RMB 60 billion (roughly $9 billion; $8.7B at 6.9 yuan to the dollar). Caijing gave no exact amount and named no lead; the new investors listed are from its report, republished by Sina Finance on December 1. AgiBot has not commented. Earlier backers include Tencent, BYD, JD.com, Hillhouse and HongShan.",
         "source": {
           "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
           "publisher": "TechNode",
@@ -2196,6 +3011,12 @@
         "totalRaisedUsd": null
       },
       "news": [
+        {
+          "title": "EgoCraft: robot skills learned from 100,000 hours of first-person human video",
+          "url": "https://egocraft-research.github.io/",
+          "publisher": "AgiBot",
+          "date": "2026-12-15"
+        },
         {
           "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion",
           "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
@@ -2245,10 +3066,70 @@
           "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
           "publisher": "TechNode",
           "date": "2026-12-10"
+        },
+        {
+          "title": "AgiBot site: products and news",
+          "url": "https://www.agibot.com/",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "AgiBot news: Q3 2026 shipment lead; no funding post",
+          "url": "https://www.agibot.com/news",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About: general-purpose AI robotics",
+          "url": "https://www.agibot.com/about",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GO-3 Preview: open source promised by end of 2026",
+          "url": "https://www.agibot.com/news/newsroom/post-133",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "24-hour convenience-store trial",
+          "url": "https://www.agibot.com/news/newsroom/post-134",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "EgoCraft: 100-task zero-shot suite with novel objects",
+          "url": "https://egocraft-research.github.io/",
+          "publisher": "AgiBot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "EgoCraft-4B-Base weights: no licence stated",
+          "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Base",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "EgoCraft code: Apache-2.0",
+          "url": "https://github.com/AgibotTech/EgoCraft",
+          "publisher": "GitHub",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Round above RMB 60 billion",
+          "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+          "publisher": "TechNode",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "New investors and 2026 revenue, citing Caijing",
+          "url": "https://cj.sina.com.cn/articles/view/1704103183/65928d0f0200bj53m",
+          "publisher": "Sina Finance (JRJ)",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "galbot",
@@ -2381,10 +3262,28 @@
           "url": "https://www.therobotreport.com/galbot-brings-in-300m-to-scale-mobile-manipulator-deployments/",
           "publisher": "The Robot Report",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Galbot site: robots and news",
+          "url": "https://www.galbot.com/",
+          "publisher": "Galbot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About: founded 2023, embodied foundation model",
+          "url": "https://www.galbot.com/about/",
+          "publisher": "Galbot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Galbot news: joint development with Unitree; no new round",
+          "url": "https://www.galbot.com/news",
+          "publisher": "Galbot",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "galaxea",
@@ -2566,10 +3465,40 @@
           "url": "https://www.caixinglobal.com/2026-04-02/robot-startup-galaxea-ai-raises-291-million-102430297.html",
           "publisher": "Caixin Global",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Galaxea news: LEMO on sale; no funding post",
+          "url": "https://www.galaxea-ai.com/news",
+          "publisher": "Galaxea",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "G0.7: zero-shot pick-and-place results",
+          "url": "https://www.galaxea-ai.com/news/galaxea-g07.html",
+          "publisher": "Galaxea",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Leadership: founders",
+          "url": "https://galaxea-ai.com/leadership.html",
+          "publisher": "Galaxea",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "JD three-year partnership",
+          "url": "https://galaxea-ai.com/news/galaxea-jd-three-year-partnership.html",
+          "publisher": "Galaxea",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Reported confidential Hong Kong IPO filing (unconfirmed)",
+          "url": "https://i.ifeng.com/c/8wJB72VJQIR",
+          "publisher": "Phoenix New Media (港股解码)",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "x-square-robot",
@@ -2580,35 +3509,52 @@
         "WALL-OSS",
         "WALL-B",
         "WALL-A",
-        "Quantum"
+        "Quanta",
+        "WALL-OSS-1.0"
       ],
       "class": "independent",
       "category": "own-robots",
       "region": "China",
       "hq": "Shenzhen, China",
       "website": "https://x2robot.com/en",
-      "description": "Builds general-purpose robots and the WALL foundation models that run them: WALL-OSS-1.0 (November 2026), an open vision-language-action model family, and WALL-B (April 2026), which trains perception, language, action and physical prediction in one network. Its Quantum robots are wheeled two-armed machines for homes, logistics and industry.",
+      "description": "Builds general-purpose robots and the WALL foundation models that run them: WALL-OSS-1.0 (November 2026), an open vision-language-action model family, and WALL-B (April 2026), which trains perception, language, action and physical prediction in one network. Its Quanta robots are wheeled two-armed machines for homes, logistics and industry; for parcel sorting WALL-B also runs six-axis arms at fixed workstations.",
       "founded": 2023,
       "founders": [
         {
           "name": "Wang Qian",
           "role": "Founder & CEO"
+        },
+        {
+          "name": "Yang Qian",
+          "role": "Co-founder & COO"
         }
       ],
       "parent": null,
-      "traction": "With 58.com it runs an AI cleaning service in Shenzhen and Beijing homes, robots working alongside human cleaners; since May 2026 its X Family Member Program places robots with families for up to a month (June 29, 2026).",
+      "traction": "With 58.com it runs an AI cleaning service in Shenzhen and Beijing homes, robots working alongside human cleaners; since May 2026 its X Family Member Program places robots with families for up to a month (June 29, 2026). Its parcel-sorting system, built with one of China’s leading logistics companies, reached 1,911 parcels in an hour in a livestreamed run (December 16, 2026).",
       "axes": {
         "embodiment": {
-          "score": 20,
-          "rationale": "The WALL models run X Square’s Quantum 1 Pro and Quantum 2, wheeled two-armed robots: several robots of one kind, the 20 anchor. WALL-OSS-0.5 was pretrained on data from more than 20 robot embodiments, which is not the same as running them."
+          "score": 40,
+          "rationale": "The WALL models run X Square’s Quanta X1 Pro and Quanta X2, wheeled two-armed robots, and WALL-B also runs six-axis arms at fixed workstations, for parcel sorting: two kinds of robot body, the 40 anchor. WALL-OSS-0.5 was pretrained on data from more than 20 robot embodiments, which is not the same as running them.",
+          "product": "WALL-B",
+          "evidence": [
+            "https://x2robot.com/en/news/6b22525b6334a0c0c0f9cd34"
+          ]
         },
         "autonomy": {
-          "score": 60,
-          "rationale": "X Square says WALL-OSS-1.0 manipulates zero-shot across unfamiliar objects, tools and environments: the 50 anchor. It names long-horizon tasks and error recovery among those capabilities, two pieces of the 75 anchor, each lifting it by 5; no task lengths are published. Its home cleaning with 58.com is evidence of the 100 anchor, which does not lift it."
+          "score": 55,
+          "rationale": "X Square says WALL-OSS-1.0 manipulates zero-shot across unfamiliar objects, tools and environments: the 50 anchor. It also says the model recovers from errors: one piece of the 75 anchor, a lift of 5. It names long-horizon tasks too but publishes no task lengths, so they do not lift it. Its home cleaning with 58.com is evidence of the 100 anchor, which does not lift it.",
+          "product": "WALL-OSS-1.0",
+          "evidence": [
+            "https://x2robot.com/en/blog/wall-oss-1"
+          ]
         },
         "access": {
-          "score": 85,
-          "rationale": "WALL-OSS-0.5 downloads from Hugging Face and its code is under Apache-2.0, which allows commercial use, but the model card states no licence for the weights: the 100 anchor in full but for that one stated limit, a lift of 10 above the 75 anchor."
+          "score": 100,
+          "rationale": "Pretrained weights of WALL-OSS-1.0-lite download from Hugging Face under Apache-2.0, which allows commercial use: the 100 anchor. X Square calls them a preview, published ahead of the full release and not identical to it.",
+          "product": "WALL-OSS-1.0-lite",
+          "evidence": [
+            "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo-base"
+          ]
         }
       },
       "lastRound": {
@@ -2652,6 +3598,24 @@
       },
       "news": [
         {
+          "title": "XRZero-G1: whole-body skills learned from robot-free data",
+          "url": "https://x2robot.com/en/pages/xrzero-g1",
+          "publisher": "X Square Robot",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "1,911 parcels an hour: X Square Robot brings logistics technology to CES",
+          "url": "https://x2robot.com/en/news/6b22525b6334a0c0c0f9cd34",
+          "publisher": "X Square Robot",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "WALL-OSS-1.0",
+          "url": "https://x2robot.com/en/blog/wall-oss-1",
+          "publisher": "X Square Robot",
+          "date": "2026-11-23"
+        },
+        {
           "title": "X Square Robot secures four consecutive rounds, valued above $2.8B",
           "url": "https://www.aap.com.au/aapreleases/cision20260629ae94009/",
           "publisher": "PR Newswire via AAP",
@@ -2694,10 +3658,52 @@
           "url": "https://www.aap.com.au/aapreleases/cision20260112ae61937/",
           "publisher": "PR Newswire via AAP",
           "date": "2026-12-10"
+        },
+        {
+          "title": "X Square site: Quanta X1 Pro, Quanta X2, XRZero-G1",
+          "url": "https://x2robot.com/",
+          "publisher": "X Square Robot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "X Square site (English): Quanta robots and WALL-API-1.0",
+          "url": "https://x2robot.com/en",
+          "publisher": "X Square Robot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "WALL-OSS-1.0: 55.1% zero-shot across 312 tasks",
+          "url": "https://x2robot.com/en/blog/wall-oss-1",
+          "publisher": "X Square Robot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Parcel sorting with WALL-B on fixed six-axis arms; 1,911 parcels an hour",
+          "url": "https://x2robot.com/en/news/6b22525b6334a0c0c0f9cd34",
+          "publisher": "X Square Robot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "WALL-OSS-1.0-lite preview weights: Apache-2.0",
+          "url": "https://huggingface.co/x-square-robot/wall-oss-1.0-lite-robodojo-base",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "WALL-WM 2.0 weights: no licence stated",
+          "url": "https://huggingface.co/x-square-robot/wall-wm-2.0",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "WALL-OSS-1.0 results are vendor-reported",
+          "url": "https://pandaily.com/x-square-robot-wall-oss-1-0-xr-harness-api",
+          "publisher": "Pandaily",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "spirit-ai",
@@ -2707,14 +3713,16 @@
         "千寻智能",
         "Spirit v1.5",
         "Spirit v1.8",
-        "Moz1"
+        "Moz1",
+        "Spirit v1.6",
+        "Moz2"
       ],
       "class": "independent",
       "category": "own-robots",
       "region": "China",
       "hq": "Beijing, China",
       "website": "https://www.spirit-ai.com",
-      "description": "An embodied AI company in Beijing and Hangzhou building Spirit, a vision-language-action model, and Moz1, a wheeled humanoid robot. Spirit v1.5 (January 2026) is open source; Spirit v1.8 (December 2026) has open weights for Moz1 and for Franka arms.",
+      "description": "An embodied AI company in Beijing and Hangzhou building Spirit, a vision-language-action model, and Moz1, a wheeled humanoid robot. Spirit v1.8 (December 8, 2026) was tested on tasks, objects and scenes it had not seen and in real homes, and has open weights for Moz1 and for Franka arms; Spirit v1.5 (January 2026) is open source too.",
       "founded": 2024,
       "founders": [
         {
@@ -2731,15 +3739,19 @@
         }
       ],
       "parent": null,
-      "traction": "Its Moz robot works on a production line at CATL’s Zhongzhou base, handling close to a thousand batteries, and it is exploring retail uses with JD; shareholders include CATL, Inovance, TCL, JD, Huawei and Xiaomi (February 2026).",
+      "traction": "Its Moz robot works on a production line at CATL’s Zhongzhou base and in JD MALL stores under a March 2026 partnership with JD; Spirit AI also names Bosch China as a strategic partner (May 2026). Shareholders include CATL, Inovance, TCL, JD, Huawei and Xiaomi.",
       "axes": {
         "embodiment": {
           "score": 40,
           "rationale": "Spirit v1.8 has checkpoints for Spirit AI’s Moz1, a wheeled humanoid, and for Franka single arms: two kinds of robot body, the 40 anchor."
         },
         "autonomy": {
-          "score": 25,
-          "rationale": "Spirit v1.5 performs manipulation tasks on command and, by Spirit AI’s account, ranked first on RoboChallenge’s Table30 benchmark of real tabletop tasks in January 2026: many short skills in set-ups like its training, the 25 anchor. Unseen places or objects, long tasks and recovery are not described; its robots on CATL’s production line are evidence of the 100 anchor, which does not lift it."
+          "score": 60,
+          "rationale": "Without extra training, Spirit v1.8 completed 40.4% of 970 trials across 66 task scenarios it had never seen, mixing new tasks, objects and scenes: the 50 anchor. In real homes, after 100 demonstrations per task, it made a salad in one job of over four minutes, and it retries actions that fail when making coffee: two pieces of the 75 anchor, each lifting it by 5. Spirit AI does not say those homes were new to the model. Its robots on CATL’s production line are evidence of the 100 anchor, which does not lift it.",
+          "product": "Spirit v1.8",
+          "evidence": [
+            "https://www.spirit-ai.com/en/research/spirit-v1-8"
+          ]
         },
         "access": {
           "score": 100,
@@ -2747,34 +3759,55 @@
         }
       },
       "lastRound": {
-        "series": "Two venture rounds",
-        "amountUsd": 290000000,
-        "postMoneyUsd": 1450000000,
-        "date": "2026-02-24",
+        "series": "Series A+",
+        "amountUsd": 207000000,
+        "postMoneyUsd": 1802000000,
+        "date": "2026-06-03",
         "leads": [],
-        "otherInvestors": [
-          "Yunfeng Capital",
-          "Chaos Investment",
-          "HongShan",
-          "Shunwei Capital",
-          "Fortune Capital",
-          "Synstellation Capital",
-          "TCL Ventures",
-          "Minghui Investment"
-        ],
+        "otherInvestors": [],
         "confidence": "reported",
         "postMoneyConfidence": "minimum",
-        "note": "Caixin reported that Spirit AI raised nearly 2 billion yuan (about $290M) in two recent rounds, valuing it above 10 billion yuan ($1.45B at 6.9 yuan to the dollar). NetEase, republished by Sina, named the investors; existing shareholders Shunwei Capital, Fortune Capital, Bairui Capital and Honghui Fund also put in large amounts. How the money splits between the two rounds was not disclosed.",
+        "note": "RMB 1.5 billion, which Spirit AI’s site gives as $207M, from dollar funds, industrial investors and state funds it did not name. No valuation was given, so the valuation shown is carried: the RMB 10 billion floor ($1.45B) Caixin reported after the two February 2026 rounds, plus the April round ($145M) and this one, a lower bound. Total funding is the $450M Spirit AI says it raised in 30 days to early April 2026, this round, and the RMB 528 million Pre-A of March 2025 (about $77M), a lower bound.",
         "source": {
+          "url": "https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001q2rq",
+          "publisher": "Sina Finance (Ruicaijing)",
+          "date": "2026-06-03"
+        },
+        "postMoneySource": {
           "url": "https://www.caixinglobal.com/2026-02-24/chinas-spirit-ai-valued-at-over-10-billion-yuan-after-two-funding-rounds-102416556.html",
           "publisher": "Caixin Global",
           "date": "2026-02-24"
-        }
+        },
+        "postMoneyBasis": "carried"
       },
       "metrics": {
-        "totalRaisedUsd": null
+        "totalRaisedUsd": 733000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://www.spirit-ai.com/en/about",
+          "publisher": "Spirit AI",
+          "date": "2026-12-23"
+        }
       },
       "news": [
+        {
+          "title": "Spirit v1.8: improve the curve before scaling the data",
+          "url": "https://www.spirit-ai.com/en/research/spirit-v1-8",
+          "publisher": "Spirit AI",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Spirit AI raises RMB 1.5 billion in an A+ round",
+          "url": "https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001q2rq",
+          "publisher": "Sina Finance (Ruicaijing)",
+          "date": "2026-06-03"
+        },
+        {
+          "title": "Spirit AI raises RMB 3 billion in 30 days",
+          "url": "https://finance.sina.cn/stock/jdts/2026-04-07/detail-inhtsvwy2094376.d.html?vt=4",
+          "publisher": "Sina Finance (National Business Daily)",
+          "date": "2026-04-07"
+        },
         {
           "title": "China’s Spirit AI valued at over 10 billion yuan after two funding rounds",
           "url": "https://www.caixinglobal.com/2026-02-24/chinas-spirit-ai-valued-at-over-10-billion-yuan-after-two-funding-rounds-102416556.html",
@@ -2830,10 +3863,127 @@
           "url": "https://finance.sina.com.cn/stock/t/2026-02-24/doc-inhnwrqw3194015.shtml",
           "publisher": "Sina Finance (NetEase)",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Spirit AI site: universal brains, Moz1 and Moz2",
+          "url": "https://www.spirit-ai.com/en",
+          "publisher": "Spirit AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "About: $450M in 30 days, $207M in June 2026, JD and Bosch China",
+          "url": "https://www.spirit-ai.com/en/about",
+          "publisher": "Spirit AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Spirit AI news: robot games, February funding",
+          "url": "https://www.spirit-ai.com/en/news",
+          "publisher": "Spirit AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Spirit v1.8: unseen tasks, objects and scenes; long jobs in real homes",
+          "url": "https://www.spirit-ai.com/en/research/spirit-v1-8",
+          "publisher": "Spirit AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "RMB 1.5 billion A+ round",
+          "url": "https://cj.sina.com.cn/articles/view/2587691232/9a3d08e002001q2rq",
+          "publisher": "Sina Finance (Ruicaijing)",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "RMB 1 billion round, April 7, 2026",
+          "url": "https://finance.sina.cn/stock/jdts/2026-04-07/detail-inhtsvwy2094376.d.html?vt=4",
+          "publisher": "Sina Finance (National Business Daily)",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "RMB 528 million Pre-A led by Prosperity7",
+          "url": "https://finance.sina.com.cn/wm/2025-04-01/doc-inerskce7186869.shtml",
+          "publisher": "Sina Finance",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "April round; headquarters given as Hangzhou",
+          "url": "https://finance.eastmoney.com/a/202604073696685826.html",
+          "publisher": "Eastmoney (Southern Metropolis Daily)",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23",
+      "earlierRounds": [
+        {
+          "series": "Venture round",
+          "amountUsd": 145000000,
+          "date": "2026-04-07",
+          "leads": [
+            "Shunwei Capital",
+            "Yunfeng Capital"
+          ],
+          "otherInvestors": [
+            "Fortune Capital",
+            "Galaxy Yuanhui",
+            "Turing Fund",
+            "Xinding Capital",
+            "Gengxin Capital"
+          ],
+          "confidence": "reported",
+          "note": "RMB 1 billion, about $145M at 6.9 yuan to the dollar. National Business Daily: RMB 3 billion in 30 days with the February rounds.",
+          "source": {
+            "url": "https://finance.sina.cn/stock/jdts/2026-04-07/detail-inhtsvwy2094376.d.html?vt=4",
+            "publisher": "Sina Finance (National Business Daily)",
+            "date": "2026-04-07"
+          }
+        },
+        {
+          "series": "Two venture rounds",
+          "amountUsd": 290000000,
+          "date": "2026-02-24",
+          "leads": [],
+          "otherInvestors": [
+            "Yunfeng Capital",
+            "Chaos Investment",
+            "HongShan",
+            "Shunwei Capital",
+            "Fortune Capital",
+            "Synstellation Capital",
+            "TCL Ventures",
+            "Minghui Investment"
+          ],
+          "confidence": "reported",
+          "postMoneyUsd": 1450000000,
+          "postMoneyConfidence": "minimum",
+          "note": "Caixin reported that Spirit AI raised nearly 2 billion yuan (about $290M) in two recent rounds, valuing it above 10 billion yuan ($1.45B at 6.9 yuan to the dollar). NetEase, republished by Sina, named the investors; existing shareholders Shunwei Capital, Fortune Capital, Bairui Capital and Honghui Fund also put in large amounts. How the money splits between the two rounds was not disclosed.",
+          "source": {
+            "url": "https://www.caixinglobal.com/2026-02-24/chinas-spirit-ai-valued-at-over-10-billion-yuan-after-two-funding-rounds-102416556.html",
+            "publisher": "Caixin Global",
+            "date": "2026-02-24"
+          }
+        },
+        {
+          "series": "Series Pre-A",
+          "amountUsd": 76500000,
+          "date": "2025-03-31",
+          "leads": [
+            "Prosperity7 Ventures"
+          ],
+          "otherInvestors": [
+            "China Merchants Venture Capital",
+            "GF Xinde"
+          ],
+          "confidence": "reported",
+          "note": "RMB 528 million, about $77M at 6.9 yuan to the dollar.",
+          "source": {
+            "url": "https://finance.sina.com.cn/wm/2025-04-01/doc-inerskce7186869.shtml",
+            "publisher": "Sina Finance",
+            "date": "2025-04-01"
+          }
+        }
+      ]
     },
     {
       "id": "rhoda-ai",
@@ -2851,7 +4001,7 @@
       "region": "US",
       "hq": "Palo Alto, CA",
       "website": "https://www.rhoda.ai",
-      "description": "Builds robot foundation models that learn from internet video. FutureVision, its platform, uses a Direct Video Action model that turns a video model’s predictions into robot actions in real time, running Rhoda’s own robots on industrial work such as decanting boxes and breaking down containers. Mobile DVA (November 2026) moves arm and base together.",
+      "description": "Builds robot foundation models that learn from internet video. FutureVision, its platform, uses a Direct Video Action model that turns a video model’s predictions into robot actions in real time, running Rhoda’s own robots on industrial work such as decanting boxes and breaking down containers. Mobile DVA (November 2026) moves arm and base together, and in December Rhoda said DVA is in production at a German car maker.",
       "founded": null,
       "founders": [
         {
@@ -2876,7 +4026,7 @@
         }
       ],
       "parent": null,
-      "traction": "Rhoda says its robots completed a customer’s component-processing workflow in under two minutes per cycle without human intervention, beating the customer’s KPIs, and that it works with customers in automotive, manufacturing, logistics and e-commerce (unnamed).",
+      "traction": "Rhoda DVA is live in production at one of the world’s largest automotive manufacturers, based in Germany (unnamed), unpacking ball bearings for a line that makes tens of thousands of drive shafts a day, with more robots to follow in the coming weeks (December 18, 2026). Rhoda also works with customers in manufacturing, logistics and e-commerce, unnamed, at proof-of-concept stage.",
       "axes": {
         "embodiment": {
           "score": 40,
@@ -2887,8 +4037,12 @@
           "rationale": "DVA’s one-shot pick-and-place generalizes to novel objects and a new office: the 50 anchor. It decanted boxes for 1.5 hours and broke down containers for 160 minutes in continuous runs without intervention, long multi-step jobs: one piece of the 75 anchor, a lift of 5. Rhoda does not show those jobs in new settings or describe recovery."
         },
         "access": {
-          "score": 25,
-          "rationale": "Rhoda runs customer pilots and industrial deployments and plans to license the model to partners: pilots, the 25 anchor. Licensing is a plan and does not lift it."
+          "score": 50,
+          "rationale": "Rhoda says DVA is live in production at one of the world’s largest automotive manufacturers, based in Germany, and that this is not a pilot: robots that run it are sold, the 50 anchor. No API or weights are published, and licensing the model to partners is a plan, which does not lift it.",
+          "product": "DVA",
+          "evidence": [
+            "https://www.rhoda.ai/news/rhoda-model-live-on-factory-floor"
+          ]
         }
       },
       "lastRound": {
@@ -2934,6 +4088,12 @@
         }
       },
       "news": [
+        {
+          "title": "Rhoda’s model is live on the factory floor",
+          "url": "https://www.rhoda.ai/news/rhoda-model-live-on-factory-floor",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-18"
+        },
         {
           "title": "Mobile DVA",
           "url": "https://www.rhoda.ai/research/mobile-dva",
@@ -2989,10 +4149,58 @@
           "url": "https://siliconangle.com/2026/03/10/rhoda-ai-raises-450m-build-foundational-robotics-models-learn-internet-videos/",
           "publisher": "SiliconANGLE",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Rhoda site: Direct Video Action, real-world deployment",
+          "url": "https://www.rhoda.ai/",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Rhoda news: factory-floor post is the newest",
+          "url": "https://www.rhoda.ai/news",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Rhoda DVA live in production at a German car maker",
+          "url": "https://www.rhoda.ai/news/rhoda-model-live-on-factory-floor",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Rhoda research: Mobile DVA is the newest model",
+          "url": "https://www.rhoda.ai/research",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DVA: 160 minutes without intervention",
+          "url": "https://www.rhoda.ai/research/direct-video-action",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Mobile DVA: adjusts to changes in the scene",
+          "url": "https://www.rhoda.ai/research/mobile-dva",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Team: co-founders",
+          "url": "https://www.rhoda.ai/team",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$450M Series A",
+          "url": "https://www.rhoda.ai/news/press-release",
+          "publisher": "Rhoda AI",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "gemini-robotics",
@@ -3022,8 +4230,12 @@
           "rationale": "Gemini Robotics 2.5 runs two-armed stations (Franka Duo) and Apptronik’s Apollo 2 humanoid: two kinds of robot body, the 40 anchor. Google DeepMind says it can control any type of robot, and On-Device 2 adapts to a new robot with fewer than 200 examples; neither shows a third kind."
         },
         "autonomy": {
-          "score": 55,
-          "rationale": "Gemini Robotics 2.5 generalizes to new scenes and objects across 200 tasks: the 50 anchor. In the Mercedes-Benz pilot it did automotive kitting, with Gemini Robotics-ER tracking the workflow: a multi-step job, one piece of the 75 anchor, a lift of 5. Task lengths and recovery are not published."
+          "score": 50,
+          "rationale": "Gemini Robotics 2.5 generalizes to new scenes and objects across 200 tasks: the 50 anchor. In the Mercedes-Benz pilot it did automotive kitting, a multi-step job, with Gemini Robotics-ER tracking the workflow, but Google DeepMind publishes no task lengths and describes no recovery, so it is not lifted.",
+          "product": "Gemini Robotics 2.5",
+          "evidence": [
+            "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+          ]
         },
         "access": {
           "score": 25,
@@ -3087,10 +4299,40 @@
           "url": "https://aistudio.google.com/docs/robotics-overview",
           "publisher": "Google AI Studio",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Gemini Robotics 2.5: Mercedes-Benz proof of concept",
+          "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Gemini Robotics models: 100+ trusted testers",
+          "url": "https://deepmind.google/models/gemini-robotics/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Gemini Robotics 2.5: early-access waitlist",
+          "url": "https://deepmind.google/models/gemini-robotics/vla/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "On-Device 2: fewer than 200 examples",
+          "url": "https://deepmind.google/models/gemini-robotics/on-device/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Google DeepMind blog: no newer robotics model",
+          "url": "https://deepmind.google/blog",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "nvidia-gr00t",
@@ -3171,10 +4413,28 @@
           "url": "https://huggingface.co/nvidia/GR00T-N1.6-3B",
           "publisher": "Hugging Face",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Isaac GR00T: open models, adapted by fine-tuning",
+          "url": "https://www.nvidia.com/en-us/industries/robotics/isaac-groot/",
+          "publisher": "NVIDIA",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GR00T 2: early access coming soon",
+          "url": "https://developer.nvidia.com/isaac/gr00t",
+          "publisher": "NVIDIA",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Isaac-GR00T: N1.7 general availability",
+          "url": "https://github.com/NVIDIA/Isaac-GR00T",
+          "publisher": "GitHub",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "lingbot-vla",
@@ -3244,10 +4504,22 @@
           "url": "https://technology.robbyant.com/lingbot-vla-v2",
           "publisher": "Robbyant",
           "date": "2026-12-10"
+        },
+        {
+          "title": "LingBot-VLA 2.0: tabletop and mobile manipulation",
+          "url": "https://technology.robbyant.com/lingbot-vla-v2",
+          "publisher": "Robbyant",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Robbyant models: LingBot-VLA 2.0 is the newest VLA",
+          "url": "https://technology.robbyant.com/",
+          "publisher": "Robbyant",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "smolvla",
@@ -3324,10 +4596,34 @@
           "url": "https://huggingface.co/lerobot",
           "publisher": "Hugging Face",
           "date": "2026-12-10"
+        },
+        {
+          "title": "SmolVLA: training and inference recipes",
+          "url": "https://huggingface.co/blog/smolvla",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "smolvla_base model card",
+          "url": "https://huggingface.co/lerobot/smolvla_base",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "LeRobot on Hugging Face: no newer VLA",
+          "url": "https://huggingface.co/lerobot",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Hugging Face blog: no new SmolVLA post",
+          "url": "https://huggingface.co/blog",
+          "publisher": "Hugging Face",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "rlwrld",
@@ -3345,7 +4641,12 @@
       "website": "https://www.rlwrld.ai",
       "description": "Builds robot foundation models for dexterous, five-fingered work in factories, warehouses and service sites, trained on data collected inside live industrial operations. RLDX-1 (May 2026), updated to RLDX-1.1 in November, senses touch and torque and remembers earlier steps; its weights are on Hugging Face for non-commercial use.",
       "founded": null,
-      "founders": [],
+      "founders": [
+        {
+          "name": "Junghee Ryu",
+          "role": "CEO"
+        }
+      ],
       "parent": null,
       "traction": "Proof-of-concept and validation projects with CJ Logistics and Lotte in Japan and South Korea (February 2026); NVIDIA confirmed a planned investment on November 9, 2026.",
       "axes": {
@@ -3451,10 +4752,34 @@
           "url": "https://www.therobotreport.com/physical-ai-startup-rlwrld-raises-26m/",
           "publisher": "The Robot Report",
           "date": "2026-12-10"
+        },
+        {
+          "title": "RLWRLD site: RLDX-1.1",
+          "url": "https://www.rlwrld.ai/en",
+          "publisher": "RLWRLD",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DexBench; planned NVIDIA investment; CEO Junghee Ryu",
+          "url": "https://www.rlwrld.ai/en/news/117",
+          "publisher": "RLWRLD",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Seed 2: about $26M; about $41M in total",
+          "url": "https://www.rlwrld.ai/en/news/62",
+          "publisher": "RLWRLD",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "RLDX-1: single-arm, dual-arm and humanoid",
+          "url": "https://www.rlwrld.ai/en/insight/blog/14",
+          "publisher": "RLWRLD",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "delta-intelligence",
@@ -3469,7 +4794,7 @@
       "category": "any-robot",
       "region": "China",
       "hq": "Beijing, China",
-      "website": "https://x.com/delta_intelli",
+      "website": "https://www.deltai.com/en",
       "description": "Builds foundation models for legged humanoid robots that move, balance and handle objects as one whole-body policy. Delta-0 (September 28, 2026) controls a 69-degree-of-freedom humanoid through everyday household tasks; the company plans a camera head and compute backpack to bring its models to other makers’ humanoids, starting with energy and infrastructure sites.",
       "founded": 2026,
       "founders": [
@@ -3483,7 +4808,7 @@
         }
       ],
       "parent": null,
-      "traction": "Demonstrations only so far; it names energy and infrastructure as its first deployment targets (September 28, 2026).",
+      "traction": "Demonstrations only so far; it names energy and infrastructure as its first deployment targets (September 28, 2026) and is exploring smart-factory uses with Hisense Air Conditioning (December 16, 2026).",
       "axes": {
         "embodiment": {
           "score": 20,
@@ -3535,6 +4860,12 @@
       },
       "news": [
         {
+          "title": "Delta Intelligence partners with Hisense Air Conditioning on smart-factory applications",
+          "url": "https://www.deltai.com/en",
+          "publisher": "Delta Intelligence",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Delta Intelligence targets energy and infrastructure beyond its household robot demo",
           "url": "https://www.humanoidsdaily.com/news/delta-intelligence-delta-0-energy-infrastructure",
           "publisher": "Humanoids Daily",
@@ -3577,10 +4908,682 @@
           "url": "https://eu.36kr.com/en/p/3913213962540164",
           "publisher": "36Kr",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Delta Intelligence site: Hisense partnership, OmniEgo dataset",
+          "url": "https://www.deltai.com/en",
+          "publisher": "Delta Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Delta Intelligence on X: Delta-0 is the newest model",
+          "url": "https://x.com/delta_intelli",
+          "publisher": "Delta Intelligence on X",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "eka-robotics",
+      "name": "Eka Robotics",
+      "company": "Eka Robotics",
+      "aliases": [
+        "Eka",
+        "VFA",
+        "Vision-Force-Action"
+      ],
+      "class": "independent",
+      "category": "own-robots",
+      "region": "US",
+      "hq": "Cambridge, MA",
+      "website": "https://ekarobotics.com",
+      "description": "Builds robotic systems for handling objects by feel as well as sight, run by its vision-force-action (VFA) model, which is trained in simulation. By its own count, its robot picks objects the model never trained on at 1,500 an hour, about two and a half times a person’s pace, and the same robot screws in light bulbs and inserts wires. It makes its own gripper.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Pulkit Agrawal",
+          "role": "Co-founder"
+        },
+        {
+          "name": "Tuomas Haarnoja",
+          "role": "Co-founder"
+        }
+      ],
+      "parent": null,
+      "traction": "Pilots with unnamed industrial customers, on pick-and-place and wire handling (October 2026).",
+      "axes": {
+        "embodiment": {
+          "score": 0,
+          "rationale": "Eka shows its VFA model running single robot arms at a table, one set-up, with different grippers: one robot, the 0 anchor. Grippers and hands are not kinds of robot body, and Eka names no other robot the model runs.",
+          "product": "VFA",
+          "evidence": [
+            "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+            "https://ekarobotics.com"
+          ]
+        },
+        "autonomy": {
+          "score": 55,
+          "rationale": "Eka says its VFA model picks a wide variety of objects it never trained on, and TechCrunch quotes a roboticist who saw it adapt to many objects without retraining: short tasks with unseen objects, the 50 anchor. The same visitor saw it try again and again after failing: recovery, one piece of the 75 anchor, a lift of 5. No long multi-step jobs are shown.",
+          "product": "VFA",
+          "evidence": [
+            "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+            "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/"
+          ]
+        },
+        "access": {
+          "score": 25,
+          "rationale": "Eka runs pilots of its VFA model with several industrial customers it does not name: pilots, the 25 anchor. The model is not offered to others, and wider deployment is a plan.",
+          "product": "VFA",
+          "evidence": [
+            "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+            "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Series A",
+        "amountUsd": 150000000,
+        "postMoneyUsd": 1450000000,
+        "date": "2026-10-20",
+        "leads": [
+          "Andreessen Horowitz",
+          "F-Prime"
+        ],
+        "otherInvestors": [
+          "Obvious Ventures",
+          "E14 Fund",
+          "MFV Partners",
+          "Bison Ventures",
+          "Glasswing Ventures",
+          "Samsung Next"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "reported",
+        "note": "Eka also names several Fortune 500 companies among the investors, without saying which. TechCrunch gives the $1.45B post-money valuation. Obvious Ventures and E14 Fund co-led the seed round in May 2025, $11M by PitchBook’s count; the total shown is SiliconANGLE’s, both rounds together.",
+        "source": {
+          "url": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+          "publisher": "Eka Robotics",
+          "date": "2026-10-20"
+        },
+        "postMoneySource": {
+          "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-20"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 161000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-10-20"
+        }
+      },
+      "news": [
+        {
+          "title": "Eka Robotics Raises $150M to Build Superhuman Intelligence for the Physical World",
+          "url": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+          "publisher": "Eka Robotics",
+          "date": "2026-10-20"
+        },
+        {
+          "title": "Eka is worth $1.45B thanks to a physical AI model that has experts raving",
+          "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+          "publisher": "TechCrunch",
+          "date": "2026-10-20"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Eka site: one VFA model, shown on a single arm",
+          "url": "https://ekarobotics.com",
+          "publisher": "Eka Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$150M Series A; 1,500 picks an hour on unseen objects",
+          "url": "https://ekarobotics.com/blog/eka-robotics-raises-150m-to-build-superhuman-intelligence-for-the-physical-world",
+          "publisher": "Eka Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$1.45B post-money; retries after failing; pilots with industrial customers",
+          "url": "https://techcrunch.com/2026/10/20/eka-is-worth-1-45-billion-thanks-to-a-physical-ai-model-that-has-experts-raving/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$11M seed in May 2025, about $161M in total",
+          "url": "https://siliconangle.com/2026/10/20/eka-robotics-nets-150m-at-a-1-45b-valuation-for-robot-hands-that-sense-force/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-23"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "astribot",
+      "name": "Astribot",
+      "company": "Astribot",
+      "aliases": [
+        "星尘智能",
+        "Stardust Intelligence",
+        "Lumo-2",
+        "Lumo-1",
+        "Astribot S1",
+        "Astribot T1"
+      ],
+      "class": "independent",
+      "category": "own-robots",
+      "region": "China",
+      "hq": "Shenzhen, China",
+      "website": "https://www.astribot.com/en",
+      "description": "Builds cable-driven two-armed robots on wheels, the S1 and the lower-priced T1, and the foundation models that run them. Lumo-2 (July 2026), a latent world-action model, was tested on instructions and objects it had not seen, and does longer jobs such as making coffee.",
+      "founded": 2022,
+      "founders": [
+        {
+          "name": "Lai Jie",
+          "role": "Founder & CEO"
+        }
+      ],
+      "parent": null,
+      "traction": "Orders for its S-series robots reached the thousand-unit scale in September 2025; the T1 has shipped since June 2026, from RMB 89,900, about $13,000 (November 3, 2026).",
+      "axes": {
+        "embodiment": {
+          "score": 20,
+          "rationale": "Lumo-2 runs Astribot’s S1 and T1, both two-armed robots on wheeled bases: several robots of one kind, the 20 anchor. It was trained on data from other makers’ robots too, which is not the same as running them.",
+          "product": "Lumo-2",
+          "evidence": [
+            "https://arxiv.org/html/2607.11270",
+            "https://roboticsandautomationnews.com/2026/10/02/astribot-brings-its-t1-humanoid-robot-to-north-america/105448/"
+          ]
+        },
+        "autonomy": {
+          "score": 55,
+          "rationale": "Without further training, Lumo-2 picked and placed 105 novel objects absent from its training data, on instruction: the 50 anchor. Astribot says it recovers from failures partway through a task: one piece of the 75 anchor, a lift of 5. Its long jobs, such as making coffee, have no published length and are not shown in new settings, so they do not lift it.",
+          "product": "Lumo-2",
+          "evidence": [
+            "https://arxiv.org/html/2607.11270",
+            "https://www.astribot.com/en/AI/Lumo2"
+          ]
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Astribot sells the robots Lumo-2 runs: S-series orders at the thousand-unit scale, and the T1 from RMB 89,900: sold, the 50 anchor. No API or weights for Lumo-2 are published.",
+          "product": "Lumo-2",
+          "evidence": [
+            "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml",
+            "https://roboticsandautomationnews.com/2026/10/02/astribot-brings-its-t1-humanoid-robot-to-north-america/105448/"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Venture round",
+        "amountUsd": 145000000,
+        "postMoneyUsd": 2174000000,
+        "date": "2026-10-13",
+        "leads": [
+          "Shenzhen Toposcend Capital"
+        ],
+        "otherInvestors": [
+          "Hongtai Aplus",
+          "Ninghai Xingtaihe Fund",
+          "Soliton Capital",
+          "Xianmu"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": "reported",
+        "note": "About RMB 1 billion at an RMB 15 billion valuation, about $145M and $2.17B at 6.9 yuan to the dollar, its fourth round since March 2026. Total funding is the two latest rounds, over RMB 2 billion; rounds before them, backed by Matrix Partners China, Jinqiu, Ant Group and others, were announced without exact amounts, so it is a lower bound.",
+        "source": {
+          "url": "https://cj.sina.com.cn/articles/view/1774800467/69c94e5300101f5ry",
+          "publisher": "Sina Finance (PEdaily)",
+          "date": "2026-10-13"
+        },
+        "postMoneySource": {
+          "url": "https://cj.sina.com.cn/articles/view/1774800467/69c94e5300101f5ry",
+          "publisher": "Sina Finance (PEdaily)",
+          "date": "2026-10-13"
+        }
+      },
+      "earlierRounds": [
+        {
+          "series": "Series B",
+          "amountUsd": 145000000,
+          "postMoneyUsd": 1450000000,
+          "date": "2026-06-03",
+          "leads": [],
+          "otherInvestors": [
+            "Bohua Capital (Liangxi fund)",
+            "Yangzhou Longtou Xinli",
+            "Zhongbo Juli",
+            "ThunderSoft",
+            "Kede Education",
+            "CAS Investment"
+          ],
+          "confidence": "minimum",
+          "postMoneyConfidence": "minimum",
+          "note": "Three rounds in three months, over RMB 1 billion together at a valuation above RMB 10 billion; both are lower bounds, at 6.9 yuan to the dollar.",
+          "source": {
+            "url": "https://finance.sina.com.cn/tech/shenji/2026-06-03/doc-iniachnr0892516.shtml",
+            "publisher": "Sina Tech",
+            "date": "2026-06-03"
+          },
+          "postMoneySource": {
+            "url": "https://finance.sina.com.cn/tech/shenji/2026-06-03/doc-iniachnr0892516.shtml",
+            "publisher": "Sina Tech",
+            "date": "2026-06-03"
+          }
+        }
+      ],
+      "metrics": {
+        "totalRaisedUsd": 290000000,
+        "totalRaisedConfidence": "minimum",
+        "totalRaisedSource": {
+          "url": "https://cj.sina.com.cn/articles/view/1774800467/69c94e5300101f5ry",
+          "publisher": "Sina Finance (PEdaily)",
+          "date": "2026-10-13"
+        }
+      },
+      "news": [
+        {
+          "title": "Astribot Reaches RMB 15 Billion Valuation After Four Funding Rounds",
+          "url": "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml",
+          "publisher": "PR Newswire",
+          "date": "2026-11-03"
+        },
+        {
+          "title": "Astribot raises RMB 1 billion at an RMB 15 billion valuation",
+          "url": "https://cj.sina.com.cn/articles/view/1774800467/69c94e5300101f5ry",
+          "publisher": "Sina Finance (PEdaily)",
+          "date": "2026-10-13"
+        },
+        {
+          "title": "Astribot brings its T1 humanoid robot to North America",
+          "url": "https://roboticsandautomationnews.com/2026/10/02/astribot-brings-its-t1-humanoid-robot-to-north-america/105448/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-10-02"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Founded in Shenzhen in December 2022",
+          "url": "https://www.astribot.com/en/about",
+          "publisher": "Astribot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Lumo-2: tested on unseen instructions and unseen objects",
+          "url": "https://www.astribot.com/en/AI/Lumo2",
+          "publisher": "Astribot",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Lumo-2 report: 105 novel objects; recovery from intermediate failures",
+          "url": "https://arxiv.org/html/2607.11270",
+          "publisher": "arXiv",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "RMB 1 billion round at an RMB 15 billion valuation; founder Lai Jie",
+          "url": "https://cj.sina.com.cn/articles/view/1774800467/69c94e5300101f5ry",
+          "publisher": "Sina Finance (PEdaily)",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Series B: over RMB 1 billion in three rounds, valuation above RMB 10 billion",
+          "url": "https://finance.sina.com.cn/tech/shenji/2026-06-03/doc-iniachnr0892516.shtml",
+          "publisher": "Sina Tech",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Investors, thousand-unit orders, T1 price and shipments",
+          "url": "https://en.prnasia.com/releases/apac/astribot-reaches-rmb-15-billion-valuation-after-four-funding-rounds-highlights-scaling-deliveries-and-profitability-at-hong-kong-fintech-week-554516.shtml",
+          "publisher": "PR Newswire",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Lumo-2 on the T1, which goes on sale in North America",
+          "url": "https://roboticsandautomationnews.com/2026/10/02/astribot-brings-its-t1-humanoid-robot-to-north-america/105448/",
+          "publisher": "Robotics & Automation News",
+          "date": "2026-12-23"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "tutor-intelligence",
+      "name": "Tutor Intelligence",
+      "company": "Tutor Intelligence",
+      "aliases": [
+        "Tutor",
+        "Cassie",
+        "Sonny",
+        "Turing",
+        "TI-0",
+        "TI-0.1"
+      ],
+      "class": "independent",
+      "category": "own-robots",
+      "region": "US",
+      "hq": "Watertown, MA",
+      "website": "https://tutorintelligence.com",
+      "description": "Rents out robot workers to factories and warehouses by the hour, run by its own foundation models and watched by remote staff it calls tutors. Cassie, a single arm that now drives between jobs, moves cases and pallets with the Turing models; Sonny, which has two arms, handles smaller items with TI-0. New versions of both came out in September 2026.",
+      "founded": 2021,
+      "founders": [
+        {
+          "name": "Josh Gruenstein",
+          "role": "Co-founder & CEO"
+        },
+        {
+          "name": "Alon Kosowsky-Sachs",
+          "role": "Co-founder"
+        }
+      ],
+      "parent": null,
+      "traction": "At work in almost four times as many facilities as a year earlier, with more than 1,000 robots expected under contract by the end of 2027; Tutor does not say how many it runs today (November 2, 2026). Customers range from family-owned manufacturers to Fortune 50 logistics companies.",
+      "axes": {
+        "embodiment": {
+          "score": 40,
+          "rationale": "The Turing models run the first Cassie, a single arm working from a fixed position, and the new Cassie, which drives through a facility on four wheels: two kinds of robot body, the 40 anchor. The two-armed Sonny runs TI-0, a separate model by Tutor’s own account, though its investor a16z says both robots use the same one, so it does not lift it.",
+          "product": "Turing",
+          "evidence": [
+            "https://tutorintelligence.com/blog/announcing-the-next-generation-of-robot-workers-cassie-and-sonny",
+            "https://siliconangle.com/2026/09/16/tutor-intelligence-launches-second-generation-intelligent-warehouse-robotics-with-a-classroom-to-teach-them/"
+          ]
+        },
+        "autonomy": {
+          "score": 30,
+          "rationale": "The Turing models do many jobs at customers’ sites, such as depalletizing, induction and palletizing: many skills on command, the 25 anchor. Tutor says Cassie performs novel tasks without programming, but remote staff operate robots through new tasks and help them recover, and it publishes no results for the model alone with new goods or in new places: the 50 anchor in part, a lift of 5.",
+          "product": "Turing",
+          "evidence": [
+            "https://tutorintelligence.com/blog/announcing-the-next-generation-of-robot-workers-cassie-and-sonny",
+            "https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai",
+            "https://www.automate.org/robotics/industry-insights/tutor-intelligences-new-robots-show-customers-want-value-over-autonomy"
+          ]
+        },
+        "access": {
+          "score": 50,
+          "rationale": "Customers rent Tutor’s robots, which run its Turing and TI-0 models, from $14 an hour with no long-term contract: sold, the 50 anchor. The models are not offered on their own.",
+          "product": "Turing",
+          "evidence": [
+            "https://tutorintelligence.com/pricing"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Series B",
+        "amountUsd": 75000000,
+        "postMoneyUsd": null,
+        "date": "2026-11-02",
+        "leads": [
+          "Andreessen Horowitz"
+        ],
+        "otherInvestors": [
+          "Union Square Ventures",
+          "Neo"
+        ],
+        "confidence": "reported",
+        "postMoneyConfidence": null,
+        "note": "Tutor put its total funding at $117 million. Neo led its seed round. Valuation not disclosed.",
+        "source": {
+          "url": "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers",
+          "publisher": "The Next Web",
+          "date": "2026-11-02"
+        }
+      },
+      "earlierRounds": [
+        {
+          "series": "Series A",
+          "amountUsd": 34000000,
+          "postMoneyUsd": null,
+          "date": "2025-12-01",
+          "leads": [
+            "Union Square Ventures"
+          ],
+          "otherInvestors": [
+            "Fundomo",
+            "Neo"
+          ],
+          "confidence": "reported",
+          "postMoneyConfidence": null,
+          "note": "Brought the total raised to $42 million. Valuation not disclosed.",
+          "source": {
+            "url": "https://siliconangle.com/2025/12/01/tutor-intelligence-raises-34m-scale-fleet-ai-powered-warehouse-robots/",
+            "publisher": "SiliconANGLE",
+            "date": "2025-12-01"
+          }
+        }
+      ],
+      "metrics": {
+        "totalRaisedUsd": 117000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers",
+          "publisher": "The Next Web",
+          "date": "2026-11-02"
+        }
+      },
+      "news": [
+        {
+          "title": "Tutor Intelligence raises $75M from a16z to put robots to work by the hour",
+          "url": "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers",
+          "publisher": "The Next Web",
+          "date": "2026-11-02"
+        },
+        {
+          "title": "Tutor Intelligence launches second-generation intelligent warehouse robotics with a classroom to teach them",
+          "url": "https://siliconangle.com/2026/09/16/tutor-intelligence-launches-second-generation-intelligent-warehouse-robotics-with-a-classroom-to-teach-them/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-09-16"
+        },
+        {
+          "title": "Tutor Intelligence raises $34M to scale fleet of AI-powered warehouse robots",
+          "url": "https://siliconangle.com/2025/12/01/tutor-intelligence-raises-34m-scale-fleet-ai-powered-warehouse-robots/",
+          "publisher": "SiliconANGLE",
+          "date": "2025-12-01"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Robots from $14 an hour, no long-term contract",
+          "url": "https://tutorintelligence.com/pricing",
+          "publisher": "Tutor Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "New Cassie and Sonny; the Turing models on the new Cassie",
+          "url": "https://tutorintelligence.com/blog/announcing-the-next-generation-of-robot-workers-cassie-and-sonny",
+          "publisher": "Tutor Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Data Factory 1 and TI-0; remote tutors teach and correct robots",
+          "url": "https://tutorintelligence.com/blog/building-a-100-robot-data-factory-toward-factory-ready-ai",
+          "publisher": "Tutor Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Incorporated in February 2021",
+          "url": "https://www.tutorintelligence.com/blog/tutor-intelligence-and-the-next-age-of-machines",
+          "publisher": "Tutor Intelligence",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "The first Cassie worked from a fixed position; the new one is mobile",
+          "url": "https://siliconangle.com/2026/09/16/tutor-intelligence-launches-second-generation-intelligent-warehouse-robotics-with-a-classroom-to-teach-them/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Customers get a mix of autonomy and teleoperation",
+          "url": "https://www.automate.org/robotics/industry-insights/tutor-intelligences-new-robots-show-customers-want-value-over-autonomy",
+          "publisher": "Association for Advancing Automation",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "a16z leads the Series B; says both robots use the same model",
+          "url": "https://a16z.com/announcement/investing-in-tutor-intelligence/",
+          "publisher": "Andreessen Horowitz",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$75M Series B, $117M in total; no valuation disclosed",
+          "url": "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers",
+          "publisher": "The Next Web",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$34M Series A led by Union Square Ventures",
+          "url": "https://siliconangle.com/2025/12/01/tutor-intelligence-raises-34m-scale-fleet-ai-powered-warehouse-robots/",
+          "publisher": "SiliconANGLE",
+          "date": "2026-12-23"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-23"
+    },
+    {
+      "id": "machenta",
+      "name": "Machenta",
+      "company": "Machenta",
+      "aliases": [
+        "VDA",
+        "Vision-Demo-Action",
+        "Instant Robot Learning"
+      ],
+      "class": "independent",
+      "category": "any-robot",
+      "region": "UK",
+      "hq": "London, UK",
+      "website": "https://machenta.com",
+      "description": "An Imperial College London spinout building a robot model that learns a new task from one demonstration, with no further training. Its vision-demo-action (VDA) model (October 2026) is trained only in simulation and is shown running six different robots, a humanoid among them.",
+      "founded": 2025,
+      "founders": [
+        {
+          "name": "Edward Johns",
+          "role": "Co-founder & CEO"
+        },
+        {
+          "name": "Vitalis Vosylius",
+          "role": "Co-founder & CTO"
+        }
+      ],
+      "parent": null,
+      "traction": "No customers yet: it takes requests for early access and, as Business Insider reported, has no near-term plans to sell its technology (October 2026).",
+      "axes": {
+        "embodiment": {
+          "score": 40,
+          "rationale": "Machenta shows one VDA model running six robots, from hobbyist to industrial arms set up in pairs, and a humanoid: two kinds of robot body, the 40 anchor. It calls the humanoid work an early experiment and names no other kind.",
+          "product": "VDA",
+          "evidence": [
+            "https://machenta.com/blog/instant-robot-learning"
+          ]
+        },
+        "autonomy": {
+          "score": 55,
+          "rationale": "From one demonstration and with no further training, the VDA model does tasks with objects it has never seen, such as packing, tidying and tending a bag sealer: the 50 anchor. Machenta says it recovers at once when it fails and redoes steps that are undone: one piece of the 75 anchor, a lift of 5. Its longest task shown has two stages, and hour-long test runs repeated one simple task, so neither is a long multi-step job.",
+          "product": "VDA",
+          "evidence": [
+            "https://machenta.com/blog/instant-robot-learning"
+          ]
+        },
+        "access": {
+          "score": 0,
+          "rationale": "Machenta shows its VDA model in videos from its own lab and takes requests for early access, which has not opened: the 0 anchor. A waitlist does not lift it.",
+          "product": "VDA",
+          "evidence": [
+            "https://machenta.com/",
+            "https://machenta.com/blog/instant-robot-learning"
+          ]
+        }
+      },
+      "lastRound": {
+        "series": "Seed",
+        "amountUsd": 40000000,
+        "postMoneyUsd": null,
+        "date": "2026-10-27",
+        "leads": [
+          "Creandum",
+          "Union Square Ventures"
+        ],
+        "otherInvestors": [],
+        "confidence": "reported",
+        "postMoneyConfidence": null,
+        "note": "Imperial calls it the largest seed round raised by a UK robotics startup. Machenta declined to disclose its valuation.",
+        "source": {
+          "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/",
+          "publisher": "Imperial College London",
+          "date": "2026-10-27"
+        }
+      },
+      "metrics": {
+        "totalRaisedUsd": 40000000,
+        "totalRaisedConfidence": "reported",
+        "totalRaisedSource": {
+          "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/",
+          "publisher": "Imperial College London",
+          "date": "2026-10-27"
+        }
+      },
+      "news": [
+        {
+          "title": "Machenta raises $40M to teach robots a task from a single demonstration",
+          "url": "https://thenextweb.com/news/machenta-40m-seed-robot-learning-simulation",
+          "publisher": "The Next Web",
+          "date": "2026-10-28"
+        },
+        {
+          "title": "Imperial AI spinout Machenta raises $40 million to make robots instant learners",
+          "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/",
+          "publisher": "Imperial College London",
+          "date": "2026-10-27"
+        },
+        {
+          "title": "Introducing Instant Robot Learning",
+          "url": "https://machenta.com/blog/instant-robot-learning",
+          "publisher": "Machenta",
+          "date": "2026-10-27"
+        }
+      ],
+      "checks": [
+        {
+          "title": "Machenta site: early access by request",
+          "url": "https://machenta.com/",
+          "publisher": "Machenta",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "One model on six robots and a humanoid, from one demonstration",
+          "url": "https://machenta.com/blog/instant-robot-learning",
+          "publisher": "Machenta",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Founders Edward Johns and Vitalis Vosylius; founded in 2025",
+          "url": "https://machenta.com/team",
+          "publisher": "Machenta",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "$40M seed led by Creandum and Union Square Ventures",
+          "url": "https://www.imperial.ac.uk/news/articles/2026/imperial-ai-spinout-machenta-raises-40-million-to-make-robots-instant-learners/",
+          "publisher": "Imperial College London",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Valuation not disclosed; no near-term plans to sell",
+          "url": "https://thenextweb.com/news/machenta-40m-seed-robot-learning-simulation",
+          "publisher": "The Next Web",
+          "date": "2026-12-23"
+        }
+      ],
+      "locked": [],
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "xiaomi-robotics",
@@ -3674,10 +5677,28 @@
           "url": "https://huggingface.co/XiaomiRobotics",
           "publisher": "Hugging Face",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Xiaomi Robotics site: U1 generates scenes; Robotics-1 is the newest robot model",
+          "url": "https://robotics.xiaomi.com/",
+          "publisher": "Xiaomi Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Xiaomi-Robotics-1: out of the box in unseen environments",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html",
+          "publisher": "Xiaomi Robotics",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Xiaomi-Robotics-0",
+          "url": "https://robotics.xiaomi.com/xiaomi-robotics-0.html",
+          "publisher": "Xiaomi Robotics",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "flux-3-action",
@@ -3699,7 +5720,7 @@
       "founded": null,
       "founders": [],
       "parent": "Black Forest Labs — private. Its main business is the FLUX image and video models; FLUX 3 Action is its robotics model, and the company’s valuation is not a standalone product valuation.",
-      "traction": null,
+      "traction": "Black Forest Labs bought the Zurich robotics company mimic on December 10, 2026 and now runs a robotics division of 60+ people that sells complete systems to manufacturers. Robots running FLUX-mimic, an earlier model built with mimic, have been tested and deployed at Audi.",
       "axes": {
         "embodiment": {
           "score": 20,
@@ -3731,6 +5752,12 @@
       },
       "news": [
         {
+          "title": "Black Forest Labs acquires mimic robotics",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Black Forest Labs launches FLUX 3 Action, an open robotics AI model",
           "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-action-an-open-robotics-ai-model/",
           "publisher": "The Decoder",
@@ -3761,10 +5788,34 @@
           "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-action-an-open-robotics-ai-model/",
           "publisher": "The Decoder",
           "date": "2026-12-10"
+        },
+        {
+          "title": "FLUX 3 Action: 28 of 30 attempts; recovery demo is a scripted illustration",
+          "url": "https://bfl.ai/models/flux-3-action",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Acquisition of mimic robotics",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Black Forest Labs Robotics: open weights, API or integration support",
+          "url": "https://bfl.ai/robotics",
+          "publisher": "Black Forest Labs",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Mimic bought in a nine-figure deal",
+          "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
+          "publisher": "The Next Web",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "tri-lbm",
@@ -3845,10 +5896,22 @@
           "url": "https://www.tri.global/news",
           "publisher": "Toyota Research Institute",
           "date": "2026-12-10"
+        },
+        {
+          "title": "TRI news: no newer Large Behavior Model",
+          "url": "https://www.tri.global/news",
+          "publisher": "Toyota Research Institute",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "TRI robotics: research pillars",
+          "url": "https://www.tri.global/our-work/robotics",
+          "publisher": "Toyota Research Institute",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "tesla-optimus",
@@ -3941,10 +6004,16 @@
           "url": "https://www.humanoidsdaily.com/news/teslas-optimus-learns-new-tricks-autonomously-performing-chores-by-watching-humans",
           "publisher": "Humanoids Daily",
           "date": "2026-12-10"
+        },
+        {
+          "title": "SI & Robotics: Optimus is still a goal; no newer demonstration",
+          "url": "https://www.tesla.com/SI",
+          "publisher": "Tesla",
+          "date": "2026-12-23"
         }
       ],
       "locked": [],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-23"
     }
   ]
 }
