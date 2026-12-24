@@ -223,6 +223,47 @@ export const markRadius = (company, size, maximum, maxRadius = MAX_RADIUS) =>
 // adjustment, and it is a few pixels (a
 // little more where two ties sit one score step apart, see below).
 export function separateTies(nodes, { shareCircles = false } = {}) {
+  const home = nodes.map(({ x, y }) => ({ x, y }));
+  spreadTies(nodes, { shareCircles });
+  if (shareCircles) return nodes;
+  // A small mark tied with bigger ones can end up sealed in by its neighbours
+  // on every side, where no leader line gets out and its name would be left
+  // off (Machenta on Robot Foundation Models, December 2026). Only then is its
+  // circle turned, by the smallest turn that leaves fewer marks sealed in.
+  let sealed = nodes.filter(node => sealedIn(node, nodes));
+  for (const { id } of sealed) {
+    if (!sealed.some(node => node.id === id)) continue;
+    let best = { sealed, spots: nodes.map(({ x, y }) => ({ x, y })) };
+    for (const k of [1, -1, 2, -2, 3, -3, 4, -4, 5, -5, 6, -6, 7, -7, 8]) {
+      nodes.forEach((node, i) => Object.assign(node, home[i]));
+      spreadTies(nodes, { shareCircles, turned: { id, by: k * Math.PI / 8 } });
+      const now = nodes.filter(node => sealedIn(node, nodes));
+      if (now.length < best.sealed.length) best = { sealed: now, spots: nodes.map(({ x, y }) => ({ x, y })) };
+      if (!now.length) break;
+    }
+    nodes.forEach((node, i) => Object.assign(node, best.spots[i]));
+    if (best.sealed.length < sealed.length) { sealed = best.sealed; break; }
+  }
+  return nodes;
+}
+// Whether no straight line out of a mark, in any direction, clears the marks
+// around it. (A mark inside a bigger bubble may cross that one, as its leader
+// may: see `insideBubble` in label-layout.mjs.)
+const WAY_OUT = 70, CLEAR = 2;
+function sealedIn(node, nodes) {
+  const near = nodes.filter(other => other !== node && Math.hypot(other.x - node.x, other.y - node.y) >= other.r
+    && Math.hypot(other.x - node.x, other.y - node.y) < WAY_OUT + other.r + CLEAR);
+  if (near.length < 3) return false;
+  for (let i = 0; i < 120; i++) {
+    const ux = Math.cos(i * Math.PI / 60), uy = Math.sin(i * Math.PI / 60);
+    if (near.every(other => {
+      const dx = other.x - node.x, dy = other.y - node.y, along = Math.min(WAY_OUT, Math.max(0, dx * ux + dy * uy));
+      return Math.hypot(dx - along * ux, dy - along * uy) >= other.r + CLEAR;
+    })) return false;
+  }
+  return true;
+}
+function spreadTies(nodes, { shareCircles, turned = null }) {
   const groups = new Map();
   for (const node of nodes) {
     const key = `${Math.round(node.x)}|${Math.round(node.y)}`;
@@ -322,6 +363,7 @@ export function separateTies(nodes, { shareCircles = false } = {}) {
         const turn = k * Math.PI / 8, gap = clearance(turn);
         if (gap > room + 1) { best = turn; room = gap; }
       }
+      if (turned && group.some(node => node.id === turned.id)) best += turned.by;
     }
     group.forEach((node, i) => Object.assign(node, at(node, i, best)));
   }

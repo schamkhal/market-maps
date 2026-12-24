@@ -390,6 +390,28 @@ test('a tie beside another company\'s mark clears it: a pair stays upright, a la
   for (const mark of three.slice(0, 3)) assert.ok(Math.hypot(mark.x - 88, mark.y - 200) >= mark.r + 5, `${mark.id} clears the neighbour`);
 });
 
+test('a small mark tied with bigger ones is never sealed in, so its leader can get out', () => {
+  // Machenta on Robot Foundation Models at 1040px, December 2026: four tied at
+  // one point, three tied a score step above and a platform square below.
+  const crowd = () => [
+    ['generalist-ai', 185, 11.4], ['dyna-robotics', 185, 8.66], ['x-square-robot', 203.25, 11.25], ['spirit-ai', 185, 10.39],
+    ['rhoda-ai', 203.25, 10.28], ['gemini-robotics', 221.5, 7.62], ['machenta', 203.25, 4], ['xiaomi-robotics', 203.25, 7.62],
+  ].map(([id, y, r]) => ({ id, x: 435.6, y, r }));
+  const wayOut = (node, nodes) => Array.from({ length: 360 }, (_, i) => i * Math.PI / 180).some(angle => nodes.every(other => {
+    if (other === node) return true;
+    const dx = other.x - node.x, dy = other.y - node.y, along = Math.min(70, Math.max(0, dx * Math.cos(angle) + dy * Math.sin(angle)));
+    return Math.hypot(dx - along * Math.cos(angle), dy - along * Math.sin(angle)) >= other.r + 2;
+  }));
+  const nodes = crowd();
+  separateTies(nodes);
+  for (const node of nodes) assert.ok(wayOut(node, nodes), `${node.id} has a way out`);
+  assert.ok(nodes.every((a, i) => nodes.every((b, j) => j <= i || Math.hypot(a.x - b.x, a.y - b.y) >= a.r + b.r + 2 - .1)), 'every mark clears every other');
+  assert.deepEqual([nodes[5].x, nodes[5].y], [435.6, 221.5], 'the untied mark does not move');
+  const again = crowd();
+  separateTies(again);
+  assert.deepEqual(again, nodes, 'the same every time');
+});
+
 test('two ties one score step apart never leave a mark on top of another', () => {
   // Four marks tied at one point and two tied just below it, with an untied
   // big bubble underneath: the AI Scientists access view in November 2026.
